@@ -2,7 +2,7 @@
 
 Track C studies whether information available at a decision can predict the size, timing or direction of an FX or index move, and whether a trader could capture it after spread, commission, missed fills and position limits. The main research markets are EURUSD, GBPUSD, USA500 and USTech.
 
-This is Ahmed’s private research repository for cloud review. Track C owns the mathematical forecasts and learned entry and exit policies. Shopster coordinates source definitions and controls. Tracks A and B supply separate methodology and market-mechanism evidence.
+This is Ahmed’s public research repository for cloud review. Track C owns the mathematical forecasts and learned entry and exit policies. Shopster coordinates source definitions and controls. Tracks A and B supply separate methodology and market-mechanism evidence.
 
 **The most reproducible forecasting gains concern movement size and timing. The latest two tests did not establish an after-cost trading rule.** In the GBPUSD 3-minute test, the candidate’s known stressed return was −17.26 bp per scheduled session. In the USTech 5-minute test, using the frozen movement probability to filter a breakout gained +0.31 stressed bp per session over a comparable time-and-volatility filter, with a simultaneous 95% interval of −0.61 to +1.23. [Latest experiments and independent checks](fxi-track-c-math-policy-20261128/track-c/gbpusd_direction_and_ustech_break_20261130/REPORT.md)
 
@@ -18,7 +18,7 @@ This is Ahmed’s private research repository for cloud review. Track C owns the
 
 ## Reviewing in ChatGPT Web
 
-Give a cloud agent access to this private GitHub repository or upload the reader ZIP from the release. The ZIP contains the committed research material and a file manifest. For an individual forecast table, fitted model or trade ledger, the file inventory gives the ZIP part and member name. The release contains 46 computational evidence parts totaling 8,564,608,278 bytes. [Reader ZIP](https://github.com/Redstar1337/FX-Index-Track-C/releases/download/research-evidence-2026-11-30/gptpro_targeted_fx_index_track_c_20261130.zip) · [All release assets](https://github.com/Redstar1337/FX-Index-Track-C/releases/tag/research-evidence-2026-11-30) · [Asset inventory and SHA-256 values](catalog/RELEASES.json) · [Archive instructions](ARCHIVE.md)
+Share this public repository link with a cloud agent or upload the reader ZIP. The ZIP contains the research files at the release tag and a file manifest. For an individual forecast table, fitted model or trade ledger, the file inventory gives the ZIP part and member name. The release contains 46 computational evidence parts totaling 8,564,608,278 bytes. [Reader ZIP](https://github.com/Redstar1337/FX-Index-Track-C/releases/download/research-evidence-2026-11-30/gptpro_targeted_fx_index_track_c_20261130.zip) · [All release assets](https://github.com/Redstar1337/FX-Index-Track-C/releases/tag/research-evidence-2026-11-30) · [Asset inventory and SHA-256 values](catalog/RELEASES.json) · [Archive instructions](ARCHIVE.md)
 
 You can give the cloud agent this prompt.
 
