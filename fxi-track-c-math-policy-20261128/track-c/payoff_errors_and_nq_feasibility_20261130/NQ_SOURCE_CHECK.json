@@ -1,0 +1,124 @@
+{
+  "checked_utc": "2026-11-29T21:34:29.139546+00:00",
+  "native_catalogs": [
+    {
+      "catalog": "SOURCE_NQ.json",
+      "catalog_sha256": "e2b492ebade83d884677c5c09d7c881fdeb001cda590ab59ab45488a99786fe8",
+      "source_artifact": "SOURCE_NQ.parquet",
+      "original_source": "Garyliuwen/historical-market-data",
+      "original_version": "6c420dec911556c7fd6eb06ec4aa1dd0eb0ecd0e",
+      "prior_source_digest": "35071bdad8b4abefabdf2543543d56b39c54dd56ee0ae7251ffed73107fb1681",
+      "observed_bytes": 41193926,
+      "columns": [
+        "ts",
+        "symbol",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume"
+      ],
+      "schema_read_only": true
+    },
+    {
+      "catalog": "CHECK_NQ.json",
+      "catalog_sha256": "2c79f9955b175689582edf2e21e0d2fd1d6932cb9159b330584de2bd2bb7fedf",
+      "source_artifact": "CHECK_NQ.csv",
+      "original_source": "danielharkin21/futuresss",
+      "original_version": "c9a635918ff4a2cb88ca93b5e69247a60c6a6324",
+      "prior_source_digest": "7404eb845350c84361ce2316edfffd830b3eea7761e301a8f1e6368c9178934a",
+      "observed_bytes": 343286679,
+      "columns": [
+        "Date",
+        "Time",
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume"
+      ],
+      "schema_read_only": true
+    },
+    {
+      "catalog": "CHECK_MNQ.json",
+      "catalog_sha256": "849a74a18d3f89206fdd27be37b70073d1af29ce963e5c6b57cce964b9946f2a",
+      "source_artifact": "CHECK_MNQ.csv",
+      "original_source": "danielharkin21/futuresss",
+      "original_version": "c9a635918ff4a2cb88ca93b5e69247a60c6a6324",
+      "prior_source_digest": "59b0c0dc6af95d14cc62f3daeb40106603a3301f2ec23203d2511b6724b50fcf",
+      "observed_bytes": 137614978,
+      "columns": [
+        "Date",
+        "Time",
+        "Open",
+        "High",
+        "Low",
+        "Close",
+        "Volume"
+      ],
+      "schema_read_only": true
+    }
+  ],
+  "ustech_cfd_columns": [
+    "minute_ms",
+    "bid_open",
+    "bid_high",
+    "bid_low",
+    "bid_close",
+    "bid_volume",
+    "ask_open",
+    "ask_high",
+    "ask_low",
+    "ask_close",
+    "ask_volume"
+  ],
+  "platform_cache": {
+    "tick": {
+      "exists": true,
+      "entries": 0
+    },
+    "replay": {
+      "exists": true,
+      "entries": 0
+    }
+  },
+  "candidate_filename_patterns": [
+    "*.dbn",
+    "*.dbn.zst",
+    "*.pcap",
+    "*.pcap.zst",
+    "*.pcapng",
+    "*.scid",
+    "NQ*.Last*",
+    "glbx-mdp3*",
+    "nq*trades*",
+    "NQ*trades*",
+    "*.ntd"
+  ],
+  "candidate_filename_census": {
+    "FX project data": {
+      "directory_available": true,
+      "matching_names": 0,
+      "matched_basenames": []
+    },
+    "platform database": {
+      "directory_available": true,
+      "matching_names": 0,
+      "matched_basenames": []
+    },
+    "chart application data": {
+      "directory_available": true,
+      "matching_names": 0,
+      "matched_basenames": []
+    },
+    "project owner download area": {
+      "directory_available": true,
+      "matching_names": 0,
+      "matched_basenames": []
+    }
+  },
+  "local_qualified_nq_aggressor_transaction_sources": 0,
+  "limitations": "Scoped to the named project sources and common event-file names. Other holdings and provider entitlements were not established.",
+  "new_market_price_or_event_rows_read": 0,
+  "provider_purchases": 0
+}

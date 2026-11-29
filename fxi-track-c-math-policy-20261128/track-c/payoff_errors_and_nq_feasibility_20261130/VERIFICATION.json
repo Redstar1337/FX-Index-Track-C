@@ -1,0 +1,18 @@
+{
+  "parent": "ff2afd67f444ee6ae9961ac405e24bcd5ef6b568df31e0601b75305931127ac1",
+  "strict_book_engine_sha256": "22be486fea1e2782f5e93fe762b9aeccf391b0d40edab84587a8c18c68a8ca83",
+  "original_books_reproduced": 2,
+  "source_side_records": 69012,
+  "original_sessions": 486,
+  "ranking_summaries_checked": 36,
+  "quadrant_cells_checked": 324,
+  "parent_engine_counterfactual_replays": 476,
+  "diagnostic_tables": {
+    "PAYOFF_CLASSES": "53594ab4a666e72b3dc0f387af36a87bf83f3b28710d4e269694579daf642e4f",
+    "ERRORS": "0b23af83e24c7e9dee72f6665987cbe965abb325f20db8733b63bd9b70860ec6",
+    "ECONOMICS": "7da0a88f5a6eeb08af9abddd4011ff3d72d833bf0304fa731a4188ac338f45a3",
+    "COUNTERFACTUALS": "c2ae97a1fc0759b3b46047947b6fb5275862c3659347fc742aadbe8805d682f5",
+    "SINGLE_EDITS": "f9d74dd5c45221c4f79d6025737d8bfac253c065e3c0ddf652fe59a5454537f7",
+    "CONCENTRATION": "042b555de2e4c8be5cefc0665332d532c91a4873ad7a74b59760b836093b0efd"
+  }
+}

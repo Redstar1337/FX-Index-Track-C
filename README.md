@@ -6,6 +6,8 @@ This is Ahmed’s public research repository for cloud review. Track C owns the 
 
 **The most reproducible forecasting gains concern movement size and timing. The latest two tests did not establish an after-cost trading rule.** In the GBPUSD 3-minute test, the candidate’s known stressed return was −17.26 bp per scheduled session. In the USTech 5-minute test, using the frozen movement probability to filter a breakout gained +0.31 stressed bp per session over a comparable time-and-volatility filter, with a simultaneous 95% interval of −0.61 to +1.23. [Latest experiments and independent checks](fxi-track-c-math-policy-20261128/track-c/gbpusd_direction_and_ustech_break_20261130/REPORT.md)
 
+The [payoff-and-error diagnostic](fxi-track-c-math-policy-20261128/track-c/payoff_errors_and_nq_feasibility_20261130/REPORT.md) examines 25 frozen USTech trades. Nine losing trades had a profitable opposite side, and seven lost on both sides. The historical signed NQ transaction input needed to test a new directional model has documented external sources, but no qualifying local extract was found. [NQ feasibility](fxi-track-c-math-policy-20261128/track-c/payoff_errors_and_nq_feasibility_20261130/NQ_FEASIBILITY.md)
+
 ## Where to start
 
 | To understand | Read |

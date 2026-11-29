@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-29T21:27:41.054223+00:00",
+  "protocol_sha256": "fc7c11bf71f2f7fb2ce83a8dfc77ef7e8afbe4977eb33fb5507ba37182bfd6da",
+  "parent_sha256": "ff2afd67f444ee6ae9961ac405e24bcd5ef6b568df31e0601b75305931127ac1",
+  "source_sha256": {
+    "learn/2019_SELECTION.json": "14ecf37e9bacb69a7ef32f29655a2ea19a5931deb3f04c20f0ae46e07a976e92",
+    "learn/2020_2021_FORECASTS.parquet": "6819f8a19ec5c6cf4fcc408723374c8423450af30da624c4f172bef60487954c",
+    "paths/PATHS_2020.parquet": "98dabaf94ec6abf27451e344bf56ddc1fb91569c681a594213ebada95b4008aa",
+    "paths/PATHS_2021.parquet": "5c38e497e314a61ba8259e253594d83411156d101d73d576a42fce3e986bb5df",
+    "economics/ORDER_BOOKS.parquet": "2b85502fe693cde362cb61c0d03bca4b24e0f7fe3a6b56108641cd7c26507cf7",
+    "economics/SESSION_BOOKS.parquet": "2aec6323026ac883a29968e1ef4aec3f0e62dfb096bdf36f5b146bf15631612d",
+    "reach/SCORES.csv": "e15028d27021b8b0669f2fb1259edc1f03e2167a92e07fbcf6dc47710caae6f0",
+    "paths/brackets.py": "a672aa2104ef745f889feb5f7a162b1104baa289a8c5c8c20e29e980fed23bec",
+    "economics/replay.py": "22be486fea1e2782f5e93fe762b9aeccf391b0d40edab84587a8c18c68a8ca83"
+  },
+  "configuration": 8,
+  "reserve_from": "2023-01-01",
+  "evaluation": [
+    "2020-01-02",
+    "2021-12-20"
+  ],
+  "no_new_model": true
+}

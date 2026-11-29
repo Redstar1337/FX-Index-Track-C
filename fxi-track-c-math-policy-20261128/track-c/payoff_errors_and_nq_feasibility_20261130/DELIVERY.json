@@ -1,0 +1,38 @@
+{
+  "utc": "2026-11-29T21:37:28.321488+00:00",
+  "report": "REPORT.md",
+  "nq_feasibility": "NQ_FEASIBILITY.md",
+  "parent_delivery_sha256": "ff2afd67f444ee6ae9961ac405e24bcd5ef6b568df31e0601b75305931127ac1",
+  "development_dates": [
+    "2020-01-02",
+    "2021-12-20"
+  ],
+  "reserve_from": "2023-01-01",
+  "selected_config_id": 8,
+  "scheduled_sessions": 486,
+  "paired_eligible_clocks": 33137,
+  "unidentified_pairs": 11,
+  "book_trades": 25,
+  "historical_normal_cash_gap_bp_per_trade": 1.36685992103897,
+  "source_verdict": "No verified historical NQ signed-transaction corpus in inspected holdings. Pause fit.",
+  "new_model_fits": 0,
+  "new_price_paths": 0,
+  "public_outputs": "Aggregate statistics, reconstruction and scoped source inventory.",
+  "files": {
+    "audit_nq_sources.py": "dc367700854f266268bfc061c7cfe7312780a9d8e0341637be7f7538b45b0ad5",
+    "CONCENTRATION.csv": "042b555de2e4c8be5cefc0665332d532c91a4873ad7a74b59760b836093b0efd",
+    "COUNTERFACTUALS.csv": "c2ae97a1fc0759b3b46047947b6fb5275862c3659347fc742aadbe8805d682f5",
+    "DESIGN_LOCK.json": "f3dafadaaac03cbd08e37b07491a6fee010b9bb4f078b9b96c2fb90b102ab205",
+    "diagnose.py": "85a6baf98a6a3ee0fcf400ceb4bcd560972516655133ec9d955ad1f157c9c0eb",
+    "ECONOMICS.csv": "7da0a88f5a6eeb08af9abddd4011ff3d72d833bf0304fa731a4188ac338f45a3",
+    "ERRORS.csv": "0b23af83e24c7e9dee72f6665987cbe965abb325f20db8733b63bd9b70860ec6",
+    "NQ_FEASIBILITY.md": "a1cb5aba90f6f99e934ee6555a9c555b0696c9a5d671800a1ef4bf35a81074b7",
+    "NQ_SOURCE_CHECK.json": "134423be0876bf9c28a32314ced650afeda3e319f3a7f6cbe0ee21dd8ea78223",
+    "PAYOFF_CLASSES.csv": "53594ab4a666e72b3dc0f387af36a87bf83f3b28710d4e269694579daf642e4f",
+    "PROTOCOL.md": "fc7c11bf71f2f7fb2ce83a8dfc77ef7e8afbe4977eb33fb5507ba37182bfd6da",
+    "REPORT.md": "fcc55ac58df65ae79be6d5cbdb706331dd0aa0ce1a6b5e172903acd277bd3940",
+    "SINGLE_EDITS.csv": "f9d74dd5c45221c4f79d6025737d8bfac253c065e3c0ddf652fe59a5454537f7",
+    "VERIFICATION.json": "d0fdf65a6082f02278c60cdab81ca239569ed47150c94c917821acc0d33e406f",
+    "verify.py": "3f71be8860498dbf53de7bb0fbb9ab58f57b432510af534b33c4f0e1788d3d9b"
+  }
+}
