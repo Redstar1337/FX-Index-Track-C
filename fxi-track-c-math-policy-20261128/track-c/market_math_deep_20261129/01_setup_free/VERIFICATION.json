@@ -1,0 +1,144 @@
+{
+  "status": "PASS",
+  "constructed_fixture_checks": 7,
+  "readback": {
+    "EURUSD_5": {
+      "gate": {
+        "clocks": 71750,
+        "states": 47204,
+        "positions": 4371,
+        "entry_contrast": {
+          "known_paired_subtotal_bps": -59.46757468443505,
+          "complete_sessions": 250,
+          "known_positions": 36
+        },
+        "held_contrast": {
+          "known_paired_subtotal_bps": -187.7243177657851,
+          "complete_sessions": 222,
+          "known_positions": 4264
+        }
+      },
+      "forward": {
+        "clocks": 293601,
+        "states": 123872,
+        "positions": 11462,
+        "entry_contrast": {
+          "known_paired_subtotal_bps": -100.35468112772307,
+          "complete_sessions": 1022,
+          "known_positions": 122
+        },
+        "held_contrast": {
+          "known_paired_subtotal_bps": 398.159107968811,
+          "complete_sessions": 967,
+          "known_positions": 10827
+        }
+      }
+    },
+    "EURUSD_15": {
+      "gate": {
+        "clocks": 23750,
+        "states": 11981,
+        "positions": 4064,
+        "entry_contrast": {
+          "known_paired_subtotal_bps": -3.257386959090706,
+          "complete_sessions": 250,
+          "known_positions": 31
+        },
+        "held_contrast": {
+          "known_paired_subtotal_bps": -109.50163033912996,
+          "complete_sessions": 242,
+          "known_positions": 3963
+        }
+      },
+      "forward": {
+        "clocks": 97185,
+        "states": 34031,
+        "positions": 11527,
+        "entry_contrast": {
+          "known_paired_subtotal_bps": 331.1662472222921,
+          "complete_sessions": 1023,
+          "known_positions": 138
+        },
+        "held_contrast": {
+          "known_paired_subtotal_bps": -154.32226722301266,
+          "complete_sessions": 970,
+          "known_positions": 10949
+        }
+      }
+    },
+    "USTech_5": {
+      "gate": {
+        "clocks": 18326,
+        "states": 25733,
+        "positions": 2522,
+        "entry_contrast": {
+          "known_paired_subtotal_bps": 13.694252805961725,
+          "complete_sessions": 238,
+          "known_positions": 0
+        },
+        "held_contrast": {
+          "known_paired_subtotal_bps": -451.0764778024694,
+          "complete_sessions": 236,
+          "known_positions": 2521
+        }
+      },
+      "forward": {
+        "clocks": 75075,
+        "states": 120553,
+        "positions": 11825,
+        "entry_contrast": {
+          "known_paired_subtotal_bps": 3448.704749841122,
+          "complete_sessions": 972,
+          "known_positions": 1391
+        },
+        "held_contrast": {
+          "known_paired_subtotal_bps": -943.9056307196653,
+          "complete_sessions": 968,
+          "known_positions": 10422
+        }
+      }
+    },
+    "USTech_15": {
+      "gate": {
+        "clocks": 5950,
+        "states": 5503,
+        "positions": 1983,
+        "entry_contrast": {
+          "known_paired_subtotal_bps": 52.64685650017608,
+          "complete_sessions": 238,
+          "known_positions": 19
+        },
+        "held_contrast": {
+          "known_paired_subtotal_bps": 77.13941414764005,
+          "complete_sessions": 236,
+          "known_positions": 1963
+        }
+      },
+      "forward": {
+        "clocks": 24375,
+        "states": 27063,
+        "positions": 9735,
+        "entry_contrast": {
+          "known_paired_subtotal_bps": -1160.657662911439,
+          "complete_sessions": 974,
+          "known_positions": 1490
+        },
+        "held_contrast": {
+          "known_paired_subtotal_bps": -1545.4222266744518,
+          "complete_sessions": 971,
+          "known_positions": 8231
+        }
+      }
+    }
+  },
+  "recomputed": [
+    "exact scheduled clocks",
+    "all four entry actions and bookings",
+    "identical held cohort entries",
+    "first-issued held action",
+    "primary paired entry and held point effects",
+    "year and maturity constraints"
+  ],
+  "reserve_begin": "2022-01-01",
+  "reserve_payoffs_read": 0
+}

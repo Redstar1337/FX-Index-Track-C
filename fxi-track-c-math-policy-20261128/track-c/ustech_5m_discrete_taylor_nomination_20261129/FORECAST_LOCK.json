@@ -1,0 +1,23 @@
+{
+  "utc": "2026-11-29T17:22:26.916329+00:00",
+  "files": {
+    "PREFIX_LOCK.json": "2df2abd090b4c3eb0745d1fd3e566caab24c11c73fbe2dece0bd3af73561f66c",
+    "METHOD_LOCK.json": "f7b4f9a68ac52428897345757ca072a8dcadcc7a858d49963024062982053f7c",
+    "TRAIN_LABEL_LOCK.json": "354195fa5ba12c7dd724844165b6d93ddbccb4e6631cd10cdb3f0824b9cda52e",
+    "OOF.parquet": "747081c37830ec69293cc847642df0e92963f36bcea3d23d386aa730ead7875c",
+    "OOF_FITS.json": "5f4060c75cb4a844a476a3aa1efc31a0e095b9548393d2db1c492ad083be9110",
+    "CANDIDATES.csv": "ba5dae03c2b4a1aa4583c0000c7b93e76d3d71633318e722c6a21177c31a9f74",
+    "OOF_CELLS.csv": "784365fbb3c207f8051d7890ccf60f3d66dc0467d8b71341e852cb65f5a5ef72",
+    "FOLD_CONTRASTS.csv": "c151e7f76ce759f245eea328999c69f0dcb8ae5d27700c6937a2549a899704f4",
+    "SPARSE_COEFFICIENTS.csv": "fb4a6b90ba274a9ddb8f6d5485346b138e42c2a9d0124243d48d5cce303ff022",
+    "CALIBRATION_2017_CALLS.parquet": "9ebf6aaa9449f21a25f7e4eeeb7afc626aaa14d8ceb638e1169f6c79a5b6d0ad",
+    "FORECASTS.parquet": "9ee9c0affe7fea0b4ea7b7c36bee8c6cbd01c8c603ea8c67c73786864cb1207b",
+    "MODELS.json": "04014583413e0f64b6d5f6881931889eaf03fa15fa8e6f34ac5f32664684f526",
+    "NOMINATIONS.json": "f4b0bebcccffa28661c7990e46fd076d0895987657c0b8fccb4732a683c64a0d"
+  },
+  "all_four_arms": true,
+  "scheduled": 69225,
+  "eligible": 64878,
+  "study_forward_outcomes_constructed": 0,
+  "parameters_refit_after_2016": 0
+}

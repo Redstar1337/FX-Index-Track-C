@@ -1,0 +1,15 @@
+{
+  "files": {
+    "FORECASTS_2020.parquet": "3d777ef1f2dd742c986a224a1a5bb5ae3728d9c755c7ee8bfc1181be8c8cf9f1",
+    "FITS_2020.json": "37b306c794f840167acd264551206ddbea7a37c0ad53872f1c2d1c43259648f2"
+  },
+  "features": {
+    "EURUSD": "aa235c21f8356a807b7c5e4792d84db0432f4c7ad07b9d13c93ab51f373ac6c4",
+    "GBPUSD": "70bdf68cc8fd132b574bdefe27001550cc5a040412edeaa062a69aa950ac67dc",
+    "USA500": "f872ecea386d477c7ad3ebc7d001b1887b29cabf94b8c9a1c2c05ce40552c821",
+    "USTech": "02e46d7047a04d4320a4a60c96b262def6eade47ad65862745e2e56c6f6e4f09"
+  },
+  "prior_year_seal": "127c0a8e213bca14a8e4d0cc7d4e96dd8e37d7f707acad2ff9c94c98bb3b43e8",
+  "annual_forward_outcomes_joined": false,
+  "sealed_utc": "2026-11-28T17:13:15.051874+00:00"
+}

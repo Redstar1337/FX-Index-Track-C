@@ -1,0 +1,13 @@
+market,unit,period,eligible,prior14_known,current_and_prior,strictly_above,exceedance_rate,median_ratio,p90_ratio,max_ratio
+GBPUSD,day,all,1296,0,0,0,,,,
+GBPUSD,day,2013,260,0,0,0,,,,
+GBPUSD,day,2014,257,0,0,0,,,,
+GBPUSD,day,2015,260,0,0,0,,,,
+GBPUSD,day,2016,260,0,0,0,,,,
+GBPUSD,day,2017,259,0,0,0,,,,
+GBPUSD,week,all,260,0,0,0,,,,
+GBPUSD,week,2013,51,0,0,0,,,,
+GBPUSD,week,2014,52,0,0,0,,,,
+GBPUSD,week,2015,52,0,0,0,,,,
+GBPUSD,week,2016,53,0,0,0,,,,
+GBPUSD,week,2017,52,0,0,0,,,,

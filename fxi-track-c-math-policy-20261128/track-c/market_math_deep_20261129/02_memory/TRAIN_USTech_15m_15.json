@@ -1,0 +1,332 @@
+{
+  "cal_matched": {
+    "adr": 5364,
+    "core_and_label_days": 238,
+    "days": 238,
+    "first_decision": 24724245,
+    "five_returns": 5700,
+    "label_known": 5700,
+    "last_decision": 25222830,
+    "latest_known_maturity": 25222847,
+    "morphology": 5690,
+    "ohlc": 5696,
+    "osc": 5590,
+    "scheduled": 5700,
+    "year_2017": {
+      "core_and_known": 5700,
+      "eligible": 5700,
+      "entry_seen": 5700,
+      "known": 5700,
+      "mark_seen": 5700
+    }
+  },
+  "families": {
+    "boost": {
+      "bag": {
+        "rehearsal_log_loss": 0.7314431231368727,
+        "rehearsal_log_size_bias": -0.14454695548847663,
+        "rehearsal_mae_bps": 4.12384558796226,
+        "rehearsal_temperature": 0.4191365897845237
+      },
+      "clock": {
+        "rehearsal_log_loss": 0.7323447356151283,
+        "rehearsal_log_size_bias": -0.3526306965213333,
+        "rehearsal_mae_bps": 4.367333638895983,
+        "rehearsal_temperature": 0.4160274119619603
+      },
+      "indicator_path": {
+        "rehearsal_log_loss": 0.7315477919332963,
+        "rehearsal_log_size_bias": -0.14857497072058656,
+        "rehearsal_mae_bps": 4.131552432345359,
+        "rehearsal_temperature": 0.4240442862166561
+      },
+      "order_null": {
+        "rehearsal_log_loss": 0.7319988875083783,
+        "rehearsal_log_size_bias": -0.14658459052351458,
+        "rehearsal_mae_bps": 4.127215056422945,
+        "rehearsal_temperature": 0.41660910957050196
+      },
+      "ordered": {
+        "rehearsal_log_loss": 0.7320093033400483,
+        "rehearsal_log_size_bias": -0.15372998333204846,
+        "rehearsal_mae_bps": 4.12834233654754,
+        "rehearsal_temperature": 0.41651766720599737
+      },
+      "sign_null": {
+        "rehearsal_log_loss": 0.7320926608950439,
+        "rehearsal_log_size_bias": -0.13692469593224588,
+        "rehearsal_mae_bps": 4.147174061517878,
+        "rehearsal_temperature": 0.4210706322183165
+      },
+      "signed": {
+        "rehearsal_log_loss": 0.7320005709979444,
+        "rehearsal_log_size_bias": -0.1376938526850655,
+        "rehearsal_mae_bps": 4.137989529432747,
+        "rehearsal_temperature": 0.4222140407718365
+      },
+      "unsigned": {
+        "rehearsal_log_loss": 0.7320859164578558,
+        "rehearsal_log_size_bias": -0.1397094341165359,
+        "rehearsal_mae_bps": 4.147540624533914,
+        "rehearsal_temperature": 0.4224806248369889
+      }
+    },
+    "linear": {
+      "bag": {
+        "fit_lbfgs_iterations": 152,
+        "rehearsal_log_loss": 0.7315148951284453,
+        "rehearsal_log_size_bias": -0.048030307695205776,
+        "rehearsal_mae_bps": 4.12157932098786,
+        "rehearsal_temperature": 0.46895826702721166
+      },
+      "clock": {
+        "fit_lbfgs_iterations": 31,
+        "rehearsal_log_loss": 0.7320335137492404,
+        "rehearsal_log_size_bias": -0.3072028820751358,
+        "rehearsal_mae_bps": 4.361020328129393,
+        "rehearsal_temperature": 0.4380591186429092
+      },
+      "indicator_path": {
+        "fit_lbfgs_iterations": 193,
+        "rehearsal_log_loss": 0.7324458149029714,
+        "rehearsal_log_size_bias": -0.03134556505388697,
+        "rehearsal_mae_bps": 4.106620643790306,
+        "rehearsal_temperature": 0.47818799987093563
+      },
+      "order_null": {
+        "fit_lbfgs_iterations": 207,
+        "rehearsal_log_loss": 0.7318198436269908,
+        "rehearsal_log_size_bias": -0.04879862995346773,
+        "rehearsal_mae_bps": 4.127275245928733,
+        "rehearsal_temperature": 0.489144287601532
+      },
+      "ordered": {
+        "fit_lbfgs_iterations": 186,
+        "rehearsal_log_loss": 0.7316788438250499,
+        "rehearsal_log_size_bias": -0.04634829514258909,
+        "rehearsal_mae_bps": 4.116890325837533,
+        "rehearsal_temperature": 0.4946550539991162
+      },
+      "sign_null": {
+        "fit_lbfgs_iterations": 117,
+        "rehearsal_log_loss": 0.7319954859572393,
+        "rehearsal_log_size_bias": -0.05275025142695644,
+        "rehearsal_mae_bps": 4.153847771185944,
+        "rehearsal_temperature": 0.4772699916841235
+      },
+      "signed": {
+        "fit_lbfgs_iterations": 127,
+        "rehearsal_log_loss": 0.7321093125674896,
+        "rehearsal_log_size_bias": -0.048093806569803554,
+        "rehearsal_mae_bps": 4.124793290692686,
+        "rehearsal_temperature": 0.4505067025745883
+      },
+      "unsigned": {
+        "fit_lbfgs_iterations": 131,
+        "rehearsal_log_loss": 0.7320364457526829,
+        "rehearsal_log_size_bias": -0.05335385666764725,
+        "rehearsal_mae_bps": 4.155415261774454,
+        "rehearsal_temperature": 0.44091113638329327
+      }
+    }
+  },
+  "fit_clock": {
+    "adr": 11964,
+    "core_and_label_days": 866,
+    "days": 871,
+    "first_decision": 22820580,
+    "five_returns": 14777,
+    "label_known": 15533,
+    "last_decision": 24698670,
+    "latest_known_maturity": 24698687,
+    "morphology": 14784,
+    "ohlc": 15127,
+    "osc": 11750,
+    "scheduled": 15533,
+    "year_2013": {
+      "core_and_known": 2113,
+      "eligible": 2424,
+      "entry_seen": 2424,
+      "known": 2424,
+      "mark_seen": 2424
+    },
+    "year_2014": {
+      "core_and_known": 3970,
+      "eligible": 4361,
+      "entry_seen": 4361,
+      "known": 4361,
+      "mark_seen": 4361
+    },
+    "year_2015": {
+      "core_and_known": 4393,
+      "eligible": 4428,
+      "entry_seen": 4428,
+      "known": 4428,
+      "mark_seen": 4428
+    },
+    "year_2016": {
+      "core_and_known": 4301,
+      "eligible": 4320,
+      "entry_seen": 4320,
+      "known": 4320,
+      "mark_seen": 4320
+    }
+  },
+  "fit_learned_comparison": true,
+  "fit_matched": {
+    "adr": 11954,
+    "core_and_label_days": 866,
+    "days": 866,
+    "first_decision": 22820670,
+    "five_returns": 15256,
+    "label_known": 15256,
+    "last_decision": 24698670,
+    "latest_known_maturity": 24698687,
+    "morphology": 15071,
+    "ohlc": 15169,
+    "osc": 11763,
+    "scheduled": 15256,
+    "year_2013": {
+      "core_and_known": 2263,
+      "eligible": 2263,
+      "entry_seen": 2263,
+      "known": 2263,
+      "mark_seen": 2263
+    },
+    "year_2014": {
+      "core_and_known": 4256,
+      "eligible": 4256,
+      "entry_seen": 4256,
+      "known": 4256,
+      "mark_seen": 4256
+    },
+    "year_2015": {
+      "core_and_known": 4419,
+      "eligible": 4419,
+      "entry_seen": 4419,
+      "known": 4419,
+      "mark_seen": 4419
+    },
+    "year_2016": {
+      "core_and_known": 4318,
+      "eligible": 4318,
+      "entry_seen": 4318,
+      "known": 4318,
+      "mark_seen": 4318
+    }
+  },
+  "frame": "15m",
+  "horizon": 15,
+  "market": "USTech",
+  "out_features": {
+    "adr": 22241,
+    "days": 975,
+    "first_decision": 25248405,
+    "five_returns": 23255,
+    "last_decision": 27333870,
+    "morphology": 23248,
+    "ohlc": 23359,
+    "osc": 22508,
+    "scheduled": 23400
+  },
+  "rehearsal": {
+    "adr": 5376,
+    "core_and_label_days": 238,
+    "days": 238,
+    "first_decision": 24724245,
+    "five_returns": 5702,
+    "label_known": 5710,
+    "last_decision": 25222830,
+    "latest_known_maturity": 25222847,
+    "morphology": 5696,
+    "ohlc": 5708,
+    "osc": 5592,
+    "scheduled": 5712,
+    "year_2017": {
+      "core_and_known": 5700,
+      "eligible": 5712,
+      "entry_seen": 5711,
+      "known": 5710,
+      "mark_seen": 5711
+    }
+  },
+  "rehearsal_clock": {
+    "adr": 5374,
+    "core_and_label_days": 238,
+    "days": 238,
+    "first_decision": 24724245,
+    "five_returns": 5700,
+    "label_known": 5710,
+    "last_decision": 25222830,
+    "latest_known_maturity": 25222847,
+    "morphology": 5694,
+    "ohlc": 5706,
+    "osc": 5590,
+    "scheduled": 5710,
+    "year_2017": {
+      "core_and_known": 5700,
+      "eligible": 5710,
+      "entry_seen": 5710,
+      "known": 5710,
+      "mark_seen": 5710
+    }
+  },
+  "surrogates": {
+    "order_null": {
+      "rows_permuted": 12770,
+      "whole_tuples_and_aggregate_features_preserved": true
+    },
+    "sign_null": {
+      "absolute_lag_values_preserved": true,
+      "earlier_fit_volatility_terciles": [
+        8.489405632019043,
+        15.00866985321045
+      ],
+      "regimes": 57,
+      "row_sign_vector_changed": 0.9630309386470897,
+      "zero_pattern_and_signed_marginals_preserved": true
+    }
+  },
+  "train": {
+    "adr": 15965,
+    "core_and_label_days": 866,
+    "days": 976,
+    "first_decision": 22618965,
+    "five_returns": 19682,
+    "label_known": 20150,
+    "last_decision": 24698670,
+    "latest_known_maturity": 24698687,
+    "morphology": 19645,
+    "ohlc": 20193,
+    "osc": 15668,
+    "scheduled": 23424,
+    "year_2013": {
+      "core_and_known": 2656,
+      "eligible": 5880,
+      "entry_seen": 3112,
+      "known": 2977,
+      "mark_seen": 3120
+    },
+    "year_2014": {
+      "core_and_known": 5121,
+      "eligible": 5880,
+      "entry_seen": 5671,
+      "known": 5530,
+      "mark_seen": 5672
+    },
+    "year_2015": {
+      "core_and_known": 5846,
+      "eligible": 5904,
+      "entry_seen": 5891,
+      "known": 5886,
+      "mark_seen": 5887
+    },
+    "year_2016": {
+      "core_and_known": 5733,
+      "eligible": 5760,
+      "entry_seen": 5758,
+      "known": 5757,
+      "mark_seen": 5758
+    }
+  }
+}

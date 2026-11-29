@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "market": "USA500",
+      "frame": 1,
+      "t_minute": 25248730,
+      "feature_bar_last_source_minute": 25248729,
+      "mature_minute": 25248760,
+      "higher_source_close_minute": -1,
+      "source_close_bid": 2690.59,
+      "native_return_1_bps": 1.8585011959075928,
+      "prefix_perturbation_features": 35
+    },
+    {
+      "market": "USA500",
+      "frame": 5,
+      "t_minute": 25258580,
+      "feature_bar_last_source_minute": 25258579,
+      "mature_minute": 25258610,
+      "higher_source_close_minute": 25258575,
+      "source_close_bid": 2756.569,
+      "native_return_1_bps": 11.974943161010742,
+      "prefix_perturbation_features": 35
+    },
+    {
+      "market": "USA500",
+      "frame": 240,
+      "t_minute": 26309910,
+      "feature_bar_last_source_minute": 26309909,
+      "mature_minute": 26309940,
+      "higher_source_close_minute": 26308620,
+      "source_close_bid": 3269.337,
+      "native_return_1_bps": null,
+      "prefix_perturbation_features": 35
+    }
+  ],
+  "calendar_expected": 2259,
+  "calendar_admitted": 2207
+}

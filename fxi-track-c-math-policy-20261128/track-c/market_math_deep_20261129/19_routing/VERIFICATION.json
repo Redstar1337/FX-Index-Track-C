@@ -1,0 +1,212 @@
+{
+  "status": "PASS",
+  "threshold_and_mixture_checked": 10692,
+  "watch_generation_checked": 18340,
+  "independent_main_book_action_and_payoffs": 49104,
+  "constructed_branch_checks": 7,
+  "strict_ordered_tick_readback": {
+    "replayed_clocks": 88,
+    "physical_route_replays": 264,
+    "exact_samples": [
+      {
+        "roster": "broad",
+        "phase": "gate",
+        "utc_minute": 24723820,
+        "side": 1,
+        "quote_bracket": [
+          1043860.7809826821,
+          1047462.3201866798
+        ],
+        "arms": {
+          "cross": {
+            "net_bps": -17.257077005470332,
+            "entry_micro": 1045540,
+            "entry_open_ms": 1483429260483,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "strict": {
+            "net_bps": -17.257077005470332,
+            "entry_micro": 1045540,
+            "entry_open_ms": 1483429260483,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "touch": {
+            "net_bps": -17.257077005470332,
+            "entry_micro": 1045540,
+            "entry_open_ms": 1483429260483,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          }
+        }
+      },
+      {
+        "roster": "positive",
+        "phase": "gate",
+        "utc_minute": 24724270,
+        "side": 1,
+        "quote_bracket": [
+          1034460.8347516191,
+          1038062.2944104354
+        ],
+        "arms": {
+          "cross": {
+            "net_bps": -15.377648358753396,
+            "entry_micro": 1035910,
+            "entry_open_ms": 1483456260113,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "strict": {
+            "net_bps": -15.377648358753396,
+            "entry_micro": 1035910,
+            "entry_open_ms": 1483456260113,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "touch": {
+            "net_bps": -15.377648358753396,
+            "entry_micro": 1035910,
+            "entry_open_ms": 1483456260113,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          }
+        }
+      },
+      {
+        "roster": "tick_audit",
+        "phase": "gate",
+        "utc_minute": 24735960,
+        "side": -1,
+        "quote_bracket": [
+          1057630.545848518,
+          1054032.5194613533
+        ],
+        "arms": {
+          "cross": {
+            "net_bps": -20.890121182559938,
+            "entry_micro": 1055680,
+            "entry_open_ms": 1484157660553,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "strict": {
+            "net_bps": -19.185410737371487,
+            "entry_micro": 1055860,
+            "entry_open_ms": 1484157676055,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "touch": {
+            "net_bps": -19.185410737371487,
+            "entry_micro": 1055860,
+            "entry_open_ms": 1484157676055,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          }
+        }
+      },
+      {
+        "roster": "broad",
+        "phase": "forward",
+        "utc_minute": 25276335,
+        "side": -1,
+        "quote_bracket": [
+          1227326.6820225727,
+          1223376.5015404308
+        ],
+        "arms": {
+          "cross": {
+            "net_bps": 10.017508997282453,
+            "entry_micro": 1225520,
+            "entry_open_ms": 1516580162963,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "strict": {
+            "net_bps": 10.017508997282453,
+            "entry_micro": 1225520,
+            "entry_open_ms": 1516580162963,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "touch": {
+            "net_bps": 10.017508997282453,
+            "entry_micro": 1225520,
+            "entry_open_ms": 1516580162963,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          }
+        }
+      },
+      {
+        "roster": "tick_audit",
+        "phase": "forward",
+        "utc_minute": 25281480,
+        "side": 1,
+        "quote_bracket": [
+          1247686.8035122338,
+          1251736.4772181679
+        ],
+        "arms": {
+          "cross": {
+            "net_bps": 13.962122303309647,
+            "entry_micro": 1250880,
+            "entry_open_ms": 1516888860009,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "strict": {
+            "net_bps": 0.0,
+            "entry_micro": null,
+            "entry_open_ms": null,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "touch": {
+            "net_bps": 0.0,
+            "entry_micro": null,
+            "entry_open_ms": null,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          }
+        }
+      },
+      {
+        "roster": "positive",
+        "phase": "forward",
+        "utc_minute": 25281500,
+        "side": 1,
+        "quote_bracket": [
+          1246466.8309341052,
+          1250516.4529182746
+        ],
+        "arms": {
+          "cross": {
+            "net_bps": -23.907775486093033,
+            "entry_micro": 1249690,
+            "entry_open_ms": 1516890060089,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "strict": {
+            "net_bps": -14.055263421374077,
+            "entry_micro": 1248460,
+            "entry_open_ms": 1516890245413,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          },
+          "touch": {
+            "net_bps": -14.055263421374077,
+            "entry_micro": 1248460,
+            "entry_open_ms": 1516890245413,
+            "equals_skipped": 0,
+            "first_trigger_same_tick": 0
+          }
+        }
+      }
+    ]
+  },
+  "reserve_outcome_opens": 0
+}

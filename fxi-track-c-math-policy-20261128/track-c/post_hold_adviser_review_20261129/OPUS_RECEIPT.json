@@ -1,0 +1,22 @@
+{
+  "run_id": "20261129-184044-78a44a44",
+  "mode": "read-only agent",
+  "requested_model": "claude-opus-5",
+  "effort": "xhigh",
+  "bridge_summary_sha256": "ba6388b6ff33573638f4539af59ad1b2bcadc33a1a65e6de14eaf7a3e5bd969e",
+  "prompt_file_sha256": "a1673f77a2f9e3bd137d9473a6016658fc6f05261d9b8ae7e8fc9491a763c485",
+  "common_brief_sha256": "ee4c27e9d34bc222cdfe6d2079173c2501de38822d581e1cc97dd10b33180e62",
+  "zip_sha256": "3480e79e4b8956de7e718365e8869ec02db41e4d6c74eed5f7a97832fe5e0e4e",
+  "manifest_sha256": "e3b3a838a71ac6bde91412d2c2e360943e02744d621d454d12620405a49a3815",
+  "answer_sha256": "6581af03068f9e0f37935765fa2631facb766acbe5235b933d850b30b6f3b3cd",
+  "answer_bytes": 12701,
+  "answer_file": "OPUS_RAW.txt",
+  "readable_file": "OPUS.md",
+  "display_encoding_normalized": true,
+  "summary_fields": {
+    "model": "claude-opus-5",
+    "exit_code": 0,
+    "stop_reason": "end_turn",
+    "is_error": false
+  }
+}

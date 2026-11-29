@@ -1,0 +1,410 @@
+{
+  "files": {
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\SESSIONS_GBPUSD.parquet": "9a77f03e43051afef34fab1ba119ef596715e88f63b77cb44a8c1e27637bd30a",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\DELIVERY.json": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\CALLS_GBPUSD_3.parquet": "38f2f317b85e9b491b9ee2e7eaa34b49eb43cd87958d328aa5879f448ba5cf23",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\FORECAST_LOCK.json": "4722041c40bf3104eb9d1b40792eab08805c9ee23a2c9f9adabf239168bf6dd1",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\PREFIX_GBPUSD_3.parquet": "22436149cc0554e305b94ee509cf888c32995d3b7308eb03e2098855cc15e796",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\SOURCE_GBPUSD.json": "ee90f9ef6b560ef7c65378bbfb225cf3a001dafb9ff52d81bd9132bea2185b3b"
+  },
+  "cutoff_budget": 10918,
+  "cutoffs": {
+    "candidate": {
+      "confidence": 0.04659029841423035,
+      "rank": 9617319062746899281,
+      "t": 25110312,
+      "t_utc": "2017-09-28T17:12:00+00:00",
+      "strictly_above": 10917,
+      "equal_confidence": 1,
+      "equal_confidence_admitted": 1,
+      "rehearsal_active": 10918
+    },
+    "price": {
+      "confidence": 0.06733718514442444,
+      "rank": 9380941491026782808,
+      "t": 25078095,
+      "t_utc": "2017-09-06T08:15:00+00:00",
+      "strictly_above": 10917,
+      "equal_confidence": 1,
+      "equal_confidence_admitted": 1,
+      "rehearsal_active": 10918
+    },
+    "seasonal": {
+      "confidence": 0.02336263656616211,
+      "rank": 15392475744570887268,
+      "t": 25189161,
+      "t_utc": "2017-11-22T11:21:00+00:00",
+      "strictly_above": 9320,
+      "equal_confidence": 9320,
+      "equal_confidence_admitted": 1598,
+      "rehearsal_active": 10918
+    }
+  },
+  "by_year": {
+    "2017": {
+      "sessions": 250,
+      "scheduled_clocks": 117500,
+      "first_session": "2017-01-02",
+      "last_session": "2017-12-15",
+      "first_t_utc": "2017-01-01T22:03:00+00:00",
+      "last_t_utc": "2017-12-15T21:30:00+00:00",
+      "latest_original_label_maturity_utc": "2017-12-15T22:00:00+00:00",
+      "calendar_eligible_execution": 117250,
+      "all_calls_available": 109413,
+      "all_calls_available_and_inside": 109180,
+      "call_intentions": {
+        "candidate": {
+          "short": 8084,
+          "long": 2834
+        },
+        "price": {
+          "short": 8336,
+          "long": 2582
+        },
+        "seasonal": {
+          "short": 10918,
+          "long": 0
+        }
+      }
+    },
+    "2018": {
+      "sessions": 257,
+      "scheduled_clocks": 120790,
+      "first_session": "2018-01-02",
+      "last_session": "2018-12-28",
+      "first_t_utc": "2018-01-01T22:03:00+00:00",
+      "last_t_utc": "2018-12-28T21:30:00+00:00",
+      "latest_original_label_maturity_utc": "2018-12-28T22:00:00+00:00",
+      "calendar_eligible_execution": 120533,
+      "all_calls_available": 112334,
+      "all_calls_available_and_inside": 112097,
+      "call_intentions": {
+        "candidate": {
+          "short": 6766,
+          "long": 3437
+        },
+        "price": {
+          "short": 8446,
+          "long": 2631
+        },
+        "seasonal": {
+          "short": 11146,
+          "long": 0
+        }
+      }
+    },
+    "2019": {
+      "sessions": 257,
+      "scheduled_clocks": 120790,
+      "first_session": "2019-01-02",
+      "last_session": "2019-12-30",
+      "first_t_utc": "2019-01-01T22:03:00+00:00",
+      "last_t_utc": "2019-12-30T21:30:00+00:00",
+      "latest_original_label_maturity_utc": "2019-12-30T22:00:00+00:00",
+      "calendar_eligible_execution": 120533,
+      "all_calls_available": 118155,
+      "all_calls_available_and_inside": 117904,
+      "call_intentions": {
+        "candidate": {
+          "short": 7264,
+          "long": 3167
+        },
+        "price": {
+          "short": 8767,
+          "long": 2808
+        },
+        "seasonal": {
+          "short": 11753,
+          "long": 0
+        }
+      }
+    },
+    "2020": {
+      "sessions": 258,
+      "scheduled_clocks": 121260,
+      "first_session": "2020-01-02",
+      "last_session": "2020-12-30",
+      "first_t_utc": "2020-01-01T22:03:00+00:00",
+      "last_t_utc": "2020-12-30T21:30:00+00:00",
+      "latest_original_label_maturity_utc": "2020-12-30T22:00:00+00:00",
+      "calendar_eligible_execution": 121002,
+      "all_calls_available": 114810,
+      "all_calls_available_and_inside": 114565,
+      "call_intentions": {
+        "candidate": {
+          "short": 7130,
+          "long": 3606
+        },
+        "price": {
+          "short": 9990,
+          "long": 4453
+        },
+        "seasonal": {
+          "short": 11466,
+          "long": 0
+        }
+      }
+    },
+    "2021": {
+      "sessions": 251,
+      "scheduled_clocks": 117970,
+      "first_session": "2021-01-04",
+      "last_session": "2021-12-20",
+      "first_t_utc": "2021-01-03T22:03:00+00:00",
+      "last_t_utc": "2021-12-20T21:30:00+00:00",
+      "latest_original_label_maturity_utc": "2021-12-20T22:00:00+00:00",
+      "calendar_eligible_execution": 117719,
+      "all_calls_available": 113502,
+      "all_calls_available_and_inside": 113271,
+      "call_intentions": {
+        "candidate": {
+          "short": 5897,
+          "long": 2516
+        },
+        "price": {
+          "short": 7176,
+          "long": 1738
+        },
+        "seasonal": {
+          "short": 11432,
+          "long": 0
+        }
+      }
+    }
+  },
+  "calendar_exceptions": [
+    {
+      "session": "2017-12-25",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2018-01-01",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2018-12-24",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2018-12-25",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2018-12-31",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2019-01-01",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2019-12-24",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2019-12-25",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2019-12-31",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2020-01-01",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2020-12-24",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2020-12-25",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2020-12-31",
+      "calendar_status": "exception_unverified"
+    },
+    {
+      "session": "2021-01-01",
+      "calendar_status": "exception_unverified"
+    }
+  ],
+  "bars_metadata_only": {
+    "file": "H:\\FX-Index-Research\\data\\derived\\shopster\\shopster-paired-m1-development-20261122\\bars-GBPUSD.parquet",
+    "total_groups": 392,
+    "potential_development_groups_below_reserve": [
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325
+    ],
+    "last_whole_group": {
+      "index": 325,
+      "max_utc": "2021-12-20T12:49:00+00:00"
+    },
+    "mixed_groups_held_out": {
+      "326": {
+        "min_utc": "2021-12-20T12:50:00+00:00",
+        "max_utc": "2022-01-03T07:37:00+00:00"
+      }
+    }
+  },
+  "forward_quote_bodies_read": 0,
+  "forward_target_or_payoff_bodies_read": 0,
+  "reserve_observations_decoded": 0,
+  "independent_calls_sha256": "135d1ae5ebdfcc4df314a6919dad650c6e7e07052a44b9b2693221dea2bf49f9",
+  "verification_code_sha256": "13d1ae89d28657ed055b4931619247531c3dd9310e33b2f80f3429f0359e3628"
+}

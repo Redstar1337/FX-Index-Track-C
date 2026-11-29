@@ -1,0 +1,30 @@
+{
+  "independent_scores_recomputed": 84,
+  "exact_forward_archived_call_parity": [
+    {
+      "phase": "forward",
+      "published_arm": "price",
+      "matched_roster_rows": 344,
+      "finite_probability": 337,
+      "exact_match": true,
+      "max_abs_delta": 0.0
+    },
+    {
+      "phase": "forward",
+      "published_arm": "calendar",
+      "matched_roster_rows": 344,
+      "finite_probability": 337,
+      "exact_match": true,
+      "max_abs_delta": 0.0
+    }
+  ],
+  "scheduled_events": 31,
+  "original_08_source_files_verified": {
+    "PREFIX.parquet": "b82e681bfc79bb429d97a39aaa671558ba6fe4c567ba1f78c6c9f42ed805a091",
+    "EARLY_PATHS.parquet": "473ba012c7ac29910342ecf06e5d889307642dcce4f245a1afa8f8c4fecd3deb",
+    "MODELS.joblib": "2df0d0dd2ff65e50d659f67d5bee4f7117f754f6c385c68938a161dd3efb00a5",
+    "CALLS.parquet": "39f05c857743258b86ae6cc879e4fc549cebbeacd49c6ed1096e81e3be26d437",
+    "THRESHOLDS.csv": "16dbfa665573e02bfe9ebfb9056e3e217ab848cb84f7771eac4c04e577949372"
+  },
+  "reserve_rows": 0
+}

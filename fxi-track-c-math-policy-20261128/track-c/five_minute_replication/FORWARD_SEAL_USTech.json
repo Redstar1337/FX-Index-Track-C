@@ -1,0 +1,21 @@
+{
+  "files": {
+    "FORWARD_USTech_separate.parquet": "58b5178902c0219f6c052b1c2e977820b6569173efc852538771c111be5bb61a",
+    "FORWARD_USTech_nearby.parquet": "1e65a419b14fa178010f170c74546cdf6b7366a7a02922c5a5d2002cf149aaca"
+  },
+  "market": "USTech",
+  "data_code": "52ccfbce7809d079e8e39749045666821ce517714db568423962e352e2ed334b",
+  "rosters": {
+    "separate": {
+      "eligible": 3900,
+      "joint_2018_21": 3859
+    },
+    "nearby": {
+      "eligible": 3900,
+      "joint_2018_21": 3876
+    }
+  },
+  "latest_decoded_normalized_minute": "2021-12-30T13:13:00+00:00",
+  "archive": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+  "utc": "2026-11-28T19:41:26.243772+00:00"
+}

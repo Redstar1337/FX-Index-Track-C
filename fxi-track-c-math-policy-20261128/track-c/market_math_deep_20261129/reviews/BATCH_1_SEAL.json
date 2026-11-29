@@ -1,0 +1,69 @@
+{
+  "batch": 1,
+  "ids": [
+    1,
+    2,
+    4,
+    7,
+    16
+  ],
+  "files": {
+    "BRIEF.md": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+    "REVIEW_STANDARD.md": "c640a9dacfeeb9f84555bdfbde23c0b141acdd7b72c042a67b51d0b3495da98b",
+    "reviews/BATCH_1.md": "8a472b1051d8050d5fcf5ed9d1be36e4466bca49f115a7902879ad511595df43",
+    "reviews/01_AUDIT.json": "8263a1528e5b1762668d6b66f42ef916e8e75d1789d9b677b251d9c5189267cf",
+    "01_setup_free/DELIVERY.json": "d89032eeed2d339243fdd1386fa285d762c41872dfb7561558f071abe7b2ccc7",
+    "01_setup_free/REPORT.md": "0098ff3cac4ff027fc8a5f7531d11a064bdb5ffe99843c8fcad0f323e6a9dbf3",
+    "reviews/01_RECOUNT.json": "7959f72e4117cf2e997c1643fa2fe52412dbeb6ab75557d67516feb9a724bd50",
+    "reviews/02_AUDIT.json": "0d70efb867ccd3b481b21bb158c63b38f8899cfe7b5f9c69fb56895b46a08bfe",
+    "02_memory/DELIVERY.json": "a0f23876a65b1d2867b421d40a3e50db557056aa07e285aeaeed378f5f91093e",
+    "02_memory/REPORT.md": "dff11a8d908e0ddcba487a4d6521d2f396e9adb446343bb37d345e4f40618297",
+    "reviews/02_RECOUNT.json": "043945076894ba052fe2512a2e0e5dca34d378397ee3dabd2891d0ea7249f933",
+    "reviews/04_AUDIT.json": "241b213d489656ffb94570a98408afdd67de0dcc9f5cd51aa218be0bc0af6461",
+    "04_remaining_adr/DELIVERY.json": "7ab1910bafe6742a500af4bc9dc54a68a8ce3756cfe6322912ae419a7f042c43",
+    "04_remaining_adr/REPORT.md": "e7409c92b7778ed0a775fb27751ec6ff44b860e41c8f6ef27e2bd0e59c4fe3d8",
+    "reviews/04_RECOUNT.json": "d58c0c64118efadc65d1fd5b16e9f6e695ecd00523b00e0dca087cd91f42ab28",
+    "reviews/07_AUDIT.json": "e84e9c2994a8d07b4e930afb3b91a0d018ea8d01f7a9c2e76ba49af045787ca3",
+    "07_hazard/DELIVERY.json": "45d3c13f1a5c320dc56a9d863fc8c1cec3305a216017bebbf87240a0551268f9",
+    "07_hazard/REPORT.md": "a460fe3e8b376c01a255106eee4dfed3ddba3e431452a1056600f279be7e02c0",
+    "reviews/07_RECOUNT.json": "31f709bd9580d1774d75ca9f9a52340ea787bacafb2b68e91cb2c4ee352c570b",
+    "reviews/16_AUDIT.json": "8c7f2d3bb64984056b6cab4c9205da4f8cc2d9dd022f3e80f1b52208d5ec5480",
+    "16_transfer/DELIVERY.json": "0ff7315ae63ff4d3da12830623e8cc51ff4bd0663df1add48b66a6317fe3cbea",
+    "16_transfer/REPORT.md": "05efbf327bc386d56713d4d0591fa2b7b1e6706f41933b0ceb7cf7c7a8f5009a",
+    "reviews/16_RECOUNT.json": "ac1a28c114146f512439ba0a1378eea5d86160905913ace605116c3fbc3edde3",
+    "native_timing/DELIVERY.json": "f27b045a28b326ea96cb7f58368f25a7a0493b9436ddee752600f894892b71eb"
+  },
+  "experiments": {
+    "1": {
+      "directory": "01_setup_free",
+      "delivery": "d89032eeed2d339243fdd1386fa285d762c41872dfb7561558f071abe7b2ccc7",
+      "verified_hashes": 95,
+      "distinct_dated_tables": 40
+    },
+    "2": {
+      "directory": "02_memory",
+      "delivery": "a0f23876a65b1d2867b421d40a3e50db557056aa07e285aeaeed378f5f91093e",
+      "verified_hashes": 150,
+      "distinct_dated_tables": 27
+    },
+    "4": {
+      "directory": "04_remaining_adr",
+      "delivery": "7ab1910bafe6742a500af4bc9dc54a68a8ce3756cfe6322912ae419a7f042c43",
+      "verified_hashes": 49,
+      "distinct_dated_tables": 14
+    },
+    "7": {
+      "directory": "07_hazard",
+      "delivery": "45d3c13f1a5c320dc56a9d863fc8c1cec3305a216017bebbf87240a0551268f9",
+      "verified_hashes": 45,
+      "distinct_dated_tables": 16
+    },
+    "16": {
+      "directory": "16_transfer",
+      "delivery": "0ff7315ae63ff4d3da12830623e8cc51ff4bd0663df1add48b66a6317fe3cbea",
+      "verified_hashes": 28,
+      "distinct_dated_tables": 81
+    }
+  },
+  "closed_utc": "2026-11-29T11:08:50.366045+00:00"
+}

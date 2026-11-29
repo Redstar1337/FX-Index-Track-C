@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-29T10:55:03.200483+00:00",
+  "source": {
+    "source": "35071bdad8b4abefabdf2543543d56b39c54dd56ee0ae7251ffed73107fb1681",
+    "clock": "UTC minute opening",
+    "included_groups": [
+      0,
+      1,
+      2
+    ],
+    "latest_group": "2020-10-13 20:47:00+00:00",
+    "rows": 1500000,
+    "symbol": "NQ",
+    "first_utc_minute": 24409321,
+    "last_utc_minute": 26710367,
+    "basis": "continuous root trade OHLCV; delivery contract and executable two-sided quote unavailable"
+  },
+  "parent_lock_sha256": "9504f327f1ffcc0dbf8693409f3e7a7668805e802d6d572c12af82b36cf84d23",
+  "calls_sha256": "9f2219c0f0f14d3f33a57b164faad85d70fbe14a0b367f324be8a1dd8ed74135",
+  "admitted_off_roll_calls": 71426,
+  "with_native_adr": 66370,
+  "family_size_per_assignment": 24,
+  "latest_raw_price_minute": 26710367
+}

@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-29T15:53:08.575059+00:00",
+  "files": {
+    "DESIGN.md": "371740424b686d4bfdda746f1102e7a21dd1157ab7af557df26d8473b88d0fbc",
+    "FABLE_DESIGN_RAW.txt": "eb317d97e73e95c820a9a64059089c25ce1ff5df28677b1eb2c6b3639b914211",
+    "FABLE_DESIGN_DISPOSITION.md": "39ceef60507217c89c0137310e163ae515667f9f72a0ddc086300a11d5044739",
+    "register.py": "1fde7f5b339f290eac77857c4c7c91b2771be23e6473d88a8e13153c55c21058",
+    "records.py": "9f5b7564ac806df767535e761c9bf9a30de4e163e112864cf9c6d1143e01a3ab",
+    "select_alerts.py": "8fa6ce5b36057e39fab986a32fa8580ef8441fd788e36bc98da00844da4a6c3d",
+    "score_groups.py": "19b86d2bf19355cee8d0fb8996c3c178fa8ab1ba5307fbcc07b3009c6b4394eb",
+    "verify_groups.py": "d877f89f5c66393c8c3749183f00ba8c4d83511737590154eb27210fa5d0ad26",
+    "pregrade.py": "b6865ccee2829c95511e3bdecf75ea9949e32784bf84a6e4ecd3fbea5085b867"
+  },
+  "role": "Track C primary decision maker; Fable advisory",
+  "fable_run": "20261129-154709-2e8ef609",
+  "fable_design_sha256": "371740424b686d4bfdda746f1102e7a21dd1157ab7af557df26d8473b88d0fbc",
+  "fable_verdict": "APPROVE_UNCHANGED",
+  "source_delivery_sha256": "2f1e6bdf86e62f79933458a904f4637fa1c66a83802f41f68eab77b2a13d2236",
+  "frozen_settings_sha256": "433a8e4a4b0366d207e20fdfe2fd3c1140168f2e5a05a3b484a1767f01a01038",
+  "parent_files": {
+    "FORECASTS.parquet": "44d4ade1bba81cc584deb5c41eca7eb8493f6c899460eeec63f3de6ca355af74",
+    "SETTLEMENT.parquet": "fee6b74091cb9e713d6273a7bf092301c17762874f09c69ee06096a26c57aad5",
+    "CONFIRMATION_ROSTER.csv": "78c9602d1c10f7ca9cac0c5c3a3e1b5622640b00446b0c09c726b5593ff2eeda",
+    "ALERTS.csv": "6c3a5913b8d6d0ff80af6429821929dbecd348e5b6a086a9977d5cde0183e795"
+  },
+  "late_band_start_local": "15:05",
+  "late_band_last_close_local": "15:25",
+  "calendar_bands": 12,
+  "actual_forecast_or_settlement_rows_computed_for_new_rule": 0,
+  "constructed_state_scenarios": 6,
+  "constructed_scoring_fixture": "pass"
+}

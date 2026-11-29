@@ -1,0 +1,11 @@
+{
+  "files": {
+    "MODELS_EURUSD.joblib": "d93b0924e17b3cffeaaf65951eebc46fe03dd70f4c95574713c02e47590acf18",
+    "CALLS_EURUSD.parquet": "d1043e9637f84799ac6e661550425bb6739b6038302cf7a6f32a6d9b9793dfd9",
+    "FIT_EURUSD.csv": "c69049a815351734c5dad461eb233f39d18ce1d09cf946be8d87db1aeeace929",
+    "PAIRS_EURUSD.parquet": "3cd445567b6a6b4ea7da8bfd72cd49e1af9fcd7b504da07d018f476b2d1f9efa"
+  },
+  "new_forward_labels_joined": 0,
+  "models": 90,
+  "utc": "2026-11-29T11:57:45.458097+00:00"
+}

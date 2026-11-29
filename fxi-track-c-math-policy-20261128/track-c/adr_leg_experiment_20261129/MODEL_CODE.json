@@ -1,0 +1,14 @@
+{
+  "files": {
+    "DATA_CODE.json": "d5ffb9212a637f5ced8443536bcc1834670f1dbdd6dbd67d8b086935c77f7191",
+    "SCALE_MAP.json": "a1bfb4c6e04b8160f014cc4b7902b613d728481c07876e05956c1230953b7033",
+    "MODEL_DETAILS.md": "2ca5982da834cf50d332f1eb528063f08d1389cabccfcdf33c08ea653924dc95",
+    "leg_models.py": "32726f58e567a67872e0f22245d1842f9835ceae93e11a5e62d525638f6b8c39",
+    "ledger.py": "7768e5b58fa9172bca85c435331774262f2622e0180ab16caf523355eaf0a4d6",
+    "leg_scores.py": "60df44a8cf69a71fb77eeabdc509279c48f25c297102f3dc64ee2fdd6b585d93",
+    "leg_attribution.py": "2733c7160e23a434b0676a463235bde50537509bd0d599855e79df327b10f974",
+    "leg_probability.py": "555118ab381514c8de7efd544ef3169e51457d1e4a204c1e7fcfe3caa1caccc7"
+  },
+  "forward_outcomes_joined": 0,
+  "utc": "2026-11-29T05:48:46.768688+00:00"
+}

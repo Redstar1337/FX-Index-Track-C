@@ -1,0 +1,16 @@
+## Track C asymmetric-range — final audit
+
+**The four watches, read independently.** All four are *nominal*: every one has a negative multiplicity-adjusted lower bound against its principal control (−0.00026 to −0.00072) and a negative `minimum_joint_low` against the full control set. Across 520 contrasts only four have a positive joint lower bound — two against `swapped` (the registered placebo), one vs `pooled`, one vs `price`. Against the comparators that matter the count is **0/24 vs equal halves, 0/88 vs `direct`, 0/24 vs cash (zero even pointwise)**. So the registry's "4 watches, 0 leads" means: nothing survives multiplicity against any control that isolates the split's own contribution.
+
+**Blocking interpretation corrections.**
+1. *Range allocation adds nothing at the specified budget.* Equal halves is never beaten with adjustment under either width budget; `band_mean` (the registered primary) is pointwise-insignificant in all 8 cells. The one band watch, USTech-5 `band_down`, is paired with a **negative** `band_up` (−5.9e-05) — under the verified `wU+wD=2w` identity that is a width transfer, not skill, and the protocol's two-sided band credit fails.
+2. *"Split beats pooled" ≠ direction.* The study's only adjusted-positive direction interval (USTech-5 `profitable_log`, +0.000788 vs pooled) sits in a cell where `symmetric` scores **better** than split (1.020284 vs 1.020498). Split only repairs damage the unsigned amplitude estimate did. Against `direct`, nothing is significant anywhere.
+3. *No terminal-direction skill at all.* `price` has the lowest NLL in 7/8 cells; split is never best; every arm in every cell is at or worse than the realized base-rate entropy. In USA500-5 split and pooled are byte-identical (gain exactly 0) — the tilt column was never split on.
+4. *The mechanism check fails.* Predicted tilt reverses under input reflection only 26.5–55.7% of the time, and mean|tilt+reflected| ≈ 2|mean tilt|. The share is a near-constant market-level volatility-asymmetry offset with essentially no antisymmetric component; beating `swapped` tests only that the average tilt points the right way.
+5. *Single-sided trade misconception.* `profitable_lower/upper` are Brier scores on *hypothetical* cost-clearing classes, not money; the money family is uniformly negative. `opposite_sides` is 0–15 per cell against hundreds of differing actions — split changes trade *gating*, not *side*.
+
+**2017 support vs completeness.** Only GBPUSD long clears four natural weeks (12 and 13); EURUSD 1/0, USTech 1–3, USA500 **zero orders with negative max expected net** — structurally all-cash, not merely sparse. Both supported cells lost forward (−0.0234, −0.0176 bps/eligible). Zero-gain economics rows are identical-action zeros.
+
+**Retain.** The purged 2018 replica is immaterial: widths move −0.175…+0.051 bps, **zero action changes in all 8 cells**. Clipping never binds. Identifiability affects 14/2962 USA500 rows; the inclusive fit is slightly worse. Raw qU/qD beats raw pooled on both sides in only 1/8 cells.
+
+**Limitations.** Development evidence only; 2017/forward reuse; 4-year window; the addendum is unhashed (consistent with limiting-only).

@@ -1,0 +1,13 @@
+market,frame,phase,domain,instructions,known_net_per_eligible,priced,uncertain,clean
+EURUSD,5,forward,inside_training_1_99,84,-0.227528517586865,69,3,6
+EURUSD,5,forward,outside_training_1_99,49,-0.0957726874312572,48,0,5
+EURUSD,5,forward,outside_full_range,0,0,0,0,0
+EURUSD,15,forward,inside_training_1_99,45,-0.190128572017767,38,2,3
+EURUSD,15,forward,outside_training_1_99,35,-0.132070449021721,34,1,4
+EURUSD,15,forward,outside_full_range,0,0,0,0,0
+USTech,5,forward,inside_training_1_99,658,0.773185761476103,599,3,46
+USTech,5,forward,outside_training_1_99,5,0.0154884108477418,5,0,2
+USTech,5,forward,outside_full_range,0,0,0,0,0
+USTech,15,forward,inside_training_1_99,262,-0.783554872387188,234,1,15
+USTech,15,forward,outside_training_1_99,0,0,0,0,0
+USTech,15,forward,outside_full_range,0,0,0,0,0

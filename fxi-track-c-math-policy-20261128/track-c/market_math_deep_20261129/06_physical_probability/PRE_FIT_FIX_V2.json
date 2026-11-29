@@ -1,0 +1,10 @@
+{
+  "files": {
+    "PRE_FIT_FIX.json": "868c67cc2b4f10cb02842fb11cfbcbfd9e3d17e83b9cb04c4e0decc1771bbba4",
+    "staged_v2.py": "b83502a436e1be33bc47b7cbe702bba2c4cb580cbbc5e214134956ede94a6a45"
+  },
+  "forward_targets_joined": 0,
+  "fit_artifacts_before_fix": 0,
+  "reason": "Filter after assigning scenario columns to avoid pandas reindexing an empty scenario into null-key rows.",
+  "utc": "2026-11-29T11:17:00.302948+00:00"
+}

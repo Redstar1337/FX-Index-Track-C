@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "market": "EURUSD",
+      "checked_return_clocks": [
+        "5m",
+        "1D"
+      ],
+      "checked_range_horizons": [
+        "day",
+        "week"
+      ]
+    },
+    {
+      "market": "GBPUSD",
+      "checked_return_clocks": [
+        "5m",
+        "1D"
+      ],
+      "checked_range_horizons": [
+        "day",
+        "week"
+      ]
+    },
+    {
+      "market": "USA500",
+      "checked_return_clocks": [
+        "5m",
+        "1D"
+      ],
+      "checked_range_horizons": [
+        "day",
+        "week"
+      ]
+    },
+    {
+      "market": "USTech",
+      "checked_return_clocks": [
+        "5m",
+        "1D"
+      ],
+      "checked_range_horizons": [
+        "day",
+        "week"
+      ]
+    }
+  ],
+  "latest_scored_session": "2017-12-31",
+  "signed_and_absolute_return_checks": 16,
+  "integer_tick_range_denominators_and_exceedance_checks": 8
+}

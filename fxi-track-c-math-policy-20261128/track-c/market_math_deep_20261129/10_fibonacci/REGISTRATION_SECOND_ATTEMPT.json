@@ -1,0 +1,29 @@
+{
+  "files": {
+    "PROTOCOL.md": "8f4f49abea2edd2a7b41c6162956d3d92df0b7bf4b113a8b303d8ed4ba016e38",
+    "fibonacci_data.py": "bb70c5a552872df2d57c05e73edc017025c773fe8030f7577ff067b878c1334e",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\DELIVERY.json": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_research_agenda_shopster_20261129\\EXPeriments_01_20.csv": "15fc6d2cf2008058ecce6e450f20ed865b99eb88ab86f7e19dbb0a3e9945adad",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\DELIVERY.json": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\early_entry_windows_20261129\\DELIVERY.json": "d94d0bb58e3424eeac9f56f698e707784475656d7f020f1d82272aad88bf2d58",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\shared_context\\DELIVERY.json": "b7b13ae2b2b3107bafd20747fe34581cea30d4c2c41451600e997f9ae24e89aa",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\project_features.py": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\BRIEF.md": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\SOURCES.json": "204bf7247ccd48efe5fd638b3466efe5aae19dfe963943cf2edc1c09ee7b4fff",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\shared_ew_source\\fib_extension_defaults_v1_20261118\\DEFAULT_RATIOS.json": "678bd5b62c2b6e6600fdabb6b71003db1e7fb98fd620877331a3cd56d0b749ff",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\ew_source\\leg_fib.py": "dd9dcf34c3070f64524f54a587e335a83784f08b173d8f2cf79368ff5ea3b42c",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\ew_source\\pivot_inventory.py": "0a039ed522368cfc1bcc63548c3c4710db1eeba163c3c03de0d000dbce5f7188",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\shared_context\\EURUSD_5.parquet": "7102dca6a282fa3533d043327d0f618f33c3879d47a478a81839544aabfec23c",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\early_entry_windows_20261129\\FEATURES_EURUSD_5.parquet": "3d4db1ae600a378f4f27fea649a6a4ea1c2f2df56c02cb89c4af33bd789128fa",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\shared_context\\EURUSD_15.parquet": "b738dbcee5d8340585ec8f8d72b2637fddb160e71754ab2bbd357dea24b0bfc6",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\early_entry_windows_20261129\\FEATURES_EURUSD_15.parquet": "6abc487d7a338ff3e3b8dd88388ef18cf04a9391b0b13cb28f7952905d432aeb",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\shared_context\\USTech_5.parquet": "35779fe0905925e780623af35a1555fe3aa22b878f4ed0ab618132b0f2fa6a1c",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\early_entry_windows_20261129\\FEATURES_USTech_5.parquet": "9c8f4a33dcb2142e8d7cd983311ee8dee785b62e21fc885a13626945d861bae3",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\shared_context\\USTech_15.parquet": "51f81aa179f9ba7e28195c906ed5232cb118ba3f65d1988b764cde263ad5f6dc",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\early_entry_windows_20261129\\FEATURES_USTech_15.parquet": "f065f8972d7dd55cac7624aa1d896d02a83a0be0de7838ef6c52435d83999721"
+  },
+  "source_anchors": "archived radius-two wick convention and supplied Decimal c_targets",
+  "new_forward_joins": 0,
+  "reserve": "2022-01-01",
+  "utc": "2026-11-29T11:31:33.174901+00:00"
+}

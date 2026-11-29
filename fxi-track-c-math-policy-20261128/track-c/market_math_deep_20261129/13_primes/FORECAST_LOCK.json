@@ -1,0 +1,19 @@
+{
+  "files": {
+    "FIT_REGISTRATION.json": "b7095dc0e5b70f0a845cc09c8d1a7b1c7b93edf32ee5295e68cd364a1ec7fe2e",
+    "FIT_SUPPORT.csv": "b10b42ef6733ad6b1eea37e2fc8c14de714b60859b8a6b49bc3cfc9b76706eb0",
+    "SEQUENCES.json": "011d819e866bc7806fdef83fe84773e27a1df20f79f9f6fcc5e632e539f24d0e",
+    "MODELS.joblib": "d648668cb201c6301151dad6aa90dbf3c81db5c50edaeac26bdee93c896e3cb4",
+    "SOURCE_EURUSD.json": "0affd53892b62398b5ea9a95bc2b84e5e7d9a42127c4c5eb84d8b70d93f1309f",
+    "SOURCE_GBPUSD.json": "540b454da5b1e2fbc992e6216865062fb77d24bc2fb41273925adf4b2dbbb7d4",
+    "SOURCE_USA500.json": "ba2f70ee8ea53c1f74eb4881f1ad8e92f5093cb1bf0db2fe59b626db0145d7e3",
+    "SOURCE_USTech.json": "48cde0ced9845676555aa881a56bb18fbb9208aa8855512d9d55962f4d9c13ce",
+    "CALLS_EURUSD.parquet": "af55b0b4e36d2e31eed172c4db89dc822ec6a5003256065766f6d13e451e7112",
+    "CALLS_GBPUSD.parquet": "b47013695a8004aed21f19b39f0009c09bd41dd065cf73a351405be5d54f2b3a",
+    "CALLS_USA500.parquet": "5ebfa8470dc74725d3961364fc74efc9bc35c7fe5e9f30d809f422b5df4d7749",
+    "CALLS_USTech.parquet": "2ee0f127395f3e7326dc3c0ea1b57f114d4a6ed7f4ad9f67c5edda8fd28eaf5d"
+  },
+  "forward_targets_joined": 0,
+  "placebo_forecasts": "sealed ordinary/Fibonacci logits plus fitted exact age offsets",
+  "utc": "2026-11-29T11:35:56.672049+00:00"
+}

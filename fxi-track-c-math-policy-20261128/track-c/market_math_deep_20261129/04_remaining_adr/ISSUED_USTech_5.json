@@ -1,0 +1,15 @@
+{
+  "files": {
+    "MODEL_USTech_5.joblib": "dc8220a2d76b3f25aeba4424ba288038b4fc4c87a7b63a2b8d38dfb652be3f6f",
+    "ISSUED_USTech_5.parquet": "46f26ad69c7a23ed9e1fa395458122ba725f2700da58a2fc269572c232fac5a4",
+    "GATE_USTech_5.csv": "e9f2c0e82524f0a1f12764519b52e6cac6b90febf8ce90654aaceef5f4df8661"
+  },
+  "train_rows": 87480,
+  "gate_rows": 33464,
+  "last_train_maturity": 24698700,
+  "last_gate_maturity": 25222860,
+  "forward_rows": 150150,
+  "forward_issued": 142676,
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T10:52:05.289797+00:00"
+}

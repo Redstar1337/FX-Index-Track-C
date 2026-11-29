@@ -1,0 +1,11 @@
+market,frame,ruler,broad_days,any_route_on_broad,model_selected_shadow_on_broad,one_position_clean_on_broad,positive_exit_on_broad,same_leg_positive_on_broad,no_registered_clean_route,model_did_not_select_clean,blocked_by_prior_exposure,no_positive_eventual_exit,outside_matched_physical_leg,other_clean_route_days
+EURUSD,5,primary,790,381,17,17,9,8,409,364,0,8,1,1
+EURUSD,15,primary,695,337,12,10,7,7,358,325,2,3,0,1
+GBPUSD,5,primary,6,2,0,0,0,0,4,2,0,0,0,0
+GBPUSD,5,bid_only,770,332,16,15,7,6,438,316,1,8,1,0
+GBPUSD,15,primary,3,1,0,0,0,0,2,1,0,0,0,0
+GBPUSD,15,bid_only,684,294,20,14,8,7,390,274,6,6,1,0
+USA500,5,primary,138,37,12,10,10,10,101,25,2,0,0,0
+USA500,15,primary,113,42,7,7,6,5,71,35,0,1,1,0
+USTech,5,primary,777,243,66,52,36,29,534,177,14,16,7,0
+USTech,15,primary,675,237,55,38,26,24,438,182,17,12,2,0

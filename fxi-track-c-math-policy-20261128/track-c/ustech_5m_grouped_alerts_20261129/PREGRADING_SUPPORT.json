@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-29T15:53:21.027663+00:00",
+  "files": {
+    "NOTIFICATION_LOCK.json": "958ea68c272e3d1c673c837a34388c11727514e65e985d7942a1f390f110fcd3",
+    "pregrade.py": "b6865ccee2829c95511e3bdecf75ea9949e32784bf84a6e4ecd3fbea5085b867"
+  },
+  "known_parent_unresolved_issued": 13,
+  "known_parent_unresolved_on_raw_high": 9,
+  "known_parent_unresolved_off_raw_high": 4,
+  "unsupported_matched_control_slots": 0,
+  "maximum_two_bound_span_from_unsupported": 0.0,
+  "maximum_two_bound_span_from_supported_missing": 0.01995926680244399,
+  "maximum_possible_adverse_to_favorable_mean_span": 0.01995926680244399,
+  "hypothetical_adverse_mean_with_heads_hit_and_controls_miss_after_full_missing_penalty": 0.979308997661766,
+  "interpretation": "Upper cap on point-estimate range and a logical feasibility calculation. Sampling uncertainty and actual timing skill are unknown.",
+  "secondary_analysis_settlement_reads_before_this_check": 0
+}

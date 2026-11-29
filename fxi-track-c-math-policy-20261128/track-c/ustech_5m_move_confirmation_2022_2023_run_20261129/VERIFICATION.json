@@ -1,0 +1,38 @@
+{
+  "utc": "2026-11-29T15:38:28.789072+00:00",
+  "files": {
+    "readback.py": "d7f2b80cc3d9efe92fc724a9dd7eb1fbce9542198da8f0ebf9db81662acff55f",
+    "HISTORICAL_COMPARISON.csv": "d5f0e571f97cb1403af9a2da8b7b8250a104fe02d5bd665b48b77b020a84ccbd",
+    "AUTHORIZATION.json": "b252aa5facb69f0ca059e3c706e6895f696a07f800a44b51fad36f1089dfc43c",
+    "ROSTER_LOCK.json": "d4fa70e2092b51e5235ef580c5e14e3d9b9047386af513c4ef72e45305ee9e6b",
+    "PARITY_LOCK.json": "4c85405e519802bd43e13f9d5e1d22da7a26f2591005efa867e30737b68cf68a",
+    "SCORE_SPEC_LOCK.json": "1a709dea541b810e8825f1deba8ad26653816c9c8dfd3701091b7ef17ab6cc4a",
+    "FORECAST_LOCK.json": "6ee445f58cc25e3a70a3cbc2f4d893083e805941c5b8da028c9f812a5ff31cfe",
+    "RESULTS_LOCK.json": "accc7c3ea84cd84cd72547c1beeaf131faa3bf771177474d84a3fbe09d4884b1"
+  },
+  "result": "PASS",
+  "raw_integer_price_check": {
+    "unique_endpoint_minutes": 38038,
+    "scheduled_clock_pairs": 35074,
+    "known_targets": 35035,
+    "integer_endpoint_label_differences": 0,
+    "max_difference_bps_using_integer_prices": 4.439559830871076e-12
+  },
+  "max_absolute_score_or_limit_difference": 4.7704895589362195e-18,
+  "chronological_locks": true,
+  "alert_counts_recounted": 9,
+  "reliability_bins_recounted": 90,
+  "prior_study_separate": {
+    "period": "2018-01-01 to 2021-12-20",
+    "comparison_dates": 975,
+    "issued": 69171,
+    "graded": 69148,
+    "event_count": 39735,
+    "primary_resolved_gain": 0.007481432396880778,
+    "earlier_outcomes_sha256": "ec028847210e092b29e13493f6624f20a0b41f9b7727c799acb69cf5bd167364"
+  },
+  "first_confirmation": "2022-01-01",
+  "last_confirmation": "2023-12-31",
+  "latest_raw_confirmation_filename": "2023-12-29",
+  "later_price_payloads_opened": 0
+}

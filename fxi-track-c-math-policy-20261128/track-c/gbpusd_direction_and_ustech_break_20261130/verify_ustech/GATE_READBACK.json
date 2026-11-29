@@ -1,0 +1,74 @@
+{
+  "calibration_cutoffs": [
+    {
+      "common_selection_watches": 80,
+      "match_budget": 18,
+      "pid_cutoff": 50217431,
+      "simple_score_cutoff": 0.530302318184061,
+      "tie_hash_cutoff": "17940175362358560139",
+      "time_third": 0
+    },
+    {
+      "common_selection_watches": 161,
+      "match_budget": 15,
+      "pid_cutoff": 50154251,
+      "simple_score_cutoff": 0.5369197321843868,
+      "tie_hash_cutoff": "17798638278305334937",
+      "time_third": 1
+    },
+    {
+      "common_selection_watches": 125,
+      "match_budget": 5,
+      "pid_cutoff": 50197691,
+      "simple_score_cutoff": 0.7094660153577828,
+      "tie_hash_cutoff": "2301449662913576140",
+      "time_third": 2
+    }
+  ],
+  "frozen_ordinary_rates_reused": true,
+  "participation_before_position_limit": {
+    "2017_selection": {
+      "both_admit": 34,
+      "common": 366,
+      "ordinary_admits": 38,
+      "score_admits": 38,
+      "watches": 434
+    },
+    "2018": {
+      "both_admit": 366,
+      "common": 882,
+      "ordinary_admits": 376,
+      "score_admits": 403,
+      "watches": 1026
+    },
+    "2018_2021": {
+      "both_admit": 1310,
+      "common": 3519,
+      "ordinary_admits": 1341,
+      "score_admits": 1471,
+      "watches": 4148
+    },
+    "2019": {
+      "both_admit": 201,
+      "common": 843,
+      "ordinary_admits": 209,
+      "score_admits": 224,
+      "watches": 1003
+    },
+    "2020": {
+      "both_admit": 483,
+      "common": 937,
+      "ordinary_admits": 489,
+      "score_admits": 538,
+      "watches": 1104
+    },
+    "2021": {
+      "both_admit": 260,
+      "common": 857,
+      "ordinary_admits": 267,
+      "score_admits": 306,
+      "watches": 1015
+    }
+  },
+  "payoff_bodies_opened": 0
+}

@@ -1,0 +1,16 @@
+{
+  "files": {
+    "PREFIX_LOCK.json": "4c3f93a2caeabee71348cd187cf4a4933541cd6ddae8dc001b846cd619b81c4f",
+    "THRESHOLDS.csv": "16dbfa665573e02bfe9ebfb9056e3e217ab848cb84f7771eac4c04e577949372",
+    "SELECTION_PAIRED_2017.csv": "0f6539ef8222311512ead5b5078bf5bbf2dd1d41ff188bcc6f74a315b2403c77",
+    "SELECTION.json": "ee95baf8b76d17445eda46d5d729aae8c43fbab1ebd29ea32a90bf55d48a3873",
+    "FIT_SUPPORT.csv": "ba1487319b72b8242f1a7c891af89e15ad65196c6796fccdf1fd23edd1a0b094",
+    "MODELS.joblib": "2df0d0dd2ff65e50d659f67d5bee4f7117f754f6c385c68938a161dd3efb00a5",
+    "CALLS.parquet": "39f05c857743258b86ae6cc879e4fc549cebbeacd49c6ed1096e81e3be26d437"
+  },
+  "forward_calls": 1720,
+  "forward_target_rows_constructed": 0,
+  "static_maturity_limit": 24698880,
+  "tuning_maturity_limit": 25224480,
+  "utc": "2026-11-29T11:17:46.863582+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "weeks": 208,
+  "bootstrap_draws": 2000,
+  "critical": {
+    "band": 3.714677303061561,
+    "direction": 3.9021491230448215,
+    "economics": 4.0209401777243015
+  },
+  "paired_comparisons": 520,
+  "cell_claims": 112,
+  "dispositions": {
+    "not_selected": 86,
+    "unsupported_or_incomplete": 22,
+    "watch": 4
+  },
+  "eligible_cell_clocks": 32176,
+  "forecast_cell_clocks": 29296,
+  "complete_path_cell_clocks": 29124
+}

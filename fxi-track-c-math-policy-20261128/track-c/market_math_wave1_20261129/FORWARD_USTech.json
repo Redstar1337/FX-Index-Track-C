@@ -1,0 +1,10 @@
+{
+  "files": {
+    "FORWARD_USTech_5.parquet": "3698b2a593060f43ea152264a0dff5805d2ccabbd76427ac9b60271c7cbfce01",
+    "FORWARD_USTech_15.parquet": "fb83829deb9096d350fe7ba52d8c901828f85fa1885cdec760d4ca4bbb4ff13a"
+  },
+  "tape": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+  "max_decoded": "2021-12-30T13:13:00+00:00",
+  "mode": "forward",
+  "utc": "2026-11-29T09:58:09.509582+00:00"
+}

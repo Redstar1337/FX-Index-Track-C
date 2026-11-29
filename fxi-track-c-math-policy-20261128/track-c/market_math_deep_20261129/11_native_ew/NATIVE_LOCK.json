@@ -1,0 +1,13 @@
+{
+  "files": {
+    "INPUT_LOCK.json": "c9e03969a700b3b70d9a94ab27702192386686f20b2b495daba3cff0eec4bfbb",
+    "NATIVE_RESULTS.jsonl": "e1c9c3d135a12628e4be02496ee961c1f9d351bf72459cbf561d41ecc422194c"
+  },
+  "native_result_counts": {
+    "ok": 1148
+  },
+  "forward_targets_joined": 0,
+  "threads_per_child": 1,
+  "max_children": 3,
+  "utc": "2026-11-29T11:33:56.608510+00:00"
+}

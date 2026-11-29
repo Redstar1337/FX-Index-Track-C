@@ -1,0 +1,19 @@
+{
+  "files": {
+    "SCALL_hazard_EURUSD_5.parquet": "2ba1b08ade96018045b7c264bde9457e1965fa5aaf65f69c4cdceda19e3a7d6c",
+    "SCALL_hazard_EURUSD_15.parquet": "693e7ab8b3f65d1fec93719f5297805e7975bf4cec815abe22cd8e722bed7ad1",
+    "SCALL_spectrum_EURUSD_5.parquet": "3edeb662342d450ebf7aafa3ec1f9bf5b9dd7b03177be6753b9bb49cf904ac26",
+    "SCALL_spectrum_EURUSD_15.parquet": "37025bce8597233ca4d8ae8bb3d6a97216ffb3bd14314964a5cbf2e992e77f30",
+    "SCALL_levels_EURUSD_5.parquet": "a447717a7a0619e80cd95a2fc0aa7cd1374abdfed49311d02ea6561f4140a36a",
+    "SCALL_levels_EURUSD_15.parquet": "ba97a1ac42e4c917c72dedb9d6b341e6591af220fdf9da5d018ed6c2f39ea87d",
+    "SCALL_fib_EURUSD_5.parquet": "c14eece3a7cc3df1b3077104481cc6cf013392c423b4eb92c4f5415ca775495d",
+    "SCALL_fib_EURUSD_15.parquet": "8a31a49cd7fb048dad24353cc27b350baf5fd328f79057d917f4f3de23eb8e53",
+    "SCALL_ew_EURUSD_5.parquet": "d9fa61f731351d595fa758b1da5846113ef9faebe8f4718e759859df4c2fac9b",
+    "SCALL_ew_EURUSD_15.parquet": "5b158ef81ae97ebde29be003b2fd6ec5eb50c8e97d26d5860c8d8a92731f53af",
+    "SCALL_visit_EURUSD_5.parquet": "aec2810edf34e67ef5c81edc7038723ca268cc4339f946d78699f5906719084e",
+    "SECONDARY_TRAIN_EURUSD.csv": "4d7a47a0f026c801835b35a4f63cc9c9a56b3ce9360909f361a1fc029332420d",
+    "CLAUSES_EURUSD.json": "3074dea996629178c9bf9f879d6c9c084580bb0ddee83a0839ef8fdd5b98682e"
+  },
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T09:46:04.853353+00:00"
+}

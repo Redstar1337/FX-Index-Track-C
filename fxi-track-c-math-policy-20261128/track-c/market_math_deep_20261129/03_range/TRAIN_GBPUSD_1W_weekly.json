@@ -1,0 +1,24 @@
+{
+  "cal": {
+    "eligible": 49,
+    "eligible_scored_history": 0,
+    "finite": 7,
+    "last_maturity": 25222920,
+    "qualified_dates": 0
+  },
+  "cal_calibration": {},
+  "evaluation_core": 7,
+  "evaluation_eligible": 206,
+  "fit": {
+    "eligible": 205,
+    "eligible_scored_history": 2,
+    "finite": 19,
+    "last_maturity": 24698760,
+    "qualified_dates": 2
+  },
+  "fitted": false,
+  "regime_terciles": [
+    155.5409662230817,
+    161.85951859838505
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "seed": 458120,
+  "paths": 4096,
+  "observed_up": 0.50390625,
+  "analytic_up": 0.49992021154445165,
+  "central80_coverage": 0.79443359375,
+  "mean_simple_return_bps": 0.04825517727393158,
+  "mean_log_change_bps": 0.04743507565347779,
+  "digit1_fraction": 0.219757080078125,
+  "benford_prediction": 0.3010299956639812,
+  "whole_decade_digit_mismatches": 0,
+  "quote_rebase_seed_mismatches": 0,
+  "associations": [
+    {
+      "feature": "Collatz signed endpoint",
+      "signed_next_return_spearman": 0.0032333286110480604
+    },
+    {
+      "feature": "Zeta posterior mean",
+      "signed_next_return_spearman": -0.0017348228590829886
+    },
+    {
+      "feature": "Benford distance",
+      "signed_next_return_spearman": -0.011179701344088154
+    },
+    {
+      "feature": "Trailing GBM drift",
+      "signed_next_return_spearman": -0.009910373666103851
+    }
+  ]
+}

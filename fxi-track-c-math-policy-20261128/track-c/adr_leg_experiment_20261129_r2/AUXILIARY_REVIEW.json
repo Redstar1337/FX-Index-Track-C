@@ -1,0 +1,11 @@
+{
+  "stage": "auxiliary",
+  "run": "20261129-060659-7055ad9c",
+  "shard": "a",
+  "model": "claude-opus-5",
+  "state": "completed",
+  "file": "OPUS_AUXILIARY.txt",
+  "sha256": "659a96004323ace56a0fc9f4b4ad0c9d4d78dafd2085eb404df5cdeca972aecd",
+  "raw_sha256": "6eda3ed94d27e4ad2effdd3415209c34376a8a5b61a74e8f0671d281cd00da02",
+  "closed_utc": "2026-11-29T06:07:19.4318337Z"
+}

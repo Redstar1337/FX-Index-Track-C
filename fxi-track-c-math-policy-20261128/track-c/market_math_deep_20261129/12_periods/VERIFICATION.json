@@ -1,0 +1,27 @@
+{
+  "exact_shared_lattice_pair_rows": 182634,
+  "forecast_cells": 20,
+  "independent_score_points": 20,
+  "numerical_maxima": {
+    "basis_max_abs_difference": 9.1354701581281e-13,
+    "float32_shift_probability": 0.0,
+    "half_life_basis_max_abs_difference": 1.1102230246251565e-16,
+    "independent_shift_refit_objective_abs_difference": 6.017519815770811e-12,
+    "independent_shift_refit_probability_max_difference": 3.561407150731721e-05,
+    "logit_max_abs_difference": 6.0285110237146e-14,
+    "minutes_seconds_basis_max_abs_difference": 8.551492847175268e-13,
+    "pair_gram_max_abs_difference": 4.4297898682543746e-14,
+    "squared_l2_norm_delta": 4.440892098500626e-16,
+    "variance_log_return_units_max_abs_difference": 3.637978807091713e-12
+  },
+  "reserve_opened": false,
+  "source_prefix_traces": 12,
+  "status": "PASS",
+  "view_counts": {
+    "indeterminate": 2595,
+    "issued": 1154992,
+    "known": 1152397,
+    "positive_incomplete": 537,
+    "scheduled": 1268112
+  }
+}

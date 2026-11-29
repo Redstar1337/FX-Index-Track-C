@@ -1,0 +1,13 @@
+{
+  "files": {
+    "REGISTRATION.json": "1fb7ed5fd3740de3f3d6066a8463aee3be9a30aa852d3108a0749b11d56f4704",
+    "replication_data.py": "52ccfbce7809d079e8e39749045666821ce517714db568423962e352e2ed334b",
+    "replication_models.py": "e51e0c4dce9680454a5d6fa83f617c8697e8cc74db42a036791dd85f0f9db29a",
+    "replication_scores.py": "48707723e7919e15641612b3e0216b433cdc88c49bb941ce856b20eb210433e6",
+    "PRIOR_SEAL_EURUSD.json": "9f9fc28f464bcba9c71cfa7df00d48b60fb832ed0d8eae2ea6e0cace3ed61e2d",
+    "PRIOR_SEAL_USA500.json": "cc2189d77aa44b7a74d2f254eaaa70a0514330b3376304fb0a3dc9b3a47a2334",
+    "PRIOR_SEAL_USTech.json": "744b63fd3338731d7416eaafd5dd27abafb951dc6489c7b0af45f518356bc758"
+  },
+  "new_forward_outcomes_joined": 0,
+  "utc": "2026-11-28T19:40:50.292762+00:00"
+}

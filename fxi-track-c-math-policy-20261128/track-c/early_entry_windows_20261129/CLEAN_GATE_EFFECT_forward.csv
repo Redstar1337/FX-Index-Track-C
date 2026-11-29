@@ -1,0 +1,5 @@
+market,frame,phase,full_independent,value_independent,same_independent_action,full_booked,value_booked,booked_shared,value_only_booked,full_only_booked,full_minus_value_only_per_session
+EURUSD,5,forward,822,1026,804,133,146,125,21,8,0.0141830922380056
+EURUSD,15,forward,310,351,307,80,93,78,15,2,0.0270997346985286
+USTech,5,forward,1121,1374,1120,663,752,651,101,12,-0.126624901333994
+USTech,15,forward,296,391,296,262,307,255,52,7,0.00909863961188166

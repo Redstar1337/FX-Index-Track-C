@@ -1,0 +1,88 @@
+{
+  "cells": [
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 167,
+      "tag": "EURUSD_5_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 110,
+      "tag": "EURUSD_5_variance"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 113,
+      "tag": "EURUSD_15_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 110,
+      "tag": "EURUSD_15_variance"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 113,
+      "tag": "EURUSD_1_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 167,
+      "tag": "GBPUSD_5_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 113,
+      "tag": "GBPUSD_15_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 113,
+      "tag": "GBPUSD_1_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 167,
+      "tag": "USA500_5_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 113,
+      "tag": "USA500_15_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 113,
+      "tag": "USA500_1_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 167,
+      "tag": "USTech_5_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 110,
+      "tag": "USTech_5_variance"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 113,
+      "tag": "USTech_15_physical"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 110,
+      "tag": "USTech_15_variance"
+    },
+    {
+      "exact_hash_readback": true,
+      "n_distributions": 113,
+      "tag": "USTech_1_physical"
+    }
+  ],
+  "prefix_checks": 16,
+  "reserve_opened": false,
+  "status": "PASS",
+  "total_reproduced_distribution_batches": 2012
+}

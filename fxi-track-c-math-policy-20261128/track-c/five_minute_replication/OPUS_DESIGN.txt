@@ -1,0 +1,15 @@
+**Dependence**
+- Same 2018–21 dates re-slice one sample; day and regime shocks (March 2020) are shared, so effective N is days, not timestamp-days. Cluster by date × asset, not time blocks alone. This is clock robustness, not independent confirmation — nominal can't become confirmed, and it must not quietly spend the 2022+ budget.
+- USA500/USTech are near-collinear: four claims ≈ 2.5 effective tests; "3 of 4" is co-movement.
+- The +20m arm sits inside the original 45m path, sharing price realization — correlated by construction.
+
+**Metrics**
+- Brier isn't cohort-portable; new clocks shift base rates. Report skill vs cohort climatology and reliability–resolution.
+- Frozen width under different session volatility changes EURUSD's "neither" share, moving NLL mechanically; separate calibration from discrimination.
+- Normalized 90% pinball is tail-count limited: freeze the normalizer ex ante, report effective tail n.
+
+**Confounds**
+- New clocks are event-loaded (13:30 London = US releases; 09:45/10:30 NY = open spillover, 10:00 data), confounding event/liquidity exposure with the clock shift; frozen heads then degrade from covariate shift alone.
+- Secondary refit on shifted pre-2018 samples confounds recipe instability with regime; check 2018 boundary leakage.
+- Controls matched to original times may no longer balance; post-entry profitability controls invite collider conditioning.
+- Priceability, hypothetical sides and abstentions are selected sets; closure needs pre-declared actual-side statistics and a shrinkage-adjusted MDE so non-replication stays interpretable.

@@ -1,0 +1,28 @@
+{
+  "files": {
+    "gcc_receipt.py": "2bcc09abd90e09fcbffd836ef784d4b4e78a372b7257bd5857e85252e2eba9a6",
+    "GCC_COVERAGE.csv": "d88a3a1614bb0498f28425cc1b9f972dfe3ec8a5b7c7d71c1ecbb5fbb77b4bf9"
+  },
+  "source": "D:\\gcc-task-evidence\\gcc-track-c-range-2007-2021-20261129-release-01",
+  "manifest_sha256": "e01dcbe3db14d5a3bd7ef1a9e10fcde9c78d52729f77e2bf2c3a675a96f3e7d7",
+  "files_verified": {
+    "CALENDAR.json": {
+      "bytes": 3186,
+      "sha256": "157597238aacdbde1c933620f42e243e56db96e181b40bee4457ebe8b07cff11"
+    },
+    "DAILY_RANGES.parquet": {
+      "bytes": 4302285,
+      "sha256": "68f056f494ae81f3df7c42a4b30113f7cd24d68831b07209f1eb38fbda2de3dc"
+    },
+    "ROSTER.json": {
+      "bytes": 66333,
+      "sha256": "ff1ee6bcc2fb7fc03dbed784c7fd332bf1d4e761a5a8edb71af2d02f069967dc"
+    }
+  },
+  "primary_eligible_next_pairs": 0,
+  "pooled_GCC_eligible_rows": 0,
+  "calendar_rows": 9,
+  "release_min": "2007-01-02",
+  "release_max": "2021-12-30",
+  "utc": "2026-11-29T09:57:13.453473+00:00"
+}

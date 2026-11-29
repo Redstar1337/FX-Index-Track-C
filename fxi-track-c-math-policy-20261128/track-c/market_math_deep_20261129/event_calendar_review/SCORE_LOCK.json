@@ -1,0 +1,13 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "27c85279a91af9a5fb98cff0d0a9b0a8862c8d2f13b1c89fb07d7d7cc3c3d1c6",
+    "ASSESSED.parquet": "b36a66cabdf49b000f089c1b617c7518897037a573fd4ea79ce63012fb86d59c",
+    "COVERAGE.csv": "7bb548764fd1cf364713e33aa143f60ecc5d5797fe2f764a75eaa3c57cb52e03",
+    "SCORES.csv": "1bbac605a43663cd3f34858357f38b4efbb30e6dfad943c437afa20949410712",
+    "PAIRED_BRIER.csv": "02204bb09bdbef3377fcc3890bc96a985ea26b2ff9071945d67b11b21031fe4f"
+  },
+  "physical_forward_dates": 971,
+  "forward_raw_labels_joined_after_lock": true,
+  "reserved_rows": 0,
+  "utc": "2026-11-29T12:21:23.858992+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-29T15:53:56.103382+00:00",
+  "files": {
+    "NOTIFICATION_LOCK.json": "958ea68c272e3d1c673c837a34388c11727514e65e985d7942a1f390f110fcd3",
+    "PREGRADING_SUPPORT.json": "cd20ea278368b2285bed92d7697085ccc644b5f70a5a2575e7ca39211b121301",
+    "HEAD_CONTRASTS.parquet": "0729ff3f0f60107e4ceb0ddca72632e3f820b134e86352379a1b5de17472fbe8",
+    "ALERT_COUNTS.csv": "e457f949fba6e788edb89d27453bfabd03b6edaef7be4b10f5d7b65eac7cc2f7",
+    "SELECTED_OVERLAP.csv": "57a5597e2cbd41976ee0274ad812f300815d0a3ed04dec3250a5fe041a0c5e64",
+    "RAW_FLAG_ACCOUNTING.csv": "4a0420f58125e1ff8859109f83645c11057ce7a838e815810d21acf96eb0a7e3",
+    "GRID_COVERAGE.csv": "8e8d5e48631b6f6bbd6a3bef74cf5faab6c65d2da5ab64b51311b04cccb8811f",
+    "DAILY_FLOW.csv": "31e16e0b09bfefa74fc49c81c3dcc000c4966d6369a069c77ed1055324f266ea",
+    "DAILY_TIMING.csv": "e3f08fa92be89f016c7646987ec4d04b5b07bdb600a53e7dcd2cff85c3c9b46f",
+    "TIMING_INTERVALS.csv": "7f5c201636e9ff8773e8ceb001e01d38bed81fe7151a22591c5ab2dd978e220c",
+    "TIMING_LEVELS.csv": "986c8049f8a5282272bb3bb04689a34c39dc31d659ec217f6d5427e9a3bb848a"
+  },
+  "disposition": "do_not_advance_grouping_rule",
+  "mean_at_most_four": true,
+  "active_at_least_half_sessions": true,
+  "adverse_interval_positive": false,
+  "prices_reopened": 0,
+  "new_fits": 0,
+  "new_labels_created": 0,
+  "price_reserve_sealed_from": "2024-01-01"
+}

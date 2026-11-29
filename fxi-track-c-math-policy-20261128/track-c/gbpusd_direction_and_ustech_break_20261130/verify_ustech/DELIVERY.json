@@ -1,0 +1,31 @@
+{
+  "disposition": "stop_this_specification",
+  "files": {
+    "BOOK_SUMMARIES.csv": "6821360f9caa56186014e90608b47e3d16a3e0905a20e1e5fee9bd33464033fd",
+    "CAPACITY_READBACK.csv": "d833e1546c477bb1e90f4a90488691f5c56a94218da88f2b10a0ada22eff764a",
+    "CONTRAST_READBACK.csv": "9065dd58f1d58e24933affef549f77bb3c0b4ad5e1fa60f390e27e1041ab046a",
+    "GATE_READBACK.json": "3e9348f9e160177c987c01b759ab90d714b1db58e2ee79ba73363585520fdf02",
+    "INDEPENDENT_CALLS.csv": "2113194ff52d9b177191deff2f01b29fd24334c9dde2fdb4e66f530b8c7d8dc9",
+    "INDEPENDENT_RESULT.json": "d7e0065facb76b60a745705af0049739afde3d618c0936c1b93bb1976a5f7e37",
+    "RAW_PATH_READBACK.json": "7fb8e5a815e4e66acda1145dcf659eaf1cf9b839432136f5b0e92c340adc4200",
+    "REPORT.md": "d5ec816a39dcce4270699d046573ab0f378f442be59270fb1e3edda86209660c",
+    "SOURCE_READBACK.json": "bc72bcb34c2f1a80ac155f642867256ca8b9eb0916cf6e8d7ec14cf14124e7ae",
+    "UNRESOLVED_READBACK.csv": "c7733fbfebb00b8d5d23ac5ef761ace28dca7a7736bb8eed33d46f2aa7860fc4",
+    "book_audit.py": "d4e5c2b278f244c0025a79b2731f7f07d28ddca2c0ec55a1c9b4592c18a38115",
+    "independent_gate.py": "8cdb204f90def3abf60e1a2a0fca7b7c03164df69d14a973f435785a302d650c",
+    "raw_replay.py": "a6ff26ab1127ae2f38efd7423f2d50169ec5cce53e347b27c19f610e370aad86",
+    "seal_delivery.py": "dca9e64e6c7bb92f77d0bb515605106b9d1fe4305c60b247272541f5d78c4bf0",
+    "source_readback.py": "faeb9890d9c81c52d0d37741cb310d40d0ada74734989872ca02264f0a6afa08",
+    "verify_results.py": "f06a682a4a64bd7bfb7547d69bf534bcb2c518e3ac07031278d62726e078001d"
+  },
+  "subject": "Independent source-to-book verification of the USTech 5-minute fixed-break filter",
+  "window": [
+    "2018-01-01",
+    "2021-12-20"
+  ],
+  "worker_locks": {
+    "ustech/DECISION_LOCK.json": "965e81f8585ef6969e5e2d7be8822af70281a020f7ca32579d3ff37ba3906e7c",
+    "ustech/METHOD_LOCK.json": "a0ee0d01f5d6547ba1ccf7bf032f360d7ed7aad62da8374c4b55db5c839644ad",
+    "ustech/SCORE_LOCK.json": "e2ef462649009902077f53d66c9c6469393a2c1285b4331f35c53d8422fd749a"
+  }
+}

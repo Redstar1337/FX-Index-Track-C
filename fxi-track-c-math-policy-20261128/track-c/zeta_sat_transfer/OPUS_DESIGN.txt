@@ -1,0 +1,21 @@
+Read `ZETA_SAT_BRAINSTORM.md`, `multi_market_ew/PROTOCOL.md`, `multi_market_ew/panel_market.py`. No edits, no runs. Design notes only.
+
+**Sizing.** ~1,040 opportunities per asset-frame-year (260 weekdays × 4 slots), ~4,160 across 2018–21. Ample for 27-path and variance scores, thin for a censored hazard — allow the zeta model one state-dependent exponent.
+
+**1. EURUSD 5m is not a transfer cell** — it is a temporal holdout of the series the fits came from. Headline the seven genuine out-of-asset/frame cells; report it separately.
+
+**2. Two censoring mechanisms get conflated.** Deadline censoring at T+15 is administrative. Missing or invalid minutes inside the window are volatility-correlated — gaps cluster with wide spreads and thin sessions. Scoring them as no-crossing lengthens waits; dropping them selects quiet states. Primary score on complete-coverage windows; for gap windows publish best/worst assignment of unobserved minutes as a per-score interval, keeping every scheduled slot in the denominator.
+
+**3. Fix one crossing definition** (first M1 close at or through the band) and reuse it in both controls. Touch-versus-close drift reads as skill.
+
+**4. The zeta law is weakly identified.** (k+a)^(−s) has 15 support points plus one censored cell, and s is driven by the minute-1 mass. Fix a on pre-2018 EURUSD 5m and never refit; bound s via a log link; maximize the censored likelihood. Require it to beat an equal-parameter discrete Weibull or log-logistic on identical inputs, and prespecify the falsifier: a repeatable later hazard peak.
+
+**5. Clause mining is the leak, not clause count.** Prevalence-matched random clauses don't absorb search optimism. Add a search null: re-run the identical mining-plus-penalty pipeline on block-permuted labels inside the earlier-only data (200 draws) and require live lift above its envelope. Guard log loss with a prespecified Dirichlet pseudo-count on P₀, and refit the Markov control's penalty identically.
+
+**6. The log-lag filter is mostly short-lag.** k^(−1/2) over k≤64 concentrates weight on lags 1–4, and γ₁–γ₃ sweep 9–17 cycles across log k ∈ [0, 4.16]; expect collinearity with `return_1/3/12` and `rv_12`. Report lift before and after orthogonalizing against those existing columns, and apply the same orthogonalization to the shifted, ordinary and decay arms. Lift that vanishes afterwards is not spectral.
+
+**7. One band per (market, T)**, from a pre-T estimate, shared by every frame and arm — otherwise the frame contrast is a band-width contrast. Label 5m's 65 versus 15m's 195 input minutes as designed asymmetry.
+
+**Gates.** Per idea: one named primary endpoint, one max-standardized-deviation simultaneous interval across its seven cells, reusing the whole-ISO-week paired bootstrap with joint resampling and the pinned seed. Holm across the four primaries. Don't pool ideas into one max statistic.
+
+**Registry.** Three tiers, no promotion: scored improvement; a chart width/band statement; an executable claim needing positive net bps at base costs on T+1/T+16 marks, unknowns retained, three of four years positive. Publish median 15-minute range and the ≈0.9 bp FX commission round-trip plus spread first, so tier three isn't vacuous.

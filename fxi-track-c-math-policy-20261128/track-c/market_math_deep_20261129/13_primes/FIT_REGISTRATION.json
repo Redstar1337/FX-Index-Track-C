@@ -1,0 +1,11 @@
+{
+  "files": {
+    "REGISTRATION.json": "2bee2713ddc3c0cea2a40ea6b02fcaeae1ac8e482166f6714e90b5efe395e9d8",
+    "fit_primes.py": "325b962d22e96f0af37fe6c022bdc505487158a4e4fea0557bb1c2e048ef9aae",
+    "score_primes.py": "5729cad4368a0e41eedd3c605784a9f15886edb703c529630e8d3eb23f77c274"
+  },
+  "base_regularization": 0.15,
+  "fixed_earlier_fit": true,
+  "placebo_count": 49,
+  "utc": "2026-11-29T11:35:35.903076+00:00"
+}

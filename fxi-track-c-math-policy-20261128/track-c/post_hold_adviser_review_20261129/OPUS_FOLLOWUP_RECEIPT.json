@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-29T18:53:25.761937+00:00",
+  "model": "claude-opus-5",
+  "effort": "xhigh",
+  "mode": "consult",
+  "run_id": "20261129-185217-f04a111a",
+  "response_sha256": "50baaff6f7b0f20739ce38bbc57d1e60af1b4ea9616d9e79f2c05d4a2cbc5de2",
+  "prompt_sha256": "9abe17ef73696d7726f9410492c561c69032c4de56f2c154f4332faef94f3dc0",
+  "bridge_summary_sha256": "4fbab222f5d19023f956e912068b1fa6c01046fcbdcdf0da80b04e1c30a29153",
+  "parent_response_sha256": "6581af03068f9e0f37935765fa2631facb766acbe5235b933d850b30b6f3b3cd",
+  "included_other_reviewer_opinion": false
+}

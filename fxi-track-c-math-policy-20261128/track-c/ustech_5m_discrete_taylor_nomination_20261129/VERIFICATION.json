@@ -1,0 +1,144 @@
+{
+  "utc": "2026-11-29T17:27:31.926431+00:00",
+  "files": {
+    "verify_study.py": "2e635e2f5fb7e9a12783854825bcb937303fbe146dbb3cdd6f38522089f70823",
+    "DESIGN_LOCK.json": "c606fa1b7aec646d8dad6415fdcbdc55087b799ca5c6d2bedd2746893f0dfc36",
+    "PREFIX_LOCK.json": "2df2abd090b4c3eb0745d1fd3e566caab24c11c73fbe2dece0bd3af73561f66c",
+    "METHOD_LOCK.json": "f7b4f9a68ac52428897345757ca072a8dcadcc7a858d49963024062982053f7c",
+    "TRAIN_LABEL_LOCK.json": "354195fa5ba12c7dd724844165b6d93ddbccb4e6631cd10cdb3f0824b9cda52e",
+    "FORECAST_LOCK.json": "4cd3410e52291e8f94ab1888bdccbcc611c1e4ad4df7cadf443d7274c62806ba",
+    "SCORER_LOCK.json": "e43c24a4d9fb59c473928205e3eb8b81ea9d6f7bc427792c05f9aaf6d9ddc03e",
+    "FORWARD_LABEL_LOCK.json": "79be7468a439c138dd22f5cc76dd0e8f7ab3e285d04c58ab39a37b777c7a194d",
+    "RESULTS_LOCK.json": "86fc041cfe7a9a163274dadc91c184c875508a3910093494a773e9423cb4badd"
+  },
+  "result": "PASS",
+  "numeric_raw_window_checks": {
+    "TRAIN": 69935,
+    "FORWARD": 69225
+  },
+  "causal_feature_samples": [
+    {
+      "year": 2013,
+      "t": 22894000,
+      "bits": "110110",
+      "prefix_bars": 113
+    },
+    {
+      "year": 2013,
+      "t": 23104370,
+      "bits": "001000",
+      "prefix_bars": 117
+    },
+    {
+      "year": 2014,
+      "t": 23281450,
+      "bits": "001000",
+      "prefix_bars": 50
+    },
+    {
+      "year": 2014,
+      "t": 23565325,
+      "bits": "111110",
+      "prefix_bars": 182
+    },
+    {
+      "year": 2015,
+      "t": 23788240,
+      "bits": "111000",
+      "prefix_bars": 92
+    },
+    {
+      "year": 2015,
+      "t": 24100910,
+      "bits": "111010",
+      "prefix_bars": 119
+    },
+    {
+      "year": 2016,
+      "t": 24321040,
+      "bits": "111110",
+      "prefix_bars": 104
+    },
+    {
+      "year": 2016,
+      "t": 24593430,
+      "bits": "101000",
+      "prefix_bars": 141
+    },
+    {
+      "year": 2017,
+      "t": 24816495,
+      "bits": "011111",
+      "prefix_bars": 111
+    },
+    {
+      "year": 2017,
+      "t": 25146300,
+      "bits": "011111",
+      "prefix_bars": 46
+    },
+    {
+      "year": 2018,
+      "t": 25378230,
+      "bits": "111000",
+      "prefix_bars": 149
+    },
+    {
+      "year": 2018,
+      "t": 25666155,
+      "bits": "111000",
+      "prefix_bars": 231
+    },
+    {
+      "year": 2019,
+      "t": 25898060,
+      "bits": "111110",
+      "prefix_bars": 167
+    },
+    {
+      "year": 2019,
+      "t": 26190430,
+      "bits": "111110",
+      "prefix_bars": 242
+    },
+    {
+      "year": 2020,
+      "t": 26437850,
+      "bits": "101001",
+      "prefix_bars": 202
+    },
+    {
+      "year": 2020,
+      "t": 26721775,
+      "bits": "111110",
+      "prefix_bars": 251
+    },
+    {
+      "year": 2021,
+      "t": 26926170,
+      "bits": "110110",
+      "prefix_bars": 222
+    },
+    {
+      "year": 2021,
+      "t": 27227200,
+      "bits": "101000",
+      "prefix_bars": 248
+    }
+  ],
+  "payoff_and_interval_checks": {
+    "probability_intervals": 18,
+    "cash_intervals": 4,
+    "single_position_orders": 16997,
+    "model_session_rows": 3900
+  },
+  "model_checks": {
+    "verified_model_arms": 4,
+    "oof_rows": 39514,
+    "training_fold_and_full_fit_max_gradient": 1.553896408689107e-08,
+    "candidate_fold_contrasts": 105,
+    "admitted_groups": 33,
+    "verified_forecasts_per_arm": 64878
+  },
+  "reserve_price_bodies_opened": 0
+}

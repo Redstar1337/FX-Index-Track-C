@@ -1,0 +1,14 @@
+**Verified** (RESULTS/REGISTRY/PRIMARY/PROBABILITY/ATLAS/DAILY_OPPORTUNITIES/HELD_GATE/AUXILIARY): your recounts are right. 790/957, 138/185, 777/927, GBP primary 7; clean_paid_days 8/10/29 (025, 5m, `structure`); 16/70 favorable; the two clean are USA500 fade-conditional, 10/485 and 16/450, Brier 0.0325 vs climatology 0.0207 and 0.0775 vs 0.0343. Recomputed gain = brier_price − brier_structure and joint_low = gain − 3.0103·se: no arithmetic error.
+
+**Daily feasibility: no.** Denominators are the story — 185/975 scale-known days for USA500 (certified clean 138 = 14% of eligible), 7/1023 for GBP primary; EURUSD/USTech ~94%. USA500 clean incidence is bracketed [138, 932] with 954 latency-only days, so it is unresolved, not low. The binding constraint is scale observability, not model skill.
+
+**Capture is negligible:** 8/10/29 = 0.8%/1.0%/3.0% of eligible sessions (1.0%/7.2%/3.7% of certified clean days).
+
+**Three misinterpretations.**
+1. "All held entry gates failed" — `n: 0` in every cell, `all_new_forward_outcomes_unopened: true`. The gate was never *earned*; the holdout is intact, not spent.
+2. Three qualifiers, not two, lose to climatology: USA500_15 fade 025 conditional (0.1559 vs 0.1210) joins the clean pair. All three also over-forecast 2–6× (mean_prediction 0.101 vs event_rate 0.021; 0.218 vs 0.036).
+3. Auxiliary is stronger than stated: 0/60 favorable on *either* control, so 0 pairs is trivial.
+
+**Also:** 13 of 16 primary intervals span zero — mostly non-results, not evidence of harm; only EURUSD 5/15 and GBPUSD_5 *cash* exclude zero. Conversely, EURUSD_15/GBPUSD price deficits need only 4.0/5.2/5.7 bps per unresolved trade to erase — spread-sized, so "trails price" is fragile there. And 11 of 16 probability edges sit in EURUSD, the one market with certainly negative cash.
+
+**Next decision:** no release, no holdout opening. Resolve ADR-scale observability before any rerun.

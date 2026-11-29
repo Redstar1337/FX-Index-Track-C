@@ -1,0 +1,7 @@
+{
+  "file": "INPUTS_EURUSD.parquet",
+  "sha256": "28c3815aa885f86ad0ca5dc0e73001097666a6cb6fe7c57c0f6cbe46a3eea17f",
+  "data_code": "ee82eff532743d31599449a9668e67589dca74813d7cf7f41b7599ab388e80fd",
+  "latest_decoded_normalized_minute": "2021-12-23T10:28:00+00:00",
+  "source_archive": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0"
+}

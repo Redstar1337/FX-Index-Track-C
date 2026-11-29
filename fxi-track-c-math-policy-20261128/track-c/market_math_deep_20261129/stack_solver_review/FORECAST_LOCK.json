@@ -1,0 +1,15 @@
+{
+  "files": {
+    "DESIGN_SEAL.json": "6c586144f1193cbc72b125d4c55e10e602b6761ddb988d6093d1e98f5b2e036b",
+    "FORECASTS.parquet": "89348acc990b908fa11c8da4c3b7ef92f1159131a4c6149c69881234230bd7bc",
+    "NUMERICAL_HEADS.joblib": "25b3c4dbc19ff44c93d8db41ceaa37183a7ed956bb91623cc1b8177d5056c406",
+    "OPTIMIZER.csv": "a1587d61ffcd8919782d32e26ff9915cc6e69dbefc50bf49ab280d22e98035c6",
+    "PROBABILITY_READBACK.csv": "d0705c6b000920da4fa10a5d676ad093f89e4c90636fd8f8e7a389a320fd55b6",
+    "TRAINING_KEYS.parquet": "ba8b17445f7843e5f172486deb7c207f6718a18c752a878a46f21d41015dca15"
+  },
+  "forward_label_tables_opened": 0,
+  "reserve_rows": 0,
+  "sklearn": "1.8.0",
+  "solver_initialization": "sealed 180-iteration heads",
+  "utc": "2026-11-29T12:23:06.935199+00:00"
+}

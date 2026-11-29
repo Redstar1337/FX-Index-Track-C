@@ -1,0 +1,89 @@
+{
+  "date_checks": [
+    {
+      "file": "CALLS.parquet",
+      "last": {
+        "year": "2021"
+      },
+      "rows": 2140
+    },
+    {
+      "file": "DATED_ASSESSMENT.parquet",
+      "last": {
+        "year": "2021"
+      },
+      "rows": 3120
+    },
+    {
+      "file": "EARLY_PATHS.parquet",
+      "last": {
+        "year": "2017"
+      },
+      "rows": 24260
+    },
+    {
+      "file": "FORWARD_PATHS.parquet",
+      "last": {
+        "year": "2021"
+      },
+      "rows": 1720
+    },
+    {
+      "file": "PREFIX.parquet",
+      "last": {
+        "year": "2021"
+      },
+      "rows": 44040
+    }
+  ],
+  "delivery_sha256": "4ac0a1d7edc09d311b82a446f33267b822fac758cc2f8efd89ff5da8b4b444d6",
+  "directory": "08_events",
+  "id": 8,
+  "local_artifacts": {
+    "ATTEMPT0/PREFIX_LOCK.json": "61c98a342b443ddc714aced6cdcd8f3cc5d49591558944f451c1b081f7839c64",
+    "ATTEMPT0/PROTOCOL.md": "c4e3c2517f5637c3896a5814ef9437d877b152820a364af54ac550323d2b48d0",
+    "ATTEMPT0/REGISTRATION.json": "9f69e1c17fdc00900461319f2f5f615d48aff57cba037929eb682603baa5de5b",
+    "ATTEMPT0/build_events.py": "49e05cb326ef1bb8799063e6a4a0c5aa205be7c235a42e04813ddadfdc224d99",
+    "ATTEMPT0/model_events.py": "47c83f89049cd0abf0946be3621264246806a5c07f42d77704bac3c98430ce34",
+    "ATTEMPT0/score_events.py": "1a9c240870d4c5944a249a67735c4249401d613fcd9e2885af2fb3df1829571a",
+    "BALANCED_MATCHES.csv": "bf544d5d3a534fdd5f653e5f8277400c2830492c903b0a50c377dc7825239c9e",
+    "CALENDAR_MATCHES.csv": "823fe823b52389206c433e8d780f28a42152c17d2e8b9fa55ceaed91d09bfad5",
+    "CALLS.parquet": "39f05c857743258b86ae6cc879e4fc549cebbeacd49c6ed1096e81e3be26d437",
+    "COMPARISONS.csv": "5cc9bb6c78a19e55c3f4b94e1479c26c44e2c5d1ec05a8aa09e03c3e58222d66",
+    "COVERAGE.csv": "0a5b1d74f7aa6bf1b3f7a2a5e5674b35ae77a1b9c444cfbd6a1b6948a0714e2c",
+    "DATA_SOURCES.json": "cbf57ad03b97b23f75e8d26e12f43b35eaab6d27563cb7a2f46c6243c80ebb5f",
+    "DATED_ASSESSMENT.parquet": "4f8104521615bdc89773db6cef795a7a4128253e772d003342631b7e563ff2ac",
+    "DELIVERY.json": "4ac0a1d7edc09d311b82a446f33267b822fac758cc2f8efd89ff5da8b4b444d6",
+    "EARLY_PATHS.parquet": "473ba012c7ac29910342ecf06e5d889307642dcce4f245a1afa8f8c4fecd3deb",
+    "FIT_SUPPORT.csv": "ba1487319b72b8242f1a7c891af89e15ad65196c6796fccdf1fd23edd1a0b094",
+    "FORECAST_LOCK.json": "9ddfa65be7c00998454a715715373e13c15ea162a333124044f72149cbe6c697",
+    "FORWARD_PATHS.parquet": "f751c2f1bac8b07b84acfbd6319c3622dc79bfcc82d07012a94e07ef086a4171",
+    "MODELS.joblib": "2df0d0dd2ff65e50d659f67d5bee4f7117f754f6c385c68938a161dd3efb00a5",
+    "OBSERVED_RESPONSE.csv": "3060052d45b758ffa130549e7e51b83d7fc1d8540b79e24340eb9ac56207c668",
+    "PAIR_LOSSES.parquet": "49c1900e9165a47a110cf8fc363f6800d7de0ff22d01c49fa4e92e3119a61eec",
+    "PREFIX.parquet": "b82e681bfc79bb429d97a39aaa671558ba6fe4c567ba1f78c6c9f42ed805a091",
+    "PREFIX_LOCK.json": "4c3f93a2caeabee71348cd187cf4a4933541cd6ddae8dc001b846cd619b81c4f",
+    "PRIOR_POWER.csv": "b4dd073575a746552ee8e5b80f99c534708990348d161797a48c1c8105a2da69",
+    "PROTOCOL.md": "c4e3c2517f5637c3896a5814ef9437d877b152820a364af54ac550323d2b48d0",
+    "REGISTRATION.json": "6313bb60c4c68d5105040babd2d775f1974c0e335cf85349c983a6b1d737efee",
+    "REPORT.md": "f33cf77e10326b922595aa73a311c78e236ef280569d1384618ae25e95b000d5",
+    "SCORES.csv": "4c9c955679132ae6b8ea9e27ed1e16d6e85170e4ddf36b78139ab185f4984609",
+    "SCORE_LOCK.json": "acb4572cc9a720eb3299dda3a62abf6da78ae97a8b2bc47046a7102b0685814e",
+    "SELECTION.json": "ee95baf8b76d17445eda46d5d729aae8c43fbab1ebd29ea32a90bf55d48a3873",
+    "SELECTION_PAIRED_2017.csv": "0f6539ef8222311512ead5b5078bf5bbf2dd1d41ff188bcc6f74a315b2403c77",
+    "THRESHOLDS.csv": "16dbfa665573e02bfe9ebfb9056e3e217ab848cb84f7771eac4c04e577949372",
+    "VERIFICATION.json": "fa7cbda47226616fc601013ce4b8892c7c48db2b13acd56a3f88e82b6841f919",
+    "build_events.py": "49e05cb326ef1bb8799063e6a4a0c5aa205be7c235a42e04813ddadfdc224d99",
+    "model_events.py": "ac687dd159059690c3e72dedc9561c0a317dc15de00bcd6c0599d0c65796fa38",
+    "score_events.py": "bd3840434128506d370aaf1d603e8fe8e7a4a08d3c5d0621bb2a811a3cbe23c9",
+    "verify_events.py": "bc18396d6c9087b99c3a18a00f824edbf7201d4844793a66861f46dec28456fd"
+  },
+  "observed_bytes": 12366957,
+  "observed_files": 37,
+  "parquet_with_date_stats": 5,
+  "parquet_with_uninterpreted_date_axis": [
+    "PAIR_LOSSES.parquet"
+  ],
+  "scope": "Hash-verified local artifacts and parquet footer clock checks. Scientific decisions are in the adjacent review.",
+  "verified_declared_local_files": 22
+}

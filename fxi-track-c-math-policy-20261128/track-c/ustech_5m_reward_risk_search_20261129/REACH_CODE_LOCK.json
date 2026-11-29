@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-29T16:44:01.354791+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "6771a4649caea0251d016d1a64b5fbfdbe5a7903b2b256b1d36a12ee724fa6b2",
+    "reach/reach_model.py": "1918e49ffacf57e6f6d03faa2067273242aa46967f7c25fe66095e4e9ad86141",
+    "packet.py": "33894b728ac036b192fc145f9b96f7957fe29b261d7d8f0915ad4c13ac24abc0",
+    "inputs/INPUTS.json": "6262b783cb8ece8e5e647a3110e8f37998a796e9ae37a18a906c66d843361024"
+  },
+  "design_lock_sha256": "6771a4649caea0251d016d1a64b5fbfdbe5a7903b2b256b1d36a12ee724fa6b2",
+  "eval_observations": 0
+}

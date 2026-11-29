@@ -1,0 +1,13 @@
+{
+  "files": {
+    "WATCH_LOCK.json": "cf1aa417c16bf01e900e13fa05aa584383c8a26a69d14843ddff45b63a8ffa86",
+    "EARLIER_MARKED.json": "8f596f25dad06771c855d465f418f8d98bdd3c576333b4369066cadd6fcbc127",
+    "ISSUED_CALLS.parquet": "7402ab8d875dc84d155c4f1a6b5a4f909fc48e6b268579ab428f2c127af76d25",
+    "MODEL_FITS.json": "fc115598316bd070b494132ad9eaa9c23be2476bd1c3b14782360312ce076e8a",
+    "ROUTE_MODELS.joblib": "ea559c2603faeaa7e415c8e890750455af01b0632bfa7d3671ddfbae8a4943ff",
+    "route_learning.py": "8f0ae5091d243fc4ed9a87987153e8d60f25b2a671dc1956a5ef0fe9463cda74"
+  },
+  "forward_outcome_opens": 0,
+  "original_issued_calls": 10692,
+  "utc": "2026-11-29T11:58:18.639474+00:00"
+}

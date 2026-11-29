@@ -1,0 +1,26 @@
+[
+  {
+    "offset": 0,
+    "paid_sided_rows": 38904,
+    "resolved_gain": 0.0015787820437731673,
+    "unique_outcomes": 38454,
+    "unpriced_entry_sides": 4,
+    "worst_gain": 0.0011499139224009844
+  },
+  {
+    "offset": 5,
+    "paid_sided_rows": 40756,
+    "resolved_gain": 0.0032399771467976107,
+    "unique_outcomes": 40256,
+    "unpriced_entry_sides": 4,
+    "worst_gain": 0.0028195340926234643
+  },
+  {
+    "offset": 10,
+    "paid_sided_rows": 40764,
+    "resolved_gain": 0.003208006362586537,
+    "unique_outcomes": 40346,
+    "unpriced_entry_sides": 0,
+    "worst_gain": 0.002789292011763632
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "files": {
+    "EXIT_DESIGN.json": "7e7264acfc99c39a3c3be38c4d11a3cd5fcee391fb9cf2f6970ae754a1d7d992",
+    "HELD_PRIOR_EURUSD_5.json": "100b8b1efbed7ddd7fdc61ad8aa034a00542f4b53fe7e702bf13fb654431a696",
+    "HELD_PRIOR_EURUSD_15.json": "d86fa2aee77fc26184e6d7859d08661c6e516e479a75a94a74b114859c603971",
+    "HELD_PRIOR_USTech_5.json": "6dab8d829b1d2fb06d416b8135f342b1879c9b074692b8cb9e552463e60c1256",
+    "HELD_PRIOR_USTech_15.json": "3c5fb233dcd3c3c878dcecd2545ef4977146400b45ea70c63cf80c56059c0623"
+  },
+  "forward_payoff_opens": 0,
+  "utc": "2026-11-29T10:50:58.805278+00:00"
+}

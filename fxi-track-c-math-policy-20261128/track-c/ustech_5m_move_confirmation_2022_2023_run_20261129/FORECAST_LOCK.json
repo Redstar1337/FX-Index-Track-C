@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-29T15:36:10.399647+00:00",
+  "files": {
+    "ROSTER_LOCK.json": "d4fa70e2092b51e5235ef580c5e14e3d9b9047386af513c4ef72e45305ee9e6b",
+    "PARITY_LOCK.json": "4c85405e519802bd43e13f9d5e1d22da7a26f2591005efa867e30737b68cf68a",
+    "SCORE_SPEC_LOCK.json": "1a709dea541b810e8825f1deba8ad26653816c9c8dfd3701091b7ef17ab6cc4a",
+    "FEATURES.parquet": "c9b2c121ad0d279cd71ef04200ca7d0ed270360577b0b8bf0ff50c593d586f58",
+    "FORECASTS.parquet": "44d4ade1bba81cc584deb5c41eca7eb8493f6c899460eeec63f3de6ca355af74",
+    "DAILY_SOURCE_BINDINGS.csv": "49b917815f7d2728395e19c049668b532de604f2187217866c0b8f832dd61cf3"
+  },
+  "full_sessions": 494,
+  "scheduled": 35074,
+  "issued": 35033,
+  "latest_feature_minute_utc": "2023-12-29 20:24:00+00:00",
+  "symbols": [
+    "USTech"
+  ],
+  "charts": [
+    5
+  ],
+  "outcome_rows_constructed_before_lock": 0,
+  "confirmation_fitting_or_recalibration": 0,
+  "scope": "2021 warm-up plus 2022–23 only; input decoded using hash-verified UTC day files",
+  "date_files_opened_through": "2023-12-29"
+}

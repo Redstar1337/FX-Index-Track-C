@@ -1,0 +1,3244 @@
+{
+  "conventions": {
+    "archived_indicator_axes_by_field_count": {
+      "37": {
+        "macd": {
+          "available_at": "signal bar close",
+          "formula": "first-value-seeded DEMA12−DEMA24 divided by TR20",
+          "group": "shopster_momentum",
+          "lookback": "contiguous segment plus strict 21 bars",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "ratio"
+        },
+        "macd_change": {
+          "available_at": "signal bar close",
+          "formula": "difference in DEMA12−DEMA24 divided by TR20",
+          "group": "shopster_momentum",
+          "lookback": "adjacent pair plus TR20",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "ratio"
+        },
+        "rads_gap": {
+          "available_at": "signal bar close",
+          "formula": "(native masked K−D)/100",
+          "group": "shopster_momentum",
+          "lookback": "26 contiguous bars with positive input ranges",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "ratio"
+        },
+        "rads_level": {
+          "available_at": "signal bar close",
+          "formula": "(native masked K−50)/100",
+          "group": "shopster_momentum",
+          "lookback": "23 contiguous bars with positive input ranges",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "ratio"
+        }
+      },
+      "48": {
+        "macd": {
+          "available_at": "signal bar close",
+          "formula": "first-value-seeded DEMA12−DEMA24 divided by TR20",
+          "group": "shopster_momentum",
+          "lookback": "contiguous segment plus strict 21 bars",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "ratio"
+        },
+        "macd_change": {
+          "available_at": "signal bar close",
+          "formula": "difference in DEMA12−DEMA24 divided by TR20",
+          "group": "shopster_momentum",
+          "lookback": "adjacent pair plus TR20",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "ratio"
+        },
+        "macd_curvature": {
+          "available_at": "signal bar close",
+          "formula": "one-bar change in five-bar MACD slope / TR20",
+          "group": "shopster_momentum",
+          "lookback": "causal observed sequence plus strict TR20",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "TR20"
+        },
+        "macd_gap": {
+          "available_at": "signal bar close",
+          "formula": "native Shopster MACD minus its DEMA9 / TR20",
+          "group": "shopster_momentum",
+          "lookback": "causal observed sequence plus strict TR20",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "TR20"
+        },
+        "macd_signal": {
+          "available_at": "signal bar close",
+          "formula": "DEMA9 of the native Shopster MACD / TR20",
+          "group": "shopster_momentum",
+          "lookback": "causal observed sequence plus strict TR20",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "TR20"
+        },
+        "macd_slope": {
+          "available_at": "signal bar close",
+          "formula": "five-bar OLS slope of Shopster MACD / TR20",
+          "group": "shopster_momentum",
+          "lookback": "causal observed sequence plus strict TR20",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "TR20"
+        },
+        "rads_gap": {
+          "available_at": "signal bar close",
+          "formula": "(native masked K−D)/100",
+          "group": "shopster_momentum",
+          "lookback": "26 contiguous bars with positive input ranges",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "ratio"
+        },
+        "rads_level": {
+          "available_at": "signal bar close",
+          "formula": "(native masked K−50)/100",
+          "group": "shopster_momentum",
+          "lookback": "23 contiguous bars with positive input ranges",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "ratio"
+        },
+        "rads_slope": {
+          "available_at": "signal bar close",
+          "formula": "one-bar change of native masked K / 100",
+          "group": "shopster_momentum",
+          "lookback": "contiguous native RADS inputs",
+          "missing": "NaN plus finite-value support mask; observed zero is retained",
+          "price_basis": "completed signal Bid",
+          "side": "multiply by position sign",
+          "support": "finite operands and positive scale when divided",
+          "units": "ratio"
+        }
+      }
+    },
+    "cells": {
+      "EURUSD-15m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-15m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "a46e2159a629548ddbba66184678192a5b4e051035a4c4e7061be7b03d08c9e7",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-15m/FIELDS.json",
+        "inherited_complete": "fxi-two-tracks-20261126/track-b/07_development/EURUSD-15m/COMPLETE.json",
+        "inherited_field_definitions": "fxi-two-tracks-20261126/track-b/07_development/EURUSD-15m/FEATURES.json",
+        "inherited_tensor_sha256_recorded": "12d810d9b5cc0928ee00cf118f48f91da58aaaeef10f3876d42e933cb84d779e"
+      },
+      "EURUSD-1m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-1m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "f35ee5226b9f58e243e162345015db09874c6fdda4068cc7e32ff814d749a4e8",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-1m/FIELDS.json"
+      },
+      "EURUSD-30m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-30m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "a339df16cfa798e6f0c2f3913a6a2701951a445034496130568961454a610832",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-30m/FIELDS.json"
+      },
+      "EURUSD-3m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-3m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "5dd601b3e6e659a7ec84a52f29ada91ceb00fa545ce5922ee0ff4ea1f44b5f81",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-3m/FIELDS.json"
+      },
+      "EURUSD-5m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-5m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "3e5497b0afdf17743a6cef1e8198a7e76a2f1ae4f6b91d0f7aade096fdac11ee",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-5m/FIELDS.json",
+        "inherited_complete": "fxi-two-tracks-20261126/track-b/07_development/EURUSD-5m/COMPLETE.json",
+        "inherited_field_definitions": "fxi-two-tracks-20261126/track-b/07_development/EURUSD-5m/FEATURES.json",
+        "inherited_tensor_sha256_recorded": "d5e3510319d5fecf4ce4698f8056f34b5aef8646ee2e051e954700bfc8c9a335"
+      },
+      "GBPUSD-15m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-15m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "63616f566567ff365b0e47e4dce4408c9c6cf741d2064499a6f6d3d641a5b6af",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-15m/FIELDS.json",
+        "inherited_complete": "fxi-two-tracks-20261126/track-b/07_development/GBPUSD-15m/COMPLETE.json",
+        "inherited_field_definitions": "fxi-two-tracks-20261126/track-b/07_development/GBPUSD-15m/FEATURES.json",
+        "inherited_tensor_sha256_recorded": "088d05a808e9849feaf77c52827d20cd6c247a3aed9b2397782ef86a3ad63c30"
+      },
+      "GBPUSD-1m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-1m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "e2d4f53bb3e1e7ff17fb3bcbd062a86f4abb3181b53b6fa85c6d17ad5c510a2a",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-1m/FIELDS.json"
+      },
+      "GBPUSD-30m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-30m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "054472aec5a533495304887237a20133b4b0767edaec9315f5ff5cbd89d5df31",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-30m/FIELDS.json"
+      },
+      "GBPUSD-3m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-3m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "9c658a436e1b823e34161ab53f2a38b9ed40ff9ef9efb6fe62c6b40960067d95",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-3m/FIELDS.json"
+      },
+      "GBPUSD-5m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-5m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "0b49a02264fc646ed52a1efc0a45aabfb94be8cc99ec37eaf17f51764e790ac5",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-5m/FIELDS.json",
+        "inherited_complete": "fxi-two-tracks-20261126/track-b/07_development/GBPUSD-5m/COMPLETE.json",
+        "inherited_field_definitions": "fxi-two-tracks-20261126/track-b/07_development/GBPUSD-5m/FEATURES.json",
+        "inherited_tensor_sha256_recorded": "2d4560d329ce6ae908f4d09fad77dcb2f374c55a7200226a1ab66148ae5c67ac"
+      },
+      "USA500-15m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-15m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "20001cadc4aa9e095b07648d58aa223a546b8c142e02abbb75bb53866c25459b",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-15m/FIELDS.json",
+        "inherited_complete": "fxi-two-tracks-20261126/track-b/07_development/USA500-15m/COMPLETE.json",
+        "inherited_field_definitions": "fxi-two-tracks-20261126/track-b/07_development/USA500-15m/FEATURES.json",
+        "inherited_tensor_sha256_recorded": "0e5ba0128f0421db1382f6c63ebdc7d14a2324a217c7fefd9fc869a2c043c93c"
+      },
+      "USA500-1m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-1m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "ad7947bcd325c30a49189faacb22fc1ec70af9b6d51de4101bfe9655bc020acb",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-1m/FIELDS.json"
+      },
+      "USA500-30m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-30m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "d70ca59fed0b67d697b0ed29707880d43b9059a950343ad2f8f058ed862568df",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-30m/FIELDS.json"
+      },
+      "USA500-3m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-3m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "effa6cca34463b315c87dc1476648d54066978ef0e46b0aa58e6ea544cd0ddde",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-3m/FIELDS.json"
+      },
+      "USA500-5m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-5m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "c4df4e3b2461e11d989a43ca0720c8dde2f802d60fa24659093192ad503eaf09",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-5m/FIELDS.json",
+        "inherited_complete": "fxi-two-tracks-20261126/track-b/07_development/USA500-5m/COMPLETE.json",
+        "inherited_field_definitions": "fxi-two-tracks-20261126/track-b/07_development/USA500-5m/FEATURES.json",
+        "inherited_tensor_sha256_recorded": "3b6ce45253dee4dd8645faeb201c235e537a594b07ec05c87e9ab485eaba9b15"
+      },
+      "USTech-15m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-15m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "ea1e4edf5c4461d3a3505276d2d9c0fc5787617cd08be9bbd85357f109a2a98a",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-15m/FIELDS.json",
+        "inherited_complete": "fxi-two-tracks-20261126/track-b/07_development/USTech-15m/COMPLETE.json",
+        "inherited_field_definitions": "fxi-two-tracks-20261126/track-b/07_development/USTech-15m/FEATURES.json",
+        "inherited_tensor_sha256_recorded": "6bfcf98c773e93bd91d9246dea14fa78287c939c9bf21aab78c2b6bf62512ba5"
+      },
+      "USTech-1m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-1m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "8c84b5ec01d8f9adeb4d15b2ee9d889f148e9660ff83bb4cb71d3e274d182b62",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-1m/FIELDS.json"
+      },
+      "USTech-30m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-30m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "050cdef05b65ef54e90c2324a8d933b063aa451e57f3585c7950315af9666c6f",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-30m/FIELDS.json"
+      },
+      "USTech-3m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-3m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "28708be02e4522cce59bd61ac7e4d7281adbd86ac98ad355177f0fdac0b6b3fb",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-3m/FIELDS.json"
+      },
+      "USTech-5m": {
+        "complete": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-5m/COMPLETE.json",
+        "field_tensor_sha256_recorded": "818115d168cd21951b14cf709457464a17e90d0cbb184d5d7665a50a7fcbe15b",
+        "fields": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-5m/FIELDS.json",
+        "inherited_complete": "fxi-two-tracks-20261126/track-b/07_development/USTech-5m/COMPLETE.json",
+        "inherited_field_definitions": "fxi-two-tracks-20261126/track-b/07_development/USTech-5m/FEATURES.json",
+        "inherited_tensor_sha256_recorded": "04b9ee7b9a55063732465bc0ab4a19ed776a3f9781a0265fb743a2366121f2f1"
+      }
+    },
+    "definitions": {
+      "HistGradientBoosting": "Histogram is estimator binning in the learner name, not an oscillator input.",
+      "Historical Shopster broad hist aliases": "The archived broad/setup hist aliases from the separate correction describe main-minus-signal level/recovery/efficiency. They cannot be identified from the word histogram. No such alias was a fitted Track C input in the 40 study rows.",
+      "Local main conventions": "2*EMA12−EMA12(EMA12) less 2*EMA24−EMA24(EMA24). Preserve the study-specific native bar, segment, seed, sign and scale, never infer equality across conventions.",
+      "Other actual histogram": "Track B's unselected wide-menu HMA 61/89/37 histogram and floating SMA89 are separate explicit definitions. They are absent from the Track C exact-clock 37/48-field menus.",
+      "Outcome labels": "Training and grade values derive from the experiment's recorded price endpoints or paid paths. Oscillator-derived bits are predictors, probe flags or masks.",
+      "Shopster MT4 columns": "main DEMA12 minus DEMA24",
+      "project archive macd": "signed main / current TR20, exact timestamp",
+      "project archive macd_change": "signed adjacent change in main / current TR20",
+      "project archive macd_gap": "signed (main minus its DEMA9) / current TR20",
+      "project archive macd_signal": "signed DEMA9 of main / current TR20",
+      "project archive macd_slope and macd_curvature": "main slope and change in main slope / current TR20",
+      "project archive rads_gap": "(native masked K minus D) / 100 and direction sign"
+    },
+    "pinned_git_sources": {
+      "clock_tape_writer": {
+        "commit": "482443ddc5774150d9b35dc48a8c557ed8c19cdc",
+        "definition_lines": {
+          "definition = json.loads": [
+            105
+          ],
+          "if width in (5, 15):": [
+            209
+          ],
+          "new_data(tape, p, grid": [
+            153,
+            212
+          ],
+          "output.reshape(-1, len(order))[count:stop, i]": [
+            128
+          ],
+          "source = pq.ParquetFile(path /": [
+            114
+          ]
+        },
+        "git_blob": "f3e13fcd3a2415b7b838a6dfd6098e70e6ec8a30",
+        "path": "fx_index/track_b_cross_data.py",
+        "sha256": "83759313c4f6f69dba895153aee386e12c8c67bec26b42316ddd6239c6b380f2"
+      },
+      "inherited_5m_15m": {
+        "commit": "377ec12352f9701905e7091eeabe0fe1623685b3",
+        "definition_lines": {
+          "\"macd\": divide(m, unit)": [
+            143
+          ],
+          "\"rads_gap\": (k - d) / 100.": [
+            144
+          ],
+          "(\"macd_gap\", m - signal": [
+            466
+          ],
+          "(\"macd_slope\", slope(m)": [
+            467
+          ],
+          "hist - float_line": [
+            562
+          ],
+          "m - lag(m)": [
+            143
+          ],
+          "m = local_dema(p, adjacent, 12) - local_dema(p, adjacent, 24)": [
+            140
+          ],
+          "signal = local_dema(m, adjacent, 9)": [
+            464
+          ]
+        },
+        "git_blob": "d55c3ff2157264b4374aedc45bff512ab88caf6b",
+        "path": "fx_index/track_b_features.py",
+        "sha256": "b3ce56f4af26eaaff262c8ce1ce1dbd6f611a8ef4044694c1d126c0ebc34b255"
+      },
+      "regenerated_1m_3m_30m": {
+        "commit": "482443ddc5774150d9b35dc48a8c557ed8c19cdc",
+        "definition_lines": {
+          "\"macd\": divide(m, unit)": [
+            143
+          ],
+          "\"rads_gap\": (k - d) / 100.": [
+            144
+          ],
+          "(\"macd_gap\", m - signal": [
+            466
+          ],
+          "(\"macd_slope\", slope(m)": [
+            467
+          ],
+          "hist - float_line": [
+            562
+          ],
+          "m - lag(m)": [
+            143
+          ],
+          "m = local_dema(p, adjacent, 12) - local_dema(p, adjacent, 24)": [
+            140
+          ],
+          "signal = local_dema(m, adjacent, 9)": [
+            464
+          ]
+        },
+        "git_blob": "d55c3ff2157264b4374aedc45bff512ab88caf6b",
+        "path": "fx_index/track_b_features.py",
+        "sha256": "b3ce56f4af26eaaff262c8ce1ce1dbd6f611a8ef4044694c1d126c0ebc34b255"
+      }
+    }
+  },
+  "files": {
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-15m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1594,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "223c1e11bdd8cde3f12b7825c9a1d4dca940f5697534a7346bca80fb9776c579",
+        "FIELDS.npy": "a46e2159a629548ddbba66184678192a5b4e051035a4c4e7061be7b03d08c9e7"
+      },
+      "sha256": "279d46c4051d31e11b6f3380b16af2a446b57e196daa23e64d0d7f850db4ad5b"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-15m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-15m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 24113,
+      "sha256": "6470272ac23be5abb7db64460f470ee7a875cf81ed3e6a2d83fd724dc5ebc450"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-1m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1534,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "547ca2e43cd74b3fa800da13b2154a7b5e9c1817f41b508d944b8f90afacfa90",
+        "FIELDS.npy": "f35ee5226b9f58e243e162345015db09874c6fdda4068cc7e32ff814d749a4e8"
+      },
+      "sha256": "66693368b508f835faeaca536bb9d6d87eb0fc9bb79e4287f6c9a3e02afaeafa"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-1m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-1m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-30m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1530,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "dc3be80fea46ed6fc9cb137f7a8dbb52a5e319a1eb98b364d0327e1666a9cee8",
+        "FIELDS.npy": "a339df16cfa798e6f0c2f3913a6a2701951a445034496130568961454a610832"
+      },
+      "sha256": "cbe88356854f97e1a65c1480cad194bba414725045e2fb31b4b5c9d321f84d53"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-30m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-30m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-3m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1533,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "90e619de363f5152ae2a1d43d17da0ecc0f137f5d95ee5febba5189f234b1724",
+        "FIELDS.npy": "5dd601b3e6e659a7ec84a52f29ada91ceb00fa545ce5922ee0ff4ea1f44b5f81"
+      },
+      "sha256": "8da8f4d802746e860dd25edfc5fc0d2806f65f48fa6b92472ba5e4c3076e21ff"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-3m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-3m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-5m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1590,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "4a354201185f3f2208ea0a515aee0491dfd774119b8851c12150527256fbe146",
+        "FIELDS.npy": "3e5497b0afdf17743a6cef1e8198a7e76a2f1ae4f6b91d0f7aade096fdac11ee"
+      },
+      "sha256": "169a52d0bab58608570364497c113ecc97d858de8eb4e726b209d4477e61c531"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-5m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/EURUSD-5m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 24113,
+      "sha256": "6470272ac23be5abb7db64460f470ee7a875cf81ed3e6a2d83fd724dc5ebc450"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-15m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1592,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "b80f346199c16ec9de359f91d057ba269c32293021017c156d5c485329f1883e",
+        "FIELDS.npy": "63616f566567ff365b0e47e4dce4408c9c6cf741d2064499a6f6d3d641a5b6af"
+      },
+      "sha256": "a22a2b892c53b1bc5e04ca01ecbdfca4c053c82bdff10707a20bf640da4d72fa"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-15m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-15m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 24113,
+      "sha256": "6470272ac23be5abb7db64460f470ee7a875cf81ed3e6a2d83fd724dc5ebc450"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-1m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1535,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "d64327a97c66f8411ae46ad6f975e5730ebf0acd4ad7079c81b9087d02bcbdc7",
+        "FIELDS.npy": "e2d4f53bb3e1e7ff17fb3bcbd062a86f4abb3181b53b6fa85c6d17ad5c510a2a"
+      },
+      "sha256": "733b227f3cb5227a43f755ac59bea47c100c073735bb17f3b1a2d7e4f670e1b6"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-1m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-1m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-30m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1531,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "5388e8f07769a6fa663a8c2f6ea780ad9f7e38969a7f09cf8d20fb93ffb5175e",
+        "FIELDS.npy": "054472aec5a533495304887237a20133b4b0767edaec9315f5ff5cbd89d5df31"
+      },
+      "sha256": "9e00ea41d08dd76090c1b3ec65a120d2491ec35be8856f581f806aea7c22dc35"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-30m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-30m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-3m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1534,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "6e49de78eeb1d4ec12d8569fef585f803438153f78ccfd4af12741313b747d06",
+        "FIELDS.npy": "9c658a436e1b823e34161ab53f2a38b9ed40ff9ef9efb6fe62c6b40960067d95"
+      },
+      "sha256": "461d5df2a3f1b393ca43670404c1715aeaed0b1def548f81ab30709f7c2baac7"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-3m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-3m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-5m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1593,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "aa6c04cd96c1d4ed1f6c50edee334a70b851e9cf3576ea32ee29485f708fff3b",
+        "FIELDS.npy": "0b49a02264fc646ed52a1efc0a45aabfb94be8cc99ec37eaf17f51764e790ac5"
+      },
+      "sha256": "b97e5c95da73098f334a8b3691366683d17f916927809b2c16a4d4b1ee273c7c"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-5m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/GBPUSD-5m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 24113,
+      "sha256": "6470272ac23be5abb7db64460f470ee7a875cf81ed3e6a2d83fd724dc5ebc450"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-15m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1574,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "d19b5635eb12d880aa7e6740f14255992a3cec2c2d83c6a00a7ec7e8d597ed4e",
+        "FIELDS.npy": "20001cadc4aa9e095b07648d58aa223a546b8c142e02abbb75bb53866c25459b"
+      },
+      "sha256": "d69a549198b18d213ab9dabb6496ec176446554866825749174ccca00664c57e"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-15m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-15m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 24113,
+      "sha256": "6470272ac23be5abb7db64460f470ee7a875cf81ed3e6a2d83fd724dc5ebc450"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-1m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1515,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "1f34150b98f2f2c2a934d44cbdbce7f065e12de686f0f911705327274c8ad7c0",
+        "FIELDS.npy": "ad7947bcd325c30a49189faacb22fc1ec70af9b6d51de4101bfe9655bc020acb"
+      },
+      "sha256": "cf0b820379962434345348f2b03618c1a8f3052edf6323a54aa5b8b1752c2bbb"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-1m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-1m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-30m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1510,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "6671e6acb9959a9b9143a26fab6a2db8157402c7675dfb37ef8420f2343f8012",
+        "FIELDS.npy": "d70ca59fed0b67d697b0ed29707880d43b9059a950343ad2f8f058ed862568df"
+      },
+      "sha256": "0efcde5f068567248ded9ba2278122891ff0c1c7153ba1743525eb0a8064f588"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-30m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-30m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-3m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1513,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "12e509aac6a1c703f2b059a82bd12fecd1e851691255c584b6992e6c9d16fc57",
+        "FIELDS.npy": "effa6cca34463b315c87dc1476648d54066978ef0e46b0aa58e6ea544cd0ddde"
+      },
+      "sha256": "a1877a4602f97d723111be18a530aefebb752217d4c7b11844905cfa6cfb1519"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-3m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-3m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-5m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1576,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "9a9f494f7ed429c891a26ab1a5a1d0adb8a7719df669834457ed1a2dd4c6144f",
+        "FIELDS.npy": "c4df4e3b2461e11d989a43ca0720c8dde2f802d60fa24659093192ad503eaf09"
+      },
+      "sha256": "add674b750793022469920e86cb0f0883d263ec2d571cf7aab312064ca99b1d7"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-5m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USA500-5m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 24113,
+      "sha256": "6470272ac23be5abb7db64460f470ee7a875cf81ed3e6a2d83fd724dc5ebc450"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-15m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1574,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "ace267c6b6317b979fda7ae07ef25fa7df4e3d0d864446daee25bd15031abb06",
+        "FIELDS.npy": "ea1e4edf5c4461d3a3505276d2d9c0fc5787617cd08be9bbd85357f109a2a98a"
+      },
+      "sha256": "a6628ca5dbfea59423f0844d59af4cadd921bc98153a08befd29045daa81ddfa"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-15m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-15m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 24113,
+      "sha256": "6470272ac23be5abb7db64460f470ee7a875cf81ed3e6a2d83fd724dc5ebc450"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-1m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1516,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "fc967d4808106ed2d8bf4bd9f413d7d1a9841cfda60cbd5a513f11c4d6bb903c",
+        "FIELDS.npy": "8c84b5ec01d8f9adeb4d15b2ee9d889f148e9660ff83bb4cb71d3e274d182b62"
+      },
+      "sha256": "7a14296f40fc859d12551f4f40680211e181bfdf0e03aa6c131a737706bf5be2"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-1m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-1m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-30m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1510,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "f1e41a583bc2bec59efecb3d8ce2e643adaef50cd40aa365841a4f9f5f2286cb",
+        "FIELDS.npy": "050cdef05b65ef54e90c2324a8d933b063aa451e57f3585c7950315af9666c6f"
+      },
+      "sha256": "676071ad32184eeca339455f20aeecb0f6b76227dee4cec1ee29aa9d8086cf6d"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-30m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-30m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-3m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1514,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "5d8d02a425dbb1867acb3a7722be27aabfc195bfef6e581a68be67f60a939e9a",
+        "FIELDS.npy": "28708be02e4522cce59bd61ac7e4d7281adbd86ac98ad355177f0fdac0b6b3fb"
+      },
+      "sha256": "e58f5183656206be111d194583abb92932057303d0725532e42eeb05325c336f"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-3m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-3m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 18574,
+      "sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-5m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 1574,
+      "published_artifact_digests_only": {
+        "BOOK.parquet": "8f9ec0581770f69eab5fd7a5074847be8d929d9256ab37fce1bcc26fb172a686",
+        "FIELDS.npy": "818115d168cd21951b14cf709457464a17e90d0cbb184d5d7665a50a7fcbe15b"
+      },
+      "sha256": "cac0fb2f0f3728e9789d5fac5f5e41f85b39e774c5c306b338eb0fa71f1cfa9d"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-5m/FIELDS.json": {
+      "bound_by": [
+        "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes/USTech-5m/COMPLETE.json:FIELDS.json"
+      ],
+      "bytes": 24113,
+      "sha256": "6470272ac23be5abb7db64460f470ee7a875cf81ed3e6a2d83fd724dc5ebc450"
+    },
+    "fxi-track-b-cross-timeframe-20261126/run/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 11355,
+      "sha256": "4178b9c2408a1f4bc276e5e28b00578a62640bac6b62e8cb8e598f80f51464de"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/adr_leg_experiment_20261129_r2/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 26477,
+      "sha256": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/adr_leg_experiment_20261129_r2/leg_watch.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/adr_leg_experiment_20261129_r2/DELIVERY.json:leg_watch.py"
+      ],
+      "bytes": 10601,
+      "sha256": "50941e1bbb528a376901b609728a2c304c3a128f65f233ae53832295ce9232d4"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/early_entry_windows_20261129/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 23560,
+      "sha256": "d94d0bb58e3424eeac9f56f698e707784475656d7f020f1d82272aad88bf2d58"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/early_entry_windows_20261129/bar_data.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/early_entry_windows_20261129/DELIVERY.json:bar_data.py"
+      ],
+      "bytes": 7158,
+      "sha256": "d5607258b3ce27584918012e6a68c90e830ff3a30c99c95d4c19535df6fbfb07"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 10095,
+      "sha256": "d89032eeed2d339243fdd1386fa285d762c41872dfb7561558f071abe7b2ccc7"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/ENTRY_DESIGN.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:ENTRY_DESIGN.json"
+      ],
+      "bytes": 550,
+      "sha256": "08f829c9fd38e9b13f364c5a51dcb190c31058c29dd4cb1c73c2ba29d1ef7ab9"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/ENTRY_ISSUED_USTech_5.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:ENTRY_ISSUED_USTech_5.json"
+      ],
+      "bytes": 17482,
+      "published_artifact_digests_only": {
+        "ENTRY_CALLS_USTech_5.parquet": "af97d3353acd95658d46d8c748e43514ec99727da82e4585defeaf537f701ceb",
+        "ENTRY_FITS_USTech_5.joblib": "97e9faabeefdc060e9ce2a9ee0708c38ab1648e12a2d9f1b08ee412bfe1eeb64"
+      },
+      "saved_menu_oscillator_entries": {
+        "/feature_blocks/augmented/macd": true,
+        "/feature_blocks/augmented/macd_change": true,
+        "/feature_blocks/augmented/macd_curvature": true,
+        "/feature_blocks/augmented/macd_slope": true,
+        "/fits/augmented/feature_counts/macd": 94743,
+        "/fits/augmented/feature_counts/macd_change": 94743,
+        "/fits/augmented/feature_counts/macd_curvature": 94743,
+        "/fits/augmented/feature_counts/macd_slope": 94743,
+        "/fits/oof_2015/feature_counts/macd": 30954,
+        "/fits/oof_2015/feature_counts/macd_change": 30954,
+        "/fits/oof_2015/feature_counts/macd_curvature": 30954,
+        "/fits/oof_2015/feature_counts/macd_slope": 30954,
+        "/fits/oof_2016/feature_counts/macd": 61126,
+        "/fits/oof_2016/feature_counts/macd_change": 61126,
+        "/fits/oof_2016/feature_counts/macd_curvature": 61126,
+        "/fits/oof_2016/feature_counts/macd_slope": 61126
+      },
+      "sha256": "848f88fefae6f7179c3b8554b15a2130bd54d8186ec58300aca092c20be31df9"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/ENTRY_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:ENTRY_LOCK.json"
+      ],
+      "bytes": 597,
+      "sha256": "ad4af97687d8b3bcddf445f37e98aaf4d0bea97fdbee78a6c6f939fa662638d3"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/EXIT_DESIGN.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:EXIT_DESIGN.json"
+      ],
+      "bytes": 455,
+      "sha256": "7e7264acfc99c39a3c3be38c4d11a3cd5fcee391fb9cf2f6970ae754a1d7d992"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/EXIT_ISSUED_USTech_5.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:EXIT_ISSUED_USTech_5.json"
+      ],
+      "bytes": 8504,
+      "published_artifact_digests_only": {
+        "EXIT_FITS_USTech_5.joblib": "26039cc5ce2de79f58c451cfa690d00aeae7f80c289345b1dedce3528743bac1"
+      },
+      "saved_menu_oscillator_entries": {
+        "/feature_blocks/full/macd": true,
+        "/feature_blocks/full/macd_change": true,
+        "/feature_blocks/full/macd_curvature": true,
+        "/feature_blocks/full/macd_slope": true,
+        "/fits/2016_full/feature_counts/macd": 25362,
+        "/fits/2016_full/feature_counts/macd_change": 25362,
+        "/fits/2016_full/feature_counts/macd_curvature": 25362,
+        "/fits/2016_full/feature_counts/macd_slope": 25362,
+        "/fits/2017_full/feature_counts/macd": 39038,
+        "/fits/2017_full/feature_counts/macd_change": 39038,
+        "/fits/2017_full/feature_counts/macd_curvature": 39038,
+        "/fits/2017_full/feature_counts/macd_slope": 39038
+      },
+      "sha256": "44069515d3d47de004f5c3bd350f2ad90524ed14d531c9981afa94c9d15186cf"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/EXIT_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:EXIT_LOCK.json"
+      ],
+      "bytes": 588,
+      "sha256": "8994e1bcc4959aa4b3e409c53c1f03a9bbdd2d9dc299f8a32ceb646521997d3d"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/SCORE_SEAL.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:SCORE_SEAL.json"
+      ],
+      "bytes": 1107,
+      "sha256": "664434de21e86874b0645dc424e6cf9d2663baea42aefa58368f28cb972c0430"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/grade.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:grade.py"
+      ],
+      "bytes": 1023,
+      "sha256": "01fd7ae551a0ca51fe5b4085f21c78ded26aa31980dabaeafee84532083fb3b7"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/study_data.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:study_data.py"
+      ],
+      "bytes": 14190,
+      "sha256": "8e788d61d9c1693b5b8dc33fa803cdc122000887e3d58120e818731b4351d497"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/study_models.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:study_models.py"
+      ],
+      "bytes": 5688,
+      "sha256": "e827bf0124dd4f90b0af9a90c9afb65bd0173a615bb34e2dbcea7c987a04d6aa"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/study_paths.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/01_setup_free/DELIVERY.json:study_paths.py"
+      ],
+      "bytes": 15604,
+      "operand_and_consumer_lines": {
+        "m.choices(signed.augmented": [
+          80
+        ]
+      },
+      "sha256": "3e7fb70a910e4b9ece150a3a2d870ef01d0f5804ce330a405f0409879d4a09ee"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 16743,
+      "sha256": "a0f23876a65b1d2867b421d40a3e50db557056aa07e285aeaeed378f5f91093e"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 8812,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD_15m_15.parquet": "5d2c284fda8363c1136ed1eb183d4f77631c18890ab7c550973c9df2f3c889e2",
+        "CALLS_EURUSD_15m_60.parquet": "2af65c1ba15a283e37229aeee5ba362bd872db647932e4f41432433be48a95c1",
+        "CALLS_EURUSD_1D_1session.parquet": "52bff3c43891c6a350f93cd101873c3776068575af174db2ac862ffa5c8d7717",
+        "CALLS_EURUSD_1m_1.parquet": "7976e8e6b1b50306864e143b6bbdd1f9e106abd64611310298b48d6aaeb300f7",
+        "CALLS_EURUSD_1m_60.parquet": "9b49ea457f3e72208c6514dd1bc17123339e61ca29d0c19ab3ef260b7c72285d",
+        "CALLS_EURUSD_60m_60.parquet": "7213c54a7cea3cb913a4a1c0b7aa455904ac4c27aecb23074ce539e29baf8dee",
+        "CALLS_GBPUSD_15m_15.parquet": "0c28fc8e76fa117c9e644e23f9b194984ed221594a0adc1f7fe45be67d4743ed",
+        "CALLS_GBPUSD_15m_60.parquet": "c704e649684f7683237f410f8314bf822239daa2f2e5ceb40afef70183c85a06",
+        "CALLS_GBPUSD_1D_1session.parquet": "11d5a8eeaddd3ab901d593e7bc32ef74af99db505364e876a183de811ede4d2d",
+        "CALLS_GBPUSD_1m_1.parquet": "e8db2a3f3d57fbb919d1b46160b11e92488b675e73452c17d616b1667add07e4",
+        "CALLS_GBPUSD_1m_60.parquet": "9c8a822bc7e9ced849341d3fea24a8cc23a622ffd8af258f3f486cfa6cd2bdc6",
+        "CALLS_GBPUSD_60m_60.parquet": "0bbf7ca99d3f014ed28497c0e9ef10a8abeb706cb0481daca99cfb6426049753",
+        "CALLS_USA500_15m_15.parquet": "9c65c3e9ff7b72b9f0046a734c63f1734cdf57f580c8dec205ee659f64f10c3e",
+        "CALLS_USA500_15m_60.parquet": "9ff4ea4c12e0a7b17ab1e327bc0922ec1dc686d1ff967ca1cd7b84beee1a4304",
+        "CALLS_USA500_1D_1session.parquet": "320a444e48cea4d3fea18ff156d3e02995b4b703dc2fe482b146ee450e7fc7d2",
+        "CALLS_USA500_1m_1.parquet": "a158ac06a47d571b971c6fbf789c1e5116d36301beedb7068cc3798dac9dd6d1",
+        "CALLS_USA500_1m_60.parquet": "dab4a0ca8bc07f7b0054f8a1c3dea0a9857a4caaac1de8e5885cac97bb7db5f9",
+        "CALLS_USA500_60m_60.parquet": "10019eff478fe070e6c88e05a5a5f5001c48dcd25b0a1cff6fcea479e9419416",
+        "CALLS_USTech_15m_15.parquet": "36c8db66793d540282fd8e8c04b3681a21961802397dc8fbb27391da4efd64f7",
+        "CALLS_USTech_15m_59.parquet": "95d60ea28d205de5e7dd249d73d79afabe1c173a4c2aa00c7fe18b005a261c97",
+        "CALLS_USTech_15m_60.parquet": "73b6b3c2f1da251fc4421119febf246b50a2b14eea5e6025b6fd15dbb0a20b00",
+        "CALLS_USTech_1D_1session.parquet": "6cec5e8cbcd45f2a7440f0dc1b2c363f525b759e84e072dda758f1e62c03425d",
+        "CALLS_USTech_1m_1.parquet": "8d04acaeb2d8b8628581a78adf8f49de60fbc9c05ecb818c9b6d63487c651790",
+        "CALLS_USTech_1m_60.parquet": "484f845f6685f97766fbae60aafe2dab949f82a1c6197b309a72306955efebb7",
+        "CALLS_USTech_60m_60.parquet": "2f64ddd2bd12d7396038bd54d174c06c709f83bc798300bc669613913b3b6c67",
+        "FIT_EURUSD_15m_15.joblib": "b0f69f321fa7682aedbd64000b567181e190a759110f066f4deffe7a3eadb091",
+        "FIT_EURUSD_15m_60.joblib": "a59b33f9972a6c7ff5a7deb8650b226f42e8976734f719700698d2ef961bfc90",
+        "FIT_EURUSD_1D_1session.joblib": "ec7fe6dad66c3be00d97918217dd828defde5830dd06d1dc6e41a0019883d17e",
+        "FIT_EURUSD_1m_1.joblib": "909b77feedb199f60245743e87708d77390666052b8c92a5462dc76692ca4ea1",
+        "FIT_EURUSD_1m_60.joblib": "d8bb42891fd73e6cd0eae171415b9e7bd6c9b91609a8aad436aad11938570666",
+        "FIT_EURUSD_60m_60.joblib": "26d9b2d839c5f2449557083a9065384f342875381134fa2f3e8b484383af792d",
+        "FIT_GBPUSD_15m_15.joblib": "d349db555d60e474bfce7e63a3cf41a9270ec1d2bbae0f06cab7751f9fefb43d",
+        "FIT_GBPUSD_15m_60.joblib": "1c8254cdcb52d378a5459b40c7351c4a6b9bfb0a41572ade6734640f618237eb",
+        "FIT_GBPUSD_1D_1session.joblib": "4989077187572d2f7cf1b7d577ffdacab0c7733bfecd5ffea81d8d07f5042d79",
+        "FIT_GBPUSD_1m_1.joblib": "d2808b79ce5a8a93949025908864ce16113404a10e5c83f445c633f067868229",
+        "FIT_GBPUSD_1m_60.joblib": "4e50528cc902a81194aca48c610393a1ae7b1d06c1911fba2740399eb89cdce3",
+        "FIT_GBPUSD_60m_60.joblib": "a07a033624e30ecd95a8daad7807fd98028691bd05daea5684be4107a766d1dc",
+        "FIT_USA500_15m_15.joblib": "ccbcc45dc42f778b61f2f9948823707a60a384f23ee049307a9d059873efbbf3",
+        "FIT_USA500_15m_60.joblib": "b78e37b4fb1fe03be8c5cf5e2610951e98d29b31f697b9be8498ee3e7452bf4e",
+        "FIT_USA500_1D_1session.joblib": "43380b13a677e0eaf318cc3ad9e7c78ad38a775ded61f8305c94606cfb151427",
+        "FIT_USA500_1m_1.joblib": "9fef850e149c7fb458a438e50397580f40ae90f15448d918339f4f01ecea3aab",
+        "FIT_USA500_1m_60.joblib": "a6be4b170fa5ab581f18d761181a03b4e6ba6c6e27cca8b96d06acf113a4ae75",
+        "FIT_USA500_60m_60.joblib": "b181fb5668c5150060e04c9cb29e23457e44ff4141e715dec64cc9e25df9fcf6",
+        "FIT_USTech_15m_15.joblib": "ea0f9b586704b2bcb26db6c206af157a0ee4555dd1c65378d793ae448cee3c8e",
+        "FIT_USTech_15m_59.joblib": "632063b6584496828f5a72b8869ba215cc875baab464e35690348f2aa97cc93b",
+        "FIT_USTech_15m_60.joblib": "5a30fb1db5c8b253ca5074edf589d7875835317b12490d0994ac176478f20060",
+        "FIT_USTech_1D_1session.joblib": "443a8d1f770d05da8cb5c507ea016954f384262f232803d4e52c6e6e7d8e098c",
+        "FIT_USTech_1m_1.joblib": "b5cca3d922495cb47c810e68584187521ac1c80bbd11f9d3262e4e69fc8b6c67",
+        "FIT_USTech_1m_60.joblib": "8b8047f5f4920f22347273b270238481ebac7cb7dc4d85aae2c65842c0af645a",
+        "FIT_USTech_60m_60.joblib": "57f0fe85b6cf70a130a2bf48ccc449ad3e2a7e51dee6814bec89306e8a85a5bf"
+      },
+      "sha256": "e638641a7fa2d0bf15b696cacf2ac0069da0f81697f366ab7b6b0fcf84cd1d02"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/MODEL_SPEC.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/DELIVERY.json:MODEL_SPEC.json"
+      ],
+      "bytes": 7377,
+      "saved_menu_oscillator_entries": {
+        "/fields/indicator_path/macd_change_norm": true,
+        "/fields/indicator_path/macd_norm": true
+      },
+      "sha256": "b819e44479c47d71424acc42e1b1a693fdcd2841b00b677874d18f2dee66c9d4"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/TRAIN_USTech_1m_1.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/DELIVERY.json:TRAIN_USTech_1m_1.json"
+      ],
+      "bytes": 10055,
+      "sha256": "0a7cca23978c6e333b7fb3f088ecc0d617900ecdb08fc98106a8e2cc1d0bd8ff"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/memory_data.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/DELIVERY.json:memory_data.py"
+      ],
+      "bytes": 19415,
+      "operand_and_consumer_lines": {
+        "(2. * e12 - e2_12) - (2. * e24 - e2_24)": [
+          260
+        ]
+      },
+      "sha256": "3f8a9aa7ec92c958ec950f0c7c45a08a387b608e34e78f08b958d9b9c1773403"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/memory_fit.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/02_memory/DELIVERY.json:memory_fit.py"
+      ],
+      "bytes": 19126,
+      "sha256": "fb93caae9f927fa46b998c8e4529e1a819cf59e8cfe36b9fa0375ecfc20f3755"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 19649,
+      "sha256": "658c72ee69af5b8627f35bef903e0e041f5a424a69071483676c132efae7e19d"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 12644,
+      "published_artifact_digests_only": {
+        "CALL_AAPL_1D_daily.parquet": "39114b5100a29fdb5360622768b22fa5a07cf6b5f09b63154208df5b7d7aa5b2",
+        "CALL_AAPL_1W_weekly.parquet": "84476d87a672864a95463f900e21db4f631907b28b7cfb0a834af0a898e00147",
+        "CALL_EURUSD_15m_excursion15.parquet": "c2edc80c07732e80578023433fbc471c8ea7d6b709ee8a4fddc698f533b00897",
+        "CALL_EURUSD_15m_sigma15.parquet": "f0ef74c0a625a444c48e8d17eba07d95f6418290820c9c474cc24faebdc6aaff",
+        "CALL_EURUSD_15m_span15.parquet": "ed1b23c8bfbf97e59d1d2219d4299b32ee72e89a5c37964861f332ce82093d22",
+        "CALL_EURUSD_1D_daily.parquet": "df238c4c087a18031f7fb95a2b532885b5a981624835959081b7b9356d9327b6",
+        "CALL_EURUSD_1W_weekly.parquet": "35af75929cd0fa76c13fb666ff66eb366abff67ac6490d70bbdfd914645ff89d",
+        "CALL_EURUSD_5m_excursion15.parquet": "80126693438b86ecdc5dc4297581cab37118a8ae717854f1c8946bdb62efce5a",
+        "CALL_EURUSD_5m_sigma15.parquet": "6df4531985c6bd84e04609ba1e932c59eee300ad7181ae4805a107ffcf7aa4c4",
+        "CALL_EURUSD_5m_span15.parquet": "7650ba67499bfcf0cc3a48d48af90340dc53c7ce089afd06936bac768d91aa3e",
+        "CALL_GBPUSD_15m_excursion15.parquet": "77dd5bae6ea3ed2d7e774caad88e91e94f9d55a583446305bac07bff281e4524",
+        "CALL_GBPUSD_15m_sigma15.parquet": "b81160a45ba88323b5e4b2dd0b525d5be7d645933d01acc1f50a8612aec00b51",
+        "CALL_GBPUSD_15m_span15.parquet": "2dee0b599ff92cdeadce14ed2c8ccaedbea330851ba438d3e7b99be4f2980318",
+        "CALL_GBPUSD_1D_daily.parquet": "0b248cb6e9b22daf2ed38394e403450c760fcc052d3add6a77df443dbc604200",
+        "CALL_GBPUSD_1W_weekly.parquet": "78b67f026b91ff8231afcd34750eeda681ee08f718013c9f1f9a1db3d285c4d8",
+        "CALL_GBPUSD_5m_excursion15.parquet": "a51050fecf2f936043d01796fbafff485261392188245437fce0db8121b9bdfe",
+        "CALL_GBPUSD_5m_sigma15.parquet": "727ad9e7a1cd7049a1e32df97cb07bd5fb7cff77bcdcba605eded439fe28492d",
+        "CALL_GBPUSD_5m_span15.parquet": "9f2efd1b682b323e55f246365320e66e8dc582be9429763f649e7f2e02390c9f",
+        "CALL_HBI_1D_daily.parquet": "8e9c52665524a130d6c592e55b807775350675104439b0cf373102b3009e6fce",
+        "CALL_HBI_1W_weekly.parquet": "0aa3d79d9b783bafc8b2112ed5ed8e9faa21a5884149e0df0ca103e9a66f72c2",
+        "CALL_MSFT_1D_daily.parquet": "a731cb43dcaf5eced5a773003732da20d5fb7e1aa0da3845b234e8cf96524782",
+        "CALL_MSFT_1W_weekly.parquet": "811c029ab4ebaaf79cbe2674a2926a01af6ec6a25376cfc330f9a8b2ac9e7706",
+        "CALL_USA500_15m_excursion15.parquet": "d8a0f056f6bcaabf9d2efaa8b9aba8ade53d01aa53a2d2a66808d655c8a00b1c",
+        "CALL_USA500_15m_sigma15.parquet": "843fc3cf58fd5de02f9342974cc48097c383a3b4990b0555cee53f22d16f55ad",
+        "CALL_USA500_15m_span15.parquet": "133cb2d8fad8ff79c408a594f43983fe7616790cd163fe2d1dfa56d762ed4b5c",
+        "CALL_USA500_1D_daily.parquet": "2c5cc378c98e5a19ed0a95ab03ae3d522fffead12cd68e06ad719b6a5c77d68e",
+        "CALL_USA500_1W_weekly.parquet": "578f029ae8494cdefe805ccfc314fdc7188f63f6c3c815b3b36a6f1c9701d649",
+        "CALL_USA500_5m_excursion15.parquet": "db6595a217e44936195dec80bac3a46d28dc263db5047416f1f9e46063b61b2e",
+        "CALL_USA500_5m_sigma15.parquet": "ff98d813f198e62b8c9ea8b5101214847368b7942d4500a6f760d9f1489d44ac",
+        "CALL_USA500_5m_span15.parquet": "8f65aa28449186753648dc6ad61d0d8bdd7c164baf5ba1c935fdea5b5792228a",
+        "CALL_USTech_15m_excursion15.parquet": "ac3f5a68f1ee4a68ca1a2b01ec549f1c7ff5cc51ec0a1c6d6da502031675575f",
+        "CALL_USTech_15m_sigma15.parquet": "c5febdc978e124c69568085d215fa574d60042390b3be8fc8511dc935ede9f07",
+        "CALL_USTech_15m_span15.parquet": "5042636e7e1cbf98a9544658c1ce1390576ca21117ba1011ad77482d66f306e1",
+        "CALL_USTech_1D_daily.parquet": "4703c57a8d28856089a205b0bea8b9d2cfb8e1f5ee7de0829a599857b94fe96e",
+        "CALL_USTech_1W_weekly.parquet": "8992dc7d09f1e1426a0cee865b5edb4a411cfd1ab456a247914d9db037253a96",
+        "CALL_USTech_5m_excursion15.parquet": "c1e58bb88af12cdcb51a83a90ce1b674f6251087405018238d0e5883af47c979",
+        "CALL_USTech_5m_sigma15.parquet": "e26bc7805cf16e0eaa8b9877ca40b3cf6c958f9a6fd00bf897f034fd776fd10e",
+        "CALL_USTech_5m_span15.parquet": "1437cee7af45dfa21d967942a6db529a33da3fc3ff770922e67803599676c46c",
+        "FIT_AAPL_1D_daily.joblib": "1eb664107c41a15ccbb83643eab5864ac5fde93833490f5af835f546bd40dfd5",
+        "FIT_AAPL_1W_weekly.joblib": "9469361ab07efdfab794342c26cbc8e2ffc8c4d33b633a28b437e0320db60ee2",
+        "FIT_EURUSD_15m_excursion15.joblib": "3abcd49365a33a31ab8d32b7ebe10abd43713a19c3e7fbba0a69fd599dc62ebe",
+        "FIT_EURUSD_15m_sigma15.joblib": "63b153ba903a12f4ede0053f326f7da22bc5857958dfaa31db443757fbc847bc",
+        "FIT_EURUSD_15m_span15.joblib": "8027d2ebdaae6fdc4e9c3ca5e3bdadfa62e151cf81677ff8afa53167cad02302",
+        "FIT_EURUSD_1D_daily.joblib": "422550dab49955dab26dd0df98527e14db74648933b2cce2113079c25b3b6a30",
+        "FIT_EURUSD_1W_weekly.joblib": "30a5fc8acaca7de6ef96014dc870aaf14aad8a0f1cc07bcc644c943d875bb28b",
+        "FIT_EURUSD_5m_excursion15.joblib": "6b24954b00e306cbbb13031b5a3c55e81e3e00a094ca02e68465247525fe6fc0",
+        "FIT_EURUSD_5m_sigma15.joblib": "900aea26019a59b0862a64553cdf8a37a562120eedb90e2aa2b403a9c4934b48",
+        "FIT_EURUSD_5m_span15.joblib": "fc719e31e626e1120b3df7379ef48bfa11712681a6723eed358f25d6c6469c62",
+        "FIT_GBPUSD_15m_excursion15.joblib": "1fbcf1f230a7ba13db388eac29d1d03ed0df1c9b4e82eddefa1195d881d8d2ad",
+        "FIT_GBPUSD_15m_sigma15.joblib": "409d5a04e6ae245d68e38160f83f94abfea97e4a9d1434ecea51f2b12155622b",
+        "FIT_GBPUSD_15m_span15.joblib": "83d698ba856e0bf07fbfac26f462225d074917ea8de33f071f50a30c32d459ee",
+        "FIT_GBPUSD_1D_daily.joblib": "bb75dc7033770fcf8d1097ec20f84229dd12952bda5f616ad7437119e6f16071",
+        "FIT_GBPUSD_1W_weekly.joblib": "1bb41952bbccb441faf237605ed946bba163f9accc2a3773dfe2281bf573581c",
+        "FIT_GBPUSD_5m_excursion15.joblib": "4faba82f215ea1d5235eb4d3d9fa59fda0ae84c35e9e438b9bc544c5a64acec6",
+        "FIT_GBPUSD_5m_sigma15.joblib": "7f9323bd23acd1a05d9726d7ecc38de9c7136859c9cc7fa4fa7b335a625e50b7",
+        "FIT_GBPUSD_5m_span15.joblib": "f66b182751af871c778e8a9d7b2071e0cbf213340cb07b2f69b4a8e37520e1a7",
+        "FIT_HBI_1D_daily.joblib": "36bbc851dd3592c2f112eacf48f2dd36ab71e888f6863af725e135c671919760",
+        "FIT_HBI_1W_weekly.joblib": "1259d11f0dff7a5e313e6252533666bd703c57f861ca7fe906cdbc9c46d772e9",
+        "FIT_MSFT_1D_daily.joblib": "50bab5761336a81998c89f697dc72b946197457047d6d416c7f512c1cae11445",
+        "FIT_MSFT_1W_weekly.joblib": "6fda5b4b2b6b5bb059d92af0cd863255d11d948acbd8e6a7a7dd82a5790b96c7",
+        "FIT_USA500_15m_excursion15.joblib": "ce71b438838a22429e530692deb01520caf295720d81d9fcadaa541d3bc8b28d",
+        "FIT_USA500_15m_sigma15.joblib": "b0b31a2c3d8cfab197614f29b5d9deb9e443a2c58e8f3be0b58000e80caf0ac9",
+        "FIT_USA500_15m_span15.joblib": "cfdddc36bc245ea93253590162b30c0e1bc00441704e9a0a8581a5b6fc80f983",
+        "FIT_USA500_1D_daily.joblib": "1bb41952bbccb441faf237605ed946bba163f9accc2a3773dfe2281bf573581c",
+        "FIT_USA500_1W_weekly.joblib": "1bb41952bbccb441faf237605ed946bba163f9accc2a3773dfe2281bf573581c",
+        "FIT_USA500_5m_excursion15.joblib": "209afd21e630ec716ca3e52451746274e2fb4a392cbef8a171af1c15fa62803c",
+        "FIT_USA500_5m_sigma15.joblib": "27c1727d80112b535ea88ee883411ad2acca400e68fb4aa40e239202239edd79",
+        "FIT_USA500_5m_span15.joblib": "55ab7bf3a32540a8f91844bc0d3bd045e37d5a8abe1b1410c88612e56b09ac44",
+        "FIT_USTech_15m_excursion15.joblib": "56f42abc4bcafc0075ec1f651df15aae96686344941c7c751754763e03004d5a",
+        "FIT_USTech_15m_sigma15.joblib": "d9c3e676077e4e12ce1b105bf2feccf33ecf4bdc5940e15d420f4c55502e4392",
+        "FIT_USTech_15m_span15.joblib": "bb7399ca2ee6f6abddf984f733144ad57a73236e16c933d75b2cb8ea5ebc938c",
+        "FIT_USTech_1D_daily.joblib": "8d4c3dd1789bebfc9466cb151f3b4b3f8a74fb7a52901be5b5de308264060292",
+        "FIT_USTech_1W_weekly.joblib": "f6d6e491ac603f0057258d4177a1e50afcffa353c57892f2bc0573610bdbd0f0",
+        "FIT_USTech_5m_excursion15.joblib": "c462618c9a709f97e2c79acd89ad9935400baeae7a8ae02d915a5dfa711a9b7d",
+        "FIT_USTech_5m_sigma15.joblib": "0efa73b485edf8240ed75625119a82219ca999347cb3115d4cd9e38d8b8c77fb",
+        "FIT_USTech_5m_span15.joblib": "c07fc41170018b576e11ca41ad2bcee8537209b0a6608e9334f1ecaf46b732c2"
+      },
+      "sha256": "e24e1cdc0ff4ae0de21e81da295e837719780101cb0d4f010c91e082dd50dda6"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/MODEL_GRID.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/DELIVERY.json:MODEL_GRID.json"
+      ],
+      "bytes": 3062,
+      "saved_menu_oscillator_entries": {
+        "/fit_columns/tree_path/macd": true,
+        "/fit_columns/tree_path/macd_change": true
+      },
+      "sha256": "e219ce14cc8c358d3dcb72f0b62c8c13e13cd01632708d6278da51137c99489e"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/TRAIN_USTech_1D_daily.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/DELIVERY.json:TRAIN_USTech_1D_daily.json"
+      ],
+      "bytes": 1211,
+      "sha256": "c9066394f9ac6bcfda38ea9cc8fbc56e3346f168c516c0164b398164155525e7"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/TRAIN_USTech_5m_excursion15.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/DELIVERY.json:TRAIN_USTech_5m_excursion15.json"
+      ],
+      "bytes": 1218,
+      "sha256": "bad5c258c4cbb1a950f997570fea1928d43e71e16b72c9fcffd6ddf30a64c1c8"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/range_fit.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/DELIVERY.json:range_fit.py"
+      ],
+      "bytes": 13017,
+      "operand_and_consumer_lines": {
+        "\"tree_path\": s.LOCAL + s.CONTEXT + s.PATH": [
+          20
+        ]
+      },
+      "sha256": "130a9a3c8e0c2b2793ebd3207b9da3837912d0cc9c7da7b39b131573809292f2"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/range_inputs.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/03_range/DELIVERY.json:range_inputs.py"
+      ],
+      "bytes": 22123,
+      "sha256": "027f46a7ad809e4800303a29749714d7c31353d443a268a0425be1494b636dad"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 4943,
+      "sha256": "7ab1910bafe6742a500af4bc9dc54a68a8ce3756cfe6322912ae419a7f042c43"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 2091,
+      "published_artifact_digests_only": {
+        "ISSUED_EURUSD_15.parquet": "d4411b19de5aa60b93eb3b69b49fe1209a3600c578c636892cd75869e9c6ddfd",
+        "ISSUED_EURUSD_5.parquet": "685d631a7252471ac9dfefdf798e2aef70832a0f41aed68dda4c43db32f7e3ab",
+        "ISSUED_USTech_15.parquet": "279ed1f5a1dfb6d1691315153023e9d3bb0052559ee4ac889b609c75d9c404ec",
+        "ISSUED_USTech_5.parquet": "46f26ad69c7a23ed9e1fa395458122ba725f2700da58a2fc269572c232fac5a4",
+        "MODEL_EURUSD_15.joblib": "bfa456c2297071186a145d67520ac667b2c7f8236428a70b4cbbcf989eb30184",
+        "MODEL_EURUSD_5.joblib": "328252a6ea6b843c693479dc1db4a16ace48fa012549f3bb7b34c4d2ed8d01dc",
+        "MODEL_USTech_15.joblib": "078e807238fbeba4a78efca4e0f5079174236c77027e043d2130db8f9b232bbe",
+        "MODEL_USTech_5.joblib": "dc8220a2d76b3f25aeba4424ba288038b4fc4c87a7b63a2b8d38dfb652be3f6f"
+      },
+      "sha256": "5ab3fe13006282c1b2b4affcbac2e0dc5e51a3d7999f3d4b1fb601e905794cce"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/ISSUED_USTech_5.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/DELIVERY.json:ISSUED_USTech_5.json",
+        "published digest"
+      ],
+      "bytes": 552,
+      "published_artifact_digests_only": {
+        "ISSUED_USTech_5.parquet": "46f26ad69c7a23ed9e1fa395458122ba725f2700da58a2fc269572c232fac5a4",
+        "MODEL_USTech_5.joblib": "dc8220a2d76b3f25aeba4424ba288038b4fc4c87a7b63a2b8d38dfb652be3f6f"
+      },
+      "sha256": "2822050ac154037ffd3859e86b645744cfed53f560cb0117563ac322234e7cbe"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/DELIVERY.json:REGISTRATION.json"
+      ],
+      "bytes": 5463,
+      "sha256": "764bf3422c688713111e7cabe94fa03cb2b97e02fe6bc1c14738ba86e6d2bf28"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/fit_remaining.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/DELIVERY.json:fit_remaining.py"
+      ],
+      "bytes": 9842,
+      "sha256": "d3e84a584136e0c0b90c2c709cccdf1f7b9b9f738af7917fb807fda88b01971c"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/path_bounds.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/DELIVERY.json:path_bounds.py"
+      ],
+      "bytes": 5350,
+      "sha256": "b7a3fb9d2a1f53695fb8d52bed71378a8c81bbaa0b45b4e71e9ea57c2739448f"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/remaining_adr.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/04_remaining_adr/DELIVERY.json:remaining_adr.py"
+      ],
+      "bytes": 9872,
+      "operand_and_consumer_lines": {
+        "project.MOMENTUM + (\"macd_gap\", \"rads_slope\")": [
+          46
+        ]
+      },
+      "sha256": "78ba2fbc6d60895208e8b3b33495987d2216340d310db9c9537c40329ea2cfaa"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 2600,
+      "sha256": "bee41d761cec6c99ecd8e101ba60d2f48c71439fb409ff33568ef14cff044ec7"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 783,
+      "published_artifact_digests_only": {
+        "CALLS.parquet": "1ddb1bd6d8571ba2760c61eb3681c81b1fd83e3247a8f52ee3574974a3d09fb9",
+        "MODELS.joblib": "3d184c311871f83aba8ce19710914d2226330d7a5582869b7e38f513e0ebc044"
+      },
+      "sha256": "9335dac06c591ff38777ee2ba443ec8fa8411d3546c96d271889f7502ff11035"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/DELIVERY.json:REGISTRATION.json"
+      ],
+      "bytes": 1863,
+      "sha256": "d6bfefd312acc08538f74cce7b6c8c0f1879968eb6e66583e1323995c0793ad2"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/TRAINING.csv": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/DELIVERY.json:TRAINING.csv"
+      ],
+      "bytes": 137510,
+      "sha256": "d2168fe7799f6005d71b8f77aefa2f76a5289e3c4aa357711766b44071d02282"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/weekly_data.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/DELIVERY.json:weekly_data.py"
+      ],
+      "bytes": 21673,
+      "sha256": "4300cb00cfc49f5960b360c1087c70f1d660ba1f47f469ed24455762be58ef97"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/weekly_fit.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/05_weekly/DELIVERY.json:weekly_fit.py"
+      ],
+      "bytes": 7083,
+      "sha256": "07b9870908a7f4035539af4ca550702c1f8c7c7c7ad61b0437305f5d89f64f38"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/DAILY_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/DELIVERY.json:DAILY_LOCK.json"
+      ],
+      "bytes": 1101,
+      "published_artifact_digests_only": {
+        "DAILY_CALLS_EURUSD.parquet": "3ad946c74fd84f544b114dbf8dd47dfbb72743a9daf17f07a544bc9d2c2854ba",
+        "DAILY_CALLS_GBPUSD.parquet": "dcb9bdd054bbca108b0036f3446ef7794f449be212fbe0d93fb7750687ae9810",
+        "DAILY_CALLS_USA500.parquet": "142059cc8013abc0c48de6c0428522b442d46a46c6a50f22f50538dff24cb3e7",
+        "DAILY_CALLS_USTech.parquet": "d7032c22688e16f0b8d1158f7592b7bdeb358bac72528b35b066b0f22b7e5203"
+      },
+      "sha256": "75728e74080081ab28d610adb80cf71bac33c90d743f8073b4bc7446fd5b2578"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 5909,
+      "sha256": "9df4bb2a44ae0b9184dfcc4aa8b006df2063fd3cbdf9da53377685d81ac527b9"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/FIT_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/DELIVERY.json:FIT_LOCK.json"
+      ],
+      "bytes": 791,
+      "published_artifact_digests_only": {
+        "FIT_EURUSD.joblib": "3e42749093e4b0bc023bd34a67c812f21e537edcfdd070be88824132308eb2ab",
+        "FIT_GBPUSD.joblib": "95acc110261fefb24a25aa904c9f3eea69a6ca7cc41d7b0e74fa9b081b831436",
+        "FIT_USA500.joblib": "5d07299674a8b0e5e30656c476821532c18e34273be005a0d4619a9078a8ea7c",
+        "FIT_USTech.joblib": "94a38668cb2114b5d62da444e52a1d42d0ff0e6d5c5c18da80ab4cb11253f9b5"
+      },
+      "sha256": "f0de44d32cddf13cb41b2e163c4ebe4ff3c37ce9033c65386d30470754e59a47"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 994,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD.parquet": "16e536078b5a5febb95373f78bebbdede6bf850797c4607ee1456cdad205feef",
+        "CALLS_GBPUSD.parquet": "e299400d4574d39b3d596da8b9eec7448c24f7c09e7eb896f3cbc083fcc502ee",
+        "CALLS_NQ_padded.parquet": "a495371eef326dda3ea6f00f260201072b76c0d1d64e382cf649d73f14a427e4",
+        "CALLS_NQ_trade.parquet": "974b98a5e0f8a23857845d6230b402b07230d50e8e6642d8d99d30f57e6211d3",
+        "CALLS_USA500.parquet": "8378fdd36e7a585980842efbf970d7059a89062abb0867c9a572020748b37645",
+        "CALLS_USTech.parquet": "ff508375ed20c6d43db0f9527806b8f7699e54835f3cfa674aa9cb1c8d9296e1"
+      },
+      "sha256": "e2156b8d7b14f7e7d24c31fb8c88a34c4eda2dfa8bbba4365f9b3cd438c2fae0"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/TRAINING.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/DELIVERY.json:TRAINING.json"
+      ],
+      "bytes": 26281,
+      "sha256": "10a59041eef4bd0bc9dd7f3bbbaf4b7ddc4975b89e51757a39e65e3971a402a5"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/daily.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/DELIVERY.json:daily.py"
+      ],
+      "bytes": 5839,
+      "sha256": "16ae4017cf4769dbed447a681fa6a0b35f2dd1f4f20ac4974313729b40a7450c"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/experiment.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/DELIVERY.json:experiment.py"
+      ],
+      "bytes": 13712,
+      "sha256": "e0eb3bf7ea08f499d949a3651a58565d4eee40fab29cf70df633ba6664e18078"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/market.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/DELIVERY.json:market.py"
+      ],
+      "bytes": 12841,
+      "sha256": "357b2691a63f73145a094b9f752f99eaa93be975c18c2eb1987e6b172778e265"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/staged_v2.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/06_physical_probability/DELIVERY.json:staged_v2.py"
+      ],
+      "bytes": 1119,
+      "sha256": "b83502a436e1be33bc47b7cbe702bba2c4cb580cbbc5e214134956ede94a6a45"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 4534,
+      "sha256": "45d3c13f1a5c320dc56a9d863fc8c1cec3305a216017bebbf87240a0551268f9"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/FIT_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/DELIVERY.json:FIT_LOCK.json"
+      ],
+      "bytes": 1109,
+      "published_artifact_digests_only": {
+        "GATE_BOOK_EURUSD.parquet": "09cc5ea15382905b1a987abecf0b849a61a0cb9045f111152af3fb33769e3395",
+        "GATE_BOOK_USTech.parquet": "94b6bf14b1d55f895c76821c169d48ed8d41cfd706e5c779b4421f406030b76f",
+        "GATE_CALLS_EURUSD.parquet": "d3327f901e333af093825e96f021f56cebf7c1c15da7b09f399eca9b46cbb90a",
+        "GATE_CALLS_USTech.parquet": "37d5006910bcd82a8f13760c72997ee509ade35500187c3c87681e91f23c9b5d",
+        "MODELS_EURUSD.joblib": "8e713b710e9c6f83dc3ef5138ab7e559202c91d182b11c7fdfe08b32d24ba2b2",
+        "MODELS_USTech.joblib": "99091bed9d808cddf1ea0c3c3fbf387713d24a239c6cb77db9def4d5b30404ef"
+      },
+      "sha256": "eccf35597a700fdf0e448f777abc3fadbc08091998af993480641dd4d1c8c430"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 594,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD.parquet": "0ad089783bd7fb84780c00ba7e47947a82228769f3785cb7779420cb5863f7f0",
+        "CALLS_USTech.parquet": "9f2219c0f0f14d3f33a57b164faad85d70fbe14a0b367f324be8a1dd8ed74135"
+      },
+      "sha256": "9504f327f1ffcc0dbf8693409f3e7a7668805e802d6d572c12af82b36cf84d23"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/DELIVERY.json:REGISTRATION.json"
+      ],
+      "bytes": 3602,
+      "sha256": "21815a10d5ea383ef0120d57463aafa1c5d849b40f86e9f402d8390eb2e2b2e7"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/SCORE_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/DELIVERY.json:SCORE_LOCK.json"
+      ],
+      "bytes": 1289,
+      "sha256": "ee5b4586eecd83a1d1940843d5819f3830f2aeb673b747fe76498f01f1f0712b"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/issue.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/DELIVERY.json:issue.py"
+      ],
+      "bytes": 2788,
+      "sha256": "7e7c1f5a79234b32c6498efe9dbf2c717a635f84624bc2ab81f13b01f27f08f6"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/run.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/DELIVERY.json:run.py"
+      ],
+      "bytes": 26833,
+      "sha256": "d0177d55b8d1fdc7b9875522d6a75f5d43815afa0e292f3ba0a518d9af02a3f7"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/score.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/07_hazard/DELIVERY.json:score.py"
+      ],
+      "bytes": 19738,
+      "operand_and_consumer_lines": {
+        "r.wait_score(book, \"hazard_indicators\")": [
+          259
+        ]
+      },
+      "sha256": "addfda1795d6e517b62f018d18b87116bb687e3b9c5ff4bdb7937ef9c4580bd0"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/DATA_SOURCES.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/DELIVERY.json:DATA_SOURCES.json"
+      ],
+      "bytes": 23684,
+      "saved_menu_oscillator_entries": {
+        "/feature_axis/project_momentum/macd": true,
+        "/feature_axis/project_momentum/macd_change": true
+      },
+      "sha256": "cbf57ad03b97b23f75e8d26e12f43b35eaab6d27563cb7a2f46c6243c80ebb5f"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 2259,
+      "sha256": "4ac0a1d7edc09d311b82a446f33267b822fac758cc2f8efd89ff5da8b4b444d6"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/FIT_SUPPORT.csv": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/DELIVERY.json:FIT_SUPPORT.csv"
+      ],
+      "bytes": 3565,
+      "sha256": "ba1487319b72b8242f1a7c891af89e15ad65196c6796fccdf1fd23edd1a0b094"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 846,
+      "published_artifact_digests_only": {
+        "CALLS.parquet": "39f05c857743258b86ae6cc879e4fc549cebbeacd49c6ed1096e81e3be26d437",
+        "MODELS.joblib": "2df0d0dd2ff65e50d659f67d5bee4f7117f754f6c385c68938a161dd3efb00a5"
+      },
+      "sha256": "9ddfa65be7c00998454a715715373e13c15ea162a333124044f72149cbe6c697"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/PREFIX_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/DELIVERY.json:PREFIX_LOCK.json"
+      ],
+      "bytes": 920,
+      "published_artifact_digests_only": {
+        "PREFIX.parquet": "b82e681bfc79bb429d97a39aaa671558ba6fe4c567ba1f78c6c9f42ed805a091"
+      },
+      "sha256": "4c3f93a2caeabee71348cd187cf4a4933541cd6ddae8dc001b846cd619b81c4f"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/build_events.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/DELIVERY.json:build_events.py"
+      ],
+      "bytes": 17336,
+      "sha256": "49e05cb326ef1bb8799063e6a4a0c5aa205be7c235a42e04813ddadfdc224d99"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/model_events.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/08_events/DELIVERY.json:model_events.py"
+      ],
+      "bytes": 15505,
+      "operand_and_consumer_lines": {
+        "\"scheduled\", *FLAGS), C)": [
+          297
+        ],
+        "\"scheduled\", *FLAGS, *MOMENTUM), C)": [
+          298
+        ]
+      },
+      "sha256": "ac687dd159059690c3e72dedc9561c0a317dc15de00bcd6c0599d0c65796fa38"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 12175,
+      "sha256": "f1eb00e7e55c4b158b90505c72ae3ffdacf452f1dc32471da13d0a02c3d8cb6e"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/DESIGN.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/DELIVERY.json:DESIGN.json"
+      ],
+      "bytes": 635,
+      "sha256": "a51233ecdfe252de653698d2d9dc097d687635e6077b9262843fff618f208de0"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 1332,
+      "sha256": "60a8feb162e51d16e57c2caba0733d5eebd2b1569e0af3c16964fec603ff29e6"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/ISSUED_USTech_5.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/DELIVERY.json:ISSUED_USTech_5.json"
+      ],
+      "bytes": 48979,
+      "published_artifact_digests_only": {
+        "CALLS_USTech_5.parquet": "ed5d19e7b84a161d9491d012ec3f9d3bc72dd5a5d1dc3973f3accc2a4d834b3a",
+        "MODELS_USTech_5.joblib": "ae58ae92bdaf8edcc0ec216fee53bcf0dc84c6f459e680ef0224bdf3811f38de"
+      },
+      "saved_menu_oscillator_entries": {
+        "/fits/context/fields/macd": true,
+        "/fits/context/fields/macd_change": true,
+        "/fits/context/fields/macd_slope": true,
+        "/fits/context_fade/fields/macd": true,
+        "/fits/context_fade/fields/macd_change": true,
+        "/fits/context_fade/fields/macd_slope": true,
+        "/fits/context_toward/fields/macd": true,
+        "/fits/context_toward/fields/macd_change": true,
+        "/fits/context_toward/fields/macd_slope": true,
+        "/fits/continuous/fields/macd": true,
+        "/fits/continuous/fields/macd_change": true,
+        "/fits/continuous/fields/macd_slope": true,
+        "/fits/continuous_fade/fields/macd": true,
+        "/fits/continuous_fade/fields/macd_change": true,
+        "/fits/continuous_fade/fields/macd_slope": true,
+        "/fits/continuous_toward/fields/macd": true,
+        "/fits/continuous_toward/fields/macd_change": true,
+        "/fits/continuous_toward/fields/macd_slope": true,
+        "/fits/logistic/fields/macd": true,
+        "/fits/logistic/fields/macd_change": true,
+        "/fits/logistic/fields/macd_slope": true,
+        "/fits/matched/fields/macd": true,
+        "/fits/matched/fields/macd_change": true,
+        "/fits/matched/fields/macd_slope": true,
+        "/fits/matched_fade/fields/macd": true,
+        "/fits/matched_fade/fields/macd_change": true,
+        "/fits/matched_fade/fields/macd_slope": true,
+        "/fits/matched_toward/fields/macd": true,
+        "/fits/matched_toward/fields/macd_change": true,
+        "/fits/matched_toward/fields/macd_slope": true,
+        "/fits/named/fields/macd": true,
+        "/fits/named/fields/macd_change": true,
+        "/fits/named/fields/macd_slope": true,
+        "/fits/named_fade/fields/macd": true,
+        "/fits/named_fade/fields/macd_change": true,
+        "/fits/named_fade/fields/macd_slope": true,
+        "/fits/named_toward/fields/macd": true,
+        "/fits/named_toward/fields/macd_change": true,
+        "/fits/named_toward/fields/macd_slope": true,
+        "/fits/shifted/fields/macd": true,
+        "/fits/shifted/fields/macd_change": true,
+        "/fits/shifted/fields/macd_slope": true,
+        "/fits/shifted_fade/fields/macd": true,
+        "/fits/shifted_fade/fields/macd_change": true,
+        "/fits/shifted_fade/fields/macd_slope": true,
+        "/fits/shifted_toward/fields/macd": true,
+        "/fits/shifted_toward/fields/macd_change": true,
+        "/fits/shifted_toward/fields/macd_slope": true
+      },
+      "sha256": "801c4db63bd4353de2be618f79341b7d45d44b0ae1ec934312075b926dd9e428"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/SCORE_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/DELIVERY.json:SCORE_LOCK.json"
+      ],
+      "bytes": 1508,
+      "sha256": "9e65e07594c0c1b89800e59777752de6fdf9023689d0b74416212fd9a39b87c7"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/level_data.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/DELIVERY.json:level_data.py"
+      ],
+      "bytes": 16432,
+      "sha256": "8c55dfc8685be070fce01c5bda986d96c2a1737e5b551cc56d9296992a200cba"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/level_models.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/DELIVERY.json:level_models.py"
+      ],
+      "bytes": 8659,
+      "sha256": "10daee0a5d7e318d84569577b83143f6ccb2b6de2f20b0474e42f15b8c1813a0"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/level_score.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/09_levels/DELIVERY.json:level_score.py"
+      ],
+      "bytes": 13493,
+      "sha256": "9e290adef375ac6c85deb6012e5fb9feaa899efc80f4e67e9105d44442fc0ac0"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 7018,
+      "sha256": "9a687dc7d6f091b5041e33647fe6ccfcbfb0d83ea65d0e749292e3a541f3fae9"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 4719,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD_15.parquet": "a318c39b4474ba29e354ce182fa1ae236dec2896bd05208c4c388fb06d418c81",
+        "CALLS_EURUSD_5.parquet": "afe344af537990fc2e273e110070db35751031b53d25d6ad43730c79e583ca3e",
+        "CALLS_USTech_15.parquet": "0282701703cce1db6e6ec072e20e6644b39ac7839fe2e5fa424d6dee926d418f",
+        "CALLS_USTech_5.parquet": "326d96e35aa58b3ba636f9f30034a5466614ff3c2407fefdf2d45f71fad0963d",
+        "MODEL_EURUSD_15.joblib": "7391b724a89c05bd39012ce05fbe9230d076b3bd41bb9e51f308708300b47d35",
+        "MODEL_EURUSD_5.joblib": "fec7d66b590984b0ad3f041b9e77cfc030cff009c41a5bfde0f4459845481360",
+        "MODEL_USTech_15.joblib": "5f95fd1dbcefa74f69947030e3ca6c40fd61990837458cc0906572952a524fa1",
+        "MODEL_USTech_5.joblib": "809d10b5a556582e5a9a0dc12fecc23bac1ed43d560339b16f7a834b0b2ccb3e"
+      },
+      "sha256": "70e4a50dae8cbf735a9d78406e60ed9704b096346296409e2153487a5c8a9562"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/DELIVERY.json:REGISTRATION.json"
+      ],
+      "bytes": 4264,
+      "sha256": "14777cacf740eb063a15ceb90c312a1e1d23af18590089b6d6a018346f92523d"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/SCORES.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/DELIVERY.json:SCORES.json"
+      ],
+      "bytes": 2388,
+      "sha256": "339d5eb2fcaf7b0c559590f218fb6c087c3a4fbf4865ee8229993ce38b2fb28a"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/TRAIN_USTech_5.csv": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/DELIVERY.json:TRAIN_USTech_5.csv"
+      ],
+      "bytes": 3188,
+      "sha256": "5c0d79df938e0b4a00dbd3a2e6c78efc60709f9151e8c5a24634a1e75442d44f"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/fibonacci_data.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/DELIVERY.json:fibonacci_data.py"
+      ],
+      "bytes": 15239,
+      "operand_and_consumer_lines": {
+        "*PROJECT,": [
+          58
+        ]
+      },
+      "sha256": "4d7fed7fe445b0a5900662b60f6ba8eb2b6d4855a3b5074805ca943e21a27fc9"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/fibonacci_fit.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/DELIVERY.json:fibonacci_fit.py"
+      ],
+      "bytes": 9880,
+      "sha256": "3e513fd58efb3c3031c437dbee0ec6052aefb7efa3213d88de1a1c8adb8ccf1e"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/fibonacci_score.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/10_fibonacci/DELIVERY.json:fibonacci_score.py"
+      ],
+      "bytes": 12480,
+      "sha256": "217bf2f84ccc620fa512157ebe12132fc992ab28f8c3df97419f2d4a9e4ec853"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 4553,
+      "sha256": "4322b20425172fd867393be6a670713971ebc3224a43f4c3e4b95cc53b25ce07"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 393,
+      "published_artifact_digests_only": {
+        "CALLS.parquet": "ebca089147919a9302cceb7c999c1e9b39ab44321fb4c949d38f1409b78ed321"
+      },
+      "sha256": "d7e1e9fd17aa6c586d9a6ea327f307a8b765720387b1951c1e71de3095705b37"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/MODEL_DESIGN.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/DELIVERY.json:MODEL_DESIGN.json"
+      ],
+      "bytes": 6816,
+      "saved_menu_oscillator_entries": {
+        "/sets/all_state/obs_macd": true,
+        "/sets/all_state/obs_macd_change": true,
+        "/sets/anchor/obs_macd": true,
+        "/sets/anchor/obs_macd_change": true,
+        "/sets/native/obs_macd": true,
+        "/sets/native/obs_macd_change": true,
+        "/sets/ordinary/obs_macd": true,
+        "/sets/ordinary/obs_macd_change": true,
+        "/sets/price/obs_macd": true,
+        "/sets/price/obs_macd_change": true,
+        "/sets/shifted/obs_macd": true,
+        "/sets/shifted/obs_macd_change": true
+      },
+      "sha256": "5cb3f86fcf3ae2a932eaff3a6dfbece30a32c87e91cc269585d5f6e71a05452b"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/NATIVE_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/DELIVERY.json:NATIVE_LOCK.json"
+      ],
+      "bytes": 378,
+      "sha256": "1af16c53119aa5ed4d098971cfb8f7d8212b0d7b9253b4434d0d065d44df94bb"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/TRAINING.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/DELIVERY.json:TRAINING.json"
+      ],
+      "bytes": 8163,
+      "saved_menu_oscillator_entries": {
+        "/fit_heads/all_state/columns/obs_macd": true,
+        "/fit_heads/all_state/columns/obs_macd_change": true,
+        "/fit_heads/anchor/columns/obs_macd": true,
+        "/fit_heads/anchor/columns/obs_macd_change": true,
+        "/fit_heads/native/columns/obs_macd": true,
+        "/fit_heads/native/columns/obs_macd_change": true,
+        "/fit_heads/ordinary/columns/obs_macd": true,
+        "/fit_heads/ordinary/columns/obs_macd_change": true,
+        "/fit_heads/price/columns/obs_macd": true,
+        "/fit_heads/price/columns/obs_macd_change": true,
+        "/fit_heads/shifted/columns/obs_macd": true,
+        "/fit_heads/shifted/columns/obs_macd_change": true
+      },
+      "sha256": "d603b2928bff2721c8b044ab5a71234560ffd0c8254f1420d02707c924f0e469"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/native.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/DELIVERY.json:native.py"
+      ],
+      "bytes": 4184,
+      "sha256": "66ad68e6297030671365f6168b7f9e689db2531adc8cbf1cdd54367480247e9f"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/pre.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/DELIVERY.json:pre.py"
+      ],
+      "bytes": 9014,
+      "sha256": "e0b87c4cbdc480075e030713ada96e7ec8963eb9fb2cff594ea29f6c562f5781"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/score.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/DELIVERY.json:score.py"
+      ],
+      "bytes": 12060,
+      "sha256": "f5b7191d0cd714aab02f5d4fa7bc16548d940db7bd309be05f7204cd8b09c7c6"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/study.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/DELIVERY.json:study.py"
+      ],
+      "bytes": 15758,
+      "operand_and_consumer_lines": {
+        "+OSCS": [
+          21
+        ]
+      },
+      "sha256": "9efab4918a40c808bd2622e537ee4c965d4a861e849c12888ff63554f0c1253c"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/worker.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/11_native_ew/DELIVERY.json:worker.py"
+      ],
+      "bytes": 5711,
+      "sha256": "603ad6545d5cbc17bc02813a1f04994b29a82cf8138d52dc346e6af84dc7959c"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/BOOST_FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/DELIVERY.json:BOOST_FORECAST_LOCK.json"
+      ],
+      "bytes": 1188,
+      "published_artifact_digests_only": {
+        "BOOST_CALLS_EURUSD.parquet": "d5c2bc4d282ba2f6ee1525dc2ac57896bbd538c1ae808360e17d82c2161d291e",
+        "BOOST_CALLS_GBPUSD.parquet": "80a40ada954d69e78d46b1339ef77e74ca65446433fc738220e25856a74e5f1d",
+        "BOOST_CALLS_USA500.parquet": "807bc3f6e186dd1aa75f303602b29b92aaf5d8a94cff3fdc8e906e703ec18037",
+        "BOOST_CALLS_USTech.parquet": "16f6d2f02b4648b08f071d253d8e151de2b90d28fb6ed933b84d767feec2af8d",
+        "BOOST_FITS_EURUSD.joblib": "0e304dc0f65f06ba1877b3eed562c464f2fc5c006c2f532f1ba4f220cbc66cb5",
+        "BOOST_FITS_GBPUSD.joblib": "01ce227da5ab761bff65f145f7adad7000e43f7b37a5ee5a89d65160217999a3",
+        "BOOST_FITS_USA500.joblib": "6b7c0bf87eadadfcace15766a42adeff4da3f6fbd563b06ff10b4f3b81bde326",
+        "BOOST_FITS_USTech.joblib": "625c31f8499dd055b968777f6ee90ff2e1edbb29a2c41b42b2bb23a8638830b3"
+      },
+      "sha256": "3e1bffb3c54e1a30537689c65a6b759e892f5c5530c65da930243a39815b0977"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 14900,
+      "sha256": "af9b3e057f824068cbe9aeaed7c924bf1f26189af74c64aa93568726debb95c1"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 6929,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD_15_break.parquet": "985a3824d5bbd6753d00f719136c66fdb4d7a0488d2d706783d4f77530c27d5b",
+        "CALLS_EURUSD_15_session.parquet": "17a8f037844cfbab75917203309cf685373d58a86b56a62222a27771a18004a1",
+        "CALLS_EURUSD_1_session.parquet": "c28ea98c66b2a67816d0e92e2b92e86b44cce17d5c4064aafffa167ab18be8b1",
+        "CALLS_EURUSD_5_break.parquet": "939bceb337349702da0313066e2dd688432201ff66fece19dd68af36047c197c",
+        "CALLS_EURUSD_5_break_var.parquet": "365f9a35d39501f42f7cc9754d56f22dc52ab7441498a6bf22b5bf96c28c05ee",
+        "CALLS_EURUSD_5_session.parquet": "c613bcf73ea165e5b0c3fa366557094e1cd8730c1b6579df23940498eb2cc745",
+        "CALLS_EURUSD_5_session_var.parquet": "46ee42dc4dbc662a3c4f1cab8876fdde24b364acc52ed29dc609e5c6faf9e077",
+        "CALLS_GBPUSD_15_session.parquet": "6345c2c7748451ce818b845343460cf5a55ae350fe78f5da68d5ae63211e9658",
+        "CALLS_GBPUSD_1_session.parquet": "063bc443bb142f98dbf18760b90681f1ca9da71998cf640946e742761f594e82",
+        "CALLS_GBPUSD_5_session.parquet": "a614af0749f06f61fc03e59d8df57050c92059b784cc6d7f50f7263083593ddd",
+        "CALLS_USA500_15_session.parquet": "f34f73786e83c9620a12bf9b629bf52cd34c79a1ab3058cbf008e353f7e8035e",
+        "CALLS_USA500_1_session.parquet": "1d76ce32eafc87729714976af177fdeb540fdfed4395abdc19ad5fa26977ced2",
+        "CALLS_USA500_5_session.parquet": "68a2c1fd4b3540d3e2c811a96081c280f540db0e3ae0bdf71ae5fb09fb34a267",
+        "CALLS_USTech_15_break.parquet": "947454306fea86559d405297adedb655377e5c6a29242c1ea5b65fa9910f7e77",
+        "CALLS_USTech_15_session.parquet": "72d43109da9b5074c21ba53edc9971b5b584cebc3f98bb86bda5d9ee77f13e1d",
+        "CALLS_USTech_1_session.parquet": "b3ba5e9a0e60e4e7be65da3b843fbe9f1c6b3f2ccb6a2e5ede1419d91003d460",
+        "CALLS_USTech_5_break.parquet": "b8722b73bd8292d83a15170a1ccc28ed282e0654b340fb9399f1be4d27dde42b",
+        "CALLS_USTech_5_break_var.parquet": "b4f6bd4420d639d67103657b127e608babc12b55f2457de4d6bda7036c1b38e5",
+        "CALLS_USTech_5_session.parquet": "42d0d47892d5759dfc398385e1d3de084334b9d4eca406a4ac767903a561e1f5",
+        "CALLS_USTech_5_session_var.parquet": "9dfe049f1846c1079e756b5980f66408acb4fe9c1f5ab66fc23af83a0b425332",
+        "FIT_EURUSD_15_break.joblib": "b875bb04abc1493e575626ca1d92bacabb79ffb672dce57f4ccac79628f7ddca",
+        "FIT_EURUSD_15_session.joblib": "c3018bfeb887a85cf8d22cc65d6ca5ac589a522108a5edf9fc0d1fd2c4130ce6",
+        "FIT_EURUSD_1_session.joblib": "9fa07c3eac599d963aae8c00493e00be46734441530758a24ffbf5ca0feab5b7",
+        "FIT_EURUSD_5_break.joblib": "59f5ee7bc96393561e47b11e28ee49be6b583437f71865e1e185ea814fbfe522",
+        "FIT_EURUSD_5_break_var.joblib": "f223941a0ce0736bc48d4792a3f4d514c02af4c0f35caaa386d6159205ba7fd8",
+        "FIT_EURUSD_5_session.joblib": "da3a337923f6dc54fb85f2f9a843870bd40ebaa7c2ec82bb42bbf1e0e29eba10",
+        "FIT_EURUSD_5_session_var.joblib": "e1343ee61702da524012876c318435d249ef21226e4f36ab5e83a8b2d4c7a35b",
+        "FIT_GBPUSD_15_session.joblib": "7c6bbe094cbe27cf459c7fa88b6a8bffefa278119ecf9b704a17607f9ca7f7d8",
+        "FIT_GBPUSD_1_session.joblib": "df19e6bc1abc71395287bfbf76221659f915e8be5eb64b7670905c5cdf26cdd4",
+        "FIT_GBPUSD_5_session.joblib": "c0e22c6794a9609a7e7adaae56b608f597286779bbdd9ba9b932d538aa9f3b87",
+        "FIT_USA500_15_session.joblib": "8f699841335e3925613cd6a7bba151e9f40bc90110d7ad673a300130efa685ab",
+        "FIT_USA500_1_session.joblib": "c55832cd2eb970de1d1cd88b424707a87edde2857cd2f34df11c56fe72a279b6",
+        "FIT_USA500_5_session.joblib": "b67ccb5f5379a9c839b97b559a26aa2db8e17f2b4ac352d72b19c66421551cd4",
+        "FIT_USTech_15_break.joblib": "2ccc77ac57f860492ffc8c7af999508d2bb572dae031d29cf03c1fe92a22e963",
+        "FIT_USTech_15_session.joblib": "16a5e2dfb9b56af151b0ef01a438847ea03ba4970890396bc7358f1612e51b32",
+        "FIT_USTech_1_session.joblib": "4b15885a261f59793aaae33a6b152630f829e85d0a10d4c0fc5d11e52fbbebb7",
+        "FIT_USTech_5_break.joblib": "a43dfe25545a778b1651da130630a4cb440bc72d436a243320304b99bc9a368a",
+        "FIT_USTech_5_break_var.joblib": "b805936ebcdb06d3e421be6a0bdc912150538e6768cae76105ce70c6ad1b6917",
+        "FIT_USTech_5_session.joblib": "9bdbbdb92b2ddcb6bb5ff77a248afb58a1bbfd9da2b3d0313540380f284bee0e",
+        "FIT_USTech_5_session_var.joblib": "4ef1057bd0e0f7894ef16eb5975a60b8decfa3eefca7fc732e342a6a1fef8dfc"
+      },
+      "sha256": "00fb91a1a7c4dca95786d280e03978c9999b9140d5de84d83a88a26c314747fe"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/MODEL_SEAL.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/DELIVERY.json:MODEL_SEAL.json"
+      ],
+      "bytes": 288,
+      "sha256": "6d3d8586e68b404a164dfb28ab3c08b97f1c42b999a6cabf47d3afeed6d288e1"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/MODEL_SPEC.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/DELIVERY.json:MODEL_SPEC.json"
+      ],
+      "bytes": 1205,
+      "saved_menu_oscillator_entries": {
+        "/raw_columns/known_project": true,
+        "/raw_columns/p_macd": true,
+        "/raw_columns/p_macd_change": true
+      },
+      "sha256": "afa6a9d7c368f43155655ede37ed3993039a121fde61179ff727a839ec96618c"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/boost_controls.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/DELIVERY.json:boost_controls.py"
+      ],
+      "bytes": 6786,
+      "sha256": "db9c164c42a7d7355c2fc062012cf69166adc3ee6d4b0b7c19a5e52e3fe16dd3"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/period_data.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/DELIVERY.json:period_data.py"
+      ],
+      "bytes": 13624,
+      "operand_and_consumer_lines": {
+        "BASE = RAW + tuple(\"p_\" + x for x in PROJECT_FIELDS)": [
+          43
+        ]
+      },
+      "sha256": "c81297e1ce22c3107485acb1d878aec16431d2f3c1da8b59f7b16bbccc071651"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/period_models.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/12_periods/DELIVERY.json:period_models.py"
+      ],
+      "bytes": 17429,
+      "sha256": "9399152a853d791673d287572399c5e6504b3ca9bfd6e24814dd0b0f51ea7bc8"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 2210,
+      "sha256": "528475206bd684f561324b3b6cb681a35d3183375c4f8b0d636ccffc60522d04"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/FIT_REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/DELIVERY.json:FIT_REGISTRATION.json"
+      ],
+      "bytes": 421,
+      "sha256": "b7095dc0e5b70f0a845cc09c8d1a7b1c7b93edf32ee5295e68cd364a1ec7fe2e"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/FIT_SUPPORT.csv": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/DELIVERY.json:FIT_SUPPORT.csv"
+      ],
+      "bytes": 742,
+      "sha256": "b10b42ef6733ad6b1eea37e2fc8c14de714b60859b8a6b49bc3cfc9b76706eb0"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 1312,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD.parquet": "af55b0b4e36d2e31eed172c4db89dc822ec6a5003256065766f6d13e451e7112",
+        "CALLS_GBPUSD.parquet": "b47013695a8004aed21f19b39f0009c09bd41dd065cf73a351405be5d54f2b3a",
+        "CALLS_USA500.parquet": "5ebfa8470dc74725d3961364fc74efc9bc35c7fe5e9f30d809f422b5df4d7749",
+        "CALLS_USTech.parquet": "2ee0f127395f3e7326dc3c0ea1b57f114d4a6ed7f4ad9f67c5edda8fd28eaf5d",
+        "MODELS.joblib": "d648668cb201c6301151dad6aa90dbf3c81db5c50edaeac26bdee93c896e3cb4"
+      },
+      "sha256": "cb34ff3fe51641047660f305ae08f7bc8431832701c66dc9e8bec4e695c9ad41"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/SCORE_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/DELIVERY.json:SCORE_LOCK.json"
+      ],
+      "bytes": 1185,
+      "sha256": "7aad5484a7f3df13767db990c7291630cbca0de6dcfab2fc3d0e2cfc8f55f5d9"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/build_primes.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/DELIVERY.json:build_primes.py"
+      ],
+      "bytes": 12387,
+      "sha256": "20226702ed8f5d78c49dd3c491e15e4878f437f389cccd9d85c0914a5ee37529"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/fit_primes.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/DELIVERY.json:fit_primes.py"
+      ],
+      "bytes": 12591,
+      "operand_and_consumer_lines": {
+        "\"ordinary\": learn_main(f, (*PRICE, *MOMENTUM)": [
+          196
+        ]
+      },
+      "sha256": "325b962d22e96f0af37fe6c022bdc505487158a4e4fea0557bb1c2e048ef9aae"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/score_primes.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/13_primes/DELIVERY.json:score_primes.py"
+      ],
+      "bytes": 16573,
+      "sha256": "5729cad4368a0e41eedd3c605784a9f15886edb703c529630e8d3eb23f77c274"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 16914,
+      "sha256": "9fb171720c225f94b2b3ac04fb4d55cdf0d10d2151222e50002965f1167a84b9"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 9052,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD_15_physical.parquet": "49260fef02a5ff45522f6dd2b956007605d3667507c9b71c17b6641a7eba36ff",
+        "CALLS_EURUSD_15_variance.parquet": "c64687ea7508faaf038870c92d97716d99bbcb5c87ed436d9ff4aa53102d0cb4",
+        "CALLS_EURUSD_1_physical.parquet": "dd4db926e91ab8a8cd39cacde1381d4c304133bc31a5f8386724cbdd77a0a4ef",
+        "CALLS_EURUSD_5_physical.parquet": "c1c10eca5861d7f0b8fa314e7338605307de966f835e990ed3da1661a78995fc",
+        "CALLS_EURUSD_5_variance.parquet": "a8cfdf4a539e6cb6227ff96b082fe555a18f1fd5138aaac533a959f8d96497b3",
+        "CALLS_GBPUSD_15_physical.parquet": "cd3748c0a4ad293cb776cd75a9f1c9e99e602a297998b4bf39ac4ac77c697cf1",
+        "CALLS_GBPUSD_1_physical.parquet": "e2096de6292d50a7931ef8e466dc80197865ccc87206815254ea0dc0922c7087",
+        "CALLS_GBPUSD_5_physical.parquet": "325e16b948e9d0fdbeb36165a06e6ce296f81ab493974c95ce25310cb2253fb8",
+        "CALLS_USA500_15_physical.parquet": "835b3e0451725d66ef21852d8b4fcb1ce0c20a1cb008ee391a46431065cfefaa",
+        "CALLS_USA500_1_physical.parquet": "f87f2c7c9974d631bf65e9bcd9feb32fc70391b61df441a44b5582f939de01c1",
+        "CALLS_USA500_5_physical.parquet": "93544b1c50c132d4c8e69c4bceca29a495be306c0c0ba97c148e56b76ac32eba",
+        "CALLS_USTech_15_physical.parquet": "00492f5befe75b1eff8c0fe8aff8f5470755ccc55a65a6d722e1171e9e7a831e",
+        "CALLS_USTech_15_variance.parquet": "7b0e6e3e1bd666e1c06e4487f32301a06f43bab84e366091430acc3b68d274dd",
+        "CALLS_USTech_1_physical.parquet": "ce66d414ba95ddfab0b9ba3ba1007c7e04e52a24247d80ef2d24c92d06f5785a",
+        "CALLS_USTech_5_physical.parquet": "30852925efa8244e13d2e7de5d0bdf6283a50defbfecaf319153b41cfe5fb8d4",
+        "CALLS_USTech_5_variance.parquet": "721fba8208f33fe40e1fc67b723cf0e43b5e0725532ba412fbbd269ed30a6d95",
+        "FIT_EURUSD_15_physical.joblib": "d12e07c98cf3cf7a22e73722f7657fbd4ec415fedbdbd30482adeb5380d02678",
+        "FIT_EURUSD_15_variance.joblib": "22ece04628707fa64915e8f2356c9bd7f31f71218f4b894f6d40abc3d029e2d1",
+        "FIT_EURUSD_1_physical.joblib": "233290036851dee1907a1cda9852a34b360027240765f6a9293ae7715e990ca0",
+        "FIT_EURUSD_5_physical.joblib": "1ef08ee43cbb5318b7c6a3b980c0c1aa9b2aca81f48de9a7a297d2e72511dd03",
+        "FIT_EURUSD_5_variance.joblib": "225010deab8c007bca1d1e9b51df0d3f04f425fdd2884b909e6f58bfdc983104",
+        "FIT_GBPUSD_15_physical.joblib": "7be5cd39117b528e4f3b25a0b6ea4dff58c4496e0b6002be13da187161c5edfe",
+        "FIT_GBPUSD_1_physical.joblib": "6d494cb14fe50271018da8bde656e2ecad3589ac4c43069b43e3fc1ac91ba62d",
+        "FIT_GBPUSD_5_physical.joblib": "4e9a31dfe8f10cae9fd124f8bd6b5f746cf2dad64420a00f61a0fc73c864158a",
+        "FIT_USA500_15_physical.joblib": "4d96a85259c2bb7591a3bc68c803f0f6cf9697c1ccb7b6cb8cd4842b59286232",
+        "FIT_USA500_1_physical.joblib": "198c5b9cd16029aed325efd1c000f3a754cf599d0549f240116c8fc72005f6d9",
+        "FIT_USA500_5_physical.joblib": "6a16e4cf1a65b2477c983714011d797d8d1942fab47262481d6a53748378e811",
+        "FIT_USTech_15_physical.joblib": "f3d18a1c8cc62a7fd3c6702c361c415b6d4a506f035cc0356809dbe9fe8c7265",
+        "FIT_USTech_15_variance.joblib": "9dfc8bd79c7298d4c5656bc3a9d207d342088ad51d6d8a10b45a8b4fdddaf6d4",
+        "FIT_USTech_1_physical.joblib": "a7eb3afb10afc730c9ca866bebcaf5d9299a869a47ff61428540b6d91001ab1e",
+        "FIT_USTech_5_physical.joblib": "83f5561c025d4d7d4b0e25594736a4a8e346c1d89135e3b3a579be4eb7cb79ef",
+        "FIT_USTech_5_variance.joblib": "d404acc6c3085e55fdf4c2c9b16b437ae6e32441c32f803ae5f2b8f2d74ca723"
+      },
+      "sha256": "9cbb56f4389213ed45cc36707eb240890c794e965abeed9d1722da684a9c165e"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/MODEL_SEAL.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/DELIVERY.json:MODEL_SEAL.json"
+      ],
+      "bytes": 277,
+      "sha256": "84bd39575ff9c1538d8e968fd07f81dbed0bebc6953a56fe3ae0ec96890379cf"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/MODEL_SPEC.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/DELIVERY.json:MODEL_SPEC.json"
+      ],
+      "bytes": 2161,
+      "saved_menu_oscillator_entries": {
+        "/features_at_issue/known_project": true,
+        "/features_at_issue/p_macd": true,
+        "/features_at_issue/p_macd_change": true
+      },
+      "sha256": "cce7e8ddcdb246f4eed3e6d95d02a2e4db52af92723a1310b790385d65901797"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/SOURCE_PINS.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/DELIVERY.json:SOURCE_PINS.json"
+      ],
+      "bytes": 4942,
+      "sha256": "6bf45e374be7a71ad43eef348f2ed3fcf4c39bb4dbaa2f478a9920e3abd98c06"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/zeta_inputs.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/DELIVERY.json:zeta_inputs.py"
+      ],
+      "bytes": 13075,
+      "sha256": "86a21ba43d9719e073476c7d9b9e8c28bcb7d97c702d144cd12133adba809c28"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/zeta_models.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/14_zeta/DELIVERY.json:zeta_models.py"
+      ],
+      "bytes": 14078,
+      "operand_and_consumer_lines": {
+        "rows[list(d.BASE)]": [
+          32
+        ]
+      },
+      "sha256": "0ab4990d8ee3258ebffc9ffd2b071f98f1202013c9d13eab1d27e0225cde0b9d"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 3846,
+      "sha256": "2b2fb3b3170806a3b3a2139d54d4bc34aebce929699a6b646d607873c2a10378"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/FIT_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/DELIVERY.json:FIT_LOCK.json"
+      ],
+      "bytes": 1185,
+      "published_artifact_digests_only": {
+        "GATE_CALLS_EURUSD.parquet": "00df1fb99351e276411905b7b692105a25149096767f7778706fd5b7c88b3a1a",
+        "GATE_CALLS_USTech.parquet": "c0143427f2edbd4c12f78ec987a90bb3a7715ac792e0dcb133ffa8b7ab62cfad",
+        "MODEL_EURUSD.joblib": "2dc1fad12a8f92735f9948e75bd8929867def980525d52ed9587d12a28454825",
+        "MODEL_USTech.joblib": "6120406b88a6c71486789d3cef61df3dde487ec7535dd18480831ca0f4b7ad5e"
+      },
+      "sha256": "5fcc11d51d07e48f6fae0c66995ef4656ec831fc50375bded83e9a14f59c0e8b"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 405,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD.parquet": "f741b5ac91f7e58a7950f1e6fd4e94606272e913139e845c5b0fb2be36cc540e",
+        "CALLS_USTech.parquet": "56fa4453577000ad803aa272fbd7f13ae63e81f7433e54767f0cc3cac3493f1c"
+      },
+      "sha256": "746f7525c9367e0b0555f6f121b9be8bf8a6f6863f2338a05c9b286adbea28ce"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/DELIVERY.json:REGISTRATION.json"
+      ],
+      "bytes": 1936,
+      "saved_menu_oscillator_entries": {
+        "/predicates/aligned_macd": true,
+        "/predicates/aligned_rads_gap": true,
+        "/predicates/aligned_rads_level": true,
+        "/raw_fields/native_macd": true
+      },
+      "sha256": "f3cbb44f92752577186266c769b322d0ada57c78dbeb24b7b3d30e6ba966a7b1"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/SCORE_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/DELIVERY.json:SCORE_LOCK.json"
+      ],
+      "bytes": 1169,
+      "published_artifact_digests_only": {
+        "BOOK_EURUSD.parquet": "a91db51788c71fdd3998c4e1d3806bbf84e3f23642ce7dd9c7fa1c0337534bb7",
+        "BOOK_USTech.parquet": "d1ea1c0001d006725c581a955008288cdcf5ada6613f98fd89d40b7c95632f02"
+      },
+      "sha256": "0c66508eb4397dac7cb3ab0f3bbff867745b6007ed3c4c5b0da94b9946e1c757"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/TRAINING_USTech.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/DELIVERY.json:TRAINING_USTech.json"
+      ],
+      "bytes": 51354,
+      "sha256": "e0a55dbabe784ce5bbd00125e7e8a04afecb193fd4545047663d3dd1586fd567"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/finite.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/DELIVERY.json:finite.py"
+      ],
+      "bytes": 10705,
+      "sha256": "2d2925d3a9d119a08bbfa2d3a821443070de13e7f38faf409ab10a5dabab6cbe"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/score.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/DELIVERY.json:score.py"
+      ],
+      "bytes": 11369,
+      "sha256": "734cc514dcd8e1b7df53af0ac287ed7942257ee5f9f81023ff9a4fe76a958a0c"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/study.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/15_sat/DELIVERY.json:study.py"
+      ],
+      "bytes": 19801,
+      "operand_and_consumer_lines": {
+        "\"native_macd\",\"native_rads_level\"": [
+          50
+        ]
+      },
+      "sha256": "1b35c63eeb45641cf2d5a172cc67e02b1b45b2bafe3bddfd3a3ac61fa3f2a93d"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 3018,
+      "sha256": "0ff7315ae63ff4d3da12830623e8cc51ff4bd0663df1add48b66a6317fe3cbea"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/FIT_REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/DELIVERY.json:FIT_REGISTRATION.json"
+      ],
+      "bytes": 301,
+      "sha256": "c21e1a619072cd483e7c8a593406727eab34306268cbf01b2507e77c0c674058"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 4962,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD_1.parquet": "bbc4f7f227ec2e5a164fa4a30414688178f8be911e6676d8880d78cc8e13d526",
+        "CALLS_EURUSD_10.parquet": "c390bfa0661c152b2eac07c3957c8d1b44aeb6bdcd5f849f59340bb99cf8f8ba",
+        "CALLS_EURUSD_120.parquet": "094d862af9311e3d10f515eae8bfcfb0f816297c609248730f840b0521151691",
+        "CALLS_EURUSD_1440.parquet": "5a55739694076c32086abdbee9ec3a35011aaaeeb852f91237e720f2e0252c90",
+        "CALLS_EURUSD_15.parquet": "87d12e2dc6bc77985128143bdd865bf701e41b9d4d35d079990f24a76ccf822b",
+        "CALLS_EURUSD_240.parquet": "c39afd26f601a83c80037b69a93a8b2b3e12e8496ce1311f4c45b9c91e11876c",
+        "CALLS_EURUSD_3.parquet": "a1bdb3c151ae654c271beeca576ead5acfd0d6ec837fe64aba1850ef39597c34",
+        "CALLS_EURUSD_30.parquet": "37ee190614d39a222122c2f6611b1f384a87d17a6ae58e3e4ca4ac5a8a32de8a",
+        "CALLS_EURUSD_5.parquet": "eb350d82cbb89fb9d02c6dd6d027eed36147d733bdabbb7627628f619d6ef2f2",
+        "CALLS_EURUSD_60.parquet": "7bcae45894f46b1b841535ce9a67fd4e4d3a65a38fe1dc8c2b3343dfb50ff4b1",
+        "CALLS_GBPUSD_1.parquet": "39b966491c2ed3d27b30331953aded7215821186a17e1fb8a89d81704083c792",
+        "CALLS_GBPUSD_10.parquet": "cb73673ebb6d714cfb595afb0c2f4175d18af242cd6475c0aa8538db302479a2",
+        "CALLS_GBPUSD_120.parquet": "d8b6d72a7fe57dde27ac74ef0847b69be07a487f2b9a4b2a464520108c8f4027",
+        "CALLS_GBPUSD_1440.parquet": "92ae03fd2ab9e50586608afe896b70e8eb41c1f0bb0620514b39810033845a45",
+        "CALLS_GBPUSD_15.parquet": "9114d327330833b7e9860297e843e1705b146ea37c6c38777dd62a21631c8bb0",
+        "CALLS_GBPUSD_240.parquet": "92baf541603fa1b59b5fe3df6723b423c9d73aed80a101032f56fc19a9c59651",
+        "CALLS_GBPUSD_3.parquet": "38f2f317b85e9b491b9ee2e7eaa34b49eb43cd87958d328aa5879f448ba5cf23",
+        "CALLS_GBPUSD_30.parquet": "3892929173aad4e12b88472c171c4d03a4bdec184df55d1b99233de17de9619d",
+        "CALLS_GBPUSD_5.parquet": "cfd3fd49a7bf18ffec723827d11a2e3efa7c4fa0cf2abfd24e535dffaedc201a",
+        "CALLS_GBPUSD_60.parquet": "8ded5909c6efaf70f0977632632d857f79bdc2b11c8326b93dc28d0d9d095d9b",
+        "CALLS_USA500_1.parquet": "53afc09d0ba29534899e7c6d7bcd2f9359e37e314d8bf0f14645597253d5248c",
+        "CALLS_USA500_10.parquet": "80fdd1949625a0a1f232f7c5de65c6e29e6dea95cd85c16a27926684e1d9548f",
+        "CALLS_USA500_120.parquet": "fa42f0a82ee625897fa0ffb9434d8170ced93ab16fb2555366a4a382231ae5e8",
+        "CALLS_USA500_1440.parquet": "b13ea66f73262770fb23f89e8d3371bea02ead67fbc4e03679e30dafdb04a2c6",
+        "CALLS_USA500_15.parquet": "3121e72a779cb4a5f5d221e129942ae315f6cb949dd0ada3bd0ac7b01cd4a180",
+        "CALLS_USA500_240.parquet": "2c86e10e75031c279aff7049baea16b3d6d397d2caf5fc186bf7ed21dfe02db0",
+        "CALLS_USA500_3.parquet": "fdd121395892f0c2f7d9d3a650f4f4b1c293488ac0b42537d6221534f982ffe1",
+        "CALLS_USA500_30.parquet": "69949ecba90f07fdb224e5f2830330cf30be448bcba81d63089b1cc5348cc45b",
+        "CALLS_USA500_5.parquet": "b8e464c07ab44d0e8a802febfa02bd0a1020d5befc18997b90fce0175bafee5c",
+        "CALLS_USA500_60.parquet": "33fb1bab15dd5420afb2065aeff2c03b9cc9fd4aebb88af30ba016297b1e4d50",
+        "CALLS_USTech_1.parquet": "c110dfbaf00592f3d2f08af0f9e57a2d353d0ae7b623af02cc933e183cdbe474",
+        "CALLS_USTech_10.parquet": "5cd0d74e530e8d403aa6c166d3b818554be01da3944234fb563052ab6c5c7ead",
+        "CALLS_USTech_120.parquet": "55df92ea2a42f1a3d2cb57b23e806f81c4303d2c332e94a7c000e60eb858b556",
+        "CALLS_USTech_1440.parquet": "4b71b4df8218e93e1a8df838c83040be3f78cf7d42b596ab58fc62b4dc4e1512",
+        "CALLS_USTech_15.parquet": "927d3005767a87be752ec7ce1c9459bba894a5cc4465b6c92104a8387f812ed3",
+        "CALLS_USTech_240.parquet": "e0f4998f3a24a1f7325b4563627549dbe3c3d0d7a072798c19987f7aa8b11255",
+        "CALLS_USTech_3.parquet": "97d46e5494df8d209a31ba7a6404c3a1475b950d1ff01dff1b6e43db5acb8499",
+        "CALLS_USTech_30.parquet": "813c8e6998947a52dcc8dcfa9e29fc0be60f7cd88b32e7a6da2d6f00cdece988",
+        "CALLS_USTech_5.parquet": "f9f88832cd7a7c30faf6627311b898963fdda5ecf31e1d38935d5dd873c9350c",
+        "CALLS_USTech_60.parquet": "5f2f431689060824e641116bafda1f9bc7000f8dc0827b19feec9c30bc85a01d",
+        "MODELS.joblib": "dd6bbc121c076fdb7e66f406f7207f3a3a2282bb9357c70c1dbfcd094997da27"
+      },
+      "sha256": "4722041c40bf3104eb9d1b40792eab08805c9ee23a2c9f9adabf239168bf6dd1"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/DELIVERY.json:REGISTRATION.json"
+      ],
+      "bytes": 13827,
+      "sha256": "7620550342958551998e21dd8a95e236f4a1837d8f2d17c1ef737568b46a5b85"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/TRAINING.csv": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/DELIVERY.json:TRAINING.csv"
+      ],
+      "bytes": 26418,
+      "sha256": "27e170ccdd6d539f33f830c010388b72bde30df3b8a435008210dc48e35a740e"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/build_transfer.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/DELIVERY.json:build_transfer.py"
+      ],
+      "bytes": 21306,
+      "operand_and_consumer_lines": {
+        "dema(price, adjacent, 12) - dema(price, adjacent, 24)": [
+          205
+        ]
+      },
+      "sha256": "2a079391a006c5d0caf8740b108b05e4ca39df46500ef9d6fa686c11b8c6ab03"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/fit_transfer.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/DELIVERY.json:fit_transfer.py"
+      ],
+      "bytes": 16987,
+      "sha256": "6639142336507d7e1ef79df9b0863ad94c6b1c28a57d9ba58633fb77071984f0"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/score_transfer.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/16_transfer/DELIVERY.json:score_transfer.py"
+      ],
+      "bytes": 18515,
+      "sha256": "7364b032bcfb68eb8bb1821812841c79aad781ec907588e035bc2b23be6a6a41"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 2405,
+      "sha256": "0c2e4cad1dc1324b9aa813dd453e8500b927f799ad27d090c72d2a6d9cc231e6"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/FIT_REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/DELIVERY.json:FIT_REGISTRATION.json"
+      ],
+      "bytes": 656,
+      "sha256": "c644dcdf74f0594b9dd452f44982851d1d0ef28e0205489fb514e805a0f66672"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 1911,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD_held.parquet": "7684b6107c8c2d1b6c35eabb248dfe5ec3fbbb7fde5c35bedc067396ab728ff9",
+        "CALLS_EURUSD_stocked.parquet": "23c3244d3e53fa4318a76a406d8c9366a10a8dcbefe03c494ec88854e121dbe5",
+        "CALLS_GBPUSD_held.parquet": "3827100f3be91bf12c8d2733686a505da7a6c4c6bf312bc67d0c4f706da4af17",
+        "CALLS_GBPUSD_stocked.parquet": "494ff0232940163465ca5acdca8e3e2518197339f468f4e3b443f296f4586b32",
+        "CALLS_USA500_held.parquet": "0d44b308787308a6320f9eaf516aac4317c6f51b640256601accc9b55e52f9e5",
+        "CALLS_USA500_stocked.parquet": "54c9092e3ecbba81029a7530b087e3b6ac01744dbc7c85af0a42b1dd50861170",
+        "CALLS_USTech_held.parquet": "0d229bd03848314188b8eb2e4029021c11ceaf552ce294e0146e47ea695f7d7f",
+        "CALLS_USTech_stocked.parquet": "6e2b6d580895fcfc992bb75341c659fca0863833c759ac107fb88d36fe2586d7",
+        "MODELS.joblib": "31cc4896f47d5f3a8532e66f4f6d1dc29833a452e47c2ee74ccaf5f33f7595c8",
+        "OOF_held.parquet": "e184317c84c60a334c47499ee0408ba21d9ae4c9eb83a9f620b056cfd6a1c1f7",
+        "OOF_stocked.parquet": "e3a069ad736c641d299db754694e14080f09fd1eff9811efdc4c6fc78d0afca2"
+      },
+      "sha256": "d0a29ab9fef7465e0535cc7c45f76aca35102bba2511c48dfe7c266712e38330"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/DELIVERY.json:REGISTRATION.json"
+      ],
+      "bytes": 682,
+      "sha256": "6cd7992a0db86557d5a135defeaa50466fbeb11bce5d5ab38c159f9fe77bded1"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/REHEARSAL.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/DELIVERY.json:REHEARSAL.json"
+      ],
+      "bytes": 3299,
+      "sha256": "648a3ef74b00fe175c1a9b8f6378313fad4b6e0e2bb309268cdf9bcd05212637"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/SCORE_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/DELIVERY.json:SCORE_LOCK.json"
+      ],
+      "bytes": 1780,
+      "published_artifact_digests_only": {
+        "BOOK_CONTRAST_DAYS.parquet": "92ee6e22a35bc4f8e09f588798f2d97949b72fccc6a0987440af1c1ba964d1d0",
+        "BOOK_DAYS.parquet": "271087f0c98971d6471eb0e79541576f16e69bdd60465fbfa8d1ca114e7b1e1a",
+        "BOOK_TRADES.parquet": "71b2859e6cf6d2a951874f0417ac22b96413da6644bd98406dcd74795fed85f0"
+      },
+      "sha256": "462a448e8fab604560a382561c722466c951c4457809b6bee18b8912ed66d008"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/SOURCE_USTech.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/FORECAST_LOCK.json:SOURCE_USTech.json",
+        "published digest"
+      ],
+      "bytes": 2535,
+      "published_artifact_digests_only": {
+        "PREFIX_USTech.parquet": "4b5c3f019963730909c11dc694a7dcdeadf2e3cdb854c376f92bcc18f074b485"
+      },
+      "saved_menu_oscillator_entries": {
+        "/ordinary_feature_families/momentum_path/macd": true,
+        "/ordinary_feature_families/momentum_path/macd_change": true
+      },
+      "sha256": "a78f230f0280b68b25800a880c6b2e2e01b849860f05f8ca714610da0353f635"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/build_combinations.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/DELIVERY.json:build_combinations.py"
+      ],
+      "bytes": 11946,
+      "operand_and_consumer_lines": {
+        "\"momentum_path\": (*COMMON, *archive.MOMENTUM": [
+          44
+        ],
+        "\"price_vol\": (*COMMON, *LOCAL, *NATIVE_PRICE": [
+          43
+        ],
+        "\"trend\": safe_div(local[\"return15\"][k]": [
+          181
+        ],
+        "archive.lookup(market, frame": [
+          256
+        ]
+      },
+      "sha256": "75c444da946a2de7c20db3073ee9db2db0f3fcb44384d56cfa0577ec9128acf0"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/fit_combinations.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/DELIVERY.json:fit_combinations.py"
+      ],
+      "bytes": 15426,
+      "operand_and_consumer_lines": {
+        "base = normalized(raw_stack": [
+          159
+        ],
+        "payoff = {name: Ridge": [
+          190
+        ]
+      },
+      "sha256": "7af64467e330043fe2cce3c52f754ded5ff032930bf93004366b75c1af7e3693"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/score_combinations.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/17_combinations/DELIVERY.json:score_combinations.py"
+      ],
+      "bytes": 17714,
+      "sha256": "d79167407b7fdfbc7d55e765ae605261ef7d35e5c1902a229cce1fb3368fcf3c"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 3662,
+      "sha256": "ce60b68625eb223188f46e2f75fcc0b0e95d9fa5c3dba845e88fdfb58580989a"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/DESIGN.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/DELIVERY.json:DESIGN.json"
+      ],
+      "bytes": 724,
+      "sha256": "b1b54047571ca968d04e6dab54c62da320ba40899e71a7efdc587e2d2dbc8eb3"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/EXIT_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/DELIVERY.json:EXIT_LOCK.json"
+      ],
+      "bytes": 561,
+      "published_artifact_digests_only": {
+        "EXIT_MODELS.joblib": "d0a729a51dbe0e9294b0f0f6f9f84da62206e54095827d5caab90086c30e102f",
+        "OOF_POSITIONS.parquet": "8d7b3504fe14d8600dae2fc8fbba9ceaac6adb51b9022614ab5faa5fd2023d29",
+        "OOF_SEAMS.parquet": "123d7e0d9017b8f6524d2acbabc09d6467aab3ba0ff4547f8864c6c5406d337b"
+      },
+      "sha256": "c7ba9619751aa9737288d5661634ed685fd349d178a78d6f2822d62adfb693be"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 705,
+      "published_artifact_digests_only": {
+        "FORECAST_CALLS.parquet": "5ff1068e8488a0cc2e41c2d7e42808c5f7d5f0e8e29efbf2466616d80db00544",
+        "FORECAST_MODELS.joblib": "3e00cafe185c3fdb5e87363153d91acf19923a024a5d5c0098cdcdd57e0ceaca",
+        "OOF_ENTRY_CALLS.parquet": "1cceffeb06a741a3ed15b3f1b8b47aaaccdb5088157c2323a8f8902b20608ce7"
+      },
+      "sha256": "2e81a252776b1ef3d4afbebb0bcb7ec36daa6375448679cf48b79ccb0f650f8c"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/SOURCE_BINDINGS.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/DELIVERY.json:SOURCE_BINDINGS.json"
+      ],
+      "bytes": 7536,
+      "saved_menu_oscillator_entries": {
+        "/feature_axis/reference_rich/macd": true,
+        "/feature_axis/reference_rich/macd_change": true,
+        "/feature_axis/reference_rich/macd_slope": true
+      },
+      "sha256": "949d3cff6a652225f9e7af7a35666b4bb8c158235924dba6db367e5d89b9d041"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/swing_carry.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/DELIVERY.json:swing_carry.py"
+      ],
+      "bytes": 12850,
+      "operand_and_consumer_lines": {
+        "\"ml\": STATES + s.FEATURES_MARKET": [
+          11
+        ],
+        "side = 1 if plan.mean_rich > 0 else -1": [
+          89
+        ]
+      },
+      "sha256": "0536abc436b87a7fc3d1d4bda24c3372faba81b6546d517d4705d92c1024dbc0"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/swing_models.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/DELIVERY.json:swing_models.py"
+      ],
+      "bytes": 9725,
+      "sha256": "078071556ddbfb21da4f4467d97a8faea6731f27f5dae07a51498cf62ffd460b"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/swing_sources.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/18_swing/DELIVERY.json:swing_sources.py"
+      ],
+      "bytes": 14872,
+      "sha256": "8ba1ef9ef5e7699b9f37f9195f27fd4c96d5d7a5710e2177f6884d66ad1904bf"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 3524,
+      "sha256": "400a9d4498ebd0f44b5120806a135abb9c46e12db8d7d5b10f5ba3eb70c81edb"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 690,
+      "published_artifact_digests_only": {
+        "ISSUED_CALLS.parquet": "7402ab8d875dc84d155c4f1a6b5a4f909fc48e6b268579ab428f2c127af76d25",
+        "ROUTE_MODELS.joblib": "ea559c2603faeaa7e415c8e890750455af01b0632bfa7d3671ddfbae8a4943ff"
+      },
+      "sha256": "048c6e66a3431f8376b41e47006324d8f13e02f29ea5abf7cfac0239e3d4e3e5"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/MODEL_FITS.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/DELIVERY.json:MODEL_FITS.json"
+      ],
+      "bytes": 10352,
+      "saved_menu_oscillator_entries": {
+        "/estimates/hgb_cross/fields/macd": true,
+        "/estimates/hgb_cross/fields/macd_change": true,
+        "/estimates/hgb_cross/fields/macd_slope": true,
+        "/estimates/hgb_post/fields/macd": true,
+        "/estimates/hgb_post/fields/macd_change": true,
+        "/estimates/hgb_post/fields/macd_slope": true,
+        "/estimates/post_fill/fields/macd": true,
+        "/estimates/post_fill/fields/macd_change": true,
+        "/estimates/post_fill/fields/macd_slope": true,
+        "/estimates/post_given_fill/fields/macd": true,
+        "/estimates/post_given_fill/fields/macd_change": true,
+        "/estimates/post_given_fill/fields/macd_slope": true
+      },
+      "sha256": "fc115598316bd070b494132ad9eaa9c23be2476bd1c3b14782360312ce076e8a"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/SCORE_SEAL.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/DELIVERY.json:SCORE_SEAL.json"
+      ],
+      "bytes": 963,
+      "published_artifact_digests_only": {
+        "BOOK_READBACK.parquet": "718fef5a1c8e2ba98a48f958b09774cf55eb307d77c388650aac541fcaf95f46"
+      },
+      "sha256": "6c93be4a99f9c9672a70bbf14d67d82f2e148673721c3b3fd7c09f4cf86979f5"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/SOURCE_BINDINGS.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/DELIVERY.json:SOURCE_BINDINGS.json"
+      ],
+      "bytes": 7563,
+      "published_artifact_digests_only": {
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\01_setup_free\\ENTRY_CALLS_EURUSD_5.parquet": "282bb7c2d2b5219031f1564b461935586fbb797bc7b3b931d46287ef35d41d8c",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\01_setup_free\\PREFIX_EURUSD_5.parquet": "692f6e12e7dfafa47cf3232efd07af94617549edd207de95840da7ed72b97893"
+      },
+      "saved_menu_oscillator_entries": {
+        "/feature_axis/augmented/macd": true,
+        "/feature_axis/augmented/macd_change": true,
+        "/feature_axis/augmented/macd_slope": true
+      },
+      "sha256": "0d0f8ed61b3ca4e79a7d3d23e07fbfe283725065b41728e5c7b564083591536f"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/WATCH_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/DELIVERY.json:WATCH_LOCK.json"
+      ],
+      "bytes": 4674,
+      "sha256": "cf1aa417c16bf01e900e13fa05aa584383c8a26a69d14843ddff45b63a8ffa86"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/route_input.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/DELIVERY.json:route_input.py"
+      ],
+      "bytes": 10577,
+      "operand_and_consumer_lines": {
+        "odds.augmented,evens.augmented": [
+          156
+        ]
+      },
+      "sha256": "775f73846318d241436ef62f1bee154f739fb675810a666c0f29393d0efcce9a"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/route_learning.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/DELIVERY.json:route_learning.py"
+      ],
+      "bytes": 7235,
+      "sha256": "8f0ae5091d243fc4ed9a87987153e8d60f25b2a671dc1956a5ef0fe9463cda74"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/route_score.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/19_routing/DELIVERY.json:route_score.py"
+      ],
+      "bytes": 11280,
+      "sha256": "18f00f762f8fe30ba8b427e413950bd4a4c02465d12a32acc8e09917368edee1"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 7649,
+      "sha256": "5d317423fdbaa1210efba84e63f8a325326de17e33b0e90c31b0df1e9098bd43"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/FIT_USTech.csv": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/DELIVERY.json:FIT_USTech.csv"
+      ],
+      "bytes": 7275,
+      "sha256": "4017d04f8b15ef1eb9ae537f273e2b79b382e7ec9a7ab717cf777db51f54c0a3"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 4440,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD.parquet": "d1043e9637f84799ac6e661550425bb6739b6038302cf7a6f32a6d9b9793dfd9",
+        "CALLS_GBPUSD.parquet": "07b00565effb2b850caab395dc9fcd193979b29cd134286cd4b7dee454c7915a",
+        "CALLS_USA500.parquet": "5a19c28e88ebd85b2acb76fc93f7febd8052125ec202976591e36eca2a40ed87",
+        "CALLS_USTech.parquet": "01f91660df53eefa0033c14a35139dfce9f7310726845b2a9157f343ebe1d9cc",
+        "MODELS_EURUSD.joblib": "d93b0924e17b3cffeaaf65951eebc46fe03dd70f4c95574713c02e47590acf18",
+        "MODELS_GBPUSD.joblib": "1ba1ef71fb53f06e07ee8642c6b49f5667048e5f594505418cc3079ff1dbad85",
+        "MODELS_USA500.joblib": "1bb41952bbccb441faf237605ed946bba163f9accc2a3773dfe2281bf573581c",
+        "MODELS_USTech.joblib": "7c58e81f79e601b10d6e5f4f649a18ea51ffe5a65e55ae439a7b28c5f2ab53c3"
+      },
+      "sha256": "5732cbd0dc7675a3650da701fabaa35d2fed4650821156e818c6894981f3f34f"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/ISSUED_USTech.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/DELIVERY.json:ISSUED_USTech.json"
+      ],
+      "bytes": 493,
+      "published_artifact_digests_only": {
+        "CALLS_USTech.parquet": "01f91660df53eefa0033c14a35139dfce9f7310726845b2a9157f343ebe1d9cc",
+        "MODELS_USTech.joblib": "7c58e81f79e601b10d6e5f4f649a18ea51ffe5a65e55ae439a7b28c5f2ab53c3"
+      },
+      "sha256": "660ef0dd593ca7a3711d76f67673ee5378a75b191d0dff916365b86f2cfcbf95"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/REGISTRATION.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/DELIVERY.json:REGISTRATION.json"
+      ],
+      "bytes": 4702,
+      "saved_menu_oscillator_entries": {
+        "/momentum_additions/directflag/m2": true,
+        "/momentum_additions/directflag/macd_now": true,
+        "/momentum_additions/directflag/project_macd": true,
+        "/momentum_additions/directflag/project_macd_change": true,
+        "/momentum_additions/flag/m1": true,
+        "/momentum_additions/flag/m2": true,
+        "/momentum_additions/flag/macd_now": true,
+        "/momentum_additions/flag/mom_delta": true,
+        "/momentum_additions/flag/project_macd": true,
+        "/momentum_additions/flag/project_macd_change": true,
+        "/momentum_additions/latest/m2": true,
+        "/momentum_additions/latest/macd_now": true,
+        "/momentum_additions/latest/project_macd": true,
+        "/momentum_additions/latest/project_macd_change": true,
+        "/momentum_additions/paired/m1": true,
+        "/momentum_additions/paired/m2": true,
+        "/momentum_additions/paired/macd_now": true,
+        "/momentum_additions/paired/mom_delta": true,
+        "/momentum_additions/paired/project_macd": true,
+        "/momentum_additions/paired/project_macd_change": true,
+        "/momentum_additions/swap/m2": true,
+        "/momentum_additions/swap/macd_now": true,
+        "/momentum_additions/swap/project_macd": true,
+        "/momentum_additions/swap/project_macd_change": true
+      },
+      "sha256": "90fe5ce3726bdf020dda55fbb14f2515224f6c44d3472194e75577ba41b99259"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/SCORES.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/DELIVERY.json:SCORES.json"
+      ],
+      "bytes": 2091,
+      "sha256": "8b8b1c4db84c646aca386720eec94a58da454972a9abdc2f3f369631b958ee20"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/repeat_data.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/DELIVERY.json:repeat_data.py"
+      ],
+      "bytes": 17868,
+      "operand_and_consumer_lines": {
+        "(2*a-b)-(2*c-e)": [
+          181
+        ],
+        "direction*(z[q]-z[q-3])/adr": [
+          232
+        ],
+        "u[\"m2\"]>u[\"m1\"]": [
+          326
+        ]
+      },
+      "sha256": "154abef96e36a2d7e0052e165dbe0e7815dda69616db3b14b6730e460faf5ed1"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/repeat_fit.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/DELIVERY.json:repeat_fit.py"
+      ],
+      "bytes": 10353,
+      "sha256": "167e01ea7974898ba99bce39527464a1efb7c2ca0518c8e607bf85565843d6d9"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/repeat_score.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/20_repeat_visit/DELIVERY.json:repeat_score.py"
+      ],
+      "bytes": 10901,
+      "sha256": "82690159405657f204d43a99fef7f3fce4abe1c883e42aec84ccf6fb4af627dc"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/DELIVERY.json": {
+      "bound_by": [
+        "audit snapshot"
+      ],
+      "bytes": 34467,
+      "sha256": "75435827524ff91227a0f34a7b68104787eb277c75c33a303ba1273674ade498"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/PROJECT_FEATURE_AUDIT.json": {
+      "bound_by": [
+        "audit snapshot"
+      ],
+      "bytes": 11308,
+      "sha256": "99c657e8cddd6ceb8883ed0a0f1c0fc73f03cacfd1bf22a5d309c018300ae2a5"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/native_timing/DELIVERY.json": {
+      "bound_by": [
+        "audit snapshot"
+      ],
+      "bytes": 1148,
+      "sha256": "f27b045a28b326ea96cb7f58368f25a7a0493b9436ddee752600f894892b71eb"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/native_timing/RESULT.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/native_timing/DELIVERY.json:RESULT.json"
+      ],
+      "bytes": 821,
+      "sha256": "73bd1eb232ae43ab706f6a3dadb913ff2309294675bb276646190dc7c50ebf39"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/native_timing/run.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/native_timing/DELIVERY.json:run.py"
+      ],
+      "bytes": 6489,
+      "sha256": "e3b9947b63ad0994a1399ea616aeb68167979c1260c3d99c98591b1e3dc995e9"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/project_features.py": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 3644,
+      "operand_and_consumer_lines": {
+        "EXTRA=(\"macd_signal\",\"macd_gap\"": [
+          19
+        ],
+        "MOMENTUM=(\"macd\",\"macd_change\"": [
+          18
+        ],
+        "cols=np.array([names.index(name)": [
+          57
+        ],
+        "columns=[\"decision_minute\"]": [
+          43
+        ],
+        "signs[keep,None]==-1": [
+          60
+        ]
+      },
+      "sha256": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/stack_solver_review/DELIVERY.json": {
+      "bound_by": [
+        "audit snapshot"
+      ],
+      "bytes": 3228,
+      "sha256": "2e5f7b2e8b71c4d94ef7f782e4200ef1bb6aade374fe9110bff2e791ab245c94"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/stack_solver_review/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/stack_solver_review/DELIVERY.json:FORECAST_LOCK.json",
+        "published digest"
+      ],
+      "bytes": 785,
+      "published_artifact_digests_only": {
+        "FORECASTS.parquet": "89348acc990b908fa11c8da4c3b7ef92f1159131a4c6149c69881234230bd7bc"
+      },
+      "sha256": "f48f2ce9bb956ea213d3efb7c551cbb1b33ce08e275707b379bc68ae0e1f2352"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/stack_solver_review/review_solver.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/stack_solver_review/DELIVERY.json:review_solver.py"
+      ],
+      "bytes": 21028,
+      "sha256": "383cb3e67a80057de1e2de2fc133faff91d70834a1055c5972c4ccf3cedfc243"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/CLAUSES_USTech.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:CLAUSES_USTech.json"
+      ],
+      "bytes": 112,
+      "sha256": "a57bb8269437b5c8c121872124b85cce77bce3d575fa8c1554ae04370d94126f"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DAILY_pilot_CONTROLS_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:DAILY_pilot_CONTROLS_LOCK.json"
+      ],
+      "bytes": 505,
+      "published_artifact_digests_only": {
+        "DAILY_pilot_CONTROL_CALLS.parquet": "9c2a54ceb71a25ae8d9cdcb524a925da47bcaae2df6c96b1a10a7fc8d9a19583"
+      },
+      "sha256": "ab75215446fad9c5a96f4aaa96d1c6609f9ea64b7ac71c7656d439b89c22aa0c"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DAILY_pilot_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:DAILY_pilot_LOCK.json"
+      ],
+      "bytes": 588,
+      "published_artifact_digests_only": {
+        "DAILY_pilot_CALLS.parquet": "274767b1296514971ae4ede859093499a6565e0143fc3c63f4d8ffad51c140a0",
+        "DAILY_pilot_FIT.joblib": "d0f0c9e6f56b5d20d116ef407c1052f4b63a862823aea83a52f207ebfec5afc1"
+      },
+      "sha256": "3c79fdd519c236b51e322814399e27dc31ad72f159c066599fb58dc7a3bb82e4"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 24379,
+      "sha256": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/FORECAST_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:FORECAST_LOCK.json"
+      ],
+      "bytes": 3948,
+      "sha256": "595578cf43cf09bbb9b1ce23619c4fe4f7f7454c4cd81a8d6c59216997b6cf66"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/FRAME_TRANSFER_AUDIT.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:FRAME_TRANSFER_AUDIT.json"
+      ],
+      "bytes": 1002,
+      "sha256": "48292096777c4c7d78dffb0a4f71bb758c5ca640687e0ce11b282d0f71b21aca"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/ISSUED_EURUSD.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:ISSUED_EURUSD.json"
+      ],
+      "bytes": 481,
+      "published_artifact_digests_only": {
+        "CALLS_EURUSD_15.parquet": "88721881cd8f7a3323b87ceb64e792950ddd36a99989265c6546eb896efe8dc1",
+        "CALLS_EURUSD_5.parquet": "5ae2a3ab7cce63d3ac7106b29135bc9e845a7df85122c4b97fa43cb8fe640c4c",
+        "MODELS_EURUSD.joblib": "03bd191b146f8f68fc00538096e5441b6aa68a7a19dd7345746c536d00364593"
+      },
+      "sha256": "6768491d75c3e26a2712bd95096ecf035d1183df889f84ee3372b7dd7f84026b"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/ISSUED_USTech.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:ISSUED_USTech.json"
+      ],
+      "bytes": 481,
+      "published_artifact_digests_only": {
+        "CALLS_USTech_15.parquet": "1eb0dd0d38df18bce2a1d7d7fce6b8e20dac93dcbdb7eefadd2eb6da2068caf4",
+        "CALLS_USTech_5.parquet": "2bc20d576c528c637080b21f8622986d96d97f14587e1fb43b295cc4ea2211fd",
+        "MODELS_USTech.joblib": "3a60e6a9d3081c45dc832cac43cfdee339844149e1ae42c946b9e431a661d3c5"
+      },
+      "sha256": "891a4f504a1fcd617d71575c1828e1352671598d52ec6c409679e5b63898191d"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/LONGER_LOCK.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:LONGER_LOCK.json"
+      ],
+      "bytes": 657,
+      "published_artifact_digests_only": {
+        "LONGER_MODELS.joblib": "01deace4df142f07d5d9707fc3acd64e30b76425500f4288d70ef3909eae94c5",
+        "SWING_CALLS.parquet": "cb899af8b15ff5b47cb955c4baa1eb1375c87774fbae509a6b49ded763a4a8d4",
+        "WEEKLY_CALLS.parquet": "e989655306a54e3a8cd915fe1a3f0e075063c7c3b56ff8b4af230994412f705e"
+      },
+      "sha256": "b507da8f8850a41cdd6993215470e4d5ee7ababb6d7da30c5cf79b5100edc37f"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/REVIEWED_20.csv": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:REVIEWED_20.csv"
+      ],
+      "bytes": 13116,
+      "sha256": "709fd5ee975ad0b5608b40abf1f60717037c061b4bb8362e30df701fdf498bf5"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/ROUTE_RULE.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:ROUTE_RULE.json"
+      ],
+      "bytes": 156,
+      "sha256": "f85c66a7dbf7dbf99ea523893d158e215de822e755e900d79ed957148ca2caeb"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/SECONDARY_DESIGN.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:SECONDARY_DESIGN.json"
+      ],
+      "bytes": 372,
+      "sha256": "336a70d3d129801a8cf2aa72094b2602276976c31ce14541cfa8dd70b3679fe7"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/SECONDARY_USTech.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:SECONDARY_USTech.json"
+      ],
+      "bytes": 1441,
+      "published_artifact_digests_only": {
+        "SCALL_ew_USTech_15.parquet": "3e6590c0b7151ddef7966112cc9873d0a0da983b4be84d4bd58d8057a50de56f",
+        "SCALL_ew_USTech_5.parquet": "20c7603d56aee522016f92e3da5832365c2de9a562da832373b9f32f3a685c6c",
+        "SCALL_fib_USTech_15.parquet": "cbe3d1aaa61295ad4a2d082ca3a03bc6375f20bdfcac3935201ae6d90277ed7a",
+        "SCALL_fib_USTech_5.parquet": "f8d0855ee3ee630e663a759231917d2740a93dc4854ba0e903fa71383bc36a57",
+        "SCALL_hazard_USTech_15.parquet": "10c94621b7c6e5dfaee8141966be6e15445d2c71358bd0dae430be334c26b671",
+        "SCALL_hazard_USTech_5.parquet": "70a5281995a69a888c7784404cf2f49b334267611fb2d65933b5c31a58a5c650",
+        "SCALL_levels_USTech_15.parquet": "fcaaf68717b6958815aa7e28c26a6209961b6cd4c3bba0db66c19ac24afb38b5",
+        "SCALL_levels_USTech_5.parquet": "cc1b89b996f6b19c8c673ef3712918c137c1592548f8fd4b6ba94b40c6e7016a",
+        "SCALL_spectrum_USTech_15.parquet": "119252f8857c5acaacba29a2cc18776cbd3c20330eaa4cc729a4c0e690c55b5d",
+        "SCALL_spectrum_USTech_5.parquet": "49cf1ef143a578985e8a253d6e1bc4b0b395bf0e7f12fc45c17b636c1f09d573",
+        "SCALL_visit_USTech_5.parquet": "ed9c1b35d83fb87c73a92b54c64a62c61984e71c516a682bbc7eb9d138b95feb"
+      },
+      "sha256": "141d271605f03497aa315e306d6151f77a0fdfe901145072747368c07df50e6a"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/TRAIN_USTech.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:TRAIN_USTech.json"
+      ],
+      "bytes": 205,
+      "sha256": "f2190af85451bca968991d2667191885e3920e88a55814a0fe360422734db933"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/WEEKLY_SUPPORT.csv": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:WEEKLY_SUPPORT.csv"
+      ],
+      "bytes": 177,
+      "sha256": "fb493e8fbc2368403291b945a1d404eba560dec8ab32a68d7a8e6b494243c69b"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/daily.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:daily.py"
+      ],
+      "bytes": 9143,
+      "sha256": "6c87e08ad81cc73e7b0019fb8e092033a7b7f4fecd98e997eb2472ffec80c99b"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/equity_controls.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:equity_controls.py"
+      ],
+      "bytes": 4624,
+      "sha256": "ded203f0b1d35127f746fabab2b4504c324202898a848150ded8cd2ed010ee6b"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/forecast.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:forecast.py"
+      ],
+      "bytes": 8140,
+      "operand_and_consumer_lines": {
+        "(\"price\",P),(\"full\",S)": [
+          122,
+          144
+        ],
+        "S=P+[\"bar_return\"": [
+          14
+        ]
+      },
+      "sha256": "9468a1a08a7dd4afad0bba6c67bbd9a5b6e6f71d5fac9e8a91b447b2d67a2ab1"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/longer.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:longer.py"
+      ],
+      "bytes": 7610,
+      "sha256": "2e8d62da3303e0237ff45e3dcadb449b9f2419239e3318afa422939b021e0167"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/market_io.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:market_io.py"
+      ],
+      "bytes": 2408,
+      "sha256": "9c23258017c5bc8ac99915c0284ff2d7467f265b67a695e18ec385e2ba48c3b5"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/paths.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:paths.py"
+      ],
+      "bytes": 6424,
+      "operand_and_consumer_lines": {
+        "mac[k]-mac[k-3]": [
+          151
+        ],
+        "o2>o1": [
+          152
+        ],
+        "result[k]=(2*a12-b12)-(2*a24-b24)": [
+          99
+        ]
+      },
+      "sha256": "04b3337b4712641b176b7aaa05d40636ddf2c5e48542174b33fdbb11dfb8efe3"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/routes.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:routes.py"
+      ],
+      "bytes": 8273,
+      "operand_and_consumer_lines": {
+        "side_choice(a.full_net)": [
+          31
+        ]
+      },
+      "sha256": "def6eba890568bb1bba0c7f42952f4073b047760577adaf8cb82d267dcf03803"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/score.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:score.py"
+      ],
+      "bytes": 10074,
+      "sha256": "c6658ba88ce0cc82b2c053bf6d7a63d3cba8429552895f0d13aa4521037ae374"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/secondary.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:secondary.py"
+      ],
+      "bytes": 11530,
+      "operand_and_consumer_lines": {
+        "\"latest\":b+[\"m2\"]": [
+          115
+        ],
+        "np.tanh(f.return60/f.sep_bps)": [
+          71
+        ]
+      },
+      "sha256": "350e952a516c79d05ad9e73e7a3311354ffff44a7b6770666e873bf50d7689c3"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/secondary_score.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/DELIVERY.json:secondary_score.py"
+      ],
+      "bytes": 4515,
+      "sha256": "ca0d26d5d63db26d089f7415c57c3f49a3977cc05e1a33ab287c21ce0ca3d799"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/economics/replay.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/learn/FORECAST_SEAL.json:economics/replay.py"
+      ],
+      "bytes": 15775,
+      "sha256": "22be486fea1e2782f5e93fe762b9aeccf391b0d40edab84587a8c18c68a8ca83"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/inputs/INPUTS.json": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/learn/FORECAST_SEAL.json:inputs/INPUTS.json"
+      ],
+      "bytes": 3228,
+      "published_artifact_digests_only": {
+        "PREFIX.parquet": "be0459cd5caf6b5094ae6fb59582e4a4978a3ab25f23e5ace63b307b4fb4a995"
+      },
+      "sha256": "6262b783cb8ece8e5e647a3110e8f37998a796e9ae37a18a906c66d843361024"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/inputs/build_prefix.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/inputs/INPUTS.json:build_prefix.py"
+      ],
+      "bytes": 9684,
+      "operand_and_consumer_lines": {
+        "\"best_single_p{cls}\"": [
+          122
+        ],
+        "\"converged_additive_p{cls}\"": [
+          121
+        ],
+        "\"p_move\": forecasts[additive[0]] + forecasts[additive[2]]": [
+          143
+        ],
+        "\"p_price\": forecasts[price[0]] + forecasts[price[2]]": [
+          144
+        ],
+        "prefix[\"adr_issued\"] & prefix[\"forecast_valid\"]": [
+          160
+        ]
+      },
+      "sha256": "f2fe00997da167317ae1a8bd8454ff5153d6a7191f7c41f391aacfeb13c0e6bd"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/learn/FORECAST_SEAL.json": {
+      "bound_by": [
+        "audit snapshot"
+      ],
+      "bytes": 2285,
+      "published_artifact_digests_only": {
+        "inputs/PREFIX.parquet": "be0459cd5caf6b5094ae6fb59582e4a4978a3ab25f23e5ace63b307b4fb4a995",
+        "learn/2020_2021_FORECASTS.parquet": "6819f8a19ec5c6cf4fcc408723374c8423450af30da624c4f172bef60487954c"
+      },
+      "sha256": "9b89d07bc07c161ac2aadc986bd326e0962b6852085e5b0a271a6ea3774a7328"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/learn/pooled_model.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/learn/FORECAST_SEAL.json:learn/pooled_model.py"
+      ],
+      "bytes": 5710,
+      "operand_and_consumer_lines": {
+        "FEATURE_NAMES = (*ORDINARY_COLUMNS, \"adr_bps\", \"p_move\")": [
+          19
+        ]
+      },
+      "sha256": "30e88eb0446f7b1a8f9b5b83210ec872504542ffeef557d520d0999b75d81527"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/learn/run_learning.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/learn/FORECAST_SEAL.json:learn/run_learning.py"
+      ],
+      "bytes": 15900,
+      "sha256": "2770560beccb201052e7f7cfab6451c2299391515e569e0f44b60e94c42c0ba4"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/reach/REACH_FORECAST_SEAL.json": {
+      "bound_by": [
+        "audit snapshot"
+      ],
+      "bytes": 1101,
+      "published_artifact_digests_only": {
+        "inputs/PREFIX.parquet": "be0459cd5caf6b5094ae6fb59582e4a4978a3ab25f23e5ace63b307b4fb4a995",
+        "reach/REACH_FORECASTS.parquet": "e0ed569ab59eddcc651fd2e6940f51e286b8af131a5b1ef3fb465b0f20626547",
+        "reach/REACH_MODELS.joblib": "8cca836b432ce788c48b4befda3db0a7335ad4ccd6b69b4f93d959a56a9d4588"
+      },
+      "sha256": "2f6749642321273f668f7f0cfc3d73b1d5b960a6f8f8ca9720bd2bb1c9dc172c"
+    },
+    "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/reach/reach_model.py": {
+      "bound_by": [
+        "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/reach/REACH_FORECAST_SEAL.json:reach/reach_model.py"
+      ],
+      "bytes": 6488,
+      "operand_and_consumer_lines": {
+        "(\"augmented\",[*BASE,\"p_move\"])": [
+          132
+        ]
+      },
+      "sha256": "1918e49ffacf57e6f6d03faa2067273242aa46967f7c25fe66095e4e9ad86141"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/EURUSD-15m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 27935,
+      "published_artifact_digests_only": {
+        "HELD_OOF_VALUES.parquet": "35d9bb2709342bd6faa2ae0c9e43b054019c047d55a298c252b713800d703dd9"
+      },
+      "sha256": "85558299d78b4b7bb1775b09c9ef49bbbd1587e9cd61e37c18f996ff550c4e36"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/EURUSD-15m/FEATURES.json": {
+      "bound_by": [
+        "fxi-two-tracks-20261126/track-b/07_development/EURUSD-15m/COMPLETE.json:FEATURES.json"
+      ],
+      "bytes": 110694,
+      "sha256": "07c94e95e8bf435892bc83ff3e65c4cd733dafad47f79fa59c5aa7968a8ccf2e"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/EURUSD-5m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 28066,
+      "published_artifact_digests_only": {
+        "HELD_OOF_VALUES.parquet": "03776ee87bd52653e10e231be1d19e707f848877c644f9233c907ce9b596872b"
+      },
+      "sha256": "1e02283c586c0dee2e7ad73c4721cff21ef9777a898155d57cb7f66ac22f1627"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/EURUSD-5m/FEATURES.json": {
+      "bound_by": [
+        "fxi-two-tracks-20261126/track-b/07_development/EURUSD-5m/COMPLETE.json:FEATURES.json"
+      ],
+      "bytes": 110714,
+      "sha256": "b212311532c3f1d15f8cb37c9ac213c095cc2d40f511a1b1ada651c7fd9b3efc"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/GBPUSD-15m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 27931,
+      "published_artifact_digests_only": {
+        "HELD_OOF_VALUES.parquet": "e535fd2d19d0fa41a63374bebf2e679fe57c366a0c25c61b4b077475610f20d0"
+      },
+      "sha256": "c69d080574c38058e93feb494189adbd9a27185832b9c018bb6c1f6ca52da205"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/GBPUSD-15m/FEATURES.json": {
+      "bound_by": [
+        "fxi-two-tracks-20261126/track-b/07_development/GBPUSD-15m/COMPLETE.json:FEATURES.json"
+      ],
+      "bytes": 110694,
+      "sha256": "07c94e95e8bf435892bc83ff3e65c4cd733dafad47f79fa59c5aa7968a8ccf2e"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/GBPUSD-5m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 27930,
+      "published_artifact_digests_only": {
+        "HELD_OOF_VALUES.parquet": "f1ef0ca9cf40162c8ba008cc0b4783dd54597df4f681bf6a9dca6f310f712238"
+      },
+      "sha256": "e9be8233e816d43662c9de34e365b0cd6322c8632096dc2f1e22e68b64e83ac0"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/GBPUSD-5m/FEATURES.json": {
+      "bound_by": [
+        "fxi-two-tracks-20261126/track-b/07_development/GBPUSD-5m/COMPLETE.json:FEATURES.json"
+      ],
+      "bytes": 110714,
+      "sha256": "b212311532c3f1d15f8cb37c9ac213c095cc2d40f511a1b1ada651c7fd9b3efc"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/USA500-15m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 27839,
+      "published_artifact_digests_only": {
+        "HELD_OOF_VALUES.parquet": "499490a912ab0793a209a204898677d9fe9f1a53a35008b36d7a1b2254838f22"
+      },
+      "sha256": "123b633ba19abc19951be0c4e0448663aa93562c69439608b497df66cd3ee3f6"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/USA500-15m/FEATURES.json": {
+      "bound_by": [
+        "fxi-two-tracks-20261126/track-b/07_development/USA500-15m/COMPLETE.json:FEATURES.json"
+      ],
+      "bytes": 110638,
+      "sha256": "60b16da6d861b4bc245cd835057088b827be6a02a306c4fce4cf938e3291acba"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/USA500-5m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 27838,
+      "published_artifact_digests_only": {
+        "HELD_OOF_VALUES.parquet": "c54fe0ebb6d48f8dfacf299a35abbf9b0d75ddb0cdddf0478e7837816612079e"
+      },
+      "sha256": "475b1e32173e705a98261f082738c17579a9eaefb91df728b07bcef2e6f7f718"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/USA500-5m/FEATURES.json": {
+      "bound_by": [
+        "fxi-two-tracks-20261126/track-b/07_development/USA500-5m/COMPLETE.json:FEATURES.json"
+      ],
+      "bytes": 110658,
+      "sha256": "90cd6f655ecb2d0801f9aa909886abf08184ae65af1eecc57d3dd5ea05393e62"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/USTech-15m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 27840,
+      "published_artifact_digests_only": {
+        "HELD_OOF_VALUES.parquet": "02caa848d3c45167aba50b4d501dfe79f43c3c955be2cace7bb11e9b08bc23d5"
+      },
+      "sha256": "abe9be294b1b52e35404d65349801e6a046e8b6214cfa8b5066305f45d89ed79"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/USTech-15m/FEATURES.json": {
+      "bound_by": [
+        "fxi-two-tracks-20261126/track-b/07_development/USTech-15m/COMPLETE.json:FEATURES.json"
+      ],
+      "bytes": 110638,
+      "sha256": "60b16da6d861b4bc245cd835057088b827be6a02a306c4fce4cf938e3291acba"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/USTech-5m/COMPLETE.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 27964,
+      "published_artifact_digests_only": {
+        "HELD_OOF_VALUES.parquet": "2245edb229b804ca0b05ff41fc4c673ea73d7220bb366056ce97e2ea4c0a44fb"
+      },
+      "sha256": "687977b2aa9066c85608b4abf64ff6885ad6b54f4d1635dcf7aec861137ea355"
+    },
+    "fxi-two-tracks-20261126/track-b/07_development/USTech-5m/FEATURES.json": {
+      "bound_by": [
+        "fxi-two-tracks-20261126/track-b/07_development/USTech-5m/COMPLETE.json:FEATURES.json"
+      ],
+      "bytes": 110658,
+      "sha256": "90cd6f655ecb2d0801f9aa909886abf08184ae65af1eecc57d3dd5ea05393e62"
+    },
+    "fxi-two-tracks-20261126/track-b/DELIVERY.json": {
+      "bound_by": [
+        "published digest"
+      ],
+      "bytes": 2139,
+      "sha256": "b780338c8db387a2ba8a7b7793d94fbcfb48f8b4c47529849ba62e997692a662"
+    }
+  },
+  "reward_risk": {
+    "eligible_rows": 65777,
+    "frozen_inputs": "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/inputs/INPUTS.json",
+    "other_features": "#17 prefix price/calendar plus #04 issued/seen and lagged ADR. The selected #04 state head, its explicit gap feature and all forward outcome columns are outside this join.",
+    "p_move_chain": [
+      "verified project main/change",
+      "#17 momentum_path HGB probabilities",
+      "#17 OOF component log-odds and plain main effects",
+      "stocked additive probability head, then same-temperature solver continuation",
+      "converged p0+p2",
+      "reward/risk augmented reach and pooled EV inputs"
+    ],
+    "p_price_chain": [
+      "#17 price_vol HGB with ordinary price/vol, no oscillator values",
+      "frozen best_single p0+p2, plus p2−p0 directional contrast",
+      "ordinary reward/risk controls"
+    ],
+    "paid_consumer": "The proof is of inputs to the in-progress reach/pooled EV and fixed bracket book. The audit did not load economics bodies or evaluate a counterfactual change in decisions.",
+    "reach_forecast": "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/reach/REACH_FORECAST_SEAL.json",
+    "scheduled_rows": 69225,
+    "selected_config_ids_at_read": [
+      8
+    ],
+    "selected_forecast": "fxi-track-c-math-policy-20261128/track-c/ustech_5m_reward_risk_search_20261129/learn/FORECAST_SEAL.json",
+    "solver_review": "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/stack_solver_review/DELIVERY.json"
+  }
+}

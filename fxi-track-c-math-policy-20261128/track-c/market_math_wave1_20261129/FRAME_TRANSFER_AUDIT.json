@@ -1,0 +1,45 @@
+{
+  "raw_native_reconstructions": 80,
+  "cells": [
+    {
+      "market": "EURUSD",
+      "common_rows": 173662,
+      "native_inputs_different": [
+        "bar_return",
+        "bar_location",
+        "risk_bps",
+        "old_same_break"
+      ],
+      "full_different_rows": 41072,
+      "price_different_rows": 0,
+      "geom_different_rows": 0,
+      "r14_different_rows": 34944
+    },
+    {
+      "market": "USTech",
+      "common_rows": 46286,
+      "native_inputs_different": [
+        "bar_return",
+        "bar_location",
+        "risk_bps",
+        "old_same_break"
+      ],
+      "full_different_rows": 0,
+      "price_different_rows": 0,
+      "geom_different_rows": 0,
+      "r14_different_rows": 26452
+    }
+  ],
+  "fib": [
+    {
+      "market": "EURUSD",
+      "common_supported_decision_times": 3932,
+      "any_native_geometry_different": 3931
+    },
+    {
+      "market": "USTech",
+      "common_supported_decision_times": 3815,
+      "any_native_geometry_different": 3815
+    }
+  ]
+}

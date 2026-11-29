@@ -1,0 +1,21 @@
+{
+  "finished_utc": "2026-11-29T16:50:57.770034+00:00",
+  "forecast_seal_sha256": "2f6749642321273f668f7f0cfc3d73b1d5b960a6f8f8ca9720bd2bb1c9dc172c",
+  "configs": {
+    "8": {
+      "training": {
+        "known_training_rows": 30452,
+        "positive": 14829,
+        "sessions": 460,
+        "eligible_training_rows": 32629
+      },
+      "probabilities_compared": 66296,
+      "max_absolute_probability_difference": {
+        "ordinary": 0.0,
+        "augmented": 0.0
+      }
+    }
+  },
+  "audit_code_sha256": "e0425043966dd164fb20e9dca37e8eda55ce308945881ce0a7badbb88448f9c2",
+  "2020_2021_labels_read_by_this_script": 0
+}

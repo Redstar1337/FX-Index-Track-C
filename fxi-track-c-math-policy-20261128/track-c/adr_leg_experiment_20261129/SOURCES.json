@@ -1,0 +1,22 @@
+{
+  "H:\\FX-Index-Research-evidence\\fxi-two-tracks-20261126\\track-b\\07_development\\GBPUSD-5m\\COMPLETE.json": "e9be8233e816d43662c9de34e365b0cd6322c8632096dc2f1e22e68b64e83ac0",
+  "H:\\FX-Index-Research-evidence\\fxi-entry-clock-and-proxy-validation-20261127\\track-b\\supplement\\cash-range\\SOURCE_VERIFICATION.json": "60146aaa87eb9f098660b1b90352b2089bd4fc73275b3747769375228e52c6d2",
+  "H:\\FX-Index-Research-evidence\\fxi-two-tracks-20261126\\track-b\\07_development\\EURUSD-5m\\COMPLETE.json": "1e02283c586c0dee2e7ad73c4721cff21ef9777a898155d57cb7f66ac22f1627",
+  "H:\\FX-Index-Research-evidence\\fxi-entry-clock-and-proxy-validation-20261127\\track-b\\supplement\\cash-range\\USTech\\SOURCE_SEAL.json": "39b0c483e3b65399c20d9a4329fd82fb67175355c77638024b8827d9e5aa6169",
+  "H:\\FX-Index-Research-evidence\\fxi-entry-clock-and-proxy-validation-20261127\\track-b\\supplement\\cash-range\\USTech\\CASH_RANGES.parquet": "b4d6e7a32ca856bdb68fdd15c7f0ead5dc9e295b0072517c69dd2694f60c8b7a",
+  "H:\\FX-Index-Research-evidence\\fxi-two-tracks-20261126\\track-b\\03_range_reconciliation\\GBPUSD-RANGES.parquet": "8fc84b6898f7e0435453ea9f8efc52c3efa5f7987d920d70a7d9e86ea2a53132",
+  "H:\\FX-Index-Research-evidence\\fxi-entry-clock-and-proxy-validation-20261127\\track-b\\supplement\\cash-range\\USA500\\CASH_RANGES.parquet": "2dc15323f6b5d31c50a85bf38a79820ac8cd1f6ca4e5ee078c4e13842d259632",
+  "H:\\FX-Index-Research-evidence\\fxi-two-tracks-20261126\\track-b\\07_development\\GBPUSD-5m\\SESSIONS.parquet": "98c47b09f852482ea999e6baa337beed98ac9271b34e8e296deb2e565d514c69",
+  "H:\\FX-Index-Research-evidence\\fxi-two-tracks-20261126\\track-b\\03_range_reconciliation\\EURUSD-RANGES.parquet": "bd9683da7deab8f623ec1a7226f1d8d7c87abbc90108fee30873f801918c3c12",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\panel_market.py": "745b5fb1cb01bcf8e8c473a31a8fb339b3510fdf764f41e2936ecf984dc5adcb",
+  "H:\\FX-Index-Research-evidence\\fxi-two-tracks-20261126\\track-b\\07_development\\EURUSD-5m\\SESSIONS.parquet": "2c2d89e3f75d0540745184b27fe92b3d70aa03aa91b4438bd42e189ddcb525d7",
+  "H:\\FX-Index-Research-evidence\\fxi-track-a-market-first-20261126\\coordinator_fx_daily\\GBPUSD_NY17_D1.parquet": "d6d9a6b1485ee5b6c4a9be36bec5d85009dcc89d44d550498ac178e6d29a5d67",
+  "H:\\FX-Index-Research-evidence\\fxi-entry-clock-and-proxy-validation-20261127\\track-a\\supplement\\source-repair-plan\\RANGE_DATES.csv": "9809ab05980a6c9c3123d10e1b0fe626e7f64a519c66368d9326656895536e09",
+  "H:\\FX-Index-Research-evidence\\fxi-track-a-market-first-20261126\\coordinator_fx_daily\\EURUSD_NY17_D1.parquet": "ebb12d82c6ffe556547984a6492eb4ea1773af731e580e15fac005a745a1b661",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-adr-design-discussion-20261129\\COORDINATOR_NOTE.md": "23d76d30d786861ff9cc0a3515bda769b4c0c69726616f8cc972c3f13db0a5a6",
+  "H:\\FX-Index-Research-evidence\\fxi-entry-clock-and-proxy-validation-20261127\\track-b\\supplement\\cash-range\\USA500\\SOURCE_SEAL.json": "c994a0e87d583e34ac3dea529c32765ffdf9eea084bb47b49b691fbc655adb3b",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_framework_20261129\\FRAMEWORK.md": "4facbe8d595f62bda48d02a2f84d4e655a62f8d1d304834e19b647ae3c56fda4",
+  "H:\\FX-Index-Research-evidence\\fxi-track-b-cash-close-20261128\\track-b\\CALENDAR_ROSTER.csv": "521f4f90fc8b2036b5a57113617057bbe732e4cb12bc5cbc2f6446001c64c273",
+  "H:\\FX-Index-Research-evidence\\fxi-track-a-market-first-20261126\\coordinator_fx_daily\\VERIFIED.json": "87f849f88f4e27621198cd919f888e79aab61a4e765ee433f39c139e1a5c364d",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\SOURCES.json": "204bf7247ccd48efe5fd638b3466efe5aae19dfe963943cf2edc1c09ee7b4fff"
+}

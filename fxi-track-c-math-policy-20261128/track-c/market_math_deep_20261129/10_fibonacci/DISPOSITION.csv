@@ -1,0 +1,9 @@
+market,frame,model,all_specificity_controls_clear,min_priced_hgb_changes_vs_round,exact_retained
+EURUSD,5,hgb,False,923,False
+EURUSD,5,linear,False,923,False
+EURUSD,15,hgb,False,565,False
+EURUSD,15,linear,False,565,False
+USTech,5,hgb,False,186,False
+USTech,5,linear,False,186,False
+USTech,15,hgb,False,73,False
+USTech,15,linear,False,73,False

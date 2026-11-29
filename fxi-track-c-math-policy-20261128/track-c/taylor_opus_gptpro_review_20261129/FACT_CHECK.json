@@ -1,0 +1,85 @@
+{
+  "utc": "2026-11-29T17:49:40.352280+00:00",
+  "calibration_and_budget": {
+    "rehearsal_flags_changed_under_same_strict_map": 0,
+    "later_flags_changed_under_same_strict_map": 0,
+    "later_flags": 24888,
+    "later_eligible": 64878,
+    "binned_reliability_raw_count_weight": 0.003808458240021728,
+    "binned_reliability_after_reviewer_stated_hindsight_shift": 0.00047795377856863636,
+    "transformed_bin_means_eval_only": true,
+    "later_flags_with_full_horizon_by_end_minute": {
+      "31": 24888,
+      "61": 23164,
+      "91": 21527,
+      "181": 17147,
+      "361": 4559
+    },
+    "2017_saved_call_columns": [
+      "date",
+      "date_id",
+      "year",
+      "t",
+      "session_end",
+      "side",
+      "eligible",
+      "A",
+      "A_flag",
+      "B",
+      "B_flag",
+      "C",
+      "C_flag",
+      "D",
+      "D_flag"
+    ],
+    "2017_target_file_in_study": false
+  },
+  "first_passage_forecast_only": {
+    "source": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\07_hazard\\GATE_CALLS_USTech.parquet",
+    "source_sha256": "37d5006910bcd82a8f13760c72997ee509ade35500187c3c87681e91f23c9b5d",
+    "source_year": 2017,
+    "horizon_weights": [
+      0.08333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.25,
+      0.25
+    ],
+    "denominator": "all issued side forecasts at each offset, without conditioning on future fills or label resolution",
+    "meaning": "An upper bound for any possible equal-date integrated Brier gain of the exact nearest joint projection on this rehearsal roster. Computed using a simple feasible envelope and max loss over possible coherent event paths. No projection fit, outcomes or measured scoring gain.",
+    "offsets": [
+      {
+        "origin_offset": 0,
+        "issued_side_views": 9408,
+        "violations_gt_1e_7": 511,
+        "fraction": 0.05431547619047619,
+        "median_max_cause_drop_among_violators": 0.004034210668860308,
+        "largest_drop": 0.061404526233673096,
+        "worst_possible_gain_upper_equal_session_all_issued": 0.0005317250604559002
+      },
+      {
+        "origin_offset": 5,
+        "issued_side_views": 9854,
+        "violations_gt_1e_7": 518,
+        "fraction": 0.05256748528516338,
+        "median_max_cause_drop_among_violators": 0.00322605960578385,
+        "largest_drop": 0.08624628186225891,
+        "worst_possible_gain_upper_equal_session_all_issued": 0.000475113704018171
+      },
+      {
+        "origin_offset": 10,
+        "issued_side_views": 9854,
+        "violations_gt_1e_7": 495,
+        "fraction": 0.05023340775319667,
+        "median_max_cause_drop_among_violators": 0.0033706041798337947,
+        "largest_drop": 0.06520540054036689,
+        "worst_possible_gain_upper_equal_session_all_issued": 0.0004670408414790076
+      }
+    ]
+  },
+  "script_sha256": "72d2c6263b0afb9c946264f8f9658195fd222b2dfaf98470c6c5a088bcdbfc7d",
+  "new_fits": 0,
+  "new_price_paths": 0
+}

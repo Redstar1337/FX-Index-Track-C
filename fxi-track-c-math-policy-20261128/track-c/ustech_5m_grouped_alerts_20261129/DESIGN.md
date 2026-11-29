@@ -1,0 +1,41 @@
+# Grouping repeated USTech movement alerts
+
+## Decision and evidence
+
+Track C owns the design and final decision. Fable provides independent advice before scoring and after verification. The question is whether the first alert in a sustained high-probability period gives a manageable number of well-timed notifications. The forecast still concerns an absolute move of at least 0.10% between exact CFD opening midpoints at T+1 and T+31 minutes. Either direction qualifies. Direction, trade entries, stop survival, P&L and identification of individual price swings require separate evidence.
+
+Use only the preceding study's hashed USTech 5m forecasts, session roster, frozen boundaries and existing binary settlements for 1 January 2022 through 31 December 2023 (730 calendar days). This is secondary analysis of a period whose aggregate accuracy, alert frequency and annual results were already seen. Episode selections and episode outcomes have yet to be computed. Keep the 2024-onward reserve sealed. Use all 494 admitted sessions and 71 decision clocks per session, including unsupported clocks and sessions with zero notifications. Make no adjustments to the model, probability threshold, calendar or event labels. The parent delivery SHA-256 is 2f1e6bdf86e62f79933458a904f4637fa1c66a83802f41f68eab77b2a13d2236.
+
+## One primary notification rule
+
+Start each session armed, with no previous notification. At each scheduled close T use the inherited additive flag (p at or above 0.6689034584438935).
+
+1. A missing forecast preserves the current state. A supported below-threshold forecast re-arms the rule.
+2. The first supported high while armed starts an observed high run and disarms the rule. Notify at that close if at least 35 minutes have passed since the last notification, or if it is the first notification of the day. Otherwise record a suppressed start. A suppressed start consumes the run. It cannot fire belatedly during the same run.
+3. A high observed while disarmed belongs to the existing run. Only a subsequent supported low or the start of another session can re-arm the rule. Never wait for the next low or the eventual run duration before issuing a notification.
+
+Thirty-five minutes is the first 5m decision slot strictly after previous label maturity at T+32. Each notified forecast therefore has a disjoint 30-minute label window, including its endpoints. Adjacency is on the observed forecast stream. A gap can conceal a threshold crossing, so retain gaps and identify starts immediately after a missing slot. Windows separated in time can belong to the same underlying swing.
+
+## References and accounting
+
+Report three descriptive references on their own decision ledgers. Count all raw additive flags. For a cooldown-only comparison, notify on the first high at least 35 minutes after the last notification, even if it belongs to a continuing run. Also run the primary grouping rule on the frozen session-time/volatility benchmark using its own boundary of 0.6720650671420036. These references describe attainable frequency and hit rates. They do not choose the primary rule. Report overlap of decision clocks and keep common session denominators.
+
+For every method report scheduled, supported, selected, graded and unknown counts, alerts per full session, share of dates with an alert, median and 90th percentile of counts using the nearest higher observed value, hits, false alerts, false alerts per session, and hit rate on graded alerts. Add selected-clock mean predicted probability and observed incidence. Count graded events on raw flags by grouped notification, suppressed run start and continuation. These are counts of labeled clocks. Report 2022 and 2023 as well as the pooled period.
+
+Use a separate fixed grid to describe event coverage. Anchor at 09:35 New York and every 35 minutes through 15:25, 11 clocks per session, without regard to the alert or feature support. A grouped alert covers a grid start when its notification has already been issued and is less than 30 minutes old (T ≤ G < T+30). Each group can cover at most one grid start and each start at most one group. Report covered and missed graded grid events, non-events and unknowns, including uncovered dates. Coverage measures whether a notification was active when a reference window began. Only a notification's own T+1 to T+31 result measures its forecast hit rate.
+
+## Primary timing comparison
+
+Define fixed 30-minute bands beginning at 09:35 local time. The final band contains the remaining five scheduled closes. The 35-minute rule allows at most one primary notification per band. For each primary notification compare it with the other scheduled closes on the same session in the same band, irrespective of their flags or their distance from the eventual notification. The control membership follows from the scheduled timestamps. This is a retrospective timing benchmark with possibly overlapping outcomes, and is separate from the implementable reference rules.
+
+At a supported clock use the residual R = binary event minus the frozen simple time/volatility probability. For each alert compute R at the notification minus the mean R at the other clocks in its band. Average contrasts within each session and then equally across sessions with a contrast. A positive value means a higher event frequency at the chosen clocks beyond the simple model's expected difference within that band. It cannot establish a causal mechanism or trading value. Also report the unadjusted event-rate difference on identical resolved operands, and their mean simple probabilities, to show what the adjustment removed.
+
+For the resolved estimate require an observed residual at the notification and at least one observed comparison residual. Average the observed comparison clocks. For adverse/favorable bounds keep every selected head, session and scheduled comparator. Known residuals are fixed. A supported clock with an unknown event has interval [−p, 1−p]. An unsupported comparison clock has interval [−1, 1]. The adverse contrast subtracts the average comparison upper bound from the notification lower bound, and the favorable contrast reverses endpoints. Retain dates without a notification in burden and coverage denominators, and report them separately for conditional timing quality.
+
+Use one primary inferential comparison. For each treatment give a two-sided 95% interval from the registered session-weighted 28-calendar-day block multiplier method. Anchor on Monday 27 December 2021, use 8,192 shared Rademacher draws with seed 291129, the higher empirical 95th percentile of the absolute standardized statistic and the occupied-block finite-sample correction. The adverse interval governs the decision. Report number of occupied blocks and both yearly point estimates. All other comparisons are descriptive.
+
+## Decision and verification
+
+Use a provisional Track C workload screen of at most four notifications per full session on average and at least one on half the sessions. Ahmed has supplied no personal alert budget or monetary loss function. Advance the grouped rule to prospective alert validation only if both workload criteria pass and the primary adverse 95% lower bound exceeds zero. Otherwise state which test failed. A negative upper bound supplies evidence against incremental timing under this benchmark. An interval spanning zero leaves it unresolved. No threshold or variant search follows a failure.
+
+Ask Fable explicitly whether it approves these exact design bytes without changes. Record any objection accurately and let Track C decide its disposition before outcomes are joined. Lock the accepted design, source pins, fixtures and analysis code. Establish notification clocks in a forecast-only pass and hash their ledger before reading the settlement body for this analysis. Independently reconstruct the rule using ordered observed runs, verify the raw benchmark against the parent, recompute timing contrasts with separate code, and check every session's grid, state, coverage and missingness. Give Fable the frozen design, implementation, verified results and limitations for its second review. Publish Track C's own conclusion and Fable's actual verdicts.

@@ -1,0 +1,90 @@
+{
+  "complex_zeta_checks": [
+    {
+      "age": 0,
+      "imag": -0.7451124722301324,
+      "independent_error": 7.771561172376096e-16,
+      "real": 1.0159366506227756,
+      "truncation_difference": 3.1401849173675503e-16
+    },
+    {
+      "age": 1,
+      "imag": 0.5234985406137513,
+      "independent_error": 6.004449063730082e-16,
+      "real": 0.0566152296960423,
+      "truncation_difference": 0.0
+    },
+    {
+      "age": 2,
+      "imag": 1.2047514744489602,
+      "independent_error": 7.021666937153402e-16,
+      "real": 1.3544368447527904,
+      "truncation_difference": 0.0
+    },
+    {
+      "age": 3,
+      "imag": 0.3578386029773976,
+      "independent_error": 1.120830491896282e-14,
+      "real": 2.282474276371551,
+      "truncation_difference": 7.894497640785699e-15
+    },
+    {
+      "age": 5,
+      "imag": -1.2334171266436091,
+      "independent_error": 9.144356508438812e-15,
+      "real": 1.4248412965870374,
+      "truncation_difference": 5.7902148899581444e-15
+    },
+    {
+      "age": 11,
+      "imag": 0.6612894127719813,
+      "independent_error": 1.6690311775283582e-15,
+      "real": 0.6600841941079986,
+      "truncation_difference": 2.5631488888267375e-15
+    },
+    {
+      "age": 17,
+      "imag": -0.34791303355890707,
+      "independent_error": 3.5322718683190666e-15,
+      "real": 1.3244211867663562,
+      "truncation_difference": 2.9893669801409084e-15
+    },
+    {
+      "age": 34,
+      "imag": 1.5022418821380938,
+      "independent_error": 4.88624276255076e-15,
+      "real": 0.8526470750530193,
+      "truncation_difference": 3.0303191209571215e-15
+    },
+    {
+      "age": 55,
+      "imag": -0.8759641734342766,
+      "independent_error": 6.497413668604471e-15,
+      "real": 2.6318410395863108,
+      "truncation_difference": 7.431863112108222e-15
+    },
+    {
+      "age": 63,
+      "imag": -1.5975722911044279,
+      "independent_error": 1.4217791915866692e-15,
+      "real": 1.807395208094572,
+      "truncation_difference": 2.2644195468014703e-15
+    },
+    {
+      "age": 240,
+      "imag": 1.5280994946876054,
+      "independent_error": 5.805362459211407e-15,
+      "real": 0.41510357949291243,
+      "truncation_difference": 0.0
+    }
+  ],
+  "distinct_prime_controls": 49,
+  "matched_properties": [
+    "band sizes and first/last anchors",
+    "gap multiset",
+    "parity",
+    "counts divisible by three in each band",
+    "Fibonacci overlap"
+  ],
+  "method": "Euler-transformed alternating Dirichlet eta versus direct analytic continuation"
+}

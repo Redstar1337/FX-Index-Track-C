@@ -1,0 +1,55 @@
+{
+  "design_sha256": "dea74442d1a6ac95ca65f3c3242efb83214ae875b7d04486ac94e15902cac9e7",
+  "fit_years": [
+    2018,
+    2019
+  ],
+  "selection_year": 2019,
+  "forward_years": [
+    2020,
+    2021
+  ],
+  "selected_config_ids": [
+    8
+  ],
+  "selected_profiles": {
+    "ev": 8,
+    "payoff": null,
+    "win_rate": null
+  },
+  "fixed_side_by_config": {
+    "8": 0
+  },
+  "forecast_sort": [
+    "config_id",
+    "date_id",
+    "t"
+  ],
+  "scheduled_rows_per_config": 34506,
+  "eligible_rows_per_config": 33148,
+  "forecast_rows": 34506,
+  "outcome_years_opened": [
+    2018,
+    2019
+  ],
+  "files_base": "packet root",
+  "files": {
+    "PROTOCOL.md": "dea74442d1a6ac95ca65f3c3242efb83214ae875b7d04486ac94e15902cac9e7",
+    "OWNER_AMENDMENT.md": "3883dc23117f29001d0bbc113653127503dc78217830032db024805ab90718b9",
+    "learn/MODEL_SPEC.md": "1b7e7a1e6f994ccf11c1e894207cbc54a37ed4b74a244ac3527e09604ae2264c",
+    "DESIGN_LOCK.json": "6771a4649caea0251d016d1a64b5fbfdbe5a7903b2b256b1d36a12ee724fa6b2",
+    "learn/run_learning.py": "2770560beccb201052e7f7cfab6451c2299391515e569e0f44b60e94c42c0ba4",
+    "learn/pooled_model.py": "30e88eb0446f7b1a8f9b5b83210ec872504542ffeef557d520d0999b75d81527",
+    "economics/replay.py": "22be486fea1e2782f5e93fe762b9aeccf391b0d40edab84587a8c18c68a8ca83",
+    "LEARN_CODE_LOCK.json": "7f4198c04517118b3d604bc129de810224aa302a1f88254f6966670868a29e3c",
+    "inputs/INPUTS.json": "6262b783cb8ece8e5e647a3110e8f37998a796e9ae37a18a906c66d843361024",
+    "inputs/PREFIX.parquet": "be0459cd5caf6b5094ae6fb59582e4a4978a3ab25f23e5ace63b307b4fb4a995",
+    "paths/PATHS_2018.json": "f5bc9d671cba439c9d2fce15b9b853b22e5921b27be74efdfd6861e1726b7432",
+    "paths/PATHS_2018.parquet": "c13079f27ce592776af94863c3be67167ccd29450e90a5f2818c4b72f2532e1e",
+    "paths/PATHS_2019.json": "92bc42e19a118c7a48540e7065ed3aa42505e2f10fb9134003dcb4d900863d0b",
+    "paths/PATHS_2019.parquet": "01399408e25e71e0295e30288fed048f3a3c7c41b51f78bf8506f9ce249d09a6",
+    "learn/2019_SELECTION.json": "14ecf37e9bacb69a7ef32f29655a2ea19a5931deb3f04c20f0ae46e07a976e92",
+    "learn/2018_2019_REFIT.json": "4ba0575dd4c01fffd3bf2490c6f3a2544b1cea77a3deab2dc2e0c9ae60733287",
+    "learn/2020_2021_FORECASTS.parquet": "6819f8a19ec5c6cf4fcc408723374c8423450af30da624c4f172bef60487954c"
+  }
+}

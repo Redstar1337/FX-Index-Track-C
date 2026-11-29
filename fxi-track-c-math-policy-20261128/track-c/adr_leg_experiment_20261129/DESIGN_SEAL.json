@@ -1,0 +1,13 @@
+{
+  "files": {
+    "PROTOCOL.md": "2ff8e806870d5f8bbc40731a08a4f29f06677322eaa1da8f97115f155654447d",
+    "METHODS.md": "b5e6c8b359d7428c6df19ae774a8c855017cf646cba689dd41f96684e1320189",
+    "OPUS_DESIGN.txt": "41b3c38dd62747a0d9009815989206bb5dad4ba8f00f33d3a655f365545b0d87",
+    "DESIGN_REVIEW.json": "c677f9a6a75757aa44c7edb65c8a40b623765d460de62577dc0b3c54f60b203a",
+    "SOURCES.json": "562f473c9fbc9731e6b6388afcdf6944a973af26f9b498a9429ce917df1dcf4c"
+  },
+  "new_forward_payoffs_opened": 0,
+  "reserve_start": "2022-01-01",
+  "source_tip": "10e4cf1c032222a519db8f633043fbed235f8baf",
+  "utc": "2026-11-29T05:37:36.361439+00:00"
+}

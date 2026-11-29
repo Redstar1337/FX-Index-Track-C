@@ -1,0 +1,20 @@
+{
+  "files": {
+    "PARENTS_USA500_5.parquet": "c887703e13157c1ffbafd47fc87ec99d22ac026a2506732c4ae6f62d4b995cf3",
+    "PRIOR_USA500_5.parquet": "371c5053a9d077184e60b11dcfdea0db3be464788dd831aadda78672a53ded45",
+    "PARENTS_USA500_15.parquet": "1503dbf1c7e97511472aa8887bba90483ba7bbc3eb95d2366e7e88c0835cf6d0",
+    "PRIOR_USA500_15.parquet": "a6c2b928b9b05b51de4af4392a74881a304f1130108bf9ba578aa7b8c2c5c408",
+    "SESSIONS_USA500.parquet": "534d537532aac819acb4f7bd8d86921ff3d717e5b1b490e1aa3346f08ab91661",
+    "CLOCKS_USA500.parquet": "926e692e923a8e69bbba68534884d74d7695ecf3a9834ec0d7ed55e3088fbdc4",
+    "PRIOR_ATLAS_USA500.parquet": "9fc541ec23ccc6907427ed1a34ad8aa83ea467ec16e83086dc14b36360bef6fa",
+    "PRIOR_LEGS_USA500.parquet": "fe273f49e85d3a15bc81a4f243235c58f5b7fa54c3c9959e2cc064bdd2b303d4"
+  },
+  "tape": "d39003b7d37670ec3dac0783b735842036af0d6d9b0f8a985814134e91257fd1",
+  "max_decoded_minute": "2021-11-02T17:28:00+00:00",
+  "source": {
+    "leg_sources.py": "e4f872e67cfdb2e4bfb4b153971b876ff7808751a51f338e332fa49984b63849",
+    "leg_paths.py": "b3efac390e7255c30c086e88d3649c05038200b5fcf79eb813ec770b87b5bece",
+    "leg_watch.py": "45d2b53d6c055491e50dc9e865324297cb78d4439a640e34ff33aff0b815f874"
+  },
+  "utc": "2026-11-29T05:41:42.248825+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "role_sha256": "8882d76642cf036830e742aaddddce42fd8860d43b4b45e2f6c56fb2a681fada",
+  "pdf": "2ad594b635f285ed231aeaee779487f7b652f3be1c13c5262d4e498872a987b2",
+  "zip": "552821cec611dda5a2340cd6c39988c5c9b760891e1a34efe38931fc78ec7370",
+  "embedded_pdf_identical": true,
+  "experiment_zips_verified": 18,
+  "members_read": {
+    "README_START_HERE.md": "f11a69d4c25e4d16ee2383d55d1ae231dbad6819fe1ee1c9e959e4a2fae7c4ce",
+    "RESEARCH_REPORT.md": "3ad8a660e6ab38e795464be59d2e5a3d8d1979712d7e4303630860ec31893a83",
+    "EXPERIMENT_INDEX.csv": "a482a8a6cc307c0a10bef647a324b302f3c60f6de608dde688908a815f3bb6c8",
+    "ORIGINAL_READMES/15_01_README.md": "440daea5f63c7cf62225bc695db7a285076e9bada99456ef7901b1d8c3988f98",
+    "ORIGINAL_READMES/16_01_README.md": "410ef3260fe0ae2daed26f524fda8e1f849a3c05f656b4354a6e4f02b2dac56f",
+    "ORIGINAL_READMES/18_01_README.md": "f8689cc298a72026b0f851b60597ac6406df128599fb845c6ac7f369df75cfeb"
+  },
+  "source_receipt_sha256": "2337277a943dbd8ee8d5870195276b06af82d3dd46525a796f76442aba55524b",
+  "framework_main": "10e4cf1c032222a519db8f633043fbed235f8baf",
+  "paired_parquet_sha256": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+  "paired_manifest_sha256": "72d13ff2a74116c9967767c31fdfc47a41c5aeaeec5e4beeb9c1ad1d823c2157"
+}

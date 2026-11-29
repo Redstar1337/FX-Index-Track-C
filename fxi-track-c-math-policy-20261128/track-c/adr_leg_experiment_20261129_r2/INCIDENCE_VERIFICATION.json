@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "supported_session_frame_side_ruler_rows": 12136,
+  "checked_distances": [
+    0.1,
+    0.2,
+    0.25,
+    0.3,
+    0.5
+  ],
+  "checked_daily_quarter_counts": 10,
+  "all_visible_window_counts_matched": true
+}

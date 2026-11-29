@@ -1,0 +1,77 @@
+{
+  "all_earlier_scheduled_clocks": 7810,
+  "all_earlier_supported_clocks": 7808,
+  "all_earlier_supported_sessions": 110,
+  "earlier_equal_session_score_flag_fraction": 0.10000914578379366,
+  "earlier_reproduced_threshold": 0.6689034584438935,
+  "pooled_rule": {
+    "earlier_score_flags": 38,
+    "earlier_supported_sessions": 110,
+    "earlier_supported_watches": 366,
+    "mode": "inclusive_tuple",
+    "pid": 50399551,
+    "simple": 0.5734791075748641,
+    "tie_rank": 12213051084350729774
+  },
+  "refitted_models": 0,
+  "rules": {
+    "0": {
+      "earlier_score_flags": 18,
+      "earlier_supported_sessions": 70,
+      "earlier_supported_watches": 80,
+      "mode": "inclusive_tuple",
+      "pid": 50217431,
+      "simple": 0.530302318184061,
+      "source": "same_third",
+      "tie_rank": 17940175362358560139
+    },
+    "1": {
+      "earlier_score_flags": 15,
+      "earlier_supported_sessions": 99,
+      "earlier_supported_watches": 161,
+      "mode": "inclusive_tuple",
+      "pid": 50154251,
+      "simple": 0.5369197321843868,
+      "source": "same_third",
+      "tie_rank": 17798638278305334937
+    },
+    "2": {
+      "earlier_score_flags": 5,
+      "earlier_supported_sessions": 94,
+      "earlier_supported_watches": 125,
+      "mode": "inclusive_tuple",
+      "pid": 50197691,
+      "simple": 0.7094660153577828,
+      "source": "same_third",
+      "tie_rank": 2301449662913576140
+    }
+  },
+  "same_exact_clock_only": true,
+  "score_cutoff": 0.6689034584438935,
+  "selection_calendar": [
+    "2017-07-08",
+    "2017-12-16"
+  ],
+  "simple_reference_probability_by_cell": [
+    0.32948577418804226,
+    0.4163909333577814,
+    0.530302318184061,
+    0.6779402171007332,
+    0.6720650671420036,
+    0.28855483215778377,
+    0.41560956269719984,
+    0.5369197321843868,
+    0.6969814310698453,
+    0.2974391079377101,
+    0.28537142056961823,
+    0.4250687296441273,
+    0.5734791075748641,
+    0.7094660153577828,
+    0.38545290776155583
+  ],
+  "volatility30_quartiles": [
+    11.383633291007838,
+    15.865428107419508,
+    22.609387291362175
+  ]
+}

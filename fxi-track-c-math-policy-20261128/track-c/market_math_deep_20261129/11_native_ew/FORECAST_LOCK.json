@@ -1,0 +1,10 @@
+{
+  "files": {
+    "FIT_LOCK.json": "9da0bf37b7fdcdc0f51bb6ed5e4564a1319e4b47c202c66c1762a3a1995e5ebb",
+    "CALLS.parquet": "ebca089147919a9302cceb7c999c1e9b39ab44321fb4c949d38f1409b78ed321",
+    "STATES.parquet": "1be8c2c106594307282b46e5dce529206f764d535b4118c3affe3659223aaac9"
+  },
+  "new_forward_target_rows": 0,
+  "max_date": "2021-12-20",
+  "utc": "2026-11-29T11:37:04.902336+00:00"
+}

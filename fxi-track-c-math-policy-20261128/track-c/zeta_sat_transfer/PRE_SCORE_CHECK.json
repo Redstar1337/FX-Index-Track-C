@@ -1,0 +1,7 @@
+{
+  "old_and_new_feature_functions_identical": true,
+  "changed_function": "outcomes",
+  "unsupported_prior_events_reclassified": 2840,
+  "all_observable_prior_rows_match": true,
+  "forward_seal_verified_before_settlement": true
+}

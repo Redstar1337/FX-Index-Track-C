@@ -1,0 +1,12 @@
+{
+  "auto_spectrum_relative_max_abs": 7.738873978954191e-17,
+  "critical_line_cubic_interpolation_max_abs": 1.6891243959094027e-10,
+  "cross_spectrum_relative_max_abs": 4.90737821630154e-16,
+  "dominant_ordinary_harmonic": 6,
+  "euler_maclaurin_two_truncations_max_abs": 2.8867720116152064e-14,
+  "grid_axis": "log1p(age)",
+  "grid_size": 4096,
+  "max_ordinate": 45.27204111018749,
+  "scipy_complex_vs_euler_maclaurin_max_abs": 7.172643697644445e-10,
+  "surrogates": 49
+}

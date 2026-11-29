@@ -1,0 +1,11 @@
+{
+  "files": {
+    "DEADLINE_CONTROL_NOTE.md": "b67587ed9b0e2373704a031cce362dc1d6feef6df4d7cdd93b50bb3ff4c0b86b",
+    "DEADLINE_PAIRED.csv": "575ac566bf35b3dbc5e62068ce533f968093b65e9facf47735ae41a4a885099a",
+    "DEADLINE_RANKS.csv": "ae3c1f01866713fe38416920d16566f0ae762114ea19c6ee1044646cb1bb3f7a",
+    "deadline_controls.py": "cb92a2087d89cd27f8e31c08be691fb787e630f154b92e421404de35a44b0fba"
+  },
+  "forecast_lock_sha256": "9cbb56f4389213ed45cc36707eb240890c794e965abeed9d1722da684a9c165e",
+  "same_already_locked_distributions": true,
+  "utc": "2026-11-29T12:05:56.508565+00:00"
+}

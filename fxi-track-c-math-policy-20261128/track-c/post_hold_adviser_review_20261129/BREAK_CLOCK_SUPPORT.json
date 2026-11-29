@@ -1,0 +1,51 @@
+{
+  "utc": "2026-11-29T18:56:29.065514+00:00",
+  "sources": {
+    "CALL_USTech_5.parquet": "9cae9a74e1a7286ca11b13f7c1864b9b31223f19f67fc514e64b12fdf25f744e",
+    "FORECASTS.parquet": "89348acc990b908fa11c8da4c3b7ef92f1159131a4c6149c69881234230bd7bc"
+  },
+  "all": {
+    "watch_records": 4148,
+    "exact_decision_stamp": 3519,
+    "with_issued_score": 3519,
+    "exact_stamp_without_supported_score": 0,
+    "before_first_forecast": 0,
+    "after_last_forecast": 629
+  },
+  "by_year": {
+    "2018": {
+      "watch_records": 1026,
+      "exact_decision_stamp": 882,
+      "with_issued_score": 882,
+      "exact_stamp_without_supported_score": 0,
+      "before_first_forecast": 0,
+      "after_last_forecast": 144
+    },
+    "2019": {
+      "watch_records": 1003,
+      "exact_decision_stamp": 843,
+      "with_issued_score": 843,
+      "exact_stamp_without_supported_score": 0,
+      "before_first_forecast": 0,
+      "after_last_forecast": 160
+    },
+    "2020": {
+      "watch_records": 1104,
+      "exact_decision_stamp": 937,
+      "with_issued_score": 937,
+      "exact_stamp_without_supported_score": 0,
+      "before_first_forecast": 0,
+      "after_last_forecast": 167
+    },
+    "2021": {
+      "watch_records": 1015,
+      "exact_decision_stamp": 857,
+      "with_issued_score": 857,
+      "exact_stamp_without_supported_score": 0,
+      "before_first_forecast": 0,
+      "after_last_forecast": 158
+    }
+  },
+  "no_labels_or_returns_joined": true,
+  "forward_dates_reused": "2018 through 20 December 2021"
+}

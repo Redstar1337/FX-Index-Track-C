@@ -1,0 +1,20 @@
+{
+  "files": {
+    "PARENTS_EURUSD_5.parquet": "2181d0fa3f2b66e29183c7a9d2f1dab56e71def7a741fcb0226eaef75f6f1e78",
+    "PRIOR_EURUSD_5.parquet": "9b5c870e411356b0d0ae268598d209ef1345a0a5ff910255b3ce5ef8cd899415",
+    "PARENTS_EURUSD_15.parquet": "cf0ff208e8a2572ea373799189dfa7dd45e5518eec7dff5c4e1a373a7d1dabf9",
+    "PRIOR_EURUSD_15.parquet": "745d812f70b3e80c8a7fa18c74ad3f155b4bf71d237e3a7da90727c5975be3bd",
+    "SESSIONS_EURUSD.parquet": "954d1678ea423e392693ae9cebcbaefbe94a8a0f544ecb94e3a72acd6278e109",
+    "CLOCKS_EURUSD.parquet": "d791c9d1c98d0884700f94db87fc32cd98f3f5672faa561aac29c7087fe786de",
+    "PRIOR_ATLAS_EURUSD.parquet": "d5ca5af91864058ebcaed2f74803199844c4ef8b4e307bf7b4138a0d33fd6f35",
+    "PRIOR_LEGS_EURUSD.parquet": "9b6ad9819782345112f3686a684826049e7e6a08164f460fd9d85b1c3409b663"
+  },
+  "tape": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+  "max_decoded_minute": "2021-12-23T10:28:00+00:00",
+  "source": {
+    "leg_sources.py": "e4f872e67cfdb2e4bfb4b153971b876ff7808751a51f338e332fa49984b63849",
+    "leg_paths.py": "b3efac390e7255c30c086e88d3649c05038200b5fcf79eb813ec770b87b5bece",
+    "leg_watch.py": "45d2b53d6c055491e50dc9e865324297cb78d4439a640e34ff33aff0b815f874"
+  },
+  "utc": "2026-11-29T05:41:51.614420+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "boost_forecast_lock_sha256": "3e1bffb3c54e1a30537689c65a6b759e892f5c5530c65da930243a39815b0977",
+  "files": {
+    "BOOST_PAIRED.csv": "447d8961e5f85637f03ed3dbf05be1a6a2861ad71d73957a13e21cbb131144e4",
+    "BOOST_RANKS.csv": "c28285b7b4b69214bf20ae2e0f7868a71a036943587ba5361736e9c1b04546ee",
+    "BOOST_SCORECARD.csv": "47f4dff892d4b4a7f98aa143c7d07721a3418623fe1c5fff488547227760a10d"
+  },
+  "reserve_opened": false,
+  "utc": "2026-11-29T11:44:24.765069+00:00"
+}

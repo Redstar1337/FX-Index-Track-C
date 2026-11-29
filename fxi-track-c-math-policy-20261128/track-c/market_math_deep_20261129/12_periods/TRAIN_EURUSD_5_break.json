@@ -1,0 +1,133 @@
+{
+  "branch": "break",
+  "cal_days": 250,
+  "cal_rows": 3000,
+  "equivalences": {
+    "basis_max_abs_difference": 1.0158540675320182e-14,
+    "half_life_basis_max_abs_difference": 1.1102230246251565e-16,
+    "logit_max_abs_difference": 1.5543122344752192e-15,
+    "minutes_seconds_basis_max_abs_difference": 0.0,
+    "origin_shift_minutes": 7.0,
+    "pair_gram_max_abs_difference": 4.218847493575595e-15,
+    "squared_l2_norm_delta": 0.0
+  },
+  "fit_days": 1018,
+  "fit_rows": 12216,
+  "frame": 5,
+  "last_cal_maturity": 25222620,
+  "last_fit_maturity": 24698460,
+  "market": "EURUSD",
+  "out_issued": 85566,
+  "out_scheduled": 102300,
+  "rehearsal_calibration": {
+    "cyclic": {
+      "cal_log_loss": 0.5759893831560376,
+      "temperature": 0.9621143029866892
+    },
+    "fourier": {
+      "cal_log_loss": 0.5754750444511985,
+      "temperature": 0.9503997104131421
+    },
+    "ordinary": {
+      "cal_log_loss": 0.5754430317047214,
+      "temperature": 0.9505146625625455
+    },
+    "period_grid_selected": {
+      "cal_log_loss": 0.5758020411810799,
+      "temperature": 0.9393416707603455
+    },
+    "period_named": {
+      "cal_log_loss": 0.5756529032587574,
+      "temperature": 0.9431421570804461
+    },
+    "period_near_high": {
+      "cal_log_loss": 0.5757537554050529,
+      "temperature": 0.9405651954945736
+    },
+    "period_near_low": {
+      "cal_log_loss": 0.5756139672376193,
+      "temperature": 0.9435538923542014
+    },
+    "period_random_00": {
+      "cal_log_loss": 0.575838063981644,
+      "temperature": 0.9389829864620903
+    },
+    "period_random_01": {
+      "cal_log_loss": 0.5755523742925666,
+      "temperature": 0.9456663906989268
+    },
+    "period_random_02": {
+      "cal_log_loss": 0.5754778581828471,
+      "temperature": 0.9477678682618973
+    },
+    "period_random_03": {
+      "cal_log_loss": 0.5758422221112162,
+      "temperature": 0.9389583487031439
+    },
+    "period_random_04": {
+      "cal_log_loss": 0.5757465504416219,
+      "temperature": 0.9403487349839139
+    },
+    "period_random_05": {
+      "cal_log_loss": 0.575848927677175,
+      "temperature": 0.9389140636956321
+    },
+    "period_random_06": {
+      "cal_log_loss": 0.5756529956387116,
+      "temperature": 0.9431403664379482
+    },
+    "period_random_07": {
+      "cal_log_loss": 0.5755804869313709,
+      "temperature": 0.9438160169817603
+    },
+    "period_random_08": {
+      "cal_log_loss": 0.5758381942335644,
+      "temperature": 0.9389809735456344
+    },
+    "period_random_09": {
+      "cal_log_loss": 0.5757996532718965,
+      "temperature": 0.9393765737758276
+    },
+    "period_random_10": {
+      "cal_log_loss": 0.5758496240792167,
+      "temperature": 0.938909689273592
+    },
+    "period_random_11": {
+      "cal_log_loss": 0.575593891243886,
+      "temperature": 0.9435680043013096
+    },
+    "period_random_12": {
+      "cal_log_loss": 0.5754653077561717,
+      "temperature": 0.9480874839819508
+    },
+    "period_random_13": {
+      "cal_log_loss": 0.575540679327873,
+      "temperature": 0.9462381150705732
+    },
+    "period_random_14": {
+      "cal_log_loss": 0.5757397330862204,
+      "temperature": 0.940509472986449
+    },
+    "period_random_15": {
+      "cal_log_loss": 0.5757513057370393,
+      "temperature": 0.9406272090042456
+    },
+    "period_random_16": {
+      "cal_log_loss": 0.5758607319288147,
+      "temperature": 0.938710109644442
+    },
+    "period_random_17": {
+      "cal_log_loss": 0.5755603790342055,
+      "temperature": 0.9444420788003478
+    },
+    "period_random_18": {
+      "cal_log_loss": 0.5755522760799479,
+      "temperature": 0.9457151797208653
+    },
+    "price": {
+      "cal_log_loss": 0.5834582417610829,
+      "temperature": 0.9814375395748611
+    }
+  },
+  "variance_rate": 2.332637310028076
+}

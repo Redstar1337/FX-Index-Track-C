@@ -1,0 +1,367 @@
+{
+  "utc": "2026-11-29T16:39:39.923449+00:00",
+  "files": {
+    "PROTOCOL.md": "dea74442d1a6ac95ca65f3c3242efb83214ae875b7d04486ac94e15902cac9e7",
+    "OWNER_AMENDMENT.md": "3883dc23117f29001d0bbc113653127503dc78217830032db024805ab90718b9",
+    "packet.py": "33894b728ac036b192fc145f9b96f7957fe29b261d7d8f0915ad4c13ac24abc0",
+    "inputs/INPUTS.json": "6262b783cb8ece8e5e647a3110e8f37998a796e9ae37a18a906c66d843361024",
+    "learn/MODEL_SPEC.md": "1b7e7a1e6f994ccf11c1e894207cbc54a37ed4b74a244ac3527e09604ae2264c",
+    "audit/PRESCORE_REVIEW.md": "9448ed5cfe0ce5f780adcba926848b52ad0049ba72a58510c25603e13e68017c"
+  },
+  "design_sha256": "dea74442d1a6ac95ca65f3c3242efb83214ae875b7d04486ac94e15902cac9e7",
+  "profile_objectives": [
+    "mean net bps per session",
+    "net realized average win/loss ratio",
+    "net win rate"
+  ],
+  "grid": [
+    {
+      "id": 0,
+      "target_adr": 0.05,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 1,
+      "target_adr": 0.05,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 2,
+      "target_adr": 0.05,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 3,
+      "target_adr": 0.05,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 4,
+      "target_adr": 0.05,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 5,
+      "target_adr": 0.05,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 6,
+      "target_adr": 0.05,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 7,
+      "target_adr": 0.05,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 8,
+      "target_adr": 0.1,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 9,
+      "target_adr": 0.1,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 10,
+      "target_adr": 0.1,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 11,
+      "target_adr": 0.1,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 12,
+      "target_adr": 0.1,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 13,
+      "target_adr": 0.1,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 14,
+      "target_adr": 0.1,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 15,
+      "target_adr": 0.1,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 16,
+      "target_adr": 0.15,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 17,
+      "target_adr": 0.15,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 18,
+      "target_adr": 0.15,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 19,
+      "target_adr": 0.15,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 20,
+      "target_adr": 0.15,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 21,
+      "target_adr": 0.15,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 22,
+      "target_adr": 0.15,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 23,
+      "target_adr": 0.15,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 24,
+      "target_adr": 0.2,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 25,
+      "target_adr": 0.2,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 26,
+      "target_adr": 0.2,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 27,
+      "target_adr": 0.2,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 28,
+      "target_adr": 0.2,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 29,
+      "target_adr": 0.2,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 30,
+      "target_adr": 0.2,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 31,
+      "target_adr": 0.2,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 32,
+      "target_adr": 0.25,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 33,
+      "target_adr": 0.25,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 34,
+      "target_adr": 0.25,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 35,
+      "target_adr": 0.25,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 36,
+      "target_adr": 0.25,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 37,
+      "target_adr": 0.25,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 38,
+      "target_adr": 0.25,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 39,
+      "target_adr": 0.25,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 40,
+      "target_adr": 0.3,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 41,
+      "target_adr": 0.3,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 42,
+      "target_adr": 0.3,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 43,
+      "target_adr": 0.3,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 44,
+      "target_adr": 0.3,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 45,
+      "target_adr": 0.3,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 46,
+      "target_adr": 0.3,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 47,
+      "target_adr": 0.3,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 48,
+      "target_adr": 0.4,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 49,
+      "target_adr": 0.4,
+      "stop": 0.05,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 50,
+      "target_adr": 0.4,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 51,
+      "target_adr": 0.4,
+      "stop": 0.1,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 52,
+      "target_adr": 0.4,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 53,
+      "target_adr": 0.4,
+      "stop": 0.2,
+      "horizon_minutes_from_decision": 60
+    },
+    {
+      "id": 54,
+      "target_adr": 0.4,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 30
+    },
+    {
+      "id": 55,
+      "target_adr": 0.4,
+      "stop": "struct",
+      "horizon_minutes_from_decision": 60
+    }
+  ],
+  "development": [
+    2018,
+    2019
+  ],
+  "reused_evaluation": [
+    2020,
+    2021
+  ],
+  "path_rows_scored_before_design": 0,
+  "owner_amendment": "No fixed 0.25 target. Search achievable expectancy, win rate and realized reward/risk.",
+  "code_freezes": "PATH_CODE_LOCK and LEARN_CODE_LOCK before training path/model use; EVAL_CALL_LOCK before eval path release.",
+  "reserve_from": "2022-01-01"
+}

@@ -1,0 +1,16 @@
+Read-only review of the proposed two-sided extension (no outcomes touched, nothing run or edited).
+
+**Identification**
+
+1. **Re-baseline, don't inherit.** The retained band scores max(U,|D|) against a symmetric half-width; a (U,D) pair scored by summed one-sided pinball loss is a different object. The 2.9–4.0% gains and 78–82.6% coverage in `zeta_sat_transfer/REPORT.md` are not comparable numbers. Compute the symmetric control's loss in the *new* metric on the same rows.
+2. **Constant total width makes asymmetry 1-df.** Good — the symmetric arm is nested (share = 0.5). Parametrize the share logistically so w_U,w_D ≥ 0 is structural, and publish the share distribution: pinning at 0/1, or a near-degenerate spread, means the test is vacuous rather than null.
+3. **Asymmetry absorbs scale miscalibration.** Index cells under-cover (78.0–78.5%). A skewed split can win purely by fixing total scale. Make the *identical-feature symmetric* arm the primary comparator, refit on the same folds, and add a constant-share (marginal-skew) arm so unconditional drift/slot skew isn't credited as conditional skill. The mirror control (flip signs of all signed features and both targets) is the key invariance test — the signed head must beat its own mirror, not just symmetry.
+4. **U, D, and terminal direction are mechanically coupled** (U−D = realized range; max(U,|D|) ≥ |r₁₅|; sign(U+D) ≈ terminal sign). Excursion-dominant side, terminal direction and sided payoff are one finding reported three ways, not three. Prespecify which is primary. Also fix whether the max/min includes the zero excursion at T — if not, both can be same-signed and "dominant side" is undefined.
+
+**Controls / gates**
+
+5. Nested OOF: purge/embargo ≥ window + full feature lookback; fit scalers on fold-train only; heads must never see in-fold first-stage values.
+6. Overlap: 15-minute horizon at every minute, plus 5m/15m predicting the *same* physical path — block-bootstrap by the 208 ISO weeks, report effective n, and open a **new** Bonferroni family for side-asymmetry rather than spending the existing allocation.
+7. Economic support gate: the −0.0961 intercept plus hurdle produced zero source longs. Pre-register that a side with too few natural orders/distinct weeks is **unsupported**, not unprofitable — and never rescue it by lowering the hurdle. Abstention must be common across sides and arms on one eligible denominator.
+8. T+1…T+16 is a 16-wide exit search: fix one exit per policy or null the grid. Entries execute at T+1 sided quotes (long pays ask), so long/short hurdles differ — reconcile signed gross to net exactly before comparing sided means.
+9. Prior-year read is development-grade; pre-register a post-2021 holdout now.

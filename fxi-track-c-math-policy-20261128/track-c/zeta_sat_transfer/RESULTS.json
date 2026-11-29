@@ -1,0 +1,182 @@
+{
+  "cell_count": 8,
+  "weeks": 208,
+  "source_refits_on_targets": 0,
+  "critical_values": {
+    "sat_source": 3.192014625679072,
+    "sat_transfer": 3.882926092695907,
+    "scale_source": 3.1705899537373496,
+    "scale_transfer": 3.866011117671213,
+    "spectral_source": 3.3776405481118448,
+    "spectral_transfer": 3.9420493204104337,
+    "waiting_source": 3.2797190675903827,
+    "waiting_transfer": 3.7323341927203857
+  },
+  "paired_contrasts": 532,
+  "registered_cell_claims": 160,
+  "eligible_cell_clocks": 32176,
+  "matching_feature_cell_clocks": 29296,
+  "potential_by_tier": {
+    "benchmark_strong_complete_window": 16,
+    "benchmark_watch": 8,
+    "watch": 2
+  },
+  "forecast_or_economic_leads": [
+    {
+      "market": "EURUSD",
+      "frame": 5,
+      "claim": "scale_band",
+      "tier": "watch"
+    },
+    {
+      "market": "EURUSD",
+      "frame": 5,
+      "claim": "volatility_regime",
+      "tier": "watch"
+    },
+    {
+      "market": "EURUSD",
+      "frame": 5,
+      "claim": "local_har_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "EURUSD",
+      "frame": 5,
+      "claim": "portable_har_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "EURUSD",
+      "frame": 5,
+      "claim": "local_har_band_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "EURUSD",
+      "frame": 5,
+      "claim": "flexible_hazard_baseline",
+      "tier": "benchmark_watch"
+    },
+    {
+      "market": "EURUSD",
+      "frame": 15,
+      "claim": "local_har_baseline",
+      "tier": "benchmark_watch"
+    },
+    {
+      "market": "EURUSD",
+      "frame": 15,
+      "claim": "portable_har_baseline",
+      "tier": "benchmark_watch"
+    },
+    {
+      "market": "EURUSD",
+      "frame": 15,
+      "claim": "local_har_band_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "EURUSD",
+      "frame": 15,
+      "claim": "flexible_hazard_baseline",
+      "tier": "benchmark_watch"
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 5,
+      "claim": "local_har_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 5,
+      "claim": "portable_har_baseline",
+      "tier": "benchmark_watch"
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 5,
+      "claim": "local_har_band_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 5,
+      "claim": "flexible_hazard_baseline",
+      "tier": "benchmark_watch"
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 15,
+      "claim": "local_har_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 15,
+      "claim": "portable_har_baseline",
+      "tier": "benchmark_watch"
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 15,
+      "claim": "local_har_band_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 15,
+      "claim": "flexible_hazard_baseline",
+      "tier": "benchmark_watch"
+    },
+    {
+      "market": "USA500",
+      "frame": 5,
+      "claim": "local_har_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "USA500",
+      "frame": 5,
+      "claim": "local_har_band_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "USA500",
+      "frame": 15,
+      "claim": "local_har_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "USA500",
+      "frame": 15,
+      "claim": "local_har_band_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "USTech",
+      "frame": 5,
+      "claim": "local_har_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "USTech",
+      "frame": 5,
+      "claim": "local_har_band_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "USTech",
+      "frame": 15,
+      "claim": "local_har_baseline",
+      "tier": "benchmark_strong_complete_window"
+    },
+    {
+      "market": "USTech",
+      "frame": 15,
+      "claim": "local_har_band_baseline",
+      "tier": "benchmark_strong_complete_window"
+    }
+  ]
+}

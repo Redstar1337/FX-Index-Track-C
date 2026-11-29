@@ -1,0 +1,13 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "9504f327f1ffcc0dbf8693409f3e7a7668805e802d6d572c12af82b36cf84d23",
+    "SOURCE_TRACE.json": "bf27a4aa4e7906fc2717364c2fd1b8a44673feee20a6caa9c72854d62789b216",
+    "LABELS_USTech.parquet": "46042d85675805b23ada95b9930321f17113d6f4f847519d71bbba1effb522ae",
+    "BOOK_USTech.parquet": "68ca763f34e17ff6f1741cbbae4e23c3690dfcc991aa11438e17d592e1eb9805",
+    "LABELS_EURUSD.parquet": "680e0be482a56667676a9f8577c7ea99faaa6e2b393389c805e54adf1f504bda",
+    "BOOK_EURUSD.parquet": "2e0b224ca27cda979f0dd2d112078c0d9ebaee7f0f2dfa8c267d53127f0116b5"
+  },
+  "reserve_decoded": false,
+  "evaluation_through": "2021-12-20",
+  "utc": "2026-11-29T10:55:15.535233+00:00"
+}

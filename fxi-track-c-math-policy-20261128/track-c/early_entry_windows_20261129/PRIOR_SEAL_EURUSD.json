@@ -1,0 +1,11 @@
+{
+  "files": {
+    "PRIOR_EURUSD_5.parquet": "881819bf9cbd6d5b95de970eeb2416c2006a83dd7564986b1ecfc7a863b4dea4",
+    "PRIOR_EURUSD_15.parquet": "c7bddd5a4f5e2b3d2715950f4b003527950056d4aaf24befe4d8d0430e587e51"
+  },
+  "max_decoded_minute": "2021-12-23T10:28:00+00:00",
+  "tape_sha256": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+  "phase": "prior",
+  "code": "d5607258b3ce27584918012e6a68c90e830ff3a30c99c95d4c19535df6fbfb07",
+  "utc": "2026-11-29T07:35:49.592223+00:00"
+}

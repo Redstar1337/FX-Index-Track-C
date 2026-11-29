@@ -1,0 +1,72 @@
+{
+  "bound_original_delivery_sha256": "0c2e4cad1dc1324b9aa813dd453e8500b927f799ad27d090c72d2a6d9cc231e6",
+  "checks": {
+    "archive_labels_opened_after_forecast_seal": true,
+    "exact_clock_simultaneous_comparisons": 12,
+    "exact_original_forward_head_probabilities": true,
+    "forward_views": 4,
+    "held_and_stocked_oof_recreated": true,
+    "original_published_contrasts_replayed": 12,
+    "primary_simultaneous_comparisons": 24,
+    "reserve_rows": 0,
+    "views_support": {
+      "graded": 136956,
+      "issued": 137011,
+      "scheduled": 137604,
+      "ungraded_issued": 55
+    }
+  },
+  "environment": {
+    "numeric_threads": 1,
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "pyarrow": "22.0.0",
+    "python": "3.13.7",
+    "scipy": "1.16.3",
+    "sklearn": "1.8.0"
+  },
+  "experiment_id": 17,
+  "files": {
+    "ANNUAL.csv": "9bc45b7476384ca11df8e5e09475677a8b805f2c2e89653179ed5379fdce223d",
+    "BRIEF.md": "122b973e096ac4c3b8b13577dabfb4ac98e1942aa8da612e036c158537a92e15",
+    "DESIGN_SEAL.json": "6c586144f1193cbc72b125d4c55e10e602b6761ddb988d6093d1e98f5b2e036b",
+    "EQUAL_DATE_BRIER.csv": "9d2e10ea284472bef507f956e4fdb36932ea54227b25fedf75be252ede9307d5",
+    "FORECASTS.parquet": "89348acc990b908fa11c8da4c3b7ef92f1159131a4c6149c69881234230bd7bc",
+    "FORECAST_LOCK.json": "f48f2ce9bb956ea213d3efb7c551cbb1b33ce08e275707b379bc68ae0e1f2352",
+    "INPUT_PINS.json": "1cdc4ead83eaa9884ef95a3ddda4c83ac8d6a5c42f1426bb77aa41165184f9b0",
+    "LABEL_BINDING.json": "47101e59cb55d5f5aeddc74df5703bdfa07fe43a3488ba77c0ade1ab0adcb263",
+    "NUMERICAL_HEADS.joblib": "25b3c4dbc19ff44c93d8db41ceaa37183a7ed956bb91623cc1b8177d5056c406",
+    "OPTIMIZER.csv": "a1587d61ffcd8919782d32e26ff9915cc6e69dbefc50bf49ab280d22e98035c6",
+    "ORIGINAL_READBACK.csv": "8e21bec886398937e233d6ceb87c43df71e9863e7b1d474ef192332739fe20e4",
+    "PAIRED.csv": "a49f6d1dbf7c04173789276f7dba94ca7c5b56f82d3f39c069fd2ee0a479ec51",
+    "PROBABILITY_READBACK.csv": "d0705c6b000920da4fa10a5d676ad093f89e4c90636fd8f8e7a389a320fd55b6",
+    "REPORT.md": "58ffd96a202d26f6fdf453d36dded47ffd13cfc0a8fbf64dd356fe2438e6397b",
+    "SCORE_SEAL.json": "287000c86ac5a4bbe46ea03db9f7734849a0690e4febe61b945dd9b58708232a",
+    "TRAINING_KEYS.parquet": "ba8b17445f7843e5f172486deb7c207f6718a18c752a878a46f21d41015dca15",
+    "review_solver.py": "383cb3e67a80057de1e2de2fc133faff91d70834a1055c5972c4ccf3cedfc243"
+  },
+  "held_USTech_15m_full_vs_additive": {
+    "converged": {
+      "gain": -5.593329450608014e-05,
+      "high": 0.00017899484997239645,
+      "low": -0.0002908614389845567
+    },
+    "converged_minus_original": {
+      "gain": 0.00036126036655278717,
+      "high": 0.0004687776775824545,
+      "low": 0.00025374305552311986
+    },
+    "original": {
+      "gain": -0.00041719366105886726,
+      "high": -0.0001567048329473266,
+      "low": -0.0006776824891704079
+    }
+  },
+  "inference_helper": {
+    "path": "../../market_math_wave1_20261129/common.py",
+    "sha256": "1af515c95e5928b27d180d379ed783b7b7459aa829fcdc2bb31b14f512e15476"
+  },
+  "kind": "mechanical_solver_sensitivity",
+  "status": "EXECUTED_VERIFIED",
+  "utc": "2026-11-29T12:26:59.450317+00:00"
+}

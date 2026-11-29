@@ -1,0 +1,19 @@
+Read-only inspection complete (PROTOCOL.md, study_data.py, learners.py, plus `Tape`/`calendar`/`save_frame`/`bind_inputs` signatures). No edits, no runs.
+
+## Consequential
+
+**1. Row-set discipline — breaks "identical clocks."** No fit function filters `supported`/`joint`. `learners.fit_surface:61` takes `core[core.complete15]` only. Features are NaN-masked at `study_data.make_frame:159`, so most specs crash loudly on `linear_fit:19` — but `slot1..slot3` are written *unmasked* (`make_frame:156-157`), and `up` is finite whenever `valid[:,14]`. So `spec="slot"`, `kind="binary"` trains and scores on strictly more rows than every candidate it is the control for. Fix: filter once at entry — `core=core[core.supported]` (and `joint` for forward primaries) — or mask the slot dummies like everything else.
+
+**2. `fit_wait:112` silently collapses the four strata.** `np.quantile(f.activity,...)` returns NaN if any unsupported row survives; `np.searchsorted` on NaN edges then returns 0 for every finite activity, so all four "fixed strata" become one pooled fit — no error, no warning. Add `assert np.isfinite(f.activity).all()`.
+
+**3. `outcomes:208-211` mis-codes censoring when `b` is NaN.** `abs(cmove)>=NaN` is False, so `k=0` and `hit_side=0` — indistinguishable from genuine administrative survival, and `fit_wait` ingests it as censored at `prefix`. The path digits guard with `np.isfinite(b)` (line 218); `k`/`hit_side` do not. Fix: `k=np.where(np.isfinite(b),k,-1)` and drop `k<0` downstream.
+
+**4. `-1` path sentinel aliases to path 26.** `path{step}=-1` (line 219) indexes `PATHS[-1] == (up,up,up)` in `markov_fit:166`, `markov_scores`, and any 27-class log loss. Currently masked only because `fit_paths:257` filters `complete{3*step}`; forward scoring has no such guard. Add `assert (y>=0).all()` in `fit_paths` and drop `-1` explicitly when scoring.
+
+**5. `extra_cols:42` raises KeyError on `scale_res`/`regime_res`** — `FREQUENCIES["scale"]`. Only the spectral arms are prescribed residualized, so this is latent, but `fit_surface` accepts those specs.
+
+**6. Model shape, not a bug:** `(k+3)^(-s)` is monotone decreasing for all `s∈[1.02,10]`, while `b≈` the 15-minute move scale, putting first-crossing mass near minutes 8–15. Discrete Weibull(shape 2) can peak there; zeta cannot. `s` will pin near 1.02 in all strata. This is your prespecified falsifier, so expect it — but the 16-class primary is effectively decided by construction.
+
+**Minor:** `outcomes:231` uses a hardcoded `±0.375` half-spread for index notional rather than the available sided `ae`/`be`, against "actual sided entry notional." `session_bars:82-83` builds `hi`/`lo` from minute *closes*, so the failure-at-high/low cues fire more often than a true-high definition would; consistent across cells, so transfer is unaffected.
+
+**Verified clean:** `b` shared across frames (one band per market/T); `u`/`scale_15` frame-normalization is genuinely comparable; T+15 alignment off `t-MIN` close; session-gap masking in `amps`; zeta/Weibull normalizers both sum to 1; `hazard_to_probs`; `tilt_fit` gradient; parity tilt ↔ marginal offset consistency; parity null is symmetric (refits Markov on permuted labels and re-runs the full 45-cell search).

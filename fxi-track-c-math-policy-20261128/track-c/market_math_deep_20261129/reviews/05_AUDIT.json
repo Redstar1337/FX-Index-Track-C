@@ -1,0 +1,69 @@
+{
+  "date_checks": [
+    {
+      "file": "CALLS.parquet",
+      "last": {
+        "decision_minute": "2021-12-22",
+        "session": "2021-12-22"
+      },
+      "rows": 54936
+    },
+    {
+      "file": "CHECKPOINTS.parquet",
+      "last": {
+        "decision_minute": "2021-12-22",
+        "session": "2021-12-22"
+      },
+      "rows": 99864
+    },
+    {
+      "file": "DAYS.parquet",
+      "last": {
+        "session": "2021-12-31"
+      },
+      "rows": 25174
+    }
+  ],
+  "delivery_sha256": "bee41d761cec6c99ecd8e101ba60d2f48c71439fb409ff33568ef14cff044ec7",
+  "directory": "05_weekly",
+  "id": 5,
+  "local_artifacts": {
+    "CALIBRATION.csv": "aac09362891b0f58875527569fbe292470a9479756e883194a29ee8498f9ecf2",
+    "CALLS.parquet": "1ddb1bd6d8571ba2760c61eb3681c81b1fd83e3247a8f52ee3574974a3d09fb9",
+    "CHECKPOINTS.parquet": "14a2dd2885dc8acc56c5d55c22bde031317f4150fd811add5b785e1a31beccf0",
+    "CONTRASTS.csv": "8889b1e0b88b7d687e0f21cc44ca1a79db4b639270ff1c0463d1c98df64e5e25",
+    "DAYS.parquet": "d924873b4816a6412bd5c35036c5876ac6ec4f65578eedeedf9abf3e5324b5aa",
+    "DELIVERY.json": "bee41d761cec6c99ecd8e101ba60d2f48c71439fb409ff33568ef14cff044ec7",
+    "EXTENSIONS.csv": "e1a6e592222c24bc007bc57f84c3149a6b83b307da9d4aec881e117806499492",
+    "FORECAST_LOCK.json": "9335dac06c591ff38777ee2ba443ec8fa8411d3546c96d271889f7502ff11035",
+    "INPUTS.json": "1da1753c18e3c0d0b4ea9d1fdb5ffd58e7e3fa90ce40e8dcf9795d7a7f3636a3",
+    "MODELS.joblib": "3d184c311871f83aba8ce19710914d2226330d7a5582869b7e38f513e0ebc044",
+    "OUTCOMES_forward.json": "66caafb34b7b2a4f389085b8217a2c8da1204a9f65afc67d45f03a583a6194c9",
+    "OUTCOMES_forward.parquet": "dd94adf0701c06016131b0127d48552bebee670341e5928aa532d175e90af61a",
+    "OUTCOMES_prior.json": "7c3d218f8cf6c86f1186598c48d7817cf9dc71541d42964510dba5f3c3a5c84b",
+    "OUTCOMES_prior.parquet": "fe0b8aa0eb422da438bb87162e9cf4ee2db158e3e7de419152c1420cbf21498a",
+    "PRIMARY_INTERVALS.csv": "9bfa8fe1cdb299ff4a09484ba0e7db4ffd57b4a52202e962a868d8f25cb538fd",
+    "PROTOCOL.md": "77d3401e09ace3aead3c6143ffa86b3a75c8003a870c6b6cd468ea29aa02ab2b",
+    "REGISTRATION.json": "d6bfefd312acc08538f74cce7b6c8c0f1879968eb6e66583e1323995c0793ad2",
+    "REPORT.md": "c3e3c647b4caeffff153c3bc4eae4e9e747f722fc33f93fd59cd204c077e0d89",
+    "SCORECARD.csv": "d0f084b58ac0088a1b527a908a047074d93dc689ff6d4174fbfb792f64cc87e6",
+    "SCORES.json": "6b0263556abe11098a6db4c30c9cd184cfaf0dc62f7090c6727325d6268469b0",
+    "SOURCE_TRACES.csv": "07e6a0c6be4c237dc436d3d47c09b9208da73da5096210ecf8babefaf0883373",
+    "SUPPORT.csv": "684171f070dcde6b3e33f051277f72166be012e953214148af8e732552a2cfe1",
+    "TRAINING.csv": "d2168fe7799f6005d71b8f77aefa2f76a5289e3c4aa357711766b44071d02282",
+    "VERIFICATION.json": "dbbaafe1abe921574fef0f8ebf27a34fa7eca26d4c067e5d7d1dc8ecfa5a01d7",
+    "verify_weekly.py": "105bda50bf6aa5e3bdca463539270156a03c21c702fff055240fa7378c3b1a38",
+    "weekly_data.py": "4300cb00cfc49f5960b360c1087c70f1d660ba1f47f469ed24455762be58ef97",
+    "weekly_fit.py": "07b9870908a7f4035539af4ca550702c1f8c7c7c7ad61b0437305f5d89f64f38",
+    "weekly_score.py": "7bddeda967ead044eb1a51458d64802a7074c6dc817c2c57932f301c5db59bc1"
+  },
+  "observed_bytes": 17562333,
+  "observed_files": 28,
+  "parquet_with_date_stats": 3,
+  "parquet_with_uninterpreted_date_axis": [
+    "OUTCOMES_forward.parquet",
+    "OUTCOMES_prior.parquet"
+  ],
+  "scope": "Hash-verified local artifacts and parquet footer clock checks. Scientific decisions are in the adjacent review.",
+  "verified_declared_local_files": 27
+}

@@ -1,0 +1,25 @@
+{
+  "files": {
+    "PRIOR_USA500_separate.parquet": "0415abd84ff72c3172897c311a50e8fd35afa8f936860753182a3d5147570fff",
+    "PRIOR_USA500_nearby.parquet": "a1694c9dcc00f1935616958941de3538047928931855748d74ada8af92a49c0c",
+    "INPUT_USA500_separate.parquet": "3dd857cdb1f05f9f618549495e9551fd93efac294023ee01a1aa750c9668fd84",
+    "INPUT_USA500_nearby.parquet": "8301642380cacc3dd4d7a1deb4c678605719cda2a3639b168a13bfdfe3d1f9b4",
+    "COMPAT_USA500.json": "93b99a449ed45d6c10bc42a9a8454ad590b777ea163bce27d6042dfdf75b1fc6",
+    "CALENDAR_USA500.csv": "c1f53b8440a50bc3895e562e52bb4a53a9701c88f46254dfe57bca9082a86f82"
+  },
+  "market": "USA500",
+  "data_code": "52ccfbce7809d079e8e39749045666821ce517714db568423962e352e2ed334b",
+  "rosters": {
+    "separate": {
+      "eligible": 4928,
+      "joint_2018_21": 3210
+    },
+    "nearby": {
+      "eligible": 4928,
+      "joint_2018_21": 2975
+    }
+  },
+  "latest_decoded_normalized_minute": "2021-11-02T17:28:00+00:00",
+  "archive": "d39003b7d37670ec3dac0783b735842036af0d6d9b0f8a985814134e91257fd1",
+  "utc": "2026-11-28T19:38:03.746714+00:00"
+}

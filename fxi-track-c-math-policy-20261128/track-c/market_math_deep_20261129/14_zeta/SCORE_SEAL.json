@@ -1,0 +1,33 @@
+{
+  "files": {
+    "CALIBRATION.csv": "c2001d345534bad77b2f655cda5d6791cc75553a1d1fb1c85f8d5a98c9bfe508",
+    "CLOCK_MATCH.csv": "b1b002579bee26e4a721f1c8cfedc177a615047654ad895d4ec8814a16ddc67d",
+    "COVERAGE.csv": "ba837e117966a55b25392adf673795962eaf486d8e644f842fbe69139e576594",
+    "INTERVAL_WEIGHTS.csv": "92a093f6496839feb9036dd5810a16aaea234c03736c1cda0865377dab0e2b21",
+    "LABELS_EURUSD_15_physical.parquet": "b005421c2668fb372a35ee5f72457eb6159b439486c9b4098564cb607cadf6c4",
+    "LABELS_EURUSD_15_variance.parquet": "b005421c2668fb372a35ee5f72457eb6159b439486c9b4098564cb607cadf6c4",
+    "LABELS_EURUSD_1_physical.parquet": "6d50d0f87d7f743c4df07d66975305b3c5dd253e83538fc88dfc59c8717ed840",
+    "LABELS_EURUSD_5_physical.parquet": "3feabe77944a86b6e6f684a7077339a74f471b7c7f06a939226f401046f7d1c6",
+    "LABELS_EURUSD_5_variance.parquet": "3feabe77944a86b6e6f684a7077339a74f471b7c7f06a939226f401046f7d1c6",
+    "LABELS_GBPUSD_15_physical.parquet": "7829ffa4287e558f1bcf369c5bac88bf029af124d91f46b8fb2a8bd4a82a24d0",
+    "LABELS_GBPUSD_1_physical.parquet": "efc4ba40ff832d13ce57fbdcf38971e49bd631085389be355395dc1905bee2a3",
+    "LABELS_GBPUSD_5_physical.parquet": "813f1b9b8be9b6cd48b6703fb47a07653facb4376edbe057043602d681d0e6cc",
+    "LABELS_USA500_15_physical.parquet": "9af1f7430cc3017ca0076a524150f8e487761df4470da5d58c3e3808a3d3efe5",
+    "LABELS_USA500_1_physical.parquet": "76d71522be38ce8afa147b54dec98c02996922dddcde0d84c5ebfe9966e424ba",
+    "LABELS_USA500_5_physical.parquet": "f389825801cfd41220de737f2cf6e7bf90149ae80a9ca4874e287716458db542",
+    "LABELS_USTech_15_physical.parquet": "48bcc1a8dac17550f0850ae7bb92268f23ee5573a1dc18fb9ba62568ef0f1668",
+    "LABELS_USTech_15_variance.parquet": "48bcc1a8dac17550f0850ae7bb92268f23ee5573a1dc18fb9ba62568ef0f1668",
+    "LABELS_USTech_1_physical.parquet": "af2448490d7f92ccf988b7af565a39a60745f5b0d8306ee1abb8bb7e664ccf55",
+    "LABELS_USTech_5_physical.parquet": "7be8bb779f1465ee7438223eb717bb734ddb19876201ea159050e49bf1a2e164",
+    "LABELS_USTech_5_variance.parquet": "7be8bb779f1465ee7438223eb717bb734ddb19876201ea159050e49bf1a2e164",
+    "PAIRED.csv": "1beb519b0146f708e9d20bb1a5d5afa43fd57d19ebc925cc35ef25f58ae3c8f0",
+    "PROBABILITY_EXAMPLES.json": "a523abede2083b02d8eb05e5ebec9f63e280113f8c8507939544f5c9373ff50d",
+    "RANKS.csv": "5560843b8e96286b20df8be2efcf7a7e7d4bbbd9744a504c8477c5f2f0afc47e",
+    "SCORECARD.csv": "0ac7a5a663814d785ab28485009c3de0a0de926f5e56b980c438a61c3f7f4366",
+    "SUPPORT_BY_AGE.csv": "1ea56c00ef5e3f50495b1f992e655ffd4df3cda81c2bca2bd69885a42b284bd6",
+    "VERIFICATION.json": "261bee2236caa859518584524f18f1f18c1985d702aaa2c3958b05e016815827"
+  },
+  "forecast_lock_sha256": "9cbb56f4389213ed45cc36707eb240890c794e965abeed9d1722da684a9c165e",
+  "reserve_opened": false,
+  "utc": "2026-11-29T12:02:34.061053+00:00"
+}

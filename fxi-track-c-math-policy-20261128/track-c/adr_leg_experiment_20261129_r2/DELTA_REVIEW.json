@@ -1,0 +1,11 @@
+{
+  "stage": "implementation_delta",
+  "run": "20261129-055543-c761984b",
+  "shard": "b",
+  "model": "claude-opus-5",
+  "state": "completed",
+  "file": "OPUS_IMPLEMENTATION_DELTA.txt",
+  "sha256": "2dd9baf693d9c3489dfdca315f25e42ab05603d82cf6edad35427c0e06bf8df0",
+  "raw_sha256": "19c1111af4c809c45ccc54fd425a2458ebb3187418b0314757a06306ca52247d",
+  "closed_utc": "2026-11-29T06:07:29.7339359Z"
+}

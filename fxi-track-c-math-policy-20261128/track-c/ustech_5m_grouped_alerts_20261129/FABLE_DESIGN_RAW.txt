@@ -1,0 +1,11 @@
+**Verdict: APPROVE_UNCHANGED.**
+
+No change is required. I checked the internal arithmetic and logic: 71 closes from 09:35 to 15:25 are consistent with the 35-minute grid giving 11 starts; grid spacing (35m) versus coverage window (30m) and the ΓëÑ35-minute notification separation jointly guarantee the claimed one-to-one group/grid matching; notified label windows [T+1, T+31] and [T+36, T+66] are disjoint as stated; the arm/disarm state machine is complete and unambiguous (missing slots preserve state, a suppressed start consumes its run, cooldown keys only to actual notifications). The gate is safe against false positives: adverse interval governs, an interval spanning zero is labeled unresolved rather than negative, and no threshold or variant search follows failure.
+
+**Largest limitation:** the decision rests on the adverse interval under worst-case imputation ΓÇö [ΓêÆ1, 1] for every unsupported comparator, [ΓêÆp, 1ΓêÆp] for unknown events ΓÇö compounded by attenuation from in-band comparators whose outcome windows overlap the notified window. If unsupported or ungraded shares are non-negligible, the adverse lower bound cannot exceed zero regardless of true timing skill, predetermining "unresolved" and wasting the unblinding. This cannot yield a wrong conclusion, only an uninformative one. Since aggregate support rates were already seen in the parent study, Track C should confirm gate feasibility from those rates before outcomes are joined ΓÇö a pre-check using no new data, not a design change.
+
+Secondary notes, none blocking:
+
+1. "The final band contains the remaining five scheduled closes" must be read as a twelfth, 20-minute band. If instead merged into the eleventh band (50-minute span), the "at most one primary notification per band" claim fails. Record the 12-band reading at lock.
+2. The suppressed-start rule can leave an hours-long sustained run with zero notifications when it begins inside the cooldown. The coverage grid and the cooldown-only reference will expose this tradeoff; interpret coverage misses as a property of the rule, not the evaluation.
+3. The timing contrast is conditional on notified sessions and retrospective, with overlapping outcomes ΓÇö correctly acknowledged and kept separate from the implementable references.

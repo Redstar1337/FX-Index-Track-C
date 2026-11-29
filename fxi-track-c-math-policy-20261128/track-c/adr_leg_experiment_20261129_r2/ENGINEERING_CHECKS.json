@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "constructed_cases": [
+    "long exact cash with fees once",
+    "short mirrored sided cash",
+    "latency breach and recovered open, definite and possible",
+    "unseen delay is unknown unless opening proves cancellation",
+    "same-minute target/stop unknown; next-opening gap charged",
+    "certified touch survives a later missing minute",
+    "last opening excludes subsequent last-minute extrema",
+    "pending expiry and unresolved pending are distinct",
+    "entry cannot coincide with session flatten"
+  ],
+  "raw_prefix_checks": {
+    "EURUSD": [
+      20,
+      9
+    ],
+    "GBPUSD": [
+      20,
+      12
+    ],
+    "USA500": [
+      20,
+      9
+    ],
+    "USTech": [
+      20,
+      9
+    ]
+  },
+  "worked_earlier_traces": 10,
+  "forward_outcomes_joined": 0
+}

@@ -1,0 +1,14 @@
+{
+  "cells": 38,
+  "forecast_lock_sha256": "e24e1cdc0ff4ae0de21e81da295e837719780101cb0d4f010c91e082dd50dda6",
+  "forecasts": 104150,
+  "gcc_primary_labels": 0,
+  "known_targets": 98572,
+  "legacy_565_and_393_reproduced": true,
+  "reserve_opened": false,
+  "shared_exact_15m_target_pairs": 48264,
+  "shared_unique_intraday_decisions": 16088,
+  "status": "PASS",
+  "tape_15m_outcomes_read_back": true,
+  "us_source_latest": "2020-12-31"
+}

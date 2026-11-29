@@ -1,0 +1,26 @@
+{
+  "earlier_searches": 2,
+  "markets": {
+    "EURUSD": {
+      "identical_original_call_columns": true,
+      "known_count": 100513,
+      "nominee_vs_random_13_gain_readback": -0.005198632811468228
+    },
+    "GBPUSD": {
+      "identical_original_call_columns": true,
+      "known_count": 97959,
+      "nominee_vs_random_13_gain_readback": -0.0004844424473233718
+    },
+    "USA500": {
+      "identical_original_call_columns": true,
+      "known_count": 56633,
+      "nominee_vs_random_13_gain_readback": 0.00014710530594732398
+    },
+    "USTech": {
+      "identical_original_call_columns": true,
+      "known_count": 67777,
+      "nominee_vs_random_13_gain_readback": -0.0010206239168382624
+    }
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,35 @@
+{
+  "verified_sha256": "a5a2d7d214a4555708993c0e5d9a8d70f76928d9fed227cb0af34bd3fb882b5b",
+  "signed_owner": "FX/index coordinator, separately attributed A/B evidence",
+  "source_ref": "10e4cf1c032222a519db8f633043fbed235f8baf",
+  "handoff_sha256": "5633a484fd68a71f9de19ba2715b371d9a7e29f17cf9c96601bb142b9cc09298",
+  "features_sha256": "2a19dbe453d159483101d0d2762981c81188ab184cb09ee6c235ca97b89d5ea0",
+  "inventory_files_verified": 10,
+  "linked_files_verified": 24,
+  "clock_input_hashes_verified": 13,
+  "rows": 8939,
+  "upstream_prefix_checks": 21,
+  "chart_joins": 8,
+  "primary_weeks_prior_and_gradable": {
+    "EURUSD": [
+      209,
+      206
+    ],
+    "GBPUSD": [
+      0,
+      0
+    ],
+    "USA500": [
+      0,
+      0
+    ],
+    "USTech": [
+      49,
+      46
+    ]
+  },
+  "independent_adviser_files_collected_before_integration": [
+    "FABLE_RECEIPT.json",
+    "GPTPRO_RECEIPT.json"
+  ]
+}

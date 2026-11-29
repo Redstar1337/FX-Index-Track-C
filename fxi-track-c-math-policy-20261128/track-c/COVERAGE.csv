@@ -1,0 +1,12 @@
+year,state,scheduled
+2018,ambiguous_swing,1
+2018,missing_minute,21
+2018,supported,1022
+2019,ambiguous_swing,4
+2019,missing_minute,15
+2019,supported,1025
+2020,ambiguous_swing,1
+2020,missing_minute,42
+2020,supported,1005
+2021,missing_minute,20
+2021,supported,996

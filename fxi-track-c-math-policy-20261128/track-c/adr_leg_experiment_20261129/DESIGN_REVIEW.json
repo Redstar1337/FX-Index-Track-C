@@ -1,0 +1,10 @@
+{
+  "stage": "design",
+  "shard": "a",
+  "run": "20261129-053015-a257a212",
+  "model": "claude-opus-5",
+  "state": "completed",
+  "file": "OPUS_DESIGN.txt",
+  "sha256": "41b3c38dd62747a0d9009815989206bb5dad4ba8f00f33d3a655f365545b0d87",
+  "raw_sha256": "d249ad6f470c8c7fbddc2a251e3d2dc1674294f07995d609bf38064cbf2a6bff"
+}

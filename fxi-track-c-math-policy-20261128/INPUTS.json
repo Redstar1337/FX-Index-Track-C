@@ -1,0 +1,21 @@
+{
+  "verified_utc": "2026-11-28T16:27:34.799357+00:00",
+  "role_sha256": "8882d76642cf036830e742aaddddce42fd8860d43b4b45e2f6c56fb2a681fada",
+  "pdf": {
+    "file": "C:\\Users\\Ahmed\\Downloads\\RESEARCH_REPORT.pdf",
+    "sha256": "2ad594b635f285ed231aeaee779487f7b652f3be1c13c5262d4e498872a987b2",
+    "bytes": 96442
+  },
+  "zip": {
+    "file": "C:\\Users\\Ahmed\\Downloads\\SAT_Research_Complete_Archive_2026-11-28.zip",
+    "sha256": "552821cec611dda5a2340cd6c39988c5c9b760891e1a34efe38931fc78ec7370",
+    "bytes": 20813115,
+    "original_experiment_hashes_matched": 18,
+    "embedded_report_matches_standalone": true
+  },
+  "report_term_counts": {
+    "riemann": 0,
+    "zeta": 0,
+    "fibonacci": 0
+  }
+}

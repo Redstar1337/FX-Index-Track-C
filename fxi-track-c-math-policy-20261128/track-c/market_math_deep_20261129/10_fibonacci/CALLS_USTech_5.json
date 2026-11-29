@@ -1,0 +1,16 @@
+{
+  "files": {
+    "MODEL_USTech_5.joblib": "809d10b5a556582e5a9a0dc12fecc23bac1ed43d560339b16f7a834b0b2ccb3e",
+    "CALLS_USTech_5.parquet": "326d96e35aa58b3ba636f9f30034a5466614ff3c2407fefdf2d45f71fad0963d",
+    "ACTIONS_USTech_5.parquet": "0db243d69c2cd4b6fe445a3f67328949e2e992a5562bc3deeaf0aed6d66cdd4e",
+    "REACH_USTech_5.csv": "6f9f2ee8f0bc573fd62233e20f195c70925040d8a180ee30ed99faa6b7c43578",
+    "TRAIN_USTech_5.csv": "5c0d79df938e0b4a00dbd3a2e6c78efc60709f9151e8c5a24634a1e75442d44f",
+    "VISITS_USTech_5.parquet": "de9521b608352e366de82cb3d882bf41a494d7aed9779e3adb2f8b77fce1e090"
+  },
+  "forward_labels_joined": 0,
+  "models": 36,
+  "first_visit_clocks": 7453,
+  "issued_out_of_sample": 18284,
+  "matched_learned_levels": 6,
+  "utc": "2026-11-29T11:36:03.879446+00:00"
+}

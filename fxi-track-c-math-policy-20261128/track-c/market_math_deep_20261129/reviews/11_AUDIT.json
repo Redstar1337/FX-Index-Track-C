@@ -1,0 +1,93 @@
+{
+  "date_checks": [
+    {
+      "file": "BOOK.parquet",
+      "last": {
+        "date_id": "2021-12-17",
+        "year": "2021"
+      },
+      "rows": 720
+    },
+    {
+      "file": "CALLS.parquet",
+      "last": {
+        "date_id": "2021-12-17",
+        "session": "2021-12-17",
+        "year": "2021"
+      },
+      "rows": 1346
+    },
+    {
+      "file": "ROSTER.parquet",
+      "last": {
+        "date_id": "2021-12-17",
+        "session": "2021-12-17",
+        "year": "2021"
+      },
+      "rows": 1296
+    }
+  ],
+  "delivery_sha256": "4322b20425172fd867393be6a670713971ebc3224a43f4c3e4b95cc53b25ce07",
+  "directory": "11_native_ew",
+  "id": 11,
+  "local_artifacts": {
+    "ACTIVE_WATCHES.csv": "0728e396974cd3452e61b1476a90c6058a6ede3d9e1f7954ffef0935700b98ce",
+    "APPEND_INPUT_LOCK.json": "87009cf624108746c52e200aec555be9841d89679d863419f5eaf77ab9a19db7",
+    "APPEND_PREFIXES.jsonl": "689134a920d06b476f0109a6284b95f02cafa4a19847484d903f719123aa9090",
+    "APPEND_RESULTS.jsonl": "d8bef195c3492903c587b91ac6909944d8a8832af67129f18ff9e6e0ca71cb0c",
+    "APPEND_RESULT_LOCK.json": "b196f9caf6380186c16b65897aacf198195c78c0bc25cecd20cca1a54fb62164",
+    "BOOK.parquet": "65bc9ddfa9ccea830abbd7075d46713818713b9ce10c10917d7d2e3e8c9051cc",
+    "CALLS.parquet": "ebca089147919a9302cceb7c999c1e9b39ab44321fb4c949d38f1409b78ed321",
+    "COVERAGE.csv": "352f7332f1e6a5a96b3e2be59e087e0128f588ce22e7936ba1e884bb29dc89c0",
+    "DELIVERY.json": "4322b20425172fd867393be6a670713971ebc3224a43f4c3e4b95cc53b25ce07",
+    "ECONOMICS.csv": "058d081e0aa16aa94be6973dd101aefb4f51cd8554d44142626042005da5fe27",
+    "FIT_COVERAGE.csv": "b957a2cc1175a2f71f24c48aee35c890185957327daa1f166093410e3ac2b936",
+    "FIT_LABELS.parquet": "0732979944c3f6cbdbb664248b95fb4d6787fd1167f94913755ded859589cce4",
+    "FIT_LOCK.json": "9da0bf37b7fdcdc0f51bb6ed5e4564a1319e4b47c202c66c1762a3a1995e5ebb",
+    "FORECAST_LOCK.json": "d7e1e9fd17aa6c586d9a6ea327f307a8b765720387b1951c1e71de3095705b37",
+    "GUIDE_TRANSITIONS.csv": "a9079766e002b0322e9cd7c8b82b2294d3d4347b5859bc511c522556095ab9b7",
+    "INPUT_LOCK.json": "c9e03969a700b3b70d9a94ab27702192386686f20b2b495daba3cff0eec4bfbb",
+    "LABELS.parquet": "3eff73f7254062503836e0a180b6c9ebc93e87ba87a5293e94651cf31f45fbfe",
+    "LABEL_LOCK.json": "9e9bb6d35520628306d5069ec2bd04c027ab3c9d4d1021630ce65a623b77dbc7",
+    "LEFT36_SCORES.csv": "91ca10c8c121a102ed1746972832480c65b14c93e8406e283830fcf83799102f",
+    "LEFT36_STATES.csv": "ff4c365f052b4cc103beaed0e25af2a3163ebbea98f3358b71d423c2b8526c14",
+    "LEVEL_TOUCHES.csv": "53d7d7019f5c294607687ba5eab9ee711e45b962484e39992befe9d08176ae54",
+    "MODELS.joblib": "f43d69be74f60f1348d4583b5104deaad81bd7e7fe84efe1521467c3744d2c35",
+    "MODEL_DESIGN.json": "5cb3f86fcf3ae2a932eaff3a6dfbece30a32c87e91cc269585d5f6e71a05452b",
+    "NATIVE_LOCK.json": "1af16c53119aa5ed4d098971cfb8f7d8212b0d7b9253b4434d0d065d44df94bb",
+    "NATIVE_RESULTS.jsonl": "e1c9c3d135a12628e4be02496ee961c1f9d351bf72459cbf561d41ecc422194c",
+    "PAIRED.csv": "27344daef26356946244b92058406c858335f7bbc4b9f48cd2439227003c36a5",
+    "PAIRED_BOOK.csv": "3636266fe99bd593aa05bea2af71b05d9109a9b87efc5396d77c1aa7906ec0e0",
+    "PREFIXES.jsonl": "dd64108d93bd30f196de96096c51330307b717a1cc20f35a4ace442b54d08c2d",
+    "PROTOCOL.md": "ebf7c0fb30ac3067b96f85ad083b285bf892512d539f30d2ff3a035005a06680",
+    "QUOTE_TRACE.json": "cf8cf1ac0b90da16d45a8c8a66cbd6475a08f5c2f47d0ef79bd8dbea593812a5",
+    "REPORT.md": "9f5a46b40e4a6461bd831f7e865b4d12bc2b04cfd9999e3eb2820606ccb371d1",
+    "REPRODUCE.md": "9247e97c2f4bcb926930288228c9d1c530b66a9a5c4a8d639b34102f7a8c2e4a",
+    "ROSTER.parquet": "678565ba6fdefac862f7e43cf39abbf210b7fa2cbf9184a97bd1e1771962b030",
+    "SCORES.csv": "e0f13e5687880afdb355db609f0382c9326b774c453676e37e3490114cb8de8a",
+    "SCORE_LOCK.json": "670dad2da8632b3c5c57f0fefa3120ca9c1e3bc1581ff9df83b438cf229f36fa",
+    "STATES.parquet": "1be8c2c106594307282b46e5dce529206f764d535b4118c3affe3659223aaac9",
+    "TAPE_SOURCE.json": "4166b56911789729ddacc7d138219c84869a5214429cc05e84ead55baf6be902",
+    "TRAINING.json": "d603b2928bff2721c8b044ab5a71234560ffd0c8254f1420d02707c924f0e469",
+    "VERIFICATION.json": "3d5408a9512ee078352f0909296b2f563587e95d41b8899112e2f5efe3e99ed9",
+    "WATCH_LOCK.json": "4432a301582a0ff7b68cc5ac5cbc86547b36b3e6fbf7893b71f9b77e7752b1ea",
+    "native.py": "66ad68e6297030671365f6168b7f9e689db2531adc8cbf1cdd54367480247e9f",
+    "pre.py": "e0b87c4cbdc480075e030713ada96e7ec8963eb9fb2cff594ea29f6c562f5781",
+    "release.py": "6e34b2ae45dd8e2a8d5a872aafef7f208731958984c52ce46476ae1ce791f01d",
+    "score.py": "f5b7191d0cd714aab02f5d4fa7bc16548d940db7bd309be05f7204cd8b09c7c6",
+    "study.py": "9efab4918a40c808bd2622e537ee4c965d4a861e849c12888ff63554f0c1253c",
+    "verify.py": "98d318a71a0be78479c3aa18403c9e5edac1bb2bcad32a1f46cfad50aafd114e",
+    "watch.py": "9b0e52dd025ca96857d0cfc7afb0fc6443cfce554dafce147f0ce3913251c6b0",
+    "worker.py": "603ad6545d5cbc17bc02813a1f04994b29a82cf8138d52dc346e6af84dc7959c"
+  },
+  "observed_bytes": 8242765,
+  "observed_files": 48,
+  "parquet_with_date_stats": 3,
+  "parquet_with_uninterpreted_date_axis": [
+    "FIT_LABELS.parquet",
+    "LABELS.parquet",
+    "STATES.parquet"
+  ],
+  "scope": "Hash-verified local artifacts and parquet footer clock checks. Scientific decisions are in the adjacent review.",
+  "verified_declared_local_files": 47
+}

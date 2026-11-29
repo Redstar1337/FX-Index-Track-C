@@ -1,0 +1,11 @@
+{
+  "stage": "results",
+  "run": "20261129-061755-7cf51a94",
+  "shard": "a",
+  "model": "claude-opus-5",
+  "state": "completed",
+  "file": "OPUS_RESULTS.txt",
+  "sha256": "16ed60c4907559bceae02c59e1b0a4c2bdcf08e79ea5eff5c2dafd5fb49980b9",
+  "raw_sha256": "ed118cdc6a6f8968ca52e82aaaf1b509fcd92027b0e181fde33083b3939ad444",
+  "closed_utc": "2026-11-29T06:21:13.2523357Z"
+}

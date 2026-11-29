@@ -1,0 +1,20 @@
+{
+  "files": {
+    "PARENTS_USTech_5.parquet": "097dd3d8104e96af5a924861a3ef5a34e3b188bc9200a99c86fde0e373535c1d",
+    "PRIOR_USTech_5.parquet": "99a6432211557dfa064fe265ce42b21ed65cedad836679f2b3ec8dd346161e8d",
+    "PARENTS_USTech_15.parquet": "663a9afa63cfe29e846fa9120bede51bde5aa2d1b40f20614e1c1b0eb091c47e",
+    "PRIOR_USTech_15.parquet": "1c2312ab2fa0a8165e6649d53eff9492d9e5d9b89fb5e96d214a56b43c696302",
+    "SESSIONS_USTech.parquet": "98c46edeac820ab7d0a81db7813d99444c556299bf6852f0e9eb7c6a2ffe6b80",
+    "CLOCKS_USTech.parquet": "e858dadf21a2a8c24d791e93ab3ea590a7fa23a3703d3839665edf6bdad30b9c",
+    "PRIOR_ATLAS_USTech.parquet": "3b009e86d6bc4431200b4012d2b33dc653dcd8fe41481fb1fdd00f84c34d81eb",
+    "PRIOR_LEGS_USTech.parquet": "914ae844b7bc82567746e5146553ca5ef39fc1316dbe2228da94b23c8b7ff537"
+  },
+  "tape": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+  "max_decoded_minute": "2021-12-30T13:13:00+00:00",
+  "source": {
+    "leg_sources.py": "7f5b4feb26810a9a8d4f0215109917be001e878218ebe8cff5a5179e2cdc1865",
+    "leg_paths.py": "594faadebedf73816f6a0e3592d771f0e00dd2981d2b05fdb3690124f0375c69",
+    "leg_watch.py": "50941e1bbb528a376901b609728a2c304c3a128f65f233ae53832295ce9232d4"
+  },
+  "utc": "2026-11-29T05:55:55.906421+00:00"
+}

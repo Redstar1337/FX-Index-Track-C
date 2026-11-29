@@ -1,0 +1,205 @@
+{
+  "scope": "Post-score descriptive split of the existing matched dates. No population prevalence estimate or new fit.",
+  "rows": [
+    {
+      "market": "EURUSD",
+      "roster": "balanced",
+      "complete_pairs": 31,
+      "both_expanded": 7,
+      "only_event_expanded": 23,
+      "only_control_expanded": 0,
+      "event": {
+        "observed_expansion": 0.967741935483871,
+        "mean_price_forecast": 0.621690630628058,
+        "mean_calendar_forecast": 0.9348734910485147,
+        "price_brier": 0.1571687698480004,
+        "calendar_brier": 0.03100177544223314,
+        "brier_gain": 0.12616699440576726
+      },
+      "ordinary": {
+        "observed_expansion": 0.22580645161290322,
+        "mean_price_forecast": 0.3411566845254783,
+        "mean_calendar_forecast": 0.14856722971138156,
+        "price_brier": 0.1672052982745081,
+        "calendar_brier": 0.1649098463398147,
+        "brier_gain": 0.00229545193469341
+      },
+      "matched_brier_gain": 0.06423122317023033
+    },
+    {
+      "market": "EURUSD",
+      "roster": "calendar",
+      "complete_pairs": 31,
+      "both_expanded": 1,
+      "only_event_expanded": 29,
+      "only_control_expanded": 0,
+      "event": {
+        "observed_expansion": 0.967741935483871,
+        "mean_price_forecast": 0.621690630628058,
+        "mean_calendar_forecast": 0.9348734910485147,
+        "price_brier": 0.1571687698480004,
+        "calendar_brier": 0.03100177544223314,
+        "brier_gain": 0.12616699440576726
+      },
+      "ordinary": {
+        "observed_expansion": 0.03225806451612903,
+        "mean_price_forecast": 0.31681078283822733,
+        "mean_calendar_forecast": 0.15133832250134577,
+        "price_brier": 0.11900513325133853,
+        "calendar_brier": 0.04980064736130975,
+        "brier_gain": 0.06920448589002878
+      },
+      "matched_brier_gain": 0.09768574014789802
+    },
+    {
+      "market": "GBPUSD",
+      "roster": "balanced",
+      "complete_pairs": 27,
+      "both_expanded": 8,
+      "only_event_expanded": 18,
+      "only_control_expanded": 0,
+      "event": {
+        "observed_expansion": 0.9629629629629629,
+        "mean_price_forecast": 0.7285604688330622,
+        "mean_calendar_forecast": 0.9531456926769862,
+        "price_brier": 0.09032752650605726,
+        "calendar_brier": 0.034064086000143164,
+        "brier_gain": 0.05626344050591409
+      },
+      "ordinary": {
+        "observed_expansion": 0.2962962962962963,
+        "mean_price_forecast": 0.47723621013229073,
+        "mean_calendar_forecast": 0.2273125299890149,
+        "price_brier": 0.23071885899712186,
+        "calendar_brier": 0.20666700289417383,
+        "brier_gain": 0.02405185610294802
+      },
+      "matched_brier_gain": 0.040157648304431054
+    },
+    {
+      "market": "GBPUSD",
+      "roster": "calendar",
+      "complete_pairs": 27,
+      "both_expanded": 4,
+      "only_event_expanded": 22,
+      "only_control_expanded": 0,
+      "event": {
+        "observed_expansion": 0.9629629629629629,
+        "mean_price_forecast": 0.7305742060071038,
+        "mean_calendar_forecast": 0.9533479698034564,
+        "price_brier": 0.08960718026678445,
+        "calendar_brier": 0.03405202656197332,
+        "brier_gain": 0.05555515370481113
+      },
+      "ordinary": {
+        "observed_expansion": 0.14814814814814814,
+        "mean_price_forecast": 0.3972234126520813,
+        "mean_calendar_forecast": 0.20637296616805878,
+        "price_brier": 0.19856120199940822,
+        "calendar_brier": 0.12495152488728803,
+        "brier_gain": 0.07360967711212019
+      },
+      "matched_brier_gain": 0.06458241540846565
+    },
+    {
+      "market": "USA500",
+      "roster": "balanced",
+      "complete_pairs": 27,
+      "both_expanded": 9,
+      "only_event_expanded": 15,
+      "only_control_expanded": 0,
+      "event": {
+        "observed_expansion": 0.8888888888888888,
+        "mean_price_forecast": 0.5139212695632995,
+        "mean_calendar_forecast": 0.9420199373577937,
+        "price_brier": 0.24794625440676651,
+        "calendar_brier": 0.09871898541820512,
+        "brier_gain": 0.1492272689885614
+      },
+      "ordinary": {
+        "observed_expansion": 0.3333333333333333,
+        "mean_price_forecast": 0.5325877297050907,
+        "mean_calendar_forecast": 0.2740006790825983,
+        "price_brier": 0.24579220077191036,
+        "calendar_brier": 0.16985507103805506,
+        "brier_gain": 0.0759371297338553
+      },
+      "matched_brier_gain": 0.11258219936120835
+    },
+    {
+      "market": "USA500",
+      "roster": "calendar",
+      "complete_pairs": 28,
+      "both_expanded": 6,
+      "only_event_expanded": 19,
+      "only_control_expanded": 1,
+      "event": {
+        "observed_expansion": 0.8928571428571429,
+        "mean_price_forecast": 0.5125896689715669,
+        "mean_calendar_forecast": 0.9421188108807127,
+        "price_brier": 0.24795329876221753,
+        "calendar_brier": 0.09531379670822547,
+        "brier_gain": 0.15263950205399207
+      },
+      "ordinary": {
+        "observed_expansion": 0.25,
+        "mean_price_forecast": 0.531837769906564,
+        "mean_calendar_forecast": 0.27839681306705316,
+        "price_brier": 0.2832921688555518,
+        "calendar_brier": 0.1593569534736164,
+        "brier_gain": 0.12393521538193542
+      },
+      "matched_brier_gain": 0.13828735871796374
+    },
+    {
+      "market": "USTech",
+      "roster": "balanced",
+      "complete_pairs": 31,
+      "both_expanded": 11,
+      "only_event_expanded": 18,
+      "only_control_expanded": 0,
+      "event": {
+        "observed_expansion": 0.9354838709677419,
+        "mean_price_forecast": 0.4113332260099972,
+        "mean_calendar_forecast": 0.9328104394312889,
+        "price_brier": 0.3612372205364839,
+        "calendar_brier": 0.06227026590667976,
+        "brier_gain": 0.2989669546298041
+      },
+      "ordinary": {
+        "observed_expansion": 0.3548387096774194,
+        "mean_price_forecast": 0.4039837238605775,
+        "mean_calendar_forecast": 0.24285697494128003,
+        "price_brier": 0.21927128310772692,
+        "calendar_brier": 0.19533422626557212,
+        "brier_gain": 0.023937056842154802
+      },
+      "matched_brier_gain": 0.16145200573597945
+    },
+    {
+      "market": "USTech",
+      "roster": "calendar",
+      "complete_pairs": 31,
+      "both_expanded": 8,
+      "only_event_expanded": 21,
+      "only_control_expanded": 1,
+      "event": {
+        "observed_expansion": 0.9354838709677419,
+        "mean_price_forecast": 0.4113332260099972,
+        "mean_calendar_forecast": 0.9328104394312889,
+        "price_brier": 0.3612372205364839,
+        "calendar_brier": 0.06227026590667976,
+        "brier_gain": 0.2989669546298041
+      },
+      "ordinary": {
+        "observed_expansion": 0.2903225806451613,
+        "mean_price_forecast": 0.3992852897167897,
+        "mean_calendar_forecast": 0.2471700708761662,
+        "price_brier": 0.19931819411811663,
+        "calendar_brier": 0.1536866695217714,
+        "brier_gain": 0.04563152459634523
+      },
+      "matched_brier_gain": 0.17229923961307467
+    }
+  ]
+}

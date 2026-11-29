@@ -1,0 +1,19 @@
+{
+  "files": {
+    "BRIEF.md": "157efe83867aef9f89d5c0a10092efae6a1ac6f4832d1e97dde3420dbb516979",
+    "review_events.py": "72036e96684fce8c7f5733e6d22e393ba79f72580126fe38d21b461a68c05d9f"
+  },
+  "base_experiment_sha256": "4ac0a1d7edc09d311b82a446f33267b822fac758cc2f8efd89ff5da8b4b444d6",
+  "upstream_calendar_sha256": "4e95a84b6bbb8241e884c6cd18d477b14eac89ed68d66341428115295324445d",
+  "upstream_notice_audit_sha256": "43ba4adfb9f1adb2eae7fc06b3618686292de561a684429be86a583bee25c634",
+  "original_input_files": {
+    "PREFIX.parquet": "b82e681bfc79bb429d97a39aaa671558ba6fe4c567ba1f78c6c9f42ed805a091",
+    "EARLY_PATHS.parquet": "473ba012c7ac29910342ecf06e5d889307642dcce4f245a1afa8f8c4fecd3deb",
+    "MODELS.joblib": "2df0d0dd2ff65e50d659f67d5bee4f7117f754f6c385c68938a161dd3efb00a5",
+    "CALLS.parquet": "39f05c857743258b86ae6cc879e4fc549cebbeacd49c6ed1096e81e3be26d437",
+    "THRESHOLDS.csv": "16dbfa665573e02bfe9ebfb9056e3e217ab848cb84f7771eac4c04e577949372"
+  },
+  "earlier_regularization": 0.2,
+  "new_forward_outcomes_joined": 0,
+  "utc": "2026-11-29T12:21:16.616230+00:00"
+}

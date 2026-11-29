@@ -1,0 +1,26 @@
+{
+  "files": {
+    "PROTOCOL.md": "37e7020bb49a02285a130df803e68e61c3694c844336143ead1291e3a158a631",
+    "DESIGN_REVIEWS.json": "24f68958ee292e541fec502ca3aa2cf2fa005e6bc530d3ac2d75d89eb15898e1",
+    "OPUS_DESIGN.txt": "76e96454c2e4e2b782930d72abe132fd2e1563f8ad324143741b5c7614aa2e4d",
+    "FABLE_DESIGN.txt": "820066a87da6f43554d0c643052c839f2b0248af924c8d86823105770181520e"
+  },
+  "original_delivery": "91ed3026934a006f4c93bb77fb9d51ad8c878717c3c62cae960dd3acf8736c19",
+  "original_files": 119,
+  "new_forward_outcomes_joined": 0,
+  "claims": {
+    "EURUSD": [
+      "profit_log"
+    ],
+    "USA500": [
+      "short_brier"
+    ],
+    "USTech": [
+      "short_brier",
+      "down_pinball"
+    ]
+  },
+  "market_hours": "local",
+  "reserved_years_decoded": 0,
+  "utc": "2026-11-28T19:37:54.204591+00:00"
+}

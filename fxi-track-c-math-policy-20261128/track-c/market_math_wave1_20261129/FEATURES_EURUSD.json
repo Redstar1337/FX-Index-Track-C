@@ -1,0 +1,10 @@
+{
+  "files": {
+    "FEATURES_EURUSD_5.parquet": "adff858fb80dce47b5c502a9ffb4955b81b6c1d70e1103f68f6b76695ece792e",
+    "FEATURES_EURUSD_15.parquet": "ee8fef200961702d8b94253ca20c926263c8dea2a372d6b63663c09b10ca2494"
+  },
+  "tape": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+  "max_decoded": "2021-12-23T10:28:00+00:00",
+  "mode": "features",
+  "utc": "2026-11-29T09:34:23.693586+00:00"
+}

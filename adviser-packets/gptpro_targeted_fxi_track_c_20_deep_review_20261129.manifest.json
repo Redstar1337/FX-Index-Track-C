@@ -1,0 +1,2659 @@
+{
+  "name": "Track C · all twenty deeper experiments and review checks",
+  "format": 1,
+  "source_delivery_sha256": "75435827524ff91227a0f34a7b68104787eb277c75c33a303ba1273674ade498",
+  "source_repo_head": "10e4cf1c032222a519db8f633043fbed235f8baf",
+  "experiments": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "supplemental_directories": [
+    "physical_capacity_review",
+    "event_calendar_review",
+    "stack_solver_review",
+    "native_timing"
+  ],
+  "members": [
+    {
+      "path": "README_GPTPRO_CONTEXT.md",
+      "sha256": "ce30cbcfafebe0802a64f9233dbbf4fcb7e6d96c11a2ff7c8cffbc6c03cf7cf7",
+      "bytes": 2257,
+      "source": "New common reviewer material"
+    },
+    {
+      "path": "COMMON_BRIEF.md",
+      "sha256": "ff46b93d0bf0b099b4b35b30a80ac6f7783472df645692b28c952010f81d8d94",
+      "bytes": 2554,
+      "source": "New common reviewer material"
+    },
+    {
+      "path": "CURRENT/DELIVERY.json",
+      "sha256": "75435827524ff91227a0f34a7b68104787eb277c75c33a303ba1273674ade498",
+      "bytes": 34467,
+      "source": "Original verified master receipt"
+    },
+    {
+      "path": "CURRENT/RESULTS_20.csv",
+      "sha256": "be3d0afbb8f31a1476b4d4cfee2e14b3fdbb51bdcb41d83c24cc72546f0b6202",
+      "bytes": 13533,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/REPORT.md",
+      "sha256": "4c84ec26285ac71c3cc26940ebe16da8dde70864c50e89c485662c5cb482dc73",
+      "bytes": 11229,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/REVIEWS.md",
+      "sha256": "8255529677711b82bf36248f25af9a436b67f203fd967671c8ba86510611c525",
+      "bytes": 11859,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/ASSIGNMENTS.json",
+      "sha256": "54348af4b6aaa89006e6b5a9f97fbe2bd2bbc12d1977a24b43bc8fc1d3040841",
+      "bytes": 6220,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/BRIEF.md",
+      "sha256": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+      "bytes": 4051,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/REVIEW_STANDARD.md",
+      "sha256": "c640a9dacfeeb9f84555bdfbde23c0b141acdd7b72c042a67b51d0b3495da98b",
+      "bytes": 1599,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/REPRODUCE.md",
+      "sha256": "cfdb9f0e416b8759e355f8b4e0450ce696ab48ac1392dffa701ff7b7a900cf51",
+      "bytes": 4610,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/SOURCE_MAP.md",
+      "sha256": "1d7c638657eee22d47d0795e31ccf7f65b07e52031a9c36ded89c22328bf9eca",
+      "bytes": 2134,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/COORDINATION.md",
+      "sha256": "ee5e3688df31b3f25994f86c70370fa84f3b90adfa6c4cf7b8821ab3a331cbc1",
+      "bytes": 1231,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/FINAL_BATCH_INPUTS.md",
+      "sha256": "1f383234c3645c7e602314e01d09484f4fed2e8c0715b80dfbedac93512941cf",
+      "bytes": 3121,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/EW_SOURCE_USE.md",
+      "sha256": "6a28281522291d53d3b0b1c0231d853f1b45228282a7c3af9b95af06e43ff83f",
+      "bytes": 1632,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/PROJECT_FEATURE_AUDIT.json",
+      "sha256": "99c657e8cddd6ceb8883ed0a0f1c0fc73f03cacfd1bf22a5d309c018300ae2a5",
+      "bytes": 11308,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/NATIVE_SOURCE_AUDIT.json",
+      "sha256": "22bd16f6ea490a2106bfc219eba9c94e7869e48538d2a157a7c52ddd9b8e436f",
+      "bytes": 1415,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/REVIEW_FINDINGS.png",
+      "sha256": "6f75b4d84c5db39e0b0b1097b8065a8d4a1041cc956823ac4d0524b177d84d39",
+      "bytes": 119564,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/TIMING_AND_EXITS.png",
+      "sha256": "f4c0a92981f5d6c1f04f9906e51b397957a8f0a30ebe405cc7882b8205115787",
+      "bytes": 106917,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/check_batch_one.py",
+      "sha256": "f54b2e86c25799ba12c78aa6d0c22c853ecd33b3b8a920aebf61b2626ca8599c",
+      "bytes": 7584,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/check_batch_two.py",
+      "sha256": "7c85c585afacc3440e9f7dcf0dd95830d9508b6fff531ab9a0fc2ecf56954e2c",
+      "bytes": 6016,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/check_batch_three.py",
+      "sha256": "058b9e1d0e3fe7172b1b189e8b8c908d74fd049f964dc35d62e6ff5ff02e81fc",
+      "bytes": 6582,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/check_batch_four.py",
+      "sha256": "bc55e4b631032d73e1d6f7e9febe08b4b4a18f10d10c1f264e000dcdbfeca0f7",
+      "bytes": 10637,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/post_review_recount.py",
+      "sha256": "8c53cd4d35d98b9ec838fa1d53f19dc37ddd411b3b3e4c68415a41946c1091aa",
+      "bytes": 7069,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/verify_deep.py",
+      "sha256": "18407b8568a92705b417c36c482c532cb7c6eb38d8e11089749081fda38a7749",
+      "bytes": 3759,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/project_features.py",
+      "sha256": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+      "bytes": 3644,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/context_features.py",
+      "sha256": "6eba8327b69171fa73d67548931b8f6e805c2a953d36b85fde7bf5212c866fdf",
+      "bytes": 4090,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/native_sources.py",
+      "sha256": "35c74d12c90d581a7f45860a3ec62086f283acc15c682b00937a1cfd70252556",
+      "bytes": 3693,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/review_held_stack.py",
+      "sha256": "83ec93287847290f10f9b458cba06c2881ee4660b35a35a39fd4f32c680792b3",
+      "bytes": 2578,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/review_event_rates.py",
+      "sha256": "a9382eb6df528cfd9969c30730c2c937235420349375c1ec629f0e0febf008cf",
+      "bytes": 4989,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/OPUS_FINAL.txt",
+      "sha256": "b216840ef89b5a924919b6f558c7157a0e2cc8fd9c5efc9259cf16e8210f31d8",
+      "bytes": 5781,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/OPUS_DELTA.txt",
+      "sha256": "da68d9819509bc1a8daeb9bcc8c0accb8311a59f4ff4d097c592140a92cbe6c2",
+      "bytes": 1744,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/MATH_NUMERIC.json",
+      "sha256": "2245891587234135ec344eb073147ed9f9cd7146b602f3f2f7ce0c21ca0f3660",
+      "bytes": 2504,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/POST_REVIEW_CHECKS.json",
+      "sha256": "174591af846ba80127cc4e5a385c94ab7923c180ca5b0278f3e2ad3f01517f2f",
+      "bytes": 1770,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/BATCH_1.md",
+      "sha256": "8a472b1051d8050d5fcf5ed9d1be36e4466bca49f115a7902879ad511595df43",
+      "bytes": 4549,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/BATCH_2.md",
+      "sha256": "46bf3861f09603db87ec7ce70465ae6fa02e0f8d5cefe7982f3da185feddf9b0",
+      "bytes": 4572,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/BATCH_3.md",
+      "sha256": "fa3944fbbbd59e8aaf1011b9efd6e1b99152571fdaaa5d999ed939f3ad9164ce",
+      "bytes": 4576,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/BATCH_4.md",
+      "sha256": "ba94d2d0a825cd0e036b1ec5f212ca8c3b2fb20cb32eb0d0e67e01d724372724",
+      "bytes": 5338,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/01_RECOUNT.json",
+      "sha256": "7959f72e4117cf2e997c1643fa2fe52412dbeb6ab75557d67516feb9a724bd50",
+      "bytes": 953,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/02_RECOUNT.json",
+      "sha256": "043945076894ba052fe2512a2e0e5dca34d378397ee3dabd2891d0ea7249f933",
+      "bytes": 350,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/03_RECOUNT.json",
+      "sha256": "d9fef30b1101f1044f144d8e4ba7060a815c99181ca88d6d9e53b650994d4a18",
+      "bytes": 327,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/04_RECOUNT.json",
+      "sha256": "d58c0c64118efadc65d1fd5b16e9f6e695ecd00523b00e0dca087cd91f42ab28",
+      "bytes": 198,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/05_RECOUNT.json",
+      "sha256": "bfc0b348f6a6a6c450a79a422abd206139b736608aab7243edf3496155dc8ebb",
+      "bytes": 336,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/06_POST_RECOUNT.json",
+      "sha256": "7206021b9780a4113d3e4ecd2ab3b5262fc084b6cd1eb8cc2e7f6680506e9408",
+      "bytes": 3143,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/06_RECOUNT.json",
+      "sha256": "535b100615d4917e11514eae1f0ed211d97d642ad5ce28aa67ccb3205a558a02",
+      "bytes": 837,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/07_RECOUNT.json",
+      "sha256": "31f709bd9580d1774d75ca9f9a52340ea787bacafb2b68e91cb2c4ee352c570b",
+      "bytes": 605,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/08_POST_RECOUNT.json",
+      "sha256": "e580acbf1294faf83e58c95614d0e098733d87bd013b2765e9487b291f3b7cfc",
+      "bytes": 9149,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/08_RECOUNT.json",
+      "sha256": "ad80e810ada5be1f6bf3bda9ed9aeb73efb102622f99d85a8ac6b6d03de521ea",
+      "bytes": 825,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/09_RECOUNT.json",
+      "sha256": "52f4a548a52c71eeb132223287c05fa7f85b60d285d1adb624ddc909f986a0b7",
+      "bytes": 371,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/10_RECOUNT.json",
+      "sha256": "3523317442fae71f1ac2c5f9c4275ad67dd1b29e6b72946a12f8a8854e6f6496",
+      "bytes": 499,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/11_RECOUNT.json",
+      "sha256": "fbd7bdd9c851b3414a830530c339f2e8fee885323118c75d1df78ef6b14ee032",
+      "bytes": 575,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/12_RECOUNT.json",
+      "sha256": "7ea1013fca5103b010a1360921062bdcafdd19e99dbc1f3b5693bf3629a5cdfe",
+      "bytes": 624,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/13_RECOUNT.json",
+      "sha256": "a55559f1f7ed8398a92041feb005626b3822a211a7e5955f0366701e806fd748",
+      "bytes": 491,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/14_RECOUNT.json",
+      "sha256": "c2adee8c99acc96aedc411c7bfaab1eb012544e17f19c676f512f3cff5a32740",
+      "bytes": 11356,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/15_RECOUNT.json",
+      "sha256": "b9ad22bb16b6787f7f7e3701ff52ba3396263409169709b979610b07e9d2ee2f",
+      "bytes": 772,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/16_RECOUNT.json",
+      "sha256": "ac1a28c114146f512439ba0a1378eea5d86160905913ace605116c3fbc3edde3",
+      "bytes": 161,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/17_POST_RECOUNT.json",
+      "sha256": "6a3a0332852fdfa0923e3ea0c9527deb792d8dc9cc840bb1a4f1cb7c3c6864e3",
+      "bytes": 6602,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/17_RECOUNT.json",
+      "sha256": "4f987a72dc5b04571f45a27b0cda8379c8f587bf9ae122c2418c0a86b741ae08",
+      "bytes": 1922,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/18_RECOUNT.json",
+      "sha256": "f93b51cb59a3b883b90f5f066acf34684c8c6fd635f6b731ed4285e7f014a1cf",
+      "bytes": 828,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/19_RECOUNT.json",
+      "sha256": "1bf65a4209d80ffdca7d4b4e22c73bda95a8b70c6ead263e73c3f7a10e798c92",
+      "bytes": 1256,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/reviews/20_RECOUNT.json",
+      "sha256": "2dc09cf40b2a7c8cdba66a9145d65ac94b5be81324ba311af37bc1f34fb79f15",
+      "bytes": 500,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/PROTOCOL.md",
+      "sha256": "ccf1d47551278efdb70b7fda44e7b5e4e9e8b605f8f15c744746ec76506ca461",
+      "bytes": 7825,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/REPORT.md",
+      "sha256": "0098ff3cac4ff027fc8a5f7531d11a064bdb5ffe99843c8fcad0f323e6a9dbf3",
+      "bytes": 6077,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/DELIVERY.json",
+      "sha256": "d89032eeed2d339243fdd1386fa285d762c41872dfb7561558f071abe7b2ccc7",
+      "bytes": 10095,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/ENTRY_BOOKS.csv",
+      "sha256": "84cb0d138c0427412838b5192dd9af657888031ca9030c10f3034991cafd800e",
+      "bytes": 19928,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/HELD_BOOKS.csv",
+      "sha256": "88bdbca66da5d054eff83e25c279990aaa9400449c0a881e9527210ddc18d460",
+      "bytes": 35389,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/MATCHED_CONTRASTS.csv",
+      "sha256": "f6b9c85f0e41b6978158e94a2e01182e8147ae1c40ae6f1928bec18b916df733",
+      "bytes": 40652,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/ENTRY_FORECASTS.csv",
+      "sha256": "9411b71c8de9e0841a1817daf3e8d14e948b7413272c9524e4a698e2ccbee03f",
+      "bytes": 12624,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/HELD_FORECASTS.csv",
+      "sha256": "eff3187091a39e0f01a218bb354ab020709d3275a133f9e55e54620e892d3ac5",
+      "bytes": 10875,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/grade.py",
+      "sha256": "01fd7ae551a0ca51fe5b4085f21c78ded26aa31980dabaeafee84532083fb3b7",
+      "bytes": 1023,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/readback.py",
+      "sha256": "feb133cf74eaa30b1635043d8eb9a9b51c1f936d4afdc0b9680b1ae4882be6bf",
+      "bytes": 10043,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/run.py",
+      "sha256": "4fb26777bc892901720f7dd0001aadbdc81efc653593f09db2dde69e54cfc315",
+      "bytes": 2543,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/setup_free.py",
+      "sha256": "cab6ea8a473c30bafc2e9b4219b30217a5898c18552f618ae8372d16d02683fe",
+      "bytes": 901,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/study_data.py",
+      "sha256": "8e788d61d9c1693b5b8dc33fa803cdc122000887e3d58120e818731b4351d497",
+      "bytes": 14190,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/study_models.py",
+      "sha256": "e827bf0124dd4f90b0af9a90c9afb65bd0173a615bb34e2dbcea7c987a04d6aa",
+      "bytes": 5688,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/study_paths.py",
+      "sha256": "3e7fb70a910e4b9ece150a3a2d870ef01d0f5804ce330a405f0409879d4a09ee",
+      "bytes": 15604,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/01_setup_free/study_score.py",
+      "sha256": "e588ca20d57001c198ed327ebeb6cd7eb626d2ca3dcef324dc3249505257b342",
+      "bytes": 16063,
+      "source": "Original study 01 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/PROTOCOL.md",
+      "sha256": "9ca06d2d2a2aecb8f846aa5d29d74f1c970de471f665cbfb48f06c81aceddb1a",
+      "bytes": 7188,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/REPORT.md",
+      "sha256": "dff11a8d908e0ddcba487a4d6521d2f396e9adb446343bb37d345e4f40618297",
+      "bytes": 5184,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/DELIVERY.json",
+      "sha256": "a0f23876a65b1d2867b421d40a3e50db557056aa07e285aeaeed378f5f91093e",
+      "bytes": 16743,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/PAIRED.csv",
+      "sha256": "42aa7351a3965c172fe737ff787eebfd5b95cde5c9e192d5fbff982ae644b0dd",
+      "bytes": 576480,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/PRIOR_MATCH.csv",
+      "sha256": "4278ba2e1191c28c66c2ccedea78be639406d96cb24e51df7f6add49602ff718",
+      "bytes": 1581,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/SCORECARD.csv",
+      "sha256": "70180a74781bfa8bfe594764c5456f1ad720f4086f0919cb913755a7726952cd",
+      "bytes": 438310,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/SHARED_PAIRED.csv",
+      "sha256": "6292cae4810a7f92c667b163e6aed282717b2b2e9295b71faa823a68f2982e49",
+      "bytes": 811352,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/SHARED_SUPPORT.csv",
+      "sha256": "3a0e06322de002a8d4f89d1e056971a09130d61fe32c7ddcccc3d6d0f7bbf3f1",
+      "bytes": 3334,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/SUPPORT.csv",
+      "sha256": "39363df9d67f7ea41ef1305c268f49129cb5087e88ef56ab10c7412255c2e807",
+      "bytes": 16612,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/DAILY_SENSITIVITY.csv",
+      "sha256": "321f9351dd0f8445a031e403548ec942c5e454ed07a70e51484283183277191c",
+      "bytes": 97347,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/memory_data.py",
+      "sha256": "3f8a9aa7ec92c958ec950f0c7c45a08a387b608e34e78f08b958d9b9c1773403",
+      "bytes": 19415,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/memory_fit.py",
+      "sha256": "fb93caae9f927fa46b998c8e4529e1a819cf59e8cfe36b9fa0375ecfc20f3755",
+      "bytes": 19126,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/memory_score.py",
+      "sha256": "42bd404eddc6d4635f8619ea7291385d6df8bf820a997e8568d96cb3aa5e242c",
+      "bytes": 23924,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/02_memory/memory_verify.py",
+      "sha256": "bc86bb7ef999abb77cbdef41031bdb8d2231062a94988a3232934b2174d34c81",
+      "bytes": 7359,
+      "source": "Original study 02 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/PROTOCOL.md",
+      "sha256": "b05fecb0a34bd973f6fa020b1acbdbf7f0f5c48973556512cc77b6beb9a9eefb",
+      "bytes": 5203,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/REPORT.md",
+      "sha256": "afdd9ca4de725a9c6c7e54a2b30e7899a980f76547e07f827157a8333b234d60",
+      "bytes": 4792,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/DELIVERY.json",
+      "sha256": "658c72ee69af5b8627f35bef903e0e041f5a424a69071483676c132efae7e19d",
+      "bytes": 19649,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/COVERAGE.csv",
+      "sha256": "e114692f38c8dee7b7e2a65f40ac0232b75b28486cf62cea7dfecd57d1d81913",
+      "bytes": 16222,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/PAIRED.csv",
+      "sha256": "c5dae6c52d64abd08f310da53af178e6f9dc2e5e3da2928d95ef0d1ec8354e56",
+      "bytes": 442557,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/PRIOR_USTECH.csv",
+      "sha256": "5b3ce4fa0b440a507ab7bb376a32ea7159652237513511c5019fc56458bbf1c9",
+      "bytes": 1474,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/SCORECARD.csv",
+      "sha256": "b9bd1507fc12aac642d996021b2195e8931de2c8da6d8659d1b52f87d425d718",
+      "bytes": 484627,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/US_MATCH.csv",
+      "sha256": "0ca6792f93301c8ecad62aa2d01226aeb669b3bbdb0ac55ca45024964df9be98",
+      "bytes": 183,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/WEEKLY_SUPPORT.csv",
+      "sha256": "0453b292b95ce5302f617b9816cec0f9ad419cac749521dc3c63463110b1d5d8",
+      "bytes": 2668,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/range_fit.py",
+      "sha256": "130a9a3c8e0c2b2793ebd3207b9da3837912d0cc9c7da7b39b131573809292f2",
+      "bytes": 13017,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/range_inputs.py",
+      "sha256": "027f46a7ad809e4800303a29749714d7c31353d443a268a0425be1494b636dad",
+      "bytes": 22123,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/range_score.py",
+      "sha256": "962ed644176be4fe79e1db26f562a06d44fd9eaf1948b1e3d6d565eca9dd3060",
+      "bytes": 17384,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/03_range/verify.py",
+      "sha256": "32f4a6bae5444b83e0a42f9fec671d75e31e07428710a6ae7c1a1736911c2218",
+      "bytes": 4077,
+      "source": "Original study 03 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/PROTOCOL.md",
+      "sha256": "3c7a6b86c039fb1f08d0ee7640777cf511147257ff56034342bd09b4b031867d",
+      "bytes": 11082,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/REPORT.md",
+      "sha256": "e7409c92b7778ed0a775fb27751ec6ff44b860e41c8f6ef27e2bd0e59c4fe3d8",
+      "bytes": 8518,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/DELIVERY.json",
+      "sha256": "7ab1910bafe6742a500af4bc9dc54a68a8ce3756cfe6322912ae419a7f042c43",
+      "bytes": 4943,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/CALIBRATION.csv",
+      "sha256": "8e7223548192a24f215f8a76d1b2f2667a0229832fc2b7aa82ec4afeb7efe225",
+      "bytes": 290473,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/CONTRASTS.csv",
+      "sha256": "3f11a53cabc44f615e237647cba00e6f167591ee26c9dcf3800c7f5a3ca9bee3",
+      "bytes": 134071,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/PRIMARY_INTERVALS.csv",
+      "sha256": "95363626af9aeaecb4db3735601404cc9278a8652a66ddb869c3733fe01440a8",
+      "bytes": 49018,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/SCORECARD.csv",
+      "sha256": "dcd6ebacab58b68ae3aa4f30d76435bf1f8322908ad5c06786172b9e98981198",
+      "bytes": 866626,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/SUPPORT.csv",
+      "sha256": "64bf0141153d257176756a0abcc169ef002684d6a24faba409ea7afb1ce8403d",
+      "bytes": 2944,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/TERMINAL.csv",
+      "sha256": "cd5e9bf6a47f3e482e1daf08c86f419a602fdeb2576c01d5ec9db95bf9b34e3d",
+      "bytes": 19536,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/TIMING.csv",
+      "sha256": "8e1364ad5a9ed04fc7f010226a41bea29dc367cb2b4867eafec52d85046d6177",
+      "bytes": 22535,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/fit_remaining.py",
+      "sha256": "d3e84a584136e0c0b90c2c709cccdf1f7b9b9f738af7917fb807fda88b01971c",
+      "bytes": 9842,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/path_bounds.py",
+      "sha256": "b7a3fb9d2a1f53695fb8d52bed71378a8c81bbaa0b45b4e71e9ea57c2739448f",
+      "bytes": 5350,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/remaining_adr.py",
+      "sha256": "78ba2fbc6d60895208e8b3b33495987d2216340d310db9c9537c40329ea2cfaa",
+      "bytes": 9872,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/score_remaining.py",
+      "sha256": "f338d502a7620e35b314dfbe86f70de11ff6b3dbf760a7af1905506eb2666da9",
+      "bytes": 11681,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/04_remaining_adr/verify_remaining.py",
+      "sha256": "5971e9e33637cdb237fa51c9d1f0cc3188ab6e7dd67a873d04bb65c43d4758cf",
+      "bytes": 15641,
+      "source": "Original study 04 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/PROTOCOL.md",
+      "sha256": "77d3401e09ace3aead3c6143ffa86b3a75c8003a870c6b6cd468ea29aa02ab2b",
+      "bytes": 8749,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/REPORT.md",
+      "sha256": "c3e3c647b4caeffff153c3bc4eae4e9e747f722fc33f93fd59cd204c077e0d89",
+      "bytes": 6846,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/DELIVERY.json",
+      "sha256": "bee41d761cec6c99ecd8e101ba60d2f48c71439fb409ff33568ef14cff044ec7",
+      "bytes": 2600,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/CALIBRATION.csv",
+      "sha256": "aac09362891b0f58875527569fbe292470a9479756e883194a29ee8498f9ecf2",
+      "bytes": 555059,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/CONTRASTS.csv",
+      "sha256": "8889b1e0b88b7d687e0f21cc44ca1a79db4b639270ff1c0463d1c98df64e5e25",
+      "bytes": 290303,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/EXTENSIONS.csv",
+      "sha256": "e1a6e592222c24bc007bc57f84c3149a6b83b307da9d4aec881e117806499492",
+      "bytes": 423082,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/PRIMARY_INTERVALS.csv",
+      "sha256": "9bfa8fe1cdb299ff4a09484ba0e7db4ffd57b4a52202e962a868d8f25cb538fd",
+      "bytes": 51764,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/SCORECARD.csv",
+      "sha256": "d0f084b58ac0088a1b527a908a047074d93dc689ff6d4174fbfb792f64cc87e6",
+      "bytes": 2526850,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/SUPPORT.csv",
+      "sha256": "684171f070dcde6b3e33f051277f72166be012e953214148af8e732552a2cfe1",
+      "bytes": 212041,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/TRAINING.csv",
+      "sha256": "d2168fe7799f6005d71b8f77aefa2f76a5289e3c4aa357711766b44071d02282",
+      "bytes": 137510,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/verify_weekly.py",
+      "sha256": "105bda50bf6aa5e3bdca463539270156a03c21c702fff055240fa7378c3b1a38",
+      "bytes": 11252,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/weekly_data.py",
+      "sha256": "4300cb00cfc49f5960b360c1087c70f1d660ba1f47f469ed24455762be58ef97",
+      "bytes": 21673,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/weekly_fit.py",
+      "sha256": "07b9870908a7f4035539af4ca550702c1f8c7c7c7ad61b0437305f5d89f64f38",
+      "bytes": 7083,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/05_weekly/weekly_score.py",
+      "sha256": "7bddeda967ead044eb1a51458d64802a7074c6dc817c2c57932f301c5db59bc1",
+      "bytes": 9349,
+      "source": "Original study 05 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/PROTOCOL.md",
+      "sha256": "9b14a7e185ebbb032beb0829e91e5fcb94ed48a851390590b1df21ae78d647cd",
+      "bytes": 7206,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/REPORT.md",
+      "sha256": "4f9d019806377bccd6cf47f572bdc45dcc0ecad864c28f65f620733d6b143989",
+      "bytes": 6321,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/DELIVERY.json",
+      "sha256": "9df4bb2a44ae0b9184dfcc4aa8b006df2063fd3cbdf9da53377685d81ac527b9",
+      "bytes": 5909,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/CALIBRATION_SUMMARY.csv",
+      "sha256": "8467e745884843464bf7e3d096ae0267fad36b281acaf74cea6d328ff206c8fd",
+      "bytes": 246291,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/COHERENCE.csv",
+      "sha256": "3bb8c7dbede91a95bb3b3314c8db52115e1ea04cbf210796ae744a635a8db077",
+      "bytes": 29884,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/COVERAGE.csv",
+      "sha256": "eba5138deb6c3ba53a6f7fca4975b8a7cff4fd6c6167c2361b0329e2b23c1445",
+      "bytes": 24980,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/DAILY_SCORES.csv",
+      "sha256": "0a7202045442bed0b4567438a6512cf393d296da8df9fcd4093ad22f93934dda",
+      "bytes": 12467,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/PAIRED_NATIVE.csv",
+      "sha256": "97fb334a3642ae7818271a2ababde77eb69cbf5b03dcadcdc5a25567344f38e2",
+      "bytes": 26483,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/PAIRED_PHYSICAL.csv",
+      "sha256": "c442d63096674b6c89971c9a6490b41684c6f7c0999f2c746c5d41746d5e72d3",
+      "bytes": 307577,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/SCORES.csv",
+      "sha256": "4a189fffaed28c9cab508c0e3dea2e65f337b62a9834b521083e23a6970bbb79",
+      "bytes": 640917,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/daily.py",
+      "sha256": "16ae4017cf4769dbed447a681fa6a0b35f2dd1f4f20ac4974313729b40a7450c",
+      "bytes": 5839,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/experiment.py",
+      "sha256": "e0eb3bf7ea08f499d949a3651a58565d4eee40fab29cf70df633ba6664e18078",
+      "bytes": 13712,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/market.py",
+      "sha256": "357b2691a63f73145a094b9f752f99eaa93be975c18c2eb1987e6b172778e265",
+      "bytes": 12841,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/physics.py",
+      "sha256": "67737b7fa9836c568f7d1397b769448b393c84874de1d069ae01a2b90ffc3496",
+      "bytes": 5010,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/release.py",
+      "sha256": "0dc331d03ffd40973337ca8eacd53ffd1750c68564f30bc07ba6cf409417e58c",
+      "bytes": 1506,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/score.py",
+      "sha256": "cba8de454221ad396f830ea485d5a62512d3bef559ed1fea72fb9f1d14c517c1",
+      "bytes": 9074,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/staged.py",
+      "sha256": "1358b616d30ef813712a327dd8092d560949483442cf2c0bcb1f79a2747d8e24",
+      "bytes": 1215,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/staged_v2.py",
+      "sha256": "b83502a436e1be33bc47b7cbe702bba2c4cb580cbbc5e214134956ede94a6a45",
+      "bytes": 1119,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/06_physical_probability/verify.py",
+      "sha256": "325b3eb5248ba6db4edb3b0c09af912b8fab29622a0f20ed7e2319702b4923c4",
+      "bytes": 4997,
+      "source": "Original study 06 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/PROTOCOL.md",
+      "sha256": "520ff0f2af7a012dda6e872e1ece41a2d7daed4f19409b84037ac8449c88aebb",
+      "bytes": 8588,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/REPORT.md",
+      "sha256": "a460fe3e8b376c01a255106eee4dfed3ddba3e431452a1056600f279be7e02c0",
+      "bytes": 6987,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/DELIVERY.json",
+      "sha256": "45d3c13f1a5c320dc56a9d863fc8c1cec3305a216017bebbf87240a0551268f9",
+      "bytes": 4534,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/CALIBRATION_SUMMARY.csv",
+      "sha256": "a3626755808ccb6233451fb439c0d0bbb9c9a86611b8a18d5a2b70a40952b6e8",
+      "bytes": 111433,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/COVERAGE.csv",
+      "sha256": "b5519f78d0b10b7cbff76fcb6b574ca0e44dd1ac6e88ff58cdbd36dfaacd4525",
+      "bytes": 4118,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/ECONOMICS.csv",
+      "sha256": "4fecc1699aff5c073cb6791fff844eceb11749b1e76909dec127274fb43f5e0d",
+      "bytes": 66326,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/PAIRED_ECONOMICS.csv",
+      "sha256": "f3ec8e2e42f40356c76a2c793ed15de47052407c8d60f890c8daea17c5f346bc",
+      "bytes": 8369,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/PAIRED_TIMING.csv",
+      "sha256": "4f060f0389c11561795b0929a8c058d4dafdd95f9b1917dc4c49631e6c327a2f",
+      "bytes": 276313,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/SCORECARD.csv",
+      "sha256": "cb94d2abd9f44a0ccd39ae4d517f221a13b954a403bee2fc8aefe8ba0cffc56f",
+      "bytes": 283729,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/issue.py",
+      "sha256": "7e7c1f5a79234b32c6498efe9dbf2c717a635f84624bc2ab81f13b01f27f08f6",
+      "bytes": 2788,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/prefix_audit.py",
+      "sha256": "1612a889b927b48a0270c7af9054933f06919151d5f79bf256024c1e8a78500a",
+      "bytes": 3605,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/release.py",
+      "sha256": "83e2ab7ae122b8faf8042da7bf6a32aa93f98bb9a8421023bb727cd895d38c79",
+      "bytes": 1440,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/run.py",
+      "sha256": "d0177d55b8d1fdc7b9875522d6a75f5d43815afa0e292f3ba0a518d9af02a3f7",
+      "bytes": 26833,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/score.py",
+      "sha256": "addfda1795d6e517b62f018d18b87116bb687e3b9c5ff4bdb7937ef9c4580bd0",
+      "bytes": 19738,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/07_hazard/verify.py",
+      "sha256": "b20d49299bb5f19c910206af8530b0712afacf95691930fcc8b0b7d02948f763",
+      "bytes": 4934,
+      "source": "Original study 07 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/PROTOCOL.md",
+      "sha256": "c4e3c2517f5637c3896a5814ef9437d877b152820a364af54ac550323d2b48d0",
+      "bytes": 6237,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/REPORT.md",
+      "sha256": "f33cf77e10326b922595aa73a311c78e236ef280569d1384618ae25e95b000d5",
+      "bytes": 6775,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/DELIVERY.json",
+      "sha256": "4ac0a1d7edc09d311b82a446f33267b822fac758cc2f8efd89ff5da8b4b444d6",
+      "bytes": 2259,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/COMPARISONS.csv",
+      "sha256": "5cc9bb6c78a19e55c3f4b94e1479c26c44e2c5d1ec05a8aa09e03c3e58222d66",
+      "bytes": 936080,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/COVERAGE.csv",
+      "sha256": "0a5b1d74f7aa6bf1b3f7a2a5e5674b35ae77a1b9c444cfbd6a1b6948a0714e2c",
+      "bytes": 40636,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/FIT_SUPPORT.csv",
+      "sha256": "ba1487319b72b8242f1a7c891af89e15ad65196c6796fccdf1fd23edd1a0b094",
+      "bytes": 3565,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/OBSERVED_RESPONSE.csv",
+      "sha256": "3060052d45b758ffa130549e7e51b83d7fc1d8540b79e24340eb9ac56207c668",
+      "bytes": 15724,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/PRIOR_POWER.csv",
+      "sha256": "b4dd073575a746552ee8e5b80f99c534708990348d161797a48c1c8105a2da69",
+      "bytes": 1964,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/SCORES.csv",
+      "sha256": "4c9c955679132ae6b8ea9e27ed1e16d6e85170e4ddf36b78139ab185f4984609",
+      "bytes": 1141303,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/THRESHOLDS.csv",
+      "sha256": "16dbfa665573e02bfe9ebfb9056e3e217ab848cb84f7771eac4c04e577949372",
+      "bytes": 1686,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/build_events.py",
+      "sha256": "49e05cb326ef1bb8799063e6a4a0c5aa205be7c235a42e04813ddadfdc224d99",
+      "bytes": 17336,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/model_events.py",
+      "sha256": "ac687dd159059690c3e72dedc9561c0a317dc15de00bcd6c0599d0c65796fa38",
+      "bytes": 15505,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/score_events.py",
+      "sha256": "bd3840434128506d370aaf1d603e8fe8e7a4a08d3c5d0621bb2a811a3cbe23c9",
+      "bytes": 16228,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/08_events/verify_events.py",
+      "sha256": "bc18396d6c9087b99c3a18a00f824edbf7201d4844793a66861f46dec28456fd",
+      "bytes": 10803,
+      "source": "Original study 08 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/PROTOCOL.md",
+      "sha256": "8703a70e9e22ac22c5ea373b0bf120455d01bb19820509ac7665af1c83b11384",
+      "bytes": 7345,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/REPORT.md",
+      "sha256": "807edc25f8e8a77001c2c1a8e0a947820191f6d5fc5b75cf8a235d320a8586f9",
+      "bytes": 5192,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/DELIVERY.json",
+      "sha256": "f1eb00e7e55c4b158b90505c72ae3ffdacf452f1dc32471da13d0a02c3d8cb6e",
+      "bytes": 12175,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/BOOK_SCORES.csv",
+      "sha256": "24fb4213920fecfadd96301ee5751ef2dff2ad8da0aa727cb762856b65e4ead5",
+      "bytes": 48582,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/CLOCK_SUPPORT.csv",
+      "sha256": "b9e861000573a8530616237765e24c655cb87b417f26264001849a01521da658",
+      "bytes": 2988,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/FORECAST_SCORES.csv",
+      "sha256": "0f8f01bb61c4cdc8dda2cb28db1f1cf1523bafa5becc5b16299e36d30832845f",
+      "bytes": 66264,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/MATCHED_CONTRASTS.csv",
+      "sha256": "20fb9be6ddf4eb4cb9fec0efae35d2c9ad5844938628de9b80c31e5baca81647",
+      "bytes": 78751,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/WATCH_COVERAGE.csv",
+      "sha256": "5de353b00b369a980ec8a3cb58868c3b449568aade51c3d03d9c82c4d656f0b9",
+      "bytes": 397148,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/level_data.py",
+      "sha256": "8c55dfc8685be070fce01c5bda986d96c2a1737e5b551cc56d9296992a200cba",
+      "bytes": 16432,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/level_models.py",
+      "sha256": "10daee0a5d7e318d84569577b83143f6ccb2b6de2f20b0474e42f15b8c1813a0",
+      "bytes": 8659,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/level_readback.py",
+      "sha256": "e1474b9c04e0891e0f0eae46d042813397edbb16e76f17b971b425f7a7d1e58c",
+      "bytes": 9160,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/level_score.py",
+      "sha256": "9e290adef375ac6c85deb6012e5fb9feaa899efc80f4e67e9105d44442fc0ac0",
+      "bytes": 13493,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/09_levels/levels.py",
+      "sha256": "a6496f2d76d42c078a51d3d844ddda82b7c3b005ff38e998cf48d394b329f5bc",
+      "bytes": 1517,
+      "source": "Original study 09 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/PROTOCOL.md",
+      "sha256": "8f4f49abea2edd2a7b41c6162956d3d92df0b7bf4b113a8b303d8ed4ba016e38",
+      "bytes": 8286,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/REPORT.md",
+      "sha256": "a70f0f9305992c1ed42f4c545aff45a43fcf91fdaffac3336ae19a3f57015065",
+      "bytes": 6976,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/DELIVERY.json",
+      "sha256": "9a687dc7d6f091b5041e33647fe6ccfcbfb0d83ea65d0e749292e3a541f3fae9",
+      "bytes": 7018,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/ACTIONS.csv",
+      "sha256": "217905663cc36113ced25ade6f7f664b7b409ed118b24695b53120917bf1c88a",
+      "bytes": 38066,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/CALIBRATION.csv",
+      "sha256": "96a25c80b086c3d6b7445932dc1f41c38e312f91c940a846ab7bf57539d4d833",
+      "bytes": 168767,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/CONTRASTS.csv",
+      "sha256": "2c5e8336ef59515eea33788d9565f80181319d754bd80c786cf4c49e586a25b6",
+      "bytes": 83000,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/DISPOSITION.csv",
+      "sha256": "899ae269726580c111eb3db19a711ead31fbd03affd891d68cfbd14692a7fcb2",
+      "bytes": 352,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/ECONOMIC_INTERVALS.csv",
+      "sha256": "c2f0cb63bef8799898694631524b02ccaa25f8f28db97ff7e4060762fe5d68b0",
+      "bytes": 14884,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/FEATURE_SUPPORT.csv",
+      "sha256": "02267e9e6963d208c9ef4b88dacb0f8415d468a15a7e1a2e1e6c1a43eb57f6a0",
+      "bytes": 3651,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/GRID_VISITS.csv",
+      "sha256": "da5eb16f847534bcdb0240ec24a85a3bdebaaa6bdea6275f0f3f0abf424ae19c",
+      "bytes": 15770,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/PRIMARY_INTERVALS.csv",
+      "sha256": "e009b807ea9bc76c505be98e15dde6db496a52d1b14de10457163abaac532ab5",
+      "bytes": 42999,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/SCORECARD.csv",
+      "sha256": "d3ca4eb071bf7c68ddb1093795e2d14c9be76e22d26948c149cc7f54aaeaedb2",
+      "bytes": 87560,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/SUPPORT.csv",
+      "sha256": "eedfc924d9a6863fc3635acf184854eed03b660532d6347518c18db89a4bf188",
+      "bytes": 2582,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/fibonacci_data.py",
+      "sha256": "4d7fed7fe445b0a5900662b60f6ba8eb2b6d4855a3b5074805ca943e21a27fc9",
+      "bytes": 15239,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/fibonacci_fit.py",
+      "sha256": "3e513fd58efb3c3031c437dbee0ec6052aefb7efa3213d88de1a1c8adb8ccf1e",
+      "bytes": 9880,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/fibonacci_score.py",
+      "sha256": "217bf2f84ccc620fa512157ebe12132fc992ab28f8c3df97419f2d4a9e4ec853",
+      "bytes": 12480,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/10_fibonacci/verify_fibonacci.py",
+      "sha256": "cf7c2c66e97a9ba4ced6f9583bbe0ce1cfe9d8724daf8ae524411f5063033445",
+      "bytes": 16291,
+      "source": "Original study 10 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/PROTOCOL.md",
+      "sha256": "ebf7c0fb30ac3067b96f85ad083b285bf892512d539f30d2ff3a035005a06680",
+      "bytes": 6896,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/REPORT.md",
+      "sha256": "9f5a46b40e4a6461bd831f7e865b4d12bc2b04cfd9999e3eb2820606ccb371d1",
+      "bytes": 5282,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/DELIVERY.json",
+      "sha256": "4322b20425172fd867393be6a670713971ebc3224a43f4c3e4b95cc53b25ce07",
+      "bytes": 4553,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/COVERAGE.csv",
+      "sha256": "352f7332f1e6a5a96b3e2be59e087e0128f588ce22e7936ba1e884bb29dc89c0",
+      "bytes": 2619,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/ECONOMICS.csv",
+      "sha256": "058d081e0aa16aa94be6973dd101aefb4f51cd8554d44142626042005da5fe27",
+      "bytes": 38085,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/FIT_COVERAGE.csv",
+      "sha256": "b957a2cc1175a2f71f24c48aee35c890185957327daa1f166093410e3ac2b936",
+      "bytes": 624,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/LEFT36_SCORES.csv",
+      "sha256": "91ca10c8c121a102ed1746972832480c65b14c93e8406e283830fcf83799102f",
+      "bytes": 3217,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/PAIRED.csv",
+      "sha256": "27344daef26356946244b92058406c858335f7bbc4b9f48cd2439227003c36a5",
+      "bytes": 64579,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/PAIRED_BOOK.csv",
+      "sha256": "3636266fe99bd593aa05bea2af71b05d9109a9b87efc5396d77c1aa7906ec0e0",
+      "bytes": 9982,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/SCORES.csv",
+      "sha256": "e0f13e5687880afdb355db609f0382c9326b774c453676e37e3490114cb8de8a",
+      "bytes": 60036,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/native.py",
+      "sha256": "66ad68e6297030671365f6168b7f9e689db2531adc8cbf1cdd54367480247e9f",
+      "bytes": 4184,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/pre.py",
+      "sha256": "e0b87c4cbdc480075e030713ada96e7ec8963eb9fb2cff594ea29f6c562f5781",
+      "bytes": 9014,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/release.py",
+      "sha256": "6e34b2ae45dd8e2a8d5a872aafef7f208731958984c52ce46476ae1ce791f01d",
+      "bytes": 1255,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/score.py",
+      "sha256": "f5b7191d0cd714aab02f5d4fa7bc16548d940db7bd309be05f7204cd8b09c7c6",
+      "bytes": 12060,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/study.py",
+      "sha256": "9efab4918a40c808bd2622e537ee4c965d4a861e849c12888ff63554f0c1253c",
+      "bytes": 15758,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/verify.py",
+      "sha256": "98d318a71a0be78479c3aa18403c9e5edac1bb2bcad32a1f46cfad50aafd114e",
+      "bytes": 7846,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/watch.py",
+      "sha256": "9b0e52dd025ca96857d0cfc7afb0fc6443cfce554dafce147f0ce3913251c6b0",
+      "bytes": 6220,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/11_native_ew/worker.py",
+      "sha256": "603ad6545d5cbc17bc02813a1f04994b29a82cf8138d52dc346e6af84dc7959c",
+      "bytes": 5711,
+      "source": "Original study 11 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/PROTOCOL.md",
+      "sha256": "0c780bedf5a985abd78052b6df1b2903d82ef3a002a34735a6aff295ec6b91a3",
+      "bytes": 5854,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/REPORT.md",
+      "sha256": "d7091a22addcba2fa48197f7f78de9c74bbb28583860676d109c8cc559b4e059",
+      "bytes": 6256,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/DELIVERY.json",
+      "sha256": "af9b3e057f824068cbe9aeaed7c924bf1f26189af74c64aa93568726debb95c1",
+      "bytes": 14900,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/BOOST_PAIRED.csv",
+      "sha256": "447d8961e5f85637f03ed3dbf05be1a6a2861ad71d73957a13e21cbb131144e4",
+      "bytes": 190820,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/BOOST_RANKS.csv",
+      "sha256": "c28285b7b4b69214bf20ae2e0f7868a71a036943587ba5361736e9c1b04546ee",
+      "bytes": 2602,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/BOOST_SCORECARD.csv",
+      "sha256": "47f4dff892d4b4a7f98aa143c7d07721a3418623fe1c5fff488547227760a10d",
+      "bytes": 72439,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/CALIBRATION.csv",
+      "sha256": "a5fc5df96fc42b13c73057a9813a4601e5371ad54837149785b92212c04d6960",
+      "bytes": 53800,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/CLOCK_OVERLAP.csv",
+      "sha256": "ddafe76433da6105d6d38db61abae198ea3e35794de6b87b86ea1bc56b2962b0",
+      "bytes": 4737,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/MONTHLY_SUPPORT.csv",
+      "sha256": "2813cd0eda5e37708881acfa6fb742292ad54637d410bd0bf8bf59e4d8d08956",
+      "bytes": 63759,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/ORIGIN_OVERLAP.csv",
+      "sha256": "320248ca6efa2469ee283adf454ad4fb85f36a89b5299c7f0fe9c2744c8d9556",
+      "bytes": 2379,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/PAIRED.csv",
+      "sha256": "5acc1208ed63389fdf8075ccc8873cf905399b1de2715d206cc922b209fae956",
+      "bytes": 714515,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/RANDOM_LIBRARY.csv",
+      "sha256": "55f9087643cb89b674163c99df1c4069cab470ed00f36f1e89a1a7152a2e2b8c",
+      "bytes": 232210,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/RANDOM_RANKS.csv",
+      "sha256": "41332556066125141d2b136cb5753321dbdc84ebf4453861c76469f4cf115318",
+      "bytes": 13920,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/SCORECARD.csv",
+      "sha256": "e583c21e83bf4696dc9a77c6b2fb4497c6ba06423b235b6300dbb9b88af69d2b",
+      "bytes": 463222,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/boost_controls.py",
+      "sha256": "db9c164c42a7d7355c2fc062012cf69166adc3ee6d4b0b7c19a5e52e3fe16dd3",
+      "bytes": 6786,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/period_data.py",
+      "sha256": "c81297e1ce22c3107485acb1d878aec16431d2f3c1da8b59f7b16bbccc071651",
+      "bytes": 13624,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/period_models.py",
+      "sha256": "9399152a853d791673d287572399c5e6504b3ca9bfd6e24814dd0b0f51ea7bc8",
+      "bytes": 17429,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/period_score.py",
+      "sha256": "e35713aeba63b7273831b613dc8a0af02fbc7e8dba47221335ade405a2d4b934",
+      "bytes": 16764,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/12_periods/verify.py",
+      "sha256": "e4c328ab061ed7869e6f926a155400fc97d3157efe1ccb20df55371ae20e25a5",
+      "bytes": 5393,
+      "source": "Original study 12 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/PROTOCOL.md",
+      "sha256": "0e99eabe1421923f9cf23d8feed1f583dc90cdd3b728134f5b6dc0df090e7398",
+      "bytes": 5586,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/REPORT.md",
+      "sha256": "6968f14d888c680b83108c5545ae1a5e961d1ae2cc2430db79b9552624d3b220",
+      "bytes": 6478,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/DELIVERY.json",
+      "sha256": "528475206bd684f561324b3b6cb681a35d3183375c4f8b0d636ccffc60522d04",
+      "bytes": 2210,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/AGE_SUPPORT.csv",
+      "sha256": "db8edfc885d9c4ea54787807b7bac856309892eb7dc71712c758546bf0ec4fd7",
+      "bytes": 76288,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/CROSS_ORIGIN_TIME.csv",
+      "sha256": "e506e48fb87ab956755162fb7665f75c4f0ce7aafb1824e0ee8ef756bf193049",
+      "bytes": 524,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/FIT_SUPPORT.csv",
+      "sha256": "b10b42ef6733ad6b1eea37e2fc8c14de714b60859b8a6b49bc3cfc9b76706eb0",
+      "bytes": 742,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/ORIGIN_COVERAGE.csv",
+      "sha256": "0d5e6444bf04b5a8fb5549599c8897ae6af8c915e523b9d529daf95f508ba291",
+      "bytes": 2778,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/PAIRED_LOG_LOSS.csv",
+      "sha256": "9a2b0bf1cef74d701257536f572636aa93f73c8a1e45a660f2c41a8ac33115ee",
+      "bytes": 66792,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/PLACEBO_SCORES.csv",
+      "sha256": "a8f5ce05a8a8f327aba1a4a733fc09dfeb9da05f8c57c59f0340378cfb38aab4",
+      "bytes": 308283,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/RANKS.csv",
+      "sha256": "28c02c6430ddb137f9f96183643445de7f47e67ea97fd29ecf0c9f3860b2bcc9",
+      "bytes": 4475,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/SCORES.csv",
+      "sha256": "70ee219ebdb323eda9c71d9abdd8f911dfa929587201d7d00387d470c4a07ff9",
+      "bytes": 109781,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/build_primes.py",
+      "sha256": "20226702ed8f5d78c49dd3c491e15e4878f437f389cccd9d85c0914a5ee37529",
+      "bytes": 12387,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/fit_primes.py",
+      "sha256": "325b962d22e96f0af37fe6c022bdc505487158a4e4fea0557bb1c2e048ef9aae",
+      "bytes": 12591,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/score_primes.py",
+      "sha256": "5729cad4368a0e41eedd3c605784a9f15886edb703c529630e8d3eb23f77c274",
+      "bytes": 16573,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/13_primes/verify_primes.py",
+      "sha256": "3924b73c36e540ab49c582ece02a17297ba742f44070e0316514d540ae9fe687",
+      "bytes": 7223,
+      "source": "Original study 13 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/PROTOCOL.md",
+      "sha256": "268c2c42c1ff89a2be21309ef53686b4c403faf3e1a306e7bb316de2b7f34d30",
+      "bytes": 5934,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/REPORT.md",
+      "sha256": "bbea6807ed7b39e4b7a18b1c93e0d11187a7075f0812ee5a4cce45ff689c7979",
+      "bytes": 5773,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/DELIVERY.json",
+      "sha256": "9fb171720c225f94b2b3ac04fb4d55cdf0d10d2151222e50002965f1167a84b9",
+      "bytes": 16914,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/AGE_SCORES.csv",
+      "sha256": "0a9fa3f2e40589a1679a74892be0291a0b705bebed673b12bc376867532ce755",
+      "bytes": 37496,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/CALIBRATION.csv",
+      "sha256": "c2001d345534bad77b2f655cda5d6791cc75553a1d1fb1c85f8d5a98c9bfe508",
+      "bytes": 164009,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/CLOCK_MATCH.csv",
+      "sha256": "b1b002579bee26e4a721f1c8cfedc177a615047654ad895d4ec8814a16ddc67d",
+      "bytes": 985,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/COVERAGE.csv",
+      "sha256": "ba837e117966a55b25392adf673795962eaf486d8e644f842fbe69139e576594",
+      "bytes": 6198,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/DEADLINE_PAIRED.csv",
+      "sha256": "575ac566bf35b3dbc5e62068ce533f968093b65e9facf47735ae41a4a885099a",
+      "bytes": 5660947,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/DEADLINE_RANKS.csv",
+      "sha256": "ae3c1f01866713fe38416920d16566f0ae762114ea19c6ee1044646cb1bb3f7a",
+      "bytes": 8240,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/INTERVAL_WEIGHTS.csv",
+      "sha256": "92a093f6496839feb9036dd5810a16aaea234c03736c1cda0865377dab0e2b21",
+      "bytes": 67501,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/PAIRED.csv",
+      "sha256": "1beb519b0146f708e9d20bb1a5d5afa43fd57d19ebc925cc35ef25f58ae3c8f0",
+      "bytes": 2072330,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/RANKS.csv",
+      "sha256": "5560843b8e96286b20df8be2efcf7a7e7d4bbbd9744a504c8477c5f2f0afc47e",
+      "bytes": 19931,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/SCORECARD.csv",
+      "sha256": "0ac7a5a663814d785ab28485009c3de0a0de926f5e56b980c438a61c3f7f4366",
+      "bytes": 1632883,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/SUPPORT_BY_AGE.csv",
+      "sha256": "1ea56c00ef5e3f50495b1f992e655ffd4df3cda81c2bca2bd69885a42b284bd6",
+      "bytes": 25697,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/age_scores.py",
+      "sha256": "6e7146d31a8e87a257346f94854063314422886878a6d74abbcec0db60058b56",
+      "bytes": 3415,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/deadline_controls.py",
+      "sha256": "cb92a2087d89cd27f8e31c08be691fb787e630f154b92e421404de35a44b0fba",
+      "bytes": 3554,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/verify.py",
+      "sha256": "391d8204bcea68483ac0f68bc5fcf9eb734f072e6267ad4aefd405d23949aebf",
+      "bytes": 5468,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/zeta_inputs.py",
+      "sha256": "86a21ba43d9719e073476c7d9b9e8c28bcb7d97c702d144cd12133adba809c28",
+      "bytes": 13075,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/zeta_models.py",
+      "sha256": "0ab4990d8ee3258ebffc9ffd2b071f98f1202013c9d13eab1d27e0225cde0b9d",
+      "bytes": 14078,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/14_zeta/zeta_score.py",
+      "sha256": "f5e967a178d8c32e846a46044a4355683cda21e4560272191c6b84448cc29972",
+      "bytes": 19089,
+      "source": "Original study 14 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/PROTOCOL.md",
+      "sha256": "8274194461d91d106498c15f57d7dafb39142251099ebd3430e5846d98a47832",
+      "bytes": 7381,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/REPORT.md",
+      "sha256": "10fe49aba0c1e1bcf32db02f6eb2cea5efa00d5f8bd07198270ecbbb8fbfd9db",
+      "bytes": 6153,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/DELIVERY.json",
+      "sha256": "2b2fb3b3170806a3b3a2139d54d4bc34aebce929699a6b646d607873c2a10378",
+      "bytes": 3846,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/ACTIVATIONS.csv",
+      "sha256": "fd6504494327db09a70a8ba168a3f352195db952c8195194dd436f4b6bd761fa",
+      "bytes": 26830,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/CALIBRATION.csv",
+      "sha256": "a54d07830965d0d52c6730a765643076b2ffa5990219ada78325b335cbf590a1",
+      "bytes": 39138,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/COVERAGE.csv",
+      "sha256": "73bb4695a3a58ea356d0777347ac0177c44cb040c3f9aaf4fd047ad48d4ce5a1",
+      "bytes": 3369,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/ECONOMICS.csv",
+      "sha256": "936888706a10ce812cdd7f245dccf3c9bea8dabee06964746b26a50fb57cfc05",
+      "bytes": 181404,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/FORECAST_SCORES.csv",
+      "sha256": "70bb58f3468bb1f8a20e446c1cd7f5f87a3aacfad92cba042e096ecb56b29f5c",
+      "bytes": 41302,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/PAIRED_ECONOMICS.csv",
+      "sha256": "71ec4fbccebd41cbddf5b4c6c6678555a8078dc0a89b9581949e55d02a28717e",
+      "bytes": 26657,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/PAIRED_FORECAST.csv",
+      "sha256": "c4badeb725579294ffc3d4d16e9424d03c7321f0d1f6810a2a2c519b5c224175",
+      "bytes": 97960,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/RELIABILITY.csv",
+      "sha256": "f736d344fde15acb665b178010a95bbe63ddcd032f94c805be925302f7dbfe50",
+      "bytes": 132835,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/finite.py",
+      "sha256": "2d2925d3a9d119a08bbfa2d3a821443070de13e7f38faf409ab10a5dabab6cbe",
+      "bytes": 10705,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/release.py",
+      "sha256": "b6785a89088b32da38bf66f6df076656c8247f2a24872b2f179b95923b1f7eab",
+      "bytes": 1008,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/score.py",
+      "sha256": "734cc514dcd8e1b7df53af0ac287ed7942257ee5f9f81023ff9a4fe76a958a0c",
+      "bytes": 11369,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/study.py",
+      "sha256": "1b35c63eeb45641cf2d5a172cc67e02b1b45b2bafe3bddfd3a3ac61fa3f2a93d",
+      "bytes": 19801,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/15_sat/verify.py",
+      "sha256": "cd8bb152c018fec6c1b3228cde3d11d6271d09f9992c04ed8005381fcd45abbd",
+      "bytes": 8433,
+      "source": "Original study 15 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/PROTOCOL.md",
+      "sha256": "72fb92bf84bd85aea46f89247898866109e8054c06f34a37a82adb02ec0aa1f7",
+      "bytes": 5966,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/REPORT.md",
+      "sha256": "05efbf327bc386d56713d4d0591fa2b7b1e6706f41933b0ceb7cf7c7a8f5009a",
+      "bytes": 7464,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/DELIVERY.json",
+      "sha256": "0ff7315ae63ff4d3da12830623e8cc51ff4bd0663df1add48b66a6317fe3cbea",
+      "bytes": 3018,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/COVERAGE.csv",
+      "sha256": "39eb96b10d5048894cea8985982db2c0fdfeae1d3de7685451da81bcb377cf29",
+      "bytes": 334829,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/DIRECT_BASELINES.csv",
+      "sha256": "76842f11a3b9d8c17ab8005eb496f6b37476384a9f9752c6f10bb806542872e9",
+      "bytes": 390546,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/PAIRED_BRIER.csv",
+      "sha256": "e0f772a48b866ca74e515298b03f4a1f55e51713cf13654fff3c341db94e37aa",
+      "bytes": 1312637,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/PAIRED_LOG_LOSS_AND_IDENTITY.csv",
+      "sha256": "6339fdd3fd9e86732a2da990515ca357e82d94094e7a24d2363a65bdd395d084",
+      "bytes": 247204,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/REHEARSAL_SELECTION.csv",
+      "sha256": "09804f5f06ade358e51ea200214617c695a90da05beabef03fc5f4d2c2b20b86",
+      "bytes": 1425,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/SCORES.csv",
+      "sha256": "0c8799ae7e109dcc99f37d8c2e18e11139e6e9eebbdc92753156f2ca3af8006b",
+      "bytes": 5105485,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/SYNCHRONOUS_COVERAGE.csv",
+      "sha256": "c6edd04588458e81bdac46f64f9b10647d350d6beea9c780bb01dc630d0a9351",
+      "bytes": 2965,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/TARGET_IDENTITY.csv",
+      "sha256": "dcf7bd40ec95f527ee675595d70e46080372b832357b943bf93497157cf7d40a",
+      "bytes": 594,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/TRAINING.csv",
+      "sha256": "27e170ccdd6d539f33f830c010388b72bde30df3b8a435008210dc48e35a740e",
+      "bytes": 26418,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/baseline_checks.py",
+      "sha256": "44c1c7a7f00286c1177e8afc74ec2879edd755ada7cb32557734f4afdcf54f2a",
+      "bytes": 2650,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/build_transfer.py",
+      "sha256": "2a079391a006c5d0caf8740b108b05e4ca39df46500ef9d6fa686c11b8c6ab03",
+      "bytes": 21306,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/fit_transfer.py",
+      "sha256": "6639142336507d7e1ef79df9b0863ad94c6b1c28a57d9ba58633fb77071984f0",
+      "bytes": 16987,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/score_transfer.py",
+      "sha256": "7364b032bcfb68eb8bb1821812841c79aad781ec907588e035bc2b23be6a6a41",
+      "bytes": 18515,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/16_transfer/verify_transfer.py",
+      "sha256": "f5defced2dbf0b63dcd90170b76f415648172b473f171dcf1112f8c4c2ad38d6",
+      "bytes": 8310,
+      "source": "Original study 16 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/PROTOCOL.md",
+      "sha256": "e9cca7b76b59a8114dc098682ba213f364d57c8c5c0ca611057e7adcbe9ecdc8",
+      "bytes": 6326,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/REPORT.md",
+      "sha256": "a47faabce564c831a260ce01ba280c87d9fca06e0fd19b2460a43b3286e6c28c",
+      "bytes": 7489,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/DELIVERY.json",
+      "sha256": "0c2e4cad1dc1324b9aa813dd453e8500b927f799ad27d090c72d2a6d9cc231e6",
+      "bytes": 2405,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/BOOK_LEVELS.csv",
+      "sha256": "6bc78b6739dafbd2dbe54f8a83e829997f3c1db4411f22d337dd17eb2ffccb17",
+      "bytes": 100877,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/COMMON_TIMESTAMP.csv",
+      "sha256": "db6549a72ddd5946adac944bb2a292a3329412a248a708f5ba240b51d4d0f96e",
+      "bytes": 10184,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/COVERAGE.csv",
+      "sha256": "65d0aa31aa4253162a189b8708f95a2c0f180cf4fd88e1201096d8b185714fcb",
+      "bytes": 8645,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/FIRST_STAGE_CUTOFFS.csv",
+      "sha256": "00ee47d8cc94b46a8cc91330f14fc4e97c4357f842bc2bf1b360619ae4a7c17b",
+      "bytes": 920,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/FORECAST_SCORES.csv",
+      "sha256": "ecb7d4e3bd59c6e2315c239282e4e0cfb10dcb3c4dead459064e816d62562832",
+      "bytes": 401998,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/PAIRED_BRIER.csv",
+      "sha256": "2324b05d49cf898aeed06ae91d6cc1248dddf3ef9edc4901fa74a798bc807822",
+      "bytes": 152584,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/PAIRED_CANDIDATES.csv",
+      "sha256": "0c7eb89a455ecdd6ade0ff17cc1c975a460b9a2864b845c27fb1cbd808475128",
+      "bytes": 111743,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/PAIRED_ECONOMICS.csv",
+      "sha256": "4d5ecafb103008a3f32eb304c39cf837114bf19eb78a5beacebc80139d7ab714",
+      "bytes": 100607,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/SOLVER_SENSITIVITY.csv",
+      "sha256": "8735e277a9f73fc750fb81a6499621b045500b2d590676c8b583ca3b256ccd57",
+      "bytes": 2821,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/TRANSFER.csv",
+      "sha256": "647d169b18e13ab180c8ecae9fbf9e2c195020dc0076bc61c2060d75b68ade9a",
+      "bytes": 2629,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/audit_optimizer.py",
+      "sha256": "bf7f947b9b38c1188c00ba1dcd50a32695c89d779d5f33a79136d6bd9eda9e21",
+      "bytes": 5101,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/build_combinations.py",
+      "sha256": "75c444da946a2de7c20db3073ee9db2db0f3fcb44384d56cfa0577ec9128acf0",
+      "bytes": 11946,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/fit_combinations.py",
+      "sha256": "7af64467e330043fe2cce3c52f754ded5ff032930bf93004366b75c1af7e3693",
+      "bytes": 15426,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/score_combinations.py",
+      "sha256": "d79167407b7fdfbc7d55e765ae605261ef7d35e5c1902a229cce1fb3368fcf3c",
+      "bytes": 17714,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/17_combinations/verify_combinations.py",
+      "sha256": "6a3cd93dc321d2e429061985f2802829f1a7bbc56d67e85603c6d4b04e13d07e",
+      "bytes": 13405,
+      "source": "Original study 17 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/PROTOCOL.md",
+      "sha256": "ef6c5e63e7c5fc0892eafbeabdfd64a93c68e23a7afb3e021070dea8e4232e2e",
+      "bytes": 8030,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/REPORT.md",
+      "sha256": "cd70ff6973bba5fb2e7656d9e0a132922f5adf8182329c4963456ad71e05466d",
+      "bytes": 5494,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/DELIVERY.json",
+      "sha256": "ce60b68625eb223188f46e2f75fcc0b0e95d9fa5c3dba845e88fdfb58580989a",
+      "bytes": 3662,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/CARRY_COVERAGE.csv",
+      "sha256": "9f34ed491bc176e28d86eeb1799ed88629ccc57cc31c16126633f4d1221ec46c",
+      "bytes": 48207,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/CARRY_REGIMES.csv",
+      "sha256": "70c7102140f9105a05384eb72efcc0d7b9124c9a871063db04e23a96953f4413",
+      "bytes": 25721,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/CARRY_SCORE.csv",
+      "sha256": "425213532cff635147e0bd1da367e62c505063b47f0ce560e43d5585249868a4",
+      "bytes": 128985,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/FORECAST_SCORE.csv",
+      "sha256": "d1debb986a8ac58321fec902ea0db752dec5a574709c1801fcd2b917e8654a40",
+      "bytes": 380499,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/GAP_CALIBRATION.csv",
+      "sha256": "29f5b9367667a90f82e3a22e5a65245ea1c39e09fc35fadbea36352c8d1b8c5e",
+      "bytes": 23090,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/LABEL_COVERAGE.csv",
+      "sha256": "4dd667a89c213e9fbe5de14eb3c216a5244d2e7fb69d778d1767305d58bebb70",
+      "bytes": 158091,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/PAIRED_CONTRASTS.csv",
+      "sha256": "cd55586a623837c446c3177584778fe11752b3dcacf642fd8920fc3662499f27",
+      "bytes": 177980,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/SEAM_SUPPORT.csv",
+      "sha256": "ad9e365e2a6dae0136c2568b04e9e69b703f647288ad392b81f1ff0556eef290",
+      "bytes": 12609,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/swing.py",
+      "sha256": "8f92ad3e63db349b1ff54141636edaf3eec8930e2fdaf728cff4aecca4055213",
+      "bytes": 2114,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/swing_carry.py",
+      "sha256": "0536abc436b87a7fc3d1d4bda24c3372faba81b6546d517d4705d92c1024dbc0",
+      "bytes": 12850,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/swing_models.py",
+      "sha256": "078071556ddbfb21da4f4467d97a8faea6731f27f5dae07a51498cf62ffd460b",
+      "bytes": 9725,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/swing_score.py",
+      "sha256": "f4f94ee14be633648321496c4ed8364cc50ca6c184c6f36b0b1c3782603767f7",
+      "bytes": 11204,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/swing_sources.py",
+      "sha256": "8ba1ef9ef5e7699b9f37f9195f27fd4c96d5d7a5710e2177f6884d66ad1904bf",
+      "bytes": 14872,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/18_swing/swing_verify.py",
+      "sha256": "d3c3367673f0c82e88abe6f1f21cce189d427de65aaae956ea004d4ad97dbe41",
+      "bytes": 7594,
+      "source": "Original study 18 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/PROTOCOL.md",
+      "sha256": "042e076fbd03ae26e71da7caa616cf38fa4ed06bbb014507cccc0b0d0978aab8",
+      "bytes": 8314,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/REPORT.md",
+      "sha256": "c76b838fac4b810a1ab9f73286b815dc032517ce14da59ac07a3e1937cfcc8d8",
+      "bytes": 5656,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/DELIVERY.json",
+      "sha256": "400a9d4498ebd0f44b5120806a135abb9c46e12db8d7d5b10f5ba3eb70c81edb",
+      "bytes": 3524,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/CONTRASTS.csv",
+      "sha256": "b86bd65a71791c69dc5ebad963ee4e82a88bf7f9d8b615ec170c6d38f5693df3",
+      "bytes": 343707,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/FORECAST_METRICS.csv",
+      "sha256": "4bffc56547a83f5cbf8b4236da363dc0bdcaaa666f64be4a49c03f41bf54e69b",
+      "bytes": 1159,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/ROUTE_BOOKS.csv",
+      "sha256": "174f41e2b549a3242993cd2dc9d1bdfc5ee94d356d273be03a62a400f05468c9",
+      "bytes": 369447,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/SUPPORT_AND_ATTRIBUTION.csv",
+      "sha256": "4dd07ba382d8a4834712227b6130f976a3c93ff28967ff43cc1bae4d0d345c58",
+      "bytes": 4227,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/route_input.py",
+      "sha256": "775f73846318d241436ef62f1bee154f739fb675810a666c0f29393d0efcce9a",
+      "bytes": 10577,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/route_learning.py",
+      "sha256": "8f0ae5091d243fc4ed9a87987153e8d60f25b2a671dc1956a5ef0fe9463cda74",
+      "bytes": 7235,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/route_paths.py",
+      "sha256": "c38b982d3f5b9863e0919c26a2ecf276b9bea07b6ff0fbc3726b54548c9a506b",
+      "bytes": 11019,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/route_readback.py",
+      "sha256": "0ed6085e9e0d1d8b47b486054c85b6cceedb6ef953279eed3b6b7fdbe5e48a58",
+      "bytes": 9284,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/route_score.py",
+      "sha256": "18f00f762f8fe30ba8b427e413950bd4a4c02465d12a32acc8e09917368edee1",
+      "bytes": 11280,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/19_routing/routing.py",
+      "sha256": "42a4a30c1da3fb5cbed9423cecdb553d43a9a6fa87a1f36147d50f82f57d3310",
+      "bytes": 1576,
+      "source": "Original study 19 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/PROTOCOL.md",
+      "sha256": "4e4a12d9ff50ebc6ab7e28bd96be8b57b65124fc38987563686fc9c02cb6ee31",
+      "bytes": 9013,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/REPORT.md",
+      "sha256": "33d321cd504798f8591826da74922f01167486e5f7810dcf77a8de08eb428194",
+      "bytes": 7069,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/DELIVERY.json",
+      "sha256": "5d317423fdbaa1210efba84e63f8a325326de17e33b0e90c31b0df1e9098bd43",
+      "bytes": 7649,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/CALIBRATION.csv",
+      "sha256": "f9f78b60621f4e09c79017fcdd27d63642c3a37cc1725c186af30930e181bd19",
+      "bytes": 627515,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/CONTRASTS.csv",
+      "sha256": "f84e908587f57c4f044d1b505d90fc2f495386595bb3c70c0a276228e476e17b",
+      "bytes": 310790,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/DISPOSITION.csv",
+      "sha256": "376f02d259085a6d671a177da578aaf301f31a39748304a66724819bb34cf75a",
+      "bytes": 173,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/ECONOMIC_INTERVALS.csv",
+      "sha256": "816c23e09fc7ed97c58f19c75efa99c6e3fa46bcef4c5d27b9437e5ec61cdf1e",
+      "bytes": 10535,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/ECONOMICS.csv",
+      "sha256": "00261116a9d741715488aaf4dc065c991689cc505c46026500c9921415bbf43a",
+      "bytes": 62543,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/PRIMARY_INTERVALS.csv",
+      "sha256": "09043e31ddfa7f484282f144735f5ba7ff8942e9165b1aa497ba71d91f2e4864",
+      "bytes": 19181,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/SCORECARD.csv",
+      "sha256": "729e506e8cfd7318ca8b9d7e62d4760a5a3e471170095d9d53a6cefa244184ba",
+      "bytes": 267211,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/SUPPORT.csv",
+      "sha256": "cf73c335f45ae5664424d6edf1134c6b86e4d7883481ae617bfb56c791b26e4b",
+      "bytes": 14377,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/FIT_USA500.csv",
+      "sha256": "089537dfe7ae30384bec10727f0e63708acf5b20e88810acf50929e9a0684d41",
+      "bytes": 6200,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/repeat_data.py",
+      "sha256": "154abef96e36a2d7e0052e165dbe0e7815dda69616db3b14b6730e460faf5ed1",
+      "bytes": 17868,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/repeat_finalize_scores.py",
+      "sha256": "38e6756edb6aa98d5e9d5c04be51640985b72efc3533af1611e1b2a323fccdee",
+      "bytes": 3160,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/repeat_fit.py",
+      "sha256": "167e01ea7974898ba99bce39527464a1efb7c2ca0518c8e607bf85565843d6d9",
+      "bytes": 10353,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/repeat_score.py",
+      "sha256": "82690159405657f204d43a99fef7f3fce4abe1c883e42aec84ccf6fb4af627dc",
+      "bytes": 10901,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/20_repeat_visit/verify_repeat.py",
+      "sha256": "282244073e2296985d09652f85e17aa6c8154b55986bc08a3aa2805c03037e41",
+      "bytes": 12953,
+      "source": "Original study 20 verified file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/CAPACITY_EFFECT.csv",
+      "sha256": "b520dc6a63ce391ddbdc0256f469b1d46232fd9b5ea37a29ddc9ba386f9a2044",
+      "bytes": 2001,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/COVERAGE.csv",
+      "sha256": "f4674537d0d48e535d64616a09f41d398ed7be1268f76af6c412bd0f6c9e121d",
+      "bytes": 1515,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/DELIVERY.json",
+      "sha256": "919dd2f485365cfceca58f37505fff4eb854a00d4a2bc6c590e9a18f1da63f09",
+      "bytes": 3546,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/GAINS_BY_YEAR.csv",
+      "sha256": "994620c7b0d0eccad153fd2975b5082e7354039b758a75af0489666e89095410",
+      "bytes": 8035,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/PARITY.csv",
+      "sha256": "e5018c64acdb4203a363881a577e496a3da28eb59d4c45db538bd4b1ecec620c",
+      "bytes": 1368,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/PRIMARY_ADVERSE.csv",
+      "sha256": "79736f6d92062e5ca47a4c0d8e44b0dd9e8b54a7b4d685d8dc714e0386fc3712",
+      "bytes": 2045,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/PRIMARY_RESOLVED.csv",
+      "sha256": "647f512700ee0086a5ac982fc01767ac61878b8a77c9e97281cf125b7183442c",
+      "bytes": 2036,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/PROTOCOL.md",
+      "sha256": "ae9d8787ac8527c7b5b9387e982cab0e0e3e1a116e3545f5deefbc7c38f084a4",
+      "bytes": 2764,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/REPORT.md",
+      "sha256": "553a829505989388e654973a5f6a9921709ee3abe5512a81c9289d1e4194d8ac",
+      "bytes": 2873,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/REPRODUCE.md",
+      "sha256": "6282f6f40d8f8352c4e40b25b1056588b81bec18cb12016c0b2c7e53cc53df93",
+      "bytes": 1014,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/SCORECARD.csv",
+      "sha256": "a8a9e97bca326d139d02ef31b2d4528e48bf0afdfad3f9032ac40d2f06eaa8ca",
+      "bytes": 12133,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/WITHIN_HEAD.csv",
+      "sha256": "fe2fb65d7cc78f519109d971cd9569e8d7b8d30de978d80a276fd4b173f39739",
+      "bytes": 2130,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/capacity.py",
+      "sha256": "a00ca4f03a15e163c776df9c7d10bdbba6381570f2dfcf2fc6988c54f02db117",
+      "bytes": 10298,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/release.py",
+      "sha256": "e57feb1395bdd57abac345b10ced16e68fa831ef94a49e8d5f8b0b39e0c81ae3",
+      "bytes": 1072,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/score.py",
+      "sha256": "f2ce4f633c8091e9497252ebf02971d1db069d729db99ace74b77f1f7ed86212",
+      "bytes": 6414,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/physical_capacity_review/verify.py",
+      "sha256": "690d59ef55134f4e9ad34ed7210ef9952cd6bdd830c766807ccf93cc42a68d96",
+      "bytes": 3488,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/BRIEF.md",
+      "sha256": "157efe83867aef9f89d5c0a10092efae6a1ac6f4832d1e97dde3420dbb516979",
+      "bytes": 2395,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/CALENDAR_EXCEPTIONS.csv",
+      "sha256": "6986b591e348b93b588779df3e075fb6ce9726418cde3772e241dca71b0578c0",
+      "bytes": 1216,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/COVERAGE.csv",
+      "sha256": "7bb548764fd1cf364713e33aa143f60ecc5d5797fe2f764a75eaa3c57cb52e03",
+      "bytes": 1240,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/DELIVERY.json",
+      "sha256": "b7886e9ddae09c6c774059903575e058525e4ecf3ac0377fba1991237c5320b7",
+      "bytes": 1438,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/EARLIER_RATES.csv",
+      "sha256": "0536b2a80a7a760d4738de60eadb34979c4b446ed937bb17defaad98a11ce815",
+      "bytes": 600,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/ORIGINAL_FORECAST_PARITY.csv",
+      "sha256": "261103148800616c4c9f2436bf23923e48cc1dc248341e9250d227ec81dc94f3",
+      "bytes": 197,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/PAIRED_BRIER.csv",
+      "sha256": "02204bb09bdbef3377fcc3890bc96a985ea26b2ff9071945d67b11b21031fe4f",
+      "bytes": 37263,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/REPORT.md",
+      "sha256": "86e0a10babcfca9176fecc2e610ab12f5fda310d4a306710809b21d7691aabf7",
+      "bytes": 4064,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/SCORES.csv",
+      "sha256": "1bbac605a43663cd3f34858357f38b4efbb30e6dfad943c437afa20949410712",
+      "bytes": 64715,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/THRESHOLDS.csv",
+      "sha256": "ac6fddeab45f6069e20bb8e0f1b455ef01912b0414dbd1e3d2cf5cdfd0da0483",
+      "bytes": 417,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/event_calendar_review/review_events.py",
+      "sha256": "72036e96684fce8c7f5733e6d22e393ba79f72580126fe38d21b461a68c05d9f",
+      "bytes": 17010,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/stack_solver_review/ANNUAL.csv",
+      "sha256": "9bc45b7476384ca11df8e5e09475677a8b805f2c2e89653179ed5379fdce223d",
+      "bytes": 39814,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/stack_solver_review/BRIEF.md",
+      "sha256": "122b973e096ac4c3b8b13577dabfb4ac98e1942aa8da612e036c158537a92e15",
+      "bytes": 2028,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/stack_solver_review/DELIVERY.json",
+      "sha256": "2e5f7b2e8b71c4d94ef7f782e4200ef1bb6aade374fe9110bff2e791ab245c94",
+      "bytes": 3228,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/stack_solver_review/EQUAL_DATE_BRIER.csv",
+      "sha256": "9d2e10ea284472bef507f956e4fdb36932ea54227b25fedf75be252ede9307d5",
+      "bytes": 14100,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/stack_solver_review/OPTIMIZER.csv",
+      "sha256": "a1587d61ffcd8919782d32e26ff9915cc6e69dbefc50bf49ab280d22e98035c6",
+      "bytes": 855,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/stack_solver_review/ORIGINAL_READBACK.csv",
+      "sha256": "8e21bec886398937e233d6ceb87c43df71e9863e7b1d474ef192332739fe20e4",
+      "bytes": 2563,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/stack_solver_review/PAIRED.csv",
+      "sha256": "a49f6d1dbf7c04173789276f7dba94ca7c5b56f82d3f39c069fd2ee0a479ec51",
+      "bytes": 12310,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/stack_solver_review/PROBABILITY_READBACK.csv",
+      "sha256": "d0705c6b000920da4fa10a5d676ad093f89e4c90636fd8f8e7a389a320fd55b6",
+      "bytes": 1137,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/stack_solver_review/REPORT.md",
+      "sha256": "58ffd96a202d26f6fdf453d36dded47ffd13cfc0a8fbf64dd356fe2438e6397b",
+      "bytes": 3694,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/stack_solver_review/review_solver.py",
+      "sha256": "383cb3e67a80057de1e2de2fc133faff91d70834a1055c5972c4ccf3cedfc243",
+      "bytes": 21028,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/native_timing/CFD_CLASS_AGREEMENT.csv",
+      "sha256": "c0e0d277b3bb08c382cdd7e543fdb657d47c5c70aabdfdf9a7815c45e5f01844",
+      "bytes": 187,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/native_timing/COVERAGE.csv",
+      "sha256": "90cdfc120d941903d0dabac122d06e2e4fa464fdb9abc3b8bbfda07c90916734",
+      "bytes": 812,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/native_timing/DELIVERY.json",
+      "sha256": "f27b045a28b326ea96cb7f58368f25a7a0493b9436ddee752600f894892b71eb",
+      "bytes": 1148,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/native_timing/NATIVE_TIMING_SCORES.csv",
+      "sha256": "aad8cfb5bf657fa8f85e3a651182cb721a9c20d67273710155150c3ca7a20069",
+      "bytes": 16546,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/native_timing/PROTOCOL.md",
+      "sha256": "4a0e370bcbed064c926fe57d827e71412ff4d067c00d0a614efee30ed1fc6be4",
+      "bytes": 2493,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/native_timing/REPORT.md",
+      "sha256": "d4e3061440207e7c4520eedbe8a16d140d7adece479b299ea5598a5c5440555d",
+      "bytes": 1962,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/native_timing/check.py",
+      "sha256": "d3035b767ef86c8c2eead850c26b7fdb7b60e49a58eeee9a9ca26e312ac8f861",
+      "bytes": 1718,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/native_timing/run.py",
+      "sha256": "e3b9947b63ad0994a1399ea616aeb68167979c1260c3d99c98591b1e3dc995e9",
+      "bytes": 6489,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CURRENT/native_timing/seal.py",
+      "sha256": "fef5759f3e498d0ed3bb9b519dac6350028d6d32a1be301b5aff537fc2270390",
+      "bytes": 800,
+      "source": "Final Track C master file inventory"
+    },
+    {
+      "path": "CONTEXT/market_math_wave1_20261129/REPORT.md",
+      "sha256": "c964c93ba719098f49160b2053f4ffdd2cd0eb99df6d7638cc3bf09eeef90807",
+      "bytes": 15271,
+      "source": "Prior Track C package market_math_wave1_20261129"
+    },
+    {
+      "path": "CONTEXT/market_math_wave1_20261129/REVIEWED_20.csv",
+      "sha256": "709fd5ee975ad0b5608b40abf1f60717037c061b4bb8362e30df701fdf498bf5",
+      "bytes": 13116,
+      "source": "Prior Track C package market_math_wave1_20261129"
+    },
+    {
+      "path": "CONTEXT/market_math_wave1_20261129/GCC_COVERAGE.csv",
+      "sha256": "d88a3a1614bb0498f28425cc1b9f972dfe3ec8a5b7c7d71c1ecbb5fbb77b4bf9",
+      "bytes": 1403,
+      "source": "Prior Track C package market_math_wave1_20261129"
+    },
+    {
+      "path": "CONTEXT/market_math_research_agenda_shopster_20261129/EXPERIMENTS_01_20.csv",
+      "sha256": "15fc6d2cf2008058ecce6e450f20ed865b99eb88ab86f7e19dbb0a3e9945adad",
+      "bytes": 17907,
+      "source": "Prior Track C package market_math_research_agenda_shopster_20261129"
+    },
+    {
+      "path": "CONTEXT/market_math_research_agenda_shopster_20261129/ATTRIBUTION.md",
+      "sha256": "c9173c6cc29d37db77cd9c683553c029ac34df96db284f8dbbaf7ce5bbacf9e1",
+      "bytes": 5168,
+      "source": "Prior Track C package market_math_research_agenda_shopster_20261129"
+    },
+    {
+      "path": "CONTEXT/market_math_research_agenda_shopster_20261129/EQUITY_EXTENSION.md",
+      "sha256": "ba8f6f1e34bcb5a8bee73cf514ef46b75c605365826d9afbaf77740174af0d5e",
+      "bytes": 6147,
+      "source": "Prior Track C package market_math_research_agenda_shopster_20261129"
+    },
+    {
+      "path": "CONTEXT/market_math_research_agenda_shopster_20261129/SHOPSTER_ADDITIONS.md",
+      "sha256": "a41f49bfcc0be1a49e4e29211f96bc262c9b0ed5271395623f306c9da7d61261",
+      "bytes": 3666,
+      "source": "Prior Track C package market_math_research_agenda_shopster_20261129"
+    },
+    {
+      "path": "CONTEXT/adr_leg_experiment_20261129_r2/REPORT.md",
+      "sha256": "675198903c1e0a9d334402f28df485f4c6d94c7138dd7b639acfb8e142de67be",
+      "bytes": 14686,
+      "source": "Prior Track C package adr_leg_experiment_20261129_r2"
+    },
+    {
+      "path": "CONTEXT/stochastic_math/REPORT.md",
+      "sha256": "2337d625b10afea041baca16f9e4bedc75d1af1be52367208b1b94739e51526f",
+      "bytes": 11023,
+      "source": "Prior Track C package stochastic_math"
+    },
+    {
+      "path": "CONTEXT/stochastic_math/RESEARCH_LIST.md",
+      "sha256": "534fa315962fa66a89a0ac870eb0f20d2e30235cb4db8571ea9867f0c800a192",
+      "bytes": 3689,
+      "source": "Prior Track C package stochastic_math"
+    },
+    {
+      "path": "CONTEXT/zeta_sat_transfer/REPORT.md",
+      "sha256": "e01f4417159b8e352ddb2b2a8a15b7f35aaa7d41c259d4fbd05a39dba4524389",
+      "bytes": 9921,
+      "source": "Prior Track C package zeta_sat_transfer"
+    }
+  ],
+  "exclusions": "Raw price/quote tapes, individual watch/transaction ledgers and array/model binaries are omitted. No current independent opinions included."
+}

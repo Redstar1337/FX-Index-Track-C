@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-29T16:42:32.484192+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "6771a4649caea0251d016d1a64b5fbfdbe5a7903b2b256b1d36a12ee724fa6b2",
+    "inputs/INPUTS.json": "6262b783cb8ece8e5e647a3110e8f37998a796e9ae37a18a906c66d843361024",
+    "paths/brackets.py": "a672aa2104ef745f889feb5f7a162b1104baa289a8c5c8c20e29e980fed23bec",
+    "paths/bind_source.py": "cb7f73e34379706b7b6a57234582d48cf2cffba6436dacd0fdb7646e852a20d1",
+    "paths/release_paths.py": "d818fecb999e8e482bf11a9dd0d8ae945e0a9278bb17a4010c158983c1372757",
+    "paths/path_fixtures.py": "b97f1f4de9d0b36f113527b0b0cbf88e0a927c93098436e2b4f15ba855ca68f4",
+    "paths/FIXTURES.json": "24aa69bb1023511a457cc3ba85a3408a10f6296da6e22803e141a061c8ad4795"
+  },
+  "design_sha256": "dea74442d1a6ac95ca65f3c3242efb83214ae875b7d04486ac94e15902cac9e7",
+  "development_years": [
+    2018,
+    2019
+  ],
+  "price_evaluation": "Requires EVAL_CALL_LOCK"
+}

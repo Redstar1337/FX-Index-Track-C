@@ -1,0 +1,10 @@
+{
+  "files": {
+    "EXIT_LOCK.json": "8994e1bcc4959aa4b3e409c53c1f03a9bbdd2d9dc299f8a32ceb646521997d3d",
+    "ENTRY_LOCK.json": "ad4af97687d8b3bcddf445f37e98aaf4d0bea97fdbee78a6c6f939fa662638d3",
+    "study_score.py": "e588ca20d57001c198ed327ebeb6cd7eb626d2ca3dcef324dc3249505257b342",
+    "run.py": "4fb26777bc892901720f7dd0001aadbdc81efc653593f09db2dde69e54cfc315"
+  },
+  "forward_payoff_opens": 0,
+  "utc": "2026-11-29T10:52:39.936930+00:00"
+}

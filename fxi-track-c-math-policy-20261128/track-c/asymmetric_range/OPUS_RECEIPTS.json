@@ -1,0 +1,43 @@
+{
+  "reviews": [
+    {
+      "stage": "design",
+      "run": "20261128-182756-bb6eb571",
+      "shard": "a",
+      "model": "claude-opus-5",
+      "effort": "xhigh",
+      "closed_utc": "2026-11-28T18:29:04.5407176Z",
+      "status": "completed",
+      "prompt_sha256": "e225949c4410c4adadca25975880a1666531529f44a68b775c312881ab56e37f",
+      "raw_sha256": "2b0cbcd53c78519dcd1631ede45deaed1f1f8f7392d1494bcbc6277cd2bbacdf",
+      "file": "OPUS_DESIGN.txt",
+      "sha256": "8d47efea305a5362c5c1d982f7ab9353cf40afe4d2ae4e1861fee1e49def7989"
+    },
+    {
+      "stage": "implementation",
+      "run": "20261128-183832-1560f575",
+      "shard": "a",
+      "model": "claude-opus-5",
+      "effort": "xhigh",
+      "closed_utc": "2026-11-28T18:45:01.1823880Z",
+      "status": "completed",
+      "prompt_sha256": "1c11fddf3a430a53a0f1525e94333f9bebf6ce941f09b721b7c1549ced777333",
+      "raw_sha256": "feb360fa216ea16f8830206d86b43855ca0a184daf741f9b27b83053db6f2256",
+      "file": "OPUS_IMPLEMENTATION.txt",
+      "sha256": "0645fcf626c0b717f40361426b8017e875ce43f8fac3ef6d4d94427af9125ffd"
+    },
+    {
+      "stage": "final",
+      "run": "20261128-184822-c9d68956",
+      "shard": "b",
+      "model": "claude-opus-5",
+      "effort": "xhigh",
+      "closed_utc": "2026-11-28T18:54:09.7546313Z",
+      "status": "completed",
+      "prompt_sha256": "d213743ab9ce855166abe0217ad5073b4fb5dce512a1d5d9eb65d8793fcc5027",
+      "raw_sha256": "7e323e83488271f635dddff474b2c75de6e6d9b11594a2914e4c47cd4debc2eb",
+      "file": "OPUS_FINAL.txt",
+      "sha256": "6b7e24e7a9f087e7ec2b34f587bcab4704e8eb27d2f99fc381aae9910f04c78c"
+    }
+  ]
+}

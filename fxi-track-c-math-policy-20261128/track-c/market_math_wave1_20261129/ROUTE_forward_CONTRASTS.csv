@@ -1,0 +1,5 @@
+test,control,watches,sessions,bounded,lower_mean_bps_bounded,upper_mean_bps_bounded,unbounded,certainly_missed_cross_winners
+cross,cash,100,38,100,-1.8111934704821,-1.8111934704821,0,17
+cross,post,100,38,100,0.1866671954324,0.1866671954324,0,17
+post,cash,100,38,100,-1.9978606659145,-1.9978606659145,0,17
+post,cross,100,38,100,-0.1866671954324,-0.1866671954324,0,17

@@ -1,0 +1,3 @@
+# Owner's clarification
+
+Ahmed asked to finish the full USTech 5m study with Sol max assistance. His subsequent instruction makes 0.25 times ADR an example. The objective is to find attainable combinations of reward and risk, win rate and net expected return. The registered search below treats 0.25 like every other target value. The primary research decision also distinguishes an effect of the continuous movement score, a directional decision, and a profitable executable book. Track C holds the final decision. The completed 2022–23 forecast-only study has a separate scope. This study uses previously studied dates through 20 December 2021.

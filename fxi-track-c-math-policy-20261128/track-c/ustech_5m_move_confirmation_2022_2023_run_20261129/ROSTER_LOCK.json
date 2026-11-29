@@ -1,0 +1,36 @@
+{
+  "utc": "2026-11-29T15:32:13.695177+00:00",
+  "files": {
+    "AUTHORIZATION.json": "b252aa5facb69f0ca059e3c706e6895f696a07f800a44b51fad36f1089dfc43c",
+    "basis.py": "842cac792f92f8c1466851de08e47b942a1be0f3b879a70057677d62aa75e6e6",
+    "register.py": "700db6cebc584fccc4f90a6799d48d11d3ff5a1cb6f116577a6d95fae40f5f4c",
+    "CONFIRMATION_ROSTER.csv": "78c9602d1c10f7ca9cac0c5c3a3e1b5622640b00446b0c09c726b5593ff2eeda",
+    "HISTORICAL_ROSTER.csv": "7e8a9092e06adb838f14adc489a4fbaf8e38f5b4fc3beec0d00f40a6a0066927"
+  },
+  "calendar": "exchange_calendars 4.13.2 XNYS",
+  "calendar_module_sha256": "baa39f07163abafcf2800b69edc5d920c3db0a64f8bbb30dc7d522883d0b5bd7",
+  "inherited_exception_source": "H:\\FX-Index-Research-worktrees\\fxi-track-b-cross-timeframe-20261126\\fx_index\\track_b_calendar.py",
+  "inherited_exception_source_sha256": "83b5c1cdb0cbf7e360bc429f5fc89e4bf527f1b597d9d8282e39007857883b71",
+  "historic_compared_dates": 2340,
+  "historical_mismatches": 0,
+  "raw_snapshot_sha256": "b0afd14e261b00f6abe160f4c4a5d579d04356049c7bec6d2477cd40b2f51144",
+  "by_year": {
+    "2022": {
+      "exchange_cash_closed": 9,
+      "exchange_early_close": 1,
+      "full_cash_market_admitted": 248,
+      "inherited_exception_unverified": 2,
+      "weekend": 105
+    },
+    "2023": {
+      "exchange_cash_closed": 10,
+      "exchange_early_close": 2,
+      "full_cash_market_admitted": 246,
+      "inherited_exception_unverified": 2,
+      "weekend": 105
+    }
+  },
+  "full_days": 494,
+  "scheduled_clocks": 35074,
+  "quote_payloads_read_in_registration": 0
+}

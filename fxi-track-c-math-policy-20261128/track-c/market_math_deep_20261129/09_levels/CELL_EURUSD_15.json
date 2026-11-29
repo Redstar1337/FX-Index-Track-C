@@ -1,0 +1,9 @@
+{
+  "files": {
+    "SCORED_EURUSD_15.parquet": "6e10b62a01f24b138506fd95f84ed9d9c8650b156a6f111ccebdbc5c46b55129",
+    "BOOK_gate_EURUSD_15.parquet": "ed892d8156f88bead5e08413aad0a365a79f73af09b0c24d3d3e9c217641c63f",
+    "BOOK_forward_EURUSD_15.parquet": "43e4be59994cbbbaa8e9143be9c7dc5af83030db8d1a7c99f8c27abb19c03685"
+  },
+  "scored_visits": 9039,
+  "utc": "2026-11-29T11:36:20.731912+00:00"
+}

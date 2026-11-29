@@ -1,0 +1,12 @@
+{
+  "files": {
+    "EULER_PROTOCOL.md": "7150fa89e0ab0bf686626074b10f42fa03155612cbae3488c797bdfc345d6bf3",
+    "euler_product.py": "d8f504036dbaa97e173f56076b02ab902f2a7543d876b597118386cc6504219d",
+    "RESULTS.json": "042337a11898693583c8d935d89984663ab561f0e1f4991e252c2cbefb67dc27",
+    "NEUTRAL_BENCHMARKS.csv": "221d0e94b0c566e6cbc551425f1a2c8786a3390c43b0831f2c8ef83123214b06",
+    "FORECAST_SEAL.json": "1d430679255278a2ff593f6063c46afc66fb885921291ff6ec85acc8ab15ee28"
+  },
+  "main_results_already_known": true,
+  "new_euler_forecasts_scored": 0,
+  "utc": "2026-11-28T19:26:39.324219+00:00"
+}

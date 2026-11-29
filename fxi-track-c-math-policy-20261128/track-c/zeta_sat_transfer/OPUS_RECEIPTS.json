@@ -1,0 +1,43 @@
+{
+  "reviews": [
+    {
+      "scope": "design",
+      "run_id": "20261128-173749-3f263ca6",
+      "shard": "a",
+      "model": "claude-opus-5",
+      "effort": "xhigh",
+      "completed": true,
+      "closed_utc": "2026-11-28T17:40:08.5250545Z",
+      "prompt_sha256": "547ef251dc6dfc75a2dade03a44b3e1a234d32414228eb80216b00397c1ed9da",
+      "raw_answer_sha256": "26a11553690ed7d819d5fc2076f3658a18eb67308308d7a227c005c7169f95cd",
+      "local_file": "OPUS_DESIGN.txt",
+      "local_sha256": "45d9f2670280e741f8e207569214ad6dda9cc7c98a46162342362c0395210e61"
+    },
+    {
+      "scope": "pre_score_implementation",
+      "run_id": "20261128-174853-ef6f3ea3",
+      "shard": "a",
+      "model": "claude-opus-5",
+      "effort": "xhigh",
+      "completed": true,
+      "closed_utc": "2026-11-28T17:56:06.0120820Z",
+      "prompt_sha256": "4f991a62380dbf396e7fcd54b5b8876b75e4365c96c0c87a334e329a232a143b",
+      "raw_answer_sha256": "3e75bbd910d68056b00e7d14d9dad25c8ce9a5bbc686e9ed7d0894b4c0542857",
+      "local_file": "OPUS_IMPLEMENTATION.txt",
+      "local_sha256": "06f692902d355d34a1374ce554ed4140c7ed30ef0730b65a7b2a3e1310219bf4"
+    },
+    {
+      "scope": "final_audit",
+      "run_id": "20261128-180128-012572cb",
+      "shard": "b",
+      "model": "claude-opus-5",
+      "effort": "xhigh",
+      "completed": true,
+      "closed_utc": "2026-11-28T18:14:25.2503655Z",
+      "prompt_sha256": "616150a6f186892ef952909b5e48ac94ca239df9bcbffb6f8d3b9f381f4aa928",
+      "raw_answer_sha256": "db1f465fed02f377ba4f5d3ab4cf932395e66c8ca0044144b8ca68dbd01fd57e",
+      "local_file": "OPUS_FINAL.txt",
+      "local_sha256": "daf0ba9c04fd1c26a4b5c19a3f754f1306515a246818ea9e1cb0d52b37fa51a6"
+    }
+  ]
+}

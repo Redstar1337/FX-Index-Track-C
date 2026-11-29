@@ -1,0 +1,22 @@
+{
+  "utc": "2026-11-29T15:53:15.654750+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "6885f9c1e64a082c50f48b0f86c43e49a604a4dc8239526d57a45f9bcdbb1227",
+    "DECISIONS.parquet": "1f0e5e4d5d2c856ce40fbcccf55e4c1f0a22222854e372207702bc1ef633d5a0",
+    "MATCHES.parquet": "5c3c2e639636a8cca4c8dd3768812d1cb18f193a36e5968ffe9e44cc70e446ed",
+    "REFERENCE_GRID.parquet": "3c6ef19c36d2f294d69c05102a6070eb6b9e62646d7f64930d0d798a249e3957"
+  },
+  "scheduled": 35074,
+  "full_sessions": 494,
+  "source_forecast_sha256": "44d4ade1bba81cc584deb5c41eca7eb8493f6c899460eeec63f3de6ca355af74",
+  "grouping_counts": {
+    "raw": 23863,
+    "grouped": 1271,
+    "cooldown": 3995,
+    "simple_grouped": 1147
+  },
+  "grid_clocks": 5434,
+  "comparison_rows": 6288,
+  "secondary_analysis_settlement_reads_before_lock": 0,
+  "fixture_scenarios": 6
+}

@@ -1,0 +1,7 @@
+{
+  "file": "FORWARD_USA500.parquet",
+  "sha256": "4471f147626208a0ec98c95b4458106526c7261b4dd5dbeeffb0b75b1382c0f0",
+  "max_maturity_ms": 1640031420000,
+  "outcomes": 3900,
+  "data_code": "ee82eff532743d31599449a9668e67589dca74813d7cf7f41b7599ab388e80fd"
+}

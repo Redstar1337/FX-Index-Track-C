@@ -1,0 +1,220 @@
+{
+  "source_first_semantics": {
+    "author_url": "https://www.elitetrader.com/et/attachments/zerolag-macd-mq4.117197/",
+    "source_bytes": 3243,
+    "two_identical_reads": true,
+    "sha256": "dabc6407c5fbd9a838875a509a856604f7b2d99807a41de260e1459cafa114f5",
+    "source_line_numbers": {
+      "buffer_zero_columns": 35,
+      "buffer_one_line": 36,
+      "draw_begin_slow": 37,
+      "fast_dema": 74,
+      "slow_dema": 76,
+      "main": 77,
+      "signal_first_smooth": 80,
+      "signal_dema": 84
+    },
+    "fast_slow_signal": [
+      12,
+      24,
+      9
+    ],
+    "mt4_ema_seed": "Terminal iMA/iMAOnArray; exact broker-terminal prehistory and startup seed not reproduced.",
+    "pine": {
+      "path": "H:\\FX-Index-Research\\data\\references\\shopster-thread\\Shopster-ZeroLag-MACD.pine",
+      "sha256": "ccddc9ca258d2ae4c65ff8e286974e7e6ed286a76907e43a025a1cd41f15745c",
+      "draw_mask": "bar_index >= slowLength",
+      "close_dema": true
+    },
+    "git_sources": [
+      {
+        "commit": "377ec12352f9701905e7091eeabe0fe1623685b3",
+        "source": "fx_index/track_b_features.py",
+        "git_blob": "d55c3ff2157264b4374aedc45bff512ab88caf6b",
+        "sha256": "b3ce56f4af26eaaff262c8ce1ce1dbd6f611a8ef4044694c1d126c0ebc34b255"
+      },
+      {
+        "commit": "482443ddc5774150d9b35dc48a8c557ed8c19cdc",
+        "source": "fx_index/track_b_features.py",
+        "git_blob": "d55c3ff2157264b4374aedc45bff512ab88caf6b",
+        "sha256": "b3ce56f4af26eaaff262c8ce1ce1dbd6f611a8ef4044694c1d126c0ebc34b255"
+      },
+      {
+        "commit": "10e4cf1c032222a519db8f633043fbed235f8baf",
+        "source": "fx_index/zlag_sma9_study.py",
+        "git_blob": "d37545bed06c8705d4f10d431d4349ddeca27ab7",
+        "sha256": "7a379394c0603e27fc15adece515d119d1afa841d618bff9a5cf85f3d6ba3d6a"
+      },
+      {
+        "commit": "10e4cf1c032222a519db8f633043fbed235f8baf",
+        "source": "fx_index/sleeve_replay.py",
+        "git_blob": "fe0884a1a8e8d3a17807e061d4784ddb6d21e118",
+        "sha256": "112007921fa6863420e9944afd665ab9584afc1b0bba16b04091388a3a9b12aa"
+      },
+      {
+        "commit": "10e4cf1c032222a519db8f633043fbed235f8baf",
+        "source": "fx_index/hma_macd_exit_study.py",
+        "git_blob": "55a218bf5ee956b5ef7e839fce8c5419efdd9e62",
+        "sha256": "9dfde995af431270256b590745e2ad29529da355de564d4655f2b8e376ef2a37"
+      }
+    ]
+  },
+  "donated_TR20_normalized_clock": {
+    "minute": 22619065,
+    "utc": "2013-01-02T16:25:00+00:00",
+    "tr20": 3.7975000000000136,
+    "independent_long": [
+      -0.7065266057377821,
+      -0.720992555549573,
+      0.01446594981179085
+    ],
+    "donated_long": [
+      -0.7065265774726868,
+      -0.7209925651550293,
+      0.01446594949811697
+    ],
+    "donated_short": [
+      0.7065265774726868,
+      0.7209925651550293,
+      -0.01446594949811697
+    ]
+  },
+  "donated_archive_and_17_import": {
+    "observed_decisions": 2916572,
+    "known_components": 2279589,
+    "nonzero_opposite": 1199142,
+    "exact_imported_prefix_rows": 850512,
+    "forward_issued": 366468,
+    "forward_jointly_known": 334391,
+    "forward_opposite_main_gap": 179644
+  },
+  "real_raw_predicate_disagreement": {
+    "market": "USTech",
+    "episode": 441,
+    "frame_minutes": 5,
+    "side_toward_level": -1,
+    "utc_visit_1": "2018-04-13T15:05:00+00:00",
+    "utc_visit_2": "2018-04-13T19:05:00+00:00",
+    "V1_native_main_signal_gap": [
+      -11.094712897620411,
+      -12.601909037737144,
+      1.5071961401167329
+    ],
+    "V2_native_main_signal_gap": [
+      -7.605021931610281,
+      -5.727235355578124,
+      -1.8777865760321575
+    ],
+    "price_progress_as_fraction_ADR14": [
+      0.16565164131172172,
+      0.14368140508864552
+    ],
+    "signed_main_changes_as_fraction_ADR14": [
+      -0.007013476803145683,
+      0.02744080329225504
+    ],
+    "signed_gap_changes_as_fraction_ADR14": [
+      0.01329134952421928,
+      0.008499177987684195
+    ],
+    "main_flag": true,
+    "gap_flag": false
+  },
+  "primary_2018_21": {
+    "pairs": 1107,
+    "actual_main_flags": 130,
+    "counterfactual_gap_flags": 149,
+    "kept": 40,
+    "added": 109,
+    "removed": 90,
+    "flipped": 199,
+    "stronger_predicate_changes": 450,
+    "level_sign_opposite_V1": 429,
+    "level_sign_opposite_V2": 547,
+    "delta_sign_opposite_V1": 353,
+    "delta_sign_opposite_V2": 285
+  },
+  "primary_by_market": {
+    "EURUSD": {
+      "pairs": 497,
+      "actual_main_flags": 64,
+      "counterfactual_gap_flags": 64,
+      "kept": 19,
+      "added": 45,
+      "removed": 45,
+      "flipped": 90,
+      "stronger_predicate_changes": 194,
+      "level_sign_opposite_V1": 179,
+      "level_sign_opposite_V2": 247,
+      "delta_sign_opposite_V1": 167,
+      "delta_sign_opposite_V2": 127
+    },
+    "GBPUSD": {
+      "pairs": 469,
+      "actual_main_flags": 50,
+      "counterfactual_gap_flags": 63,
+      "kept": 16,
+      "added": 47,
+      "removed": 34,
+      "flipped": 81,
+      "stronger_predicate_changes": 193,
+      "level_sign_opposite_V1": 185,
+      "level_sign_opposite_V2": 233,
+      "delta_sign_opposite_V1": 142,
+      "delta_sign_opposite_V2": 114
+    },
+    "USA500": {
+      "pairs": 31,
+      "actual_main_flags": 6,
+      "counterfactual_gap_flags": 4,
+      "kept": 2,
+      "added": 2,
+      "removed": 4,
+      "flipped": 6,
+      "stronger_predicate_changes": 10,
+      "level_sign_opposite_V1": 16,
+      "level_sign_opposite_V2": 9,
+      "delta_sign_opposite_V1": 3,
+      "delta_sign_opposite_V2": 9
+    },
+    "USTech": {
+      "pairs": 110,
+      "actual_main_flags": 10,
+      "counterfactual_gap_flags": 18,
+      "kept": 3,
+      "added": 15,
+      "removed": 7,
+      "flipped": 22,
+      "stronger_predicate_changes": 53,
+      "level_sign_opposite_V1": 49,
+      "level_sign_opposite_V2": 58,
+      "delta_sign_opposite_V1": 41,
+      "delta_sign_opposite_V2": 35
+    }
+  },
+  "all_saved_including_shifted_and_modes": {
+    "pairs": 29295,
+    "actual_main_flags": 2968,
+    "counterfactual_gap_flags": 3713,
+    "kept": 802,
+    "added": 2911,
+    "removed": 2166,
+    "flipped": 5077,
+    "stronger_predicate_changes": 11323,
+    "level_sign_opposite_V1": 10697,
+    "level_sign_opposite_V2": 14651,
+    "delta_sign_opposite_V1": 8993,
+    "delta_sign_opposite_V2": 7701
+  },
+  "donated_float32_identity_max_abs": 2.384185791015625e-07,
+  "cold_start_fixture": "fixture/SYNTHETIC.csv",
+  "raw_table_source": "fixture/full_window/VISITS.parquet",
+  "source_checksums": {
+    "DONOR_READBACK.json": "92534e4fa88e1091e189e36278bb8d01fe38c2978d8fc00816114b20d103c6f5",
+    "inventory/DELIVERY.json": "5edf5f08cd1bab5f5342a60aedbad0d2ba779c2561e0f6eac5f278e237823ebb",
+    "fixture/DELIVERY.json": "7dcc3a01c26b95ff828cad4814f894c00f96b86912733ef4381a90132a266912",
+    "fixture/full_window/DELIVERY.json": "a2aecc3d054562457bc9b501d458b52e3feeaef8e485cf4b52db092c9ee33a88",
+    "visuals/DELIVERY.json": "f0ba081480173dedb8b66475c5bd774d59fb178c2d972ba3e96cc1e36982693d"
+  },
+  "new_models_or_economic_labels": 0
+}

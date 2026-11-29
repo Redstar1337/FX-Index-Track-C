@@ -1,0 +1,9 @@
+{
+  "files": {
+    "SCORED_USA500_15.parquet": "50a46c26f1c0681d9ddf4f4e3d24521453c4b77e84dcc51d4c40381471f2cac9",
+    "BOOK_gate_USA500_15.parquet": "a3ae6e309bda6a7a3ec86d632dce276dab4ba1380f5e39385a99e2ddbf7182b0",
+    "BOOK_forward_USA500_15.parquet": "a65222f06f9b7e9a548562498b77108a81cd871f21bbd04cc04dc7a7e328beb7"
+  },
+  "scored_visits": 701,
+  "utc": "2026-11-29T11:36:27.788665+00:00"
+}

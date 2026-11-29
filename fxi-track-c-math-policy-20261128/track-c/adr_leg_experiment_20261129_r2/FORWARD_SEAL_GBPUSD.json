@@ -1,0 +1,16 @@
+{
+  "files": {
+    "FORWARD_GBPUSD_5.parquet": "a4698f6a22bb19d4fecf690f8edbfda53bdcf646e84e111226ff5458de5be2fc",
+    "FORWARD_GBPUSD_15.parquet": "9d1379d96006cd78a01103b47bbbcee2477926b947076f6b86a336056500de11",
+    "FORWARD_ATLAS_GBPUSD.parquet": "f392f064cf02cdd3bf4e35faaaa72bfd9c194fc79866cc690ccc58325993bdd8",
+    "FORWARD_LEGS_GBPUSD.parquet": "4dad86dc9205c4fd83dcd4b8bba0810dc7dc4b05b7e8bcad9eb5a14d2db2b204"
+  },
+  "tape": "bc197013084c59034bcba12bedde557e4f38cbf1cb6322415e98ed9d6d652fab",
+  "max_decoded_minute": "2021-12-20T12:49:00+00:00",
+  "source": {
+    "leg_sources.py": "7f5b4feb26810a9a8d4f0215109917be001e878218ebe8cff5a5179e2cdc1865",
+    "leg_paths.py": "594faadebedf73816f6a0e3592d771f0e00dd2981d2b05fdb3690124f0375c69",
+    "leg_watch.py": "50941e1bbb528a376901b609728a2c304c3a128f65f233ae53832295ce9232d4"
+  },
+  "utc": "2026-11-29T06:10:14.493188+00:00"
+}

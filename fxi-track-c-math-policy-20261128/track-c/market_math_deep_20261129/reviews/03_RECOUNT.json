@@ -1,0 +1,16 @@
+[
+  {
+    "control": "trailing",
+    "gain_bps_interval_score": 28.356223903124988,
+    "high": 69.1921413413,
+    "known_dates": 968,
+    "low": -12.4796937479
+  },
+  {
+    "control": "ewma",
+    "gain_bps_interval_score": 1.5886036103946033,
+    "high": 20.0537027398,
+    "known_dates": 968,
+    "low": -16.8764946914
+  }
+]

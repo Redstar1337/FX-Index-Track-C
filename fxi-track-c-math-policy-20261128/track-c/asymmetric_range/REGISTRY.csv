@@ -1,0 +1,113 @@
+market,frame,family,claim,tier,principal_control,principal_gain,principal_low,principal_joint_low,minimum_joint_low,minimum_positive_years,all_gap_bound_points_positive,side_support
+EURUSD,5,band,band_mean,not_selected,retained_equal,-0.000169553786544503,-0.000765916990049117,-0.00132990847326443,-0.00163753873118009,1,False,forecast endpoint
+EURUSD,5,band,band_up,not_selected,retained_equal,-2.50340934816581e-05,-0.000814713121186567,-0.00151370004709861,-0.00293554995789118,1,False,forecast endpoint
+EURUSD,5,band,band_down,not_selected,retained_equal,-0.000314073479607349,-0.00117971962044202,-0.00202797529000924,-0.00266822129617093,0,False,forecast endpoint
+EURUSD,5,direction,terminal_log,not_selected,pooled,-1.14987979566991e-05,-0.000847752899323005,-0.00165356497135296,-0.00704237599818597,1,False,forecast endpoint
+EURUSD,5,direction,terminal_upper,not_selected,pooled,3.62123810505841e-05,-0.00024569206753633,-0.000507167111321199,-0.00332760902196996,0,False,forecast endpoint
+EURUSD,5,direction,terminal_lower,not_selected,pooled,6.62695971686892e-05,-0.000223033713863825,-0.000501874407931946,-0.00318963873384646,1,False,forecast endpoint
+EURUSD,5,direction,dominance_log,not_selected,pooled,-0.000523179212198321,-0.00130258322223273,-0.00201532097160692,-0.00290461187779883,0,False,forecast endpoint
+EURUSD,5,direction,first_log,not_selected,pooled,-0.000555090778328693,-0.00210226334876446,-0.00364855557789373,-0.00729208839568624,0,False,forecast endpoint
+EURUSD,5,direction,profitable_log,watch,pooled,0.00189209356627941,0.000793539303719349,-0.000257255008762891,-0.00266526787154307,3,True,forecast endpoint
+EURUSD,5,direction,profitable_upper,not_selected,pooled,0.000219134403787485,-5.32395180227203e-05,-0.000319952639347715,-0.00187654005114686,2,False,forecast endpoint
+EURUSD,5,direction,profitable_lower,not_selected,pooled,0.000211902503914397,-0.00010136166768179,-0.00042975422308289,-0.00236023665529598,1,False,forecast endpoint
+EURUSD,5,economics,net_both,unsupported_or_incomplete,cash,-0.00644620726830312,-0.0218649713734261,-0.0351602462654299,-0.0351602462654299,0,False,insufficient natural support or unresolved cash flows
+EURUSD,5,economics,net_long,unsupported_or_incomplete,cash,-0.00630749948406923,-0.0217959413868759,-0.0350174539352284,-0.0350174539352284,0,False,insufficient natural support or unresolved cash flows
+EURUSD,5,economics,net_short,unsupported_or_incomplete,cash,-0.00013870778423389,-0.000417736233913693,-0.000693850576340771,-0.000693850576340771,0,False,insufficient natural support or unresolved cash flows
+EURUSD,15,band,band_mean,not_selected,retained_equal,-0.000864388443496188,-0.00143572223139552,-0.00198102127204586,-0.00254970727817182,0,False,forecast endpoint
+EURUSD,15,band,band_up,not_selected,retained_equal,-0.00102994847365842,-0.00183685345697822,-0.00259110914166407,-0.00417567025408642,0,False,forecast endpoint
+EURUSD,15,band,band_down,not_selected,retained_equal,-0.000698828413333956,-0.00158916844690565,-0.00235727116293059,-0.00346087161962943,0,False,forecast endpoint
+EURUSD,15,direction,terminal_log,not_selected,pooled,-0.000422399690603018,-0.00162775252208767,-0.00291158018544409,-0.00618265243722509,1,False,forecast endpoint
+EURUSD,15,direction,terminal_upper,not_selected,pooled,-3.79716575376253e-05,-0.000580469524568252,-0.00113919946841888,-0.00281326535471875,1,False,forecast endpoint
+EURUSD,15,direction,terminal_lower,not_selected,pooled,-9.09605771588839e-05,-0.000641054775584395,-0.00120461938849867,-0.00308231102354942,1,False,forecast endpoint
+EURUSD,15,direction,dominance_log,not_selected,pooled,-0.000793971768359007,-0.00167780889628317,-0.00258088742494696,-0.00472086244683145,0,False,forecast endpoint
+EURUSD,15,direction,first_log,not_selected,pooled,-0.00304362745003908,-0.00483588594887857,-0.00665041001506661,-0.00944422789600302,0,False,forecast endpoint
+EURUSD,15,direction,profitable_log,not_selected,pooled,-6.95062553310319e-05,-0.00188133450574267,-0.00395713379508409,-0.00408432513267811,2,False,forecast endpoint
+EURUSD,15,direction,profitable_upper,not_selected,pooled,-6.45929559120805e-05,-0.000689594197072127,-0.00136590938862117,-0.00161734854431058,2,False,forecast endpoint
+EURUSD,15,direction,profitable_lower,not_selected,pooled,0.0003107856668796,-0.000229888803567604,-0.000781183781735222,-0.00151202135641593,2,True,forecast endpoint
+EURUSD,15,economics,net_both,unsupported_or_incomplete,cash,-0.0115494178653716,-0.0300532464695481,-0.0442609417231834,-0.0477155654629184,1,False,insufficient natural support or unresolved cash flows
+EURUSD,15,economics,net_long,unsupported_or_incomplete,cash,-0.0115494178653716,-0.0300532464695481,-0.0442609417231834,-0.0477155654629184,1,False,insufficient natural support or unresolved cash flows
+EURUSD,15,economics,net_short,unsupported_or_incomplete,cash,0,0,0,-0.0113667334105065,0,False,insufficient natural support or unresolved cash flows
+GBPUSD,5,band,band_mean,not_selected,retained_equal,-0.00200440701707959,-0.00296918454608793,-0.0037614684121612,-0.00440656970930366,0,False,forecast endpoint
+GBPUSD,5,band,band_up,not_selected,retained_equal,-0.00306855186275004,-0.00424622143392894,-0.00531006536571749,-0.00782144978957877,0,False,forecast endpoint
+GBPUSD,5,band,band_down,not_selected,retained_equal,-0.000940262171409137,-0.00234053868198795,-0.00342670248529353,-0.00412479629507928,1,False,forecast endpoint
+GBPUSD,5,direction,terminal_log,not_selected,pooled,0.000182097651839546,-0.000674437612369643,-0.00153795807279856,-0.00809565586640629,1,False,forecast endpoint
+GBPUSD,5,direction,terminal_upper,not_selected,pooled,3.45570839202618e-05,-0.000371421411065749,-0.000789026674919731,-0.00411358352568963,1,False,forecast endpoint
+GBPUSD,5,direction,terminal_lower,not_selected,pooled,5.31492681394373e-05,-0.000351931178473668,-0.000770428072356352,-0.00409615127863208,1,False,forecast endpoint
+GBPUSD,5,direction,dominance_log,not_selected,pooled,9.74985759033671e-05,-0.000351239900164989,-0.000809624179459259,-0.00700317247254161,0,False,forecast endpoint
+GBPUSD,5,direction,first_log,not_selected,pooled,0.000352045443861836,-0.000613187158655602,-0.0015311612954889,-0.00709928843520751,0,False,forecast endpoint
+GBPUSD,5,direction,profitable_log,not_selected,pooled,-3.73726917770345e-05,-0.00283321239277765,-0.00554329835635614,-0.00963681071594491,1,False,forecast endpoint
+GBPUSD,5,direction,profitable_upper,not_selected,pooled,7.85232304581195e-05,-0.000718206756532759,-0.00146136557490686,-0.00307085265996068,1,False,forecast endpoint
+GBPUSD,5,direction,profitable_lower,not_selected,pooled,3.13477351857358e-05,-0.000950597026062254,-0.00190327522658345,-0.0032354470367772,0,False,forecast endpoint
+GBPUSD,5,economics,net_both,unsupported_or_incomplete,cash,-0.0225381658381999,-0.0515876254342002,-0.0784648063870016,-0.0792947560022301,0,False,insufficient natural support or unresolved cash flows
+GBPUSD,5,economics,net_long,not_selected,cash,-0.0234182762377074,-0.0518675648737909,-0.0769376140157073,-0.0769376140157073,0,False,natural support and complete cash flows
+GBPUSD,5,economics,net_short,unsupported_or_incomplete,cash,0.000880110399507499,-0.00837882863577406,-0.0173031092018831,-0.0332611820295506,1,False,insufficient natural support or unresolved cash flows
+GBPUSD,15,band,band_mean,not_selected,retained_equal,-0.00143148696365674,-0.00232248984771549,-0.0031743719496809,-0.00360066109222879,0,False,forecast endpoint
+GBPUSD,15,band,band_up,not_selected,retained_equal,-0.0022029384780895,-0.00343576483859439,-0.00451236059387191,-0.00643857373645774,0,False,forecast endpoint
+GBPUSD,15,band,band_down,not_selected,retained_equal,-0.000660035449223976,-0.00204795561304938,-0.00317800177257131,-0.00385558949212288,1,False,forecast endpoint
+GBPUSD,15,direction,terminal_log,not_selected,pooled,-0.000442753528539812,-0.00151576277248803,-0.00241429598046939,-0.0103465811020176,0,False,forecast endpoint
+GBPUSD,15,direction,terminal_upper,not_selected,pooled,-0.000130571784350715,-0.000630205788516554,-0.00107863447732451,-0.00498287601729377,0,False,forecast endpoint
+GBPUSD,15,direction,terminal_lower,not_selected,pooled,-0.00019129814613379,-0.000714279139332875,-0.00115926234135011,-0.00502683042443226,0,False,forecast endpoint
+GBPUSD,15,direction,dominance_log,not_selected,pooled,0.0001705742855436,-0.000480214717355225,-0.00109780707004808,-0.00561328164729322,1,False,forecast endpoint
+GBPUSD,15,direction,first_log,not_selected,pooled,-0.000186329477446405,-0.00126668896931678,-0.00237147726831545,-0.00812667173395597,0,False,forecast endpoint
+GBPUSD,15,direction,profitable_log,not_selected,pooled,0.000824707091954817,-0.000485915479125291,-0.00186909090828027,-0.00703424942005123,1,False,forecast endpoint
+GBPUSD,15,direction,profitable_upper,not_selected,pooled,-0.000125344947462383,-0.00057813180200383,-0.00103572654324684,-0.00266909840959437,0,False,forecast endpoint
+GBPUSD,15,direction,profitable_lower,not_selected,pooled,-3.72265845861881e-05,-0.000462735527643476,-0.000881348324593939,-0.00257018953597472,1,False,forecast endpoint
+GBPUSD,15,economics,net_both,unsupported_or_incomplete,cash,-0.0221602985205641,-0.0468328235727034,-0.0703790360838705,-0.0703790360838705,0,False,insufficient natural support or unresolved cash flows
+GBPUSD,15,economics,net_long,not_selected,cash,-0.0176149833193492,-0.0403378304556721,-0.0615659913797704,-0.0615659913797704,0,False,natural support and complete cash flows
+GBPUSD,15,economics,net_short,unsupported_or_incomplete,cash,-0.00454531520121482,-0.0151219090529745,-0.0228345029232974,-0.0228345029232974,0,False,insufficient natural support or unresolved cash flows
+USA500,5,band,band_mean,not_selected,retained_equal,-0.000171499655604147,-0.00116082732325436,-0.00207063542497611,-0.00308667852233362,1,False,forecast endpoint
+USA500,5,band,band_up,not_selected,retained_equal,3.4518920350928e-06,-0.00123160501367035,-0.00229097911156238,-0.00359627654311536,1,False,forecast endpoint
+USA500,5,band,band_down,not_selected,retained_equal,-0.000346451203243388,-0.00172932901344543,-0.00302806843296208,-0.00440857890819274,1,False,forecast endpoint
+USA500,5,direction,terminal_log,not_selected,pooled,0,0,0,-0.00510912497339506,0,False,forecast endpoint
+USA500,5,direction,terminal_upper,not_selected,pooled,0,0,0,-0.00257858576554366,0,False,forecast endpoint
+USA500,5,direction,terminal_lower,not_selected,pooled,0,0,0,-0.0024957529813231,0,False,forecast endpoint
+USA500,5,direction,dominance_log,not_selected,pooled,-3.75596050088248e-05,-0.000567751258214985,-0.0010780935130308,-0.00649018631587358,1,False,forecast endpoint
+USA500,5,direction,first_log,not_selected,pooled,0.00239783359997178,0.000158824094985085,-0.00228992934083963,-0.0100464156634582,1,False,forecast endpoint
+USA500,5,direction,profitable_log,not_selected,pooled,0.00135159797994255,-0.000443299370334657,-0.00228903193577179,-0.00228903193577179,4,True,forecast endpoint
+USA500,5,direction,profitable_upper,not_selected,pooled,0.000279347467795891,-0.000355524410550097,-0.000958607285435912,-0.000958607285435912,2,True,forecast endpoint
+USA500,5,direction,profitable_lower,watch,pooled,0.000880136034817512,0.000270428872374048,-0.00032577536135741,-0.000603598254439206,4,True,forecast endpoint
+USA500,5,economics,net_both,unsupported_or_incomplete,cash,-0.0731383313694542,-0.240724323146275,-0.393891510735377,-0.644361703149442,1,False,insufficient natural support or unresolved cash flows
+USA500,5,economics,net_long,unsupported_or_incomplete,cash,-0.124017475974792,-0.314227969097655,-0.474918354377577,-0.660787852629273,1,False,insufficient natural support or unresolved cash flows
+USA500,5,economics,net_short,unsupported_or_incomplete,cash,0.0508791446053381,-0.0111601683413438,-0.0920921747262404,-0.161071077497455,2,True,insufficient natural support or unresolved cash flows
+USA500,15,band,band_mean,not_selected,retained_equal,-0.00102215171675947,-0.0019377387115301,-0.00278755552499186,-0.0033075359889597,0,False,forecast endpoint
+USA500,15,band,band_up,not_selected,retained_equal,-0.00165871409874799,-0.0029915532424935,-0.00408974972322578,-0.00546140056301921,1,False,forecast endpoint
+USA500,15,band,band_down,not_selected,retained_equal,-0.000385589334770952,-0.00174313143660285,-0.00287369940603044,-0.00453438527556081,1,False,forecast endpoint
+USA500,15,direction,terminal_log,not_selected,pooled,-0.00102558379213576,-0.0022925155375897,-0.00366982904788032,-0.00894317130627647,0,False,forecast endpoint
+USA500,15,direction,terminal_upper,not_selected,pooled,-0.000417851057412385,-0.00105272898636973,-0.00173240925137374,-0.0042338971141896,0,False,forecast endpoint
+USA500,15,direction,terminal_lower,not_selected,pooled,-0.000572330499752089,-0.00120788019933774,-0.00188888638620173,-0.00462586646365756,0,False,forecast endpoint
+USA500,15,direction,dominance_log,not_selected,pooled,-2.23166629455579e-05,-0.00118269260622898,-0.00230527629649428,-0.00453365783897669,1,False,forecast endpoint
+USA500,15,direction,first_log,not_selected,pooled,0.000159186948970685,-0.00175519789714309,-0.00376744053619108,-0.0133500133278769,1,False,forecast endpoint
+USA500,15,direction,profitable_log,not_selected,pooled,-0.00315584252822709,-0.00551209186995963,-0.00767989288504782,-0.012807268964451,0,False,forecast endpoint
+USA500,15,direction,profitable_upper,not_selected,pooled,-0.00128916851810693,-0.00222463837621819,-0.00321853973318543,-0.00455167654035751,0,False,forecast endpoint
+USA500,15,direction,profitable_lower,not_selected,pooled,-0.000383812221986098,-0.000859261332273302,-0.00131401705004495,-0.00131401705004495,1,False,forecast endpoint
+USA500,15,economics,net_both,unsupported_or_incomplete,cash,-0.0898289209189834,-0.219943790564111,-0.323646537862228,-0.450204832326867,0,False,insufficient natural support or unresolved cash flows
+USA500,15,economics,net_long,unsupported_or_incomplete,cash,-0.108128982767866,-0.260134155599321,-0.384323097204445,-0.384323097204445,0,False,insufficient natural support or unresolved cash flows
+USA500,15,economics,net_short,unsupported_or_incomplete,cash,0.0183000618488822,-0.0217104422689554,-0.0714743449611556,-0.259232660753573,0,False,insufficient natural support or unresolved cash flows
+USTech,5,band,band_mean,not_selected,retained_equal,0.000538989310930246,-9.58893044556434e-05,-0.000707916892502629,-0.000707916892502629,3,True,forecast endpoint
+USTech,5,band,band_up,not_selected,retained_equal,-5.90083914062873e-05,-0.000796367228718524,-0.00147944199609268,-0.0018902402779122,2,False,forecast endpoint
+USTech,5,band,band_down,watch,retained_equal,0.00113698701326678,0.000218924319564208,-0.000718521958575454,-0.000938795228906926,4,True,forecast endpoint
+USTech,5,direction,terminal_log,not_selected,pooled,0.000987071599005302,0.000245738802333467,-0.000519943000202787,-0.00483052186415885,2,False,forecast endpoint
+USTech,5,direction,terminal_upper,not_selected,pooled,0.000498153556045514,0.000130533970383537,-0.00024800669149971,-0.0024107402169231,2,False,forecast endpoint
+USTech,5,direction,terminal_lower,not_selected,pooled,0.000468748487138458,0.000102279372501118,-0.000276758181065909,-0.00237859947602197,2,False,forecast endpoint
+USTech,5,direction,dominance_log,not_selected,pooled,-3.37769246071709e-05,-0.000587241748968155,-0.00118344754274687,-0.00601443404223941,1,False,forecast endpoint
+USTech,5,direction,first_log,not_selected,pooled,-0.00160057489456579,-0.00286778626820926,-0.00407922924274905,-0.00407922924274905,0,False,forecast endpoint
+USTech,5,direction,profitable_log,not_selected,pooled,0.00344268662082258,0.00215954221418105,0.000788014778382335,-0.00658434136391282,2,False,forecast endpoint
+USTech,5,direction,profitable_upper,not_selected,pooled,-5.75997698145409e-05,-0.000439929980594003,-0.000807161283364319,-0.00272151423854812,1,False,forecast endpoint
+USTech,5,direction,profitable_lower,watch,pooled,0.00103988113432097,0.0004526304063942,-0.000149719051918999,-0.00109247214075944,3,True,forecast endpoint
+USTech,5,economics,net_both,unsupported_or_incomplete,cash,-0.0641258430833396,-0.497949997976239,-0.891310410965118,-0.891310410965118,0,False,insufficient natural support or unresolved cash flows
+USTech,5,economics,net_long,unsupported_or_incomplete,cash,-0.0308809755294553,-0.336187495273076,-0.631700748994848,-0.631700748994848,1,False,insufficient natural support or unresolved cash flows
+USTech,5,economics,net_short,unsupported_or_incomplete,cash,-0.0332448675538842,-0.241790446625113,-0.449543593407315,-0.650979883928972,1,False,insufficient natural support or unresolved cash flows
+USTech,15,band,band_mean,not_selected,retained_equal,0.000214188027904848,-0.000439307681146971,-0.00106901508904839,-0.00122095919558707,2,True,forecast endpoint
+USTech,15,band,band_up,not_selected,retained_equal,-0.000399428038942339,-0.00117888794726475,-0.0018421155204802,-0.00280441285723381,2,False,forecast endpoint
+USTech,15,band,band_down,not_selected,retained_equal,0.000827804094752034,-0.000101036107560568,-0.000957440926477502,-0.00123092603569433,3,True,forecast endpoint
+USTech,15,direction,terminal_log,not_selected,pooled,-0.000218838334208931,-0.000746937162666343,-0.00134073601417179,-0.00612319963204232,1,False,forecast endpoint
+USTech,15,direction,terminal_upper,not_selected,pooled,-0.000106227252231114,-0.000369172463054062,-0.000660330928100577,-0.00298886759062801,1,False,forecast endpoint
+USTech,15,direction,terminal_lower,not_selected,pooled,-0.000121189466969742,-0.000383120243482085,-0.00067550941243219,-0.00303015100889838,1,False,forecast endpoint
+USTech,15,direction,dominance_log,not_selected,pooled,0.000115541886866605,-0.000689967375740248,-0.0014968962052483,-0.0048189006046823,1,False,forecast endpoint
+USTech,15,direction,first_log,not_selected,pooled,0.000943719037493632,-0.000210078511040501,-0.00132015238207892,-0.0037786559613049,3,True,forecast endpoint
+USTech,15,direction,profitable_log,not_selected,pooled,0.00171902668631359,3.00852462095708e-05,-0.00178578585014455,-0.00653764498381493,2,False,forecast endpoint
+USTech,15,direction,profitable_upper,not_selected,pooled,-0.000456658079378076,-0.000998770965267011,-0.00148242432531426,-0.00328312087351515,0,False,forecast endpoint
+USTech,15,direction,profitable_lower,not_selected,pooled,0.000443127175859816,-0.000221447077478716,-0.000917053769847969,-0.00107691182389896,2,True,forecast endpoint
+USTech,15,economics,net_both,unsupported_or_incomplete,cash,-0.138156776314944,-0.385276278158066,-0.655767499013047,-0.655767499013047,1,False,insufficient natural support or unresolved cash flows
+USTech,15,economics,net_long,unsupported_or_incomplete,cash,-0.0962881489012991,-0.312671530058212,-0.533292638880734,-0.533292638880734,1,False,insufficient natural support or unresolved cash flows
+USTech,15,economics,net_short,unsupported_or_incomplete,cash,-0.0418686274136446,-0.24874531921604,-0.449546005444513,-0.449546005444513,2,False,insufficient natural support or unresolved cash flows

@@ -1,0 +1,251 @@
+{
+  "schema": "track_c_incoming_sources_v1",
+  "observed_utc": "2026-11-29T20:41:51+00:00",
+  "evidence_relative_root": "H:/FX-Index-Research-evidence",
+  "included_incoming_copies": [
+    {
+      "path": "fxi-track-c-adr-design-discussion-20261129/COORDINATOR_NOTE.md",
+      "sha256": "23d76d30d786861ff9cc0a3515bda769b4c0c69726616f8cc972c3f13db0a5a6",
+      "contributor": "FX/index coordinator",
+      "cited_by": "Track C ADR framework and range-leg R2 protocol/report",
+      "purpose": "As-of entry, invalidation and opportunity geometry",
+      "original_receipt": "fxi-track-c-adr-design-discussion-20261129/DISPATCH.json",
+      "bytes": 8933,
+      "source_receipt_sha256": "152272c4f613fb1db8c0e8e7527507eca8a8b30d94a8b235872e0469f02e4751"
+    },
+    {
+      "path": "fxi-track-c-agenda-additions-20261129/SHOPSTER_PROPOSALS.md",
+      "sha256": "5defff4959cd788a746f8d15a0f50cd4dc6ec2653f9fe431dceef92ba632960f",
+      "contributor": "FX/index coordinator",
+      "cited_by": "Track C agenda Shopster additions",
+      "purpose": "Pullback execution and repeat-visit momentum controls",
+      "original_receipt": "fxi-track-c-agenda-additions-20261129/RECEIPT.json",
+      "bytes": 7765,
+      "source_receipt_sha256": "a1752de587e940078bcaa95135cfd8cd00bfcba74e53419c5659f37c6a77e85b"
+    },
+    {
+      "path": "fxi-track-c-feature-handoff-20261129/HANDOFF.md",
+      "sha256": "5633a484fd68a71f9de19ba2715b371d9a7e29f17cf9c96601bb142b9cc09298",
+      "contributor": "FX/index coordinator drawing on Tracks A and B",
+      "cited_by": "Track C AGENDA.md and ADVISERS.md",
+      "purpose": "Rulers, execution coverage and ordinary comparison features",
+      "original_receipt": "fxi-track-c-feature-handoff-20261129/DELIVERY.json",
+      "bytes": 9375,
+      "source_receipt_sha256": "a5a2d7d214a4555708993c0e5d9a8d70f76928d9fed227cb0af34bd3fb882b5b"
+    },
+    {
+      "path": "fxi-track-c-feature-handoff-20261129/INDICATOR_SOURCES.md",
+      "sha256": "3175508680b8b5d6ffad0dbf4d8069152198b4ace1db403e1d3f9f7be6ec941b",
+      "contributor": "FX/index coordinator drawing on Tracks A and B",
+      "cited_by": "Track C ADVISERS.md",
+      "purpose": "Optional MACD, RADS and ADX/TEMA feature benchmark definitions",
+      "original_receipt": "fxi-track-c-feature-handoff-20261129/INDICATOR_SENT.json",
+      "bytes": 2005,
+      "source_receipt_sha256": "a107e8de84ac648bb7f2d24da82c34b109645f8d6605a8cfd55f33edb454375a"
+    },
+    {
+      "path": "fxi-track-c-feature-handoff-20261129/COVERAGE.csv",
+      "sha256": "1ccc4cdac7fa45efd150b438b84f1da1737f9223e7f7a2645aea6036843a9ca0",
+      "contributor": "FX/index coordinator drawing on Tracks A and B",
+      "cited_by": "Track C FACTS.md and ADVISERS.md",
+      "purpose": "2013–17 aggregate market/view support counts",
+      "original_receipt": "fxi-track-c-feature-handoff-20261129/DELIVERY.json",
+      "bytes": 504,
+      "source_receipt_sha256": "a5a2d7d214a4555708993c0e5d9a8d70f76928d9fed227cb0af34bd3fb882b5b"
+    },
+    {
+      "path": "fxi-track-b-payroll-surprise-20261128/track-b/REPORT.md",
+      "sha256": "728e22209d64f7f55def8e53caecf7c724aa775192eefef8bd93297fd34cd088",
+      "contributor": "Track B",
+      "cited_by": "Track C post-hold adviser comparison",
+      "purpose": "Public-source feasibility and timing support for payroll-calendar work",
+      "original_receipt": "fxi-track-b-payroll-surprise-20261128/track-b/DELIVERY.json",
+      "bytes": 6897,
+      "source_receipt_sha256": "56d9fe0b6cec4b9bfe37a726771e2754916f084e19aef0ee16b51e66ba889889"
+    },
+    {
+      "path": "fxi-owner-replay-and-fed-calendar-20261128/track-b/REPORT.md",
+      "sha256": "d45421fe1099e9016c602399919d20f0ef974ca57a62ce5dd6724d3fda697fad",
+      "contributor": "Track B",
+      "cited_by": "Track C deep-study REVIEWS.md and advisers' event-calendar discussion",
+      "purpose": "Dated 14:00 Fed comparison for the separate event hypothesis",
+      "original_receipt": "fxi-owner-replay-and-fed-calendar-20261128/track-b/DELIVERY.json",
+      "bytes": 12119,
+      "source_receipt_sha256": "4e95a84b6bbb8241e884c6cd18d477b14eac89ed68d66341428115295324445d"
+    },
+    {
+      "path": "fxi-two-tracks-20261126/TRACK_B_ADR_V2.md",
+      "sha256": "c78488cb93fef8da06dfe3adfd647bf0a6df18d47d8c4dbf05988ede52862dea",
+      "contributor": "Ahmed's Track B amendment",
+      "cited_by": "Track C ADR framework",
+      "purpose": "Owner-approved illustrative move scales and causal design",
+      "original_receipt": "Exact two-read SHA-256 recorded at staging. Track C ADR framework links the original.",
+      "bytes": 3315,
+      "source_receipt_sha256": null
+    }
+  ],
+  "reference_only": [
+    {
+      "name": "Ahmed's original research report",
+      "contributor": "Ahmed",
+      "locator": "Downloads/RESEARCH_REPORT.pdf",
+      "sha256": "2ad594b635f285ed231aeaee779487f7b652f3be1c13c5262d4e498872a987b2",
+      "bytes": 96442,
+      "source_receipt": "fxi-track-c-math-policy-20261128/INPUTS.json",
+      "scope": "Owner working document for the mathematical mandate."
+    },
+    {
+      "name": "Ahmed's original SAT archive",
+      "contributor": "Ahmed",
+      "locator": "Downloads/SAT_Research_Complete_Archive_2026-11-28.zip",
+      "sha256": "552821cec611dda5a2340cd6c39988c5c9b760891e1a34efe38931fc78ec7370",
+      "bytes": 20813115,
+      "source_receipt": "fxi-track-c-math-policy-20261128/INPUTS.json",
+      "scope": "18 bound experiments, including a byte-identical copy of the standalone PDF. Read the registered report and index in the original custody."
+    },
+    {
+      "name": "Ewaves research primitives and native count engine",
+      "contributor": "Ewaves",
+      "locator": "https://github.com/Redstar1337/Ewaves/tree/f8013913a5e61c3895dd79706a03f0c01aa1365d",
+      "git_commit": "f8013913a5e61c3895dd79706a03f0c01aa1365d",
+      "source": "Tradingview/pine_forks/ahmed_methodology_20261025/",
+      "source_receipt": "fxi-track-c-math-policy-20261128/track-c/multi_market_ew/SOURCES.json",
+      "scope": "Historical 5m/15m arithmetic reuse approved. Exact private source identities and every borrowed-file digest remain in the experiment receipts.",
+      "public_cloud_redistribution_bound": false,
+      "primitive_file_count": 2,
+      "engine_file_count": 53
+    },
+    {
+      "name": "GCC one-way range projection",
+      "contributor": "GCC regional custodian",
+      "locator": "D:/gcc-task-evidence/gcc-track-c-range-2007-2021-20261129-release-01",
+      "manifest_sha256": "e01dcbe3db14d5a3bd7ef1a9e10fcde9c78d52729f77e2bf2c3a675a96f3e7d7",
+      "sha256": "68f056f494ae81f3df7c42a4b30113f7cd24d68831b07209f1eb38fbda2de3dc",
+      "bytes": 4302285,
+      "source_receipt": "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/SOURCE_LIMITS.json",
+      "scope": "Internal fixed-member, pre-2022 range release. Regional source, mappings, intermediate values and logs remain in custody."
+    },
+    {
+      "name": "PM one-way regional permission memo",
+      "contributor": "Regional Project Manager",
+      "locator": "D:/pm-task-evidence/equity-daily-data-pointers-20261129-pm-01/ONE_WAY_RANGE_SCOPE.md",
+      "sha256": "750f6b8bbcd4204e6f849e8fb95f22fe412e57a5d83208f8ca5afb78db7449dd",
+      "scope": "Digest-only pointer to recipient limits. Regional custody remains in force."
+    },
+    {
+      "name": "US pre-cut daily source and paired 2020 witness",
+      "contributor": "US project custodian",
+      "locator": "D:/US/coordination/us-hma-2020-unfunded-20261127-019f6b7b-v1/STAGED/READY.json",
+      "witness": "D:/US/coordination/us-hma-2020-source-reconciliation-repeat-20261127-019f6b7b-v2/LIVE/WITNESS.json",
+      "witness_sha256": "23698387a98d565844dd6112652896911d462b28ded8e071f3d8f973af40721d",
+      "named_sha256": {
+        "AAPL": "7a8f6e2d71fe25ab1d7d7cbeb4a42b2aad42f7eee9469892daa4772e94ebaff3",
+        "MSFT": "394d0c9744cb0fee5678033c5f5cb9e88f66c3ad0ba8c2ea0af2e6e9b93c0a60",
+        "HBI": "3136decc5dce85e28f75bf939faa479362819099b79ba49f14fdc0d508a46bc9"
+      },
+      "source_receipt": "fxi-track-c-math-policy-20261128/track-c/market_math_wave1_20261129/SOURCE_LIMITS.json",
+      "scope": "Three fixed-name source histories ending in 2020 and private paired identity evidence."
+    },
+    {
+      "name": "Coordinator session ruler lookup and exact input binding",
+      "contributor": "FX/index coordinator drawing on Tracks A and B",
+      "locator": "fxi-track-c-feature-handoff-20261129/SESSION_RULERS.parquet",
+      "sha256": "2a19dbe453d159483101d0d2762981c81188ab184cb09ee6c235ca97b89d5ea0",
+      "source_binding_sha256": "3821d89604d0f68f255699f8c474bfa8adf14ede6a85811301bf8cc6be5c394f",
+      "source_receipt": "fxi-track-c-feature-handoff-20261129/DELIVERY.json",
+      "scope": "2013–17 historical row-level lookup and calendar rules."
+    },
+    {
+      "name": "Track B pooled-clock donor archive",
+      "contributor": "Track B",
+      "locator": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes",
+      "receipt_sha256": "4178b9c2408a1f4bc276e5e28b00578a62640bac6b62e8cb8e598f80f51464de",
+      "source_receipt": "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/PROJECT_FEATURE_AUDIT.json",
+      "scope": "Exact-clock decision-minute and archived tensor joins. Quote and numerical bodies in original custody."
+    },
+    {
+      "name": "Track B XNYS calendar roster",
+      "contributor": "Track B",
+      "locator": "fxi-track-b-cash-close-20261128/track-b/CALENDAR_ROSTER.csv",
+      "sha256": "521f4f90fc8b2036b5a57113617057bbe732e4cb12bc5cbc2f6446001c64c273",
+      "source_receipt": "fxi-track-c-math-policy-20261128/track-c/multi_market_ew/SOURCES.json",
+      "scope": "Exact calendar roster referenced by multi-market Fibonacci/Elliott controls."
+    },
+    {
+      "name": "Track B event calendar and sealed selection",
+      "contributor": "Track B",
+      "locator": "fxi-owner-replay-and-fed-calendar-20261128/track-b/CALENDAR_AND_EXCEPTIONS.csv",
+      "sha256": "6b6f09817e867aa91fa35ac93137b573de40993be7f358d5c16464732fa62584",
+      "source_receipt": "fxi-owner-replay-and-fed-calendar-20261128/track-b/DELIVERY.json",
+      "scope": "Event-date support and exceptions. The report is separately included."
+    },
+    {
+      "name": "Native NQ, ES and MES input provenance",
+      "contributor": "FX/index source custody and Track B",
+      "locators": [
+        "fast-trend-sweep-20261126/milestones/native-nq-zero-lag-replay-20261126/SOURCE_NQ.json",
+        "fxi-preorder-cost-and-native-signals-20261129/track-b/01_ES_MES_INPUTS.json"
+      ],
+      "hashes": {
+        "NQ": "35071bdad8b4abefabdf2543543d56b39c54dd56ee0ae7251ffed73107fb1681",
+        "ES": "60eda885760f6a384f6df4820979b0837bf46a70309389fbabe3bae365ed3980",
+        "MES": "841b431ca5ad89dd334b9aeac63211fc2e7b037756479c9e62fe752c26865511"
+      },
+      "source_receipt": "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/NATIVE_SOURCE_AUDIT.json",
+      "scope": "NQ mixed source with pre-reserve row-group admission, and separately verified pre-cut ES/MES. Continuous trade observations have distinct application limits."
+    },
+    {
+      "name": "Shopster ZeroLag MACD author attachment",
+      "contributor": "Shopster",
+      "locator": "https://www.elitetrader.com/et/attachments/zerolag-macd-mq4.117197/",
+      "sha256": "dabc6407c5fbd9a838875a509a856604f7b2d99807a41de260e1459cafa114f5",
+      "bytes": 3243,
+      "source_receipt": "fxi-shopster-corrected-references-20261129/cross-lane/C/DONOR_READBACK.json",
+      "scope": "Original author indicator formula reference independently bound by Track C. Original source attachment remains separate."
+    },
+    {
+      "name": "Shared FX/index research framework",
+      "contributor": "FX/index shared project",
+      "locator": "H:/FX-Index-Research",
+      "git_commit": "10e4cf1c032222a519db8f633043fbed235f8baf",
+      "source_receipt": "fxi-track-c-math-policy-20261128/ROLE.md",
+      "scope": "Pinned shared code and formula definitions. It has its own project and source custody."
+    },
+    {
+      "name": "EURUSD paired minute archive",
+      "contributor": "FX/index JForex source custody",
+      "locator": "H:/FX-Index-Research/data/derived/shopster/shopster-paired-m1-development-20261122/bars-EURUSD.parquet",
+      "sha256": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+      "manifest_sha256": "72d13ff2a74116c9967767c31fdfc47a41c5aeaeec5e4beeb9c1ad1d823c2157",
+      "source_receipt": "fxi-track-c-math-policy-20261128/track-c/multi_market_ew/SOURCES.json",
+      "scope": "Receipt-bound paired quote source used by historical Track C studies. Source rights and period admission remain scoped."
+    },
+    {
+      "name": "GBPUSD paired minute archive",
+      "contributor": "FX/index JForex source custody",
+      "locator": "H:/FX-Index-Research/data/derived/shopster/shopster-paired-m1-development-20261122/bars-GBPUSD.parquet",
+      "sha256": "bc197013084c59034bcba12bedde557e4f38cbf1cb6322415e98ed9d6d652fab",
+      "manifest_sha256": "3c91274ae2bcafbd793d2b40af198ea8bd0574e229d6bf00829a1ee6ba03daae",
+      "source_receipt": "fxi-track-c-math-policy-20261128/track-c/multi_market_ew/SOURCES.json",
+      "scope": "Receipt-bound paired quote source used by historical Track C studies. Source rights and period admission remain scoped."
+    },
+    {
+      "name": "USA500 paired minute archive",
+      "contributor": "FX/index JForex source custody",
+      "locator": "H:/FX-Index-Research/data/derived/shopster/cfd-paired-m1-development-20261122/bars-ES.parquet",
+      "sha256": "d39003b7d37670ec3dac0783b735842036af0d6d9b0f8a985814134e91257fd1",
+      "manifest_sha256": "3a935e31626f4c74ee8c568759a46832abd777a40d9006d48fa01939f50c665b",
+      "source_receipt": "fxi-track-c-math-policy-20261128/track-c/multi_market_ew/SOURCES.json",
+      "scope": "Receipt-bound paired quote source used by historical Track C studies. Source rights and period admission remain scoped."
+    },
+    {
+      "name": "USTech paired minute archive",
+      "contributor": "FX/index JForex source custody",
+      "locator": "H:/FX-Index-Research/data/derived/shopster/cfd-paired-m1-development-20261122/bars-NQ.parquet",
+      "sha256": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+      "manifest_sha256": "147d69a566a7132d4a1bf010d2caf5f5f26db4105ff07ebf06d8ec422a825091",
+      "source_receipt": "fxi-track-c-math-policy-20261128/track-c/multi_market_ew/SOURCES.json",
+      "scope": "Receipt-bound paired quote source used by historical Track C studies. Source rights and period admission remain scoped."
+    }
+  ]
+}

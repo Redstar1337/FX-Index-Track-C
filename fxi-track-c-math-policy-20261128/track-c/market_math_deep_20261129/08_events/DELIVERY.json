@@ -1,0 +1,34 @@
+{
+  "files": {
+    "PROTOCOL.md": "c4e3c2517f5637c3896a5814ef9437d877b152820a364af54ac550323d2b48d0",
+    "build_events.py": "49e05cb326ef1bb8799063e6a4a0c5aa205be7c235a42e04813ddadfdc224d99",
+    "model_events.py": "ac687dd159059690c3e72dedc9561c0a317dc15de00bcd6c0599d0c65796fa38",
+    "score_events.py": "bd3840434128506d370aaf1d603e8fe8e7a4a08d3c5d0621bb2a811a3cbe23c9",
+    "verify_events.py": "bc18396d6c9087b99c3a18a00f824edbf7201d4844793a66861f46dec28456fd",
+    "REGISTRATION.json": "6313bb60c4c68d5105040babd2d775f1974c0e335cf85349c983a6b1d737efee",
+    "PREFIX_LOCK.json": "4c3f93a2caeabee71348cd187cf4a4933541cd6ddae8dc001b846cd619b81c4f",
+    "FORECAST_LOCK.json": "9ddfa65be7c00998454a715715373e13c15ea162a333124044f72149cbe6c697",
+    "SCORE_LOCK.json": "acb4572cc9a720eb3299dda3a62abf6da78ae97a8b2bc47046a7102b0685814e",
+    "BALANCED_MATCHES.csv": "bf544d5d3a534fdd5f653e5f8277400c2830492c903b0a50c377dc7825239c9e",
+    "CALENDAR_MATCHES.csv": "823fe823b52389206c433e8d780f28a42152c17d2e8b9fa55ceaed91d09bfad5",
+    "THRESHOLDS.csv": "16dbfa665573e02bfe9ebfb9056e3e217ab848cb84f7771eac4c04e577949372",
+    "SCORES.csv": "4c9c955679132ae6b8ea9e27ed1e16d6e85170e4ddf36b78139ab185f4984609",
+    "COMPARISONS.csv": "5cc9bb6c78a19e55c3f4b94e1479c26c44e2c5d1ec05a8aa09e03c3e58222d66",
+    "COVERAGE.csv": "0a5b1d74f7aa6bf1b3f7a2a5e5674b35ae77a1b9c444cfbd6a1b6948a0714e2c",
+    "PRIOR_POWER.csv": "b4dd073575a746552ee8e5b80f99c534708990348d161797a48c1c8105a2da69",
+    "OBSERVED_RESPONSE.csv": "3060052d45b758ffa130549e7e51b83d7fc1d8540b79e24340eb9ac56207c668",
+    "FIT_SUPPORT.csv": "ba1487319b72b8242f1a7c891af89e15ad65196c6796fccdf1fd23edd1a0b094",
+    "DATA_SOURCES.json": "cbf57ad03b97b23f75e8d26e12f43b35eaab6d27563cb7a2f46c6243c80ebb5f",
+    "SELECTION.json": "ee95baf8b76d17445eda46d5d729aae8c43fbab1ebd29ea32a90bf55d48a3873",
+    "VERIFICATION.json": "fa7cbda47226616fc601013ce4b8892c7c48db2b13acd56a3f88e82b6841f919",
+    "REPORT.md": "f33cf77e10326b922595aa73a311c78e236ef280569d1384618ae25e95b000d5"
+  },
+  "experiment_id": 8,
+  "study_scope": "scheduled FOMC expansion and source session openings",
+  "physical_events": {
+    "earlier": 39,
+    "forward": 31
+  },
+  "reserve_used": false,
+  "utc": "2026-11-29T11:21:32.365539+00:00"
+}

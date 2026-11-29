@@ -1,0 +1,45 @@
+{
+  "issued_utc": "2026-11-29T16:42:58.766185+00:00",
+  "standalone_checks": [
+    "exact_exit_open_before_excursions",
+    "stop_gap_precedes_any_interior_target",
+    "target_gap_precedes_any_interior_stop",
+    "witnessed_stop_equality",
+    "witnessed_target_equality",
+    "same_minute_competing_touches",
+    "possible_target_then_witnessed_stop",
+    "possible_stop_then_witnessed_target",
+    "missing_next_open_after_known_target",
+    "missing_interior_minute_before_later_open",
+    "missing_entry_open",
+    "target_exact_expiry_open",
+    "expiry_immediately_after_entry_open",
+    "synthetic_raw_bid_ask_bar",
+    "economic_round_trip",
+    "uncertain_brier"
+  ],
+  "independent_vs_production": [
+    "through_stop_on_filled_open",
+    "short_signed_open",
+    "strict_scheduled_expiry",
+    "same_minute_both",
+    "short_signed_target_open",
+    "next_open_required",
+    "incomplete_monitoring",
+    "missing_open",
+    "missing_structural_latency",
+    "missing_structural_both",
+    "clear_preopen_cancels_despite_unknown_entry",
+    "latent_possible_cancels_despite_unknown_entry",
+    "opening_cancels_structure",
+    "decision_incomplete",
+    "causal_ineligible"
+  ],
+  "files": {
+    "audit_core.py": "7876ccb767781ef49ce73c76b2c572dbeeed34517462349b0630b80dd5131b58",
+    "verify_paths.py": "9003fa9967729c926ad970729202cee88e4961909723ce0351ef6a7d424da0e7",
+    "PRESCORE_REVIEW.md": "9448ed5cfe0ce5f780adcba926848b52ad0049ba72a58510c25603e13e68017c"
+  },
+  "production_brackets_sha256": "a672aa2104ef745f889feb5f7a162b1104baa289a8c5c8c20e29e980fed23bec",
+  "real_price_bodies_opened": 0
+}

@@ -1,0 +1,19 @@
+# Fable and Opus reviews
+
+## Design
+
+Fable independently proposed a parity-conditioned diffusion, a GUE spacing test against clustering, and a Benford volatility-state diagnostic. Track C implemented a dimensionless return-based Collatz seed with a half-bin sensitivity and a magnitude-matched permutation. Fable's event-time proposal became a prespecified second zeta construction, with 90%, 95% and 97.5% trailing thresholds, a constant hazard, an excitation model and a flexible local predictor. The digit experiment measures magnitude coverage, scale dependence, exact decade invariance and next-bar prediction separately. The first Fable bridge returned `RuntimeError: bridge busy: max active runs reached (1); use the alternate shard`. The alternate shard completed the consultation. [Fable design](FABLE_DESIGN.txt)
+
+Opus requested controls for overlapping histories, arbitrary representation, 2020, market dependence and the randomness of the benchmark. The protocol uses one shared calendar draw per four-week block, local per-market fits, a signed magnitude spline, matched surrogate frequencies, shifted digit units, a historical empirical-digit control, a shuffled-core-outcome comparator, and an ex-2020 result for each comparison. Native timeframe comparisons share observations. Four markets give a limited basis for estimating cross-market generality. [Opus design](OPUS_DESIGN.txt) · [Registered design](PROTOCOL.md)
+
+## Main findings
+
+Opus identified a weak USA500 5m local directional control. The shuffled-outcome model recovered about 82% of the measured GBM versus local difference. Removing the fitted directional tilt while keeping the model's tie forecast also yielded almost the same Brier score as martingale GBM. In 2017 the USA500 5m shuffled model had already outscored the fitted local model by 0.002786 on 315 graded closes. The forward data support a neutral baseline. They do not establish an exploitable drift. [Main Opus assessment](OPUS_RESULTS.txt) · [Unchanged and neutral controls](NEUTRAL_BENCHMARKS.csv) · [Rehearsal scores and fitting counts](REHEARSAL_READBACK.csv)
+
+The scored data refine three details in the advisory. The shuffled model also slightly outscored local on USA500 15m. The fixed median threshold in the chart model allowed for unchanged closes but severely underestimated their realized frequency at USA500 5m. Some USA500 model variants issued a handful of rehearsal orders, although support remained sparse. Of 40 economic claims across ideas and cells, 17 failed the performance conditions and 23 lacked sufficient natural support or complete pricing. There were zero economic leads. [Forward forecast scores](FORECAST_SCORES.csv) · [Economic results](ECONOMICS.csv) · [Claim registry](REGISTRY.csv)
+
+## Euler-product extension
+
+The direct product was proposed and registered after the main scores were known. Opus reviewed its conditional scope and highlighted the instability caused by changing the finite prior over starting arguments. In the actual scores, the raw product lost to the equal-frequency control in all eight cells, with six adverse adjusted intervals. Its eight comparisons against the local model and its eight against the neutral model all had adverse adjusted intervals. The 256-to-512 sensitivity is large enough to prevent extrapolation to a continuous-phase limit. The result leaves the primary registration intact. [Opus addendum](OPUS_EULER.txt) · [Additional intervals](EULER_CONTRASTS.csv) · [Grid-resolution readback](EULER_RESULTS.json)
+
+The first Euler fit attempt exposed a missing eligibility column at the inherited native-bar builder. Before any Euler forecast was written, the adapter verified the complete timestamp list against the original eligible roster and supplied the required flag. The registered product construction and its controls were preserved. [Adapter receipt](EULER_ADAPTER_REGISTRATION.json) · [All advisory receipts](ADVISORY_RECEIPTS.json)

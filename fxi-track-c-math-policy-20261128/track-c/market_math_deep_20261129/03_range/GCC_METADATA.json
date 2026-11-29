@@ -1,0 +1,17 @@
+{
+  "certified_links_total": 15,
+  "columns_decoded": [
+    "local_date",
+    "next_session_date",
+    "adjacency_status"
+  ],
+  "fit_rehearsal_development_pairs": 0,
+  "member_ranges_decoded": 0,
+  "release_manifest_sha256": "e01dcbe3db14d5a3bd7ef1a9e10fcde9c78d52729f77e2bf2c3a675a96f3e7d7",
+  "release_max": "2021-12-30",
+  "release_rows": 393721,
+  "single_certified_transition": [
+    "2012-10-24",
+    "2012-10-29"
+  ]
+}

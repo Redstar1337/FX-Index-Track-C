@@ -1,0 +1,9 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "048c6e66a3431f8376b41e47006324d8f13e02f29ea5abf7cfac0239e3d4e3e5",
+    "route_score.py": "18f00f762f8fe30ba8b427e413950bd4a4c02465d12a32acc8e09917368edee1",
+    "routing.py": "42a4a30c1da3fb5cbed9423cecdb553d43a9a6fa87a1f36147d50f82f57d3310"
+  },
+  "exited_before_evaluation_outcomes": true,
+  "utc": "2026-11-29T11:58:18.643958+00:00"
+}

@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "market": "USTech",
+      "frame": 1,
+      "t_minute": 25248691,
+      "feature_bar_last_source_minute": 25248690,
+      "mature_minute": 25248721,
+      "higher_source_close_minute": 25248690,
+      "source_close_bid": 6504.869,
+      "native_return_1_bps": 0.26134610176086426,
+      "prefix_perturbation_features": 35
+    },
+    {
+      "market": "USTech",
+      "frame": 5,
+      "t_minute": 25257095,
+      "feature_bar_last_source_minute": 25257094,
+      "mature_minute": 25257125,
+      "higher_source_close_minute": 25257090,
+      "source_close_bid": 6671.22,
+      "native_return_1_bps": 1.8753950595855713,
+      "prefix_perturbation_features": 35
+    },
+    {
+      "market": "USTech",
+      "frame": 240,
+      "t_minute": 25912410,
+      "feature_bar_last_source_minute": 25912409,
+      "mature_minute": 25912440,
+      "higher_source_close_minute": 25908240,
+      "source_close_bid": 7581.76,
+      "native_return_1_bps": null,
+      "prefix_perturbation_features": 35
+    }
+  ],
+  "calendar_expected": 2259,
+  "calendar_admitted": 2207
+}

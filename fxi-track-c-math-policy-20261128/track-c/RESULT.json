@@ -1,0 +1,64 @@
+{
+  "market": "EURUSD",
+  "clock_minutes": 5,
+  "unit": "net basis points per scheduled opportunity",
+  "distinct_scheduled_clocks": 4152,
+  "distinct_iso_weeks": 208,
+  "first_forward": "2018-01-01T09:00:00.000+00:00",
+  "last_forward": "2021-12-22T12:00:00.000+00:00",
+  "positive_fibonacci_years": 0,
+  "intervals": {
+    "fibonacci_absolute": {
+      "known_bps_per_opportunity": -0.02318065591083463,
+      "unresolved": 0,
+      "pointwise_95": [
+        -0.06502760590323299,
+        0.016435912611398578
+      ],
+      "simultaneous_95": [
+        -0.06655608372100844,
+        0.020194771899339166
+      ]
+    },
+    "fibonacci_minus_price": {
+      "known_bps_per_opportunity": -0.028649301751417694,
+      "unresolved": 0,
+      "pointwise_95": [
+        -0.07043171564785868,
+        0.009016062479487805
+      ],
+      "simultaneous_95": [
+        -0.07202472956159149,
+        0.014726126058756103
+      ]
+    },
+    "fibonacci_minus_swing": {
+      "known_bps_per_opportunity": -0.0003452299785407985,
+      "unresolved": 0,
+      "pointwise_95": [
+        -0.021033142374556273,
+        0.01749159143761669
+      ],
+      "simultaneous_95": [
+        -0.0437206577887146,
+        0.043030197831633
+      ]
+    },
+    "fibonacci_minus_ordinary": {
+      "known_bps_per_opportunity": 0.006026281299486913,
+      "unresolved": 0,
+      "pointwise_95": [
+        -0.00236444492750766,
+        0.017173497204182604
+      ],
+      "simultaneous_95": [
+        -0.03734914651068688,
+        0.04940170910966071
+      ]
+    }
+  },
+  "decision": "park this Fibonacci entry specification",
+  "entry_threshold_tuned": false,
+  "held_exit_fitted": false,
+  "reserve_observations_decoded": 0
+}

@@ -1,0 +1,19 @@
+**Design critique — fixes in priority order**
+
+**1. Label–stop entanglement (blocking).** "Remaining movement before structural failure" terminates at each arm's *own* stop (frozen adverse-pullback extreme + one increment), so break-now, fade, and await-reclaim are scored on different horizons even on common parents. Score all arms on one arm-invariant clock (60-min cap, EOD flatten); report arm-specific failure as a separate labeled outcome.
+
+**2. Pre/post-fill separation.** Cut features at the trigger bar's close, not the T+1 open. The entry price, T+1 open, and realized pullback extreme are post-decision — exclude all three from the joint fill × remaining-ADR forecaster. ADR denominator from lagged prior-14 completed sessions, fixed before the session opens.
+
+**3. Intrabar ordering.** Extend no-simultaneous-touch beyond entry: when the stop and an ADR mark both fall inside one bar's OHLC, record *unknown*, not a win. Publish the unknown rate per threshold; above ~10% that threshold is uninterpretable, which will bite 0.1 ADR hardest.
+
+**4. Masks as strata, not filters.** Strict/qualified ADR masks must not subset the primary costed P&L sample. Attach as strata; report mask-eligible fraction by instrument-year.
+
+**5. Multiplicity on a single rehearsal year.** 4 actions × 5 ADR marks × 3 sizings × 2 asset classes on 2017 alone will manufacture a gate pass. Pre-register one primary contrast and one mark (0.25); fix the gate numerically now (rehearsal net/leg above modeled cost, block-bootstrap lower bound > 0); fixed-entry/fixed-age stays the default.
+
+**6. Block by session-date, not by leg.** The four instruments share macro shocks. Purge whole dates across all of them; leg-level purging leaks cross-sectionally.
+
+**7. Missingness and calendars.** Distinguish no-print from no-data. Drop and log any session with gaps in the frozen block or the following block — never impute. Require the 60-min grid to fit the venue calendar (NY17 DST shifts, XNYS half-days); otherwise drop the session.
+
+**8. Costs.** Declare per-instrument half-spread and slippage; fill stop gaps at the gap price. If index cash is mid-only, costed P&L is an assumption — report a half-spread sensitivity band, not a point estimate. GBP Bid-only is a scale, not a cost model.
+
+**Acceptance:** net per leg and per session with session-date block bootstrap, pass rate on a session×side denominator, both sides reported separately, 5th-percentile session net.

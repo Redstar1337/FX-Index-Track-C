@@ -1,0 +1,152 @@
+{
+  "design_sha256": "d73e3b26d3c25222a9e04c6750712238b967698d3206b9e848ce7ffb747e44ed",
+  "source_pins": {
+    "FORECAST_LOCK.json": "9ddfa65be7c00998454a715715373e13c15ea162a333124044f72149cbe6c697",
+    "SCORE_LOCK.json": "acb4572cc9a720eb3299dda3a62abf6da78ae97a8b2bc47046a7102b0685814e",
+    "THRESHOLDS.csv": "16dbfa665573e02bfe9ebfb9056e3e217ab848cb84f7771eac4c04e577949372"
+  },
+  "earlier_counts": [
+    {
+      "market": "EURUSD",
+      "scheduled": 0,
+      "sum": 5,
+      "count": 31,
+      "probability": 0.1818181818
+    },
+    {
+      "market": "EURUSD",
+      "scheduled": 1,
+      "sum": 31,
+      "count": 31,
+      "probability": 0.9696969697
+    },
+    {
+      "market": "GBPUSD",
+      "scheduled": 0,
+      "sum": 6,
+      "count": 30,
+      "probability": 0.21875
+    },
+    {
+      "market": "GBPUSD",
+      "scheduled": 1,
+      "sum": 31,
+      "count": 31,
+      "probability": 0.9696969697
+    },
+    {
+      "market": "USA500",
+      "scheduled": 0,
+      "sum": 6,
+      "count": 22,
+      "probability": 0.2916666667
+    },
+    {
+      "market": "USA500",
+      "scheduled": 1,
+      "sum": 27,
+      "count": 27,
+      "probability": 0.9655172414
+    },
+    {
+      "market": "USTech",
+      "scheduled": 0,
+      "sum": 7,
+      "count": 29,
+      "probability": 0.2580645161
+    },
+    {
+      "market": "USTech",
+      "scheduled": 1,
+      "sum": 29,
+      "count": 29,
+      "probability": 0.9677419355
+    }
+  ],
+  "rows": [
+    {
+      "market": "EURUSD",
+      "roster": "balanced",
+      "complete_pairs": 31,
+      "empirical_rate_brier": 0.10398708492550134,
+      "price_plus_calendar_brier": 0.09795581089102391,
+      "gain": 0.006031274034477426,
+      "simultaneous_lower": -0.00813421355382539,
+      "simultaneous_upper": 0.020196761622780238
+    },
+    {
+      "market": "EURUSD",
+      "roster": "calendar",
+      "complete_pairs": 31,
+      "empirical_rate_brier": 0.042403507212891364,
+      "price_plus_calendar_brier": 0.04040121140177146,
+      "gain": 0.0020022958111199267,
+      "simultaneous_lower": -0.006311049009885043,
+      "simultaneous_upper": 0.010315640632124898
+    },
+    {
+      "market": "GBPUSD",
+      "roster": "balanced",
+      "complete_pairs": 27,
+      "empirical_rate_brier": 0.12511443546895726,
+      "price_plus_calendar_brier": 0.12036554444715851,
+      "gain": 0.004748891021798745,
+      "simultaneous_lower": -0.015849248122182177,
+      "simultaneous_upper": 0.025347030165779667
+    },
+    {
+      "market": "GBPUSD",
+      "roster": "calendar",
+      "complete_pairs": 27,
+      "empirical_rate_brier": 0.0834477688022906,
+      "price_plus_calendar_brier": 0.07950177572463067,
+      "gain": 0.003945993077659917,
+      "simultaneous_lower": -0.007959615237262038,
+      "simultaneous_upper": 0.01585160139258187
+    },
+    {
+      "market": "USA500",
+      "roster": "balanced",
+      "complete_pairs": 27,
+      "empirical_rate_brier": 0.1642978349187475,
+      "price_plus_calendar_brier": 0.1342870282281301,
+      "gain": 0.030010806690617415,
+      "simultaneous_lower": 0.004049969548792418,
+      "simultaneous_upper": 0.05597164383244241
+    },
+    {
+      "market": "USA500",
+      "roster": "calendar",
+      "complete_pairs": 28,
+      "empirical_rate_brier": 0.14508943316724232,
+      "price_plus_calendar_brier": 0.12733537509092094,
+      "gain": 0.017754058076321393,
+      "simultaneous_lower": -0.007204073224090248,
+      "simultaneous_upper": 0.04271218937673303
+    },
+    {
+      "market": "USTech",
+      "roster": "balanced",
+      "complete_pairs": 31,
+      "empirical_rate_brier": 0.149843912591051,
+      "price_plus_calendar_brier": 0.12880224608612595,
+      "gain": 0.021041666504925057,
+      "simultaneous_lower": -0.001987870320780523,
+      "simultaneous_upper": 0.04407120333063064
+    },
+    {
+      "market": "USTech",
+      "roster": "calendar",
+      "complete_pairs": 31,
+      "empirical_rate_brier": 0.13423517169614985,
+      "price_plus_calendar_brier": 0.10797846771422559,
+      "gain": 0.026256703981924277,
+      "simultaneous_lower": 0.003111681030999021,
+      "simultaneous_upper": 0.049401726932849534
+    }
+  ],
+  "dates": 31,
+  "same_week_draws": 10000,
+  "simultaneous_multiplier": 2.706232187874133,
+  "post_score_sensitivity": true
+}

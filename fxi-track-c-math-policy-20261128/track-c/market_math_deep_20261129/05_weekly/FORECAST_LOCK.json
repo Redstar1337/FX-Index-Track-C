@@ -1,0 +1,15 @@
+{
+  "files": {
+    "INPUTS.json": "1da1753c18e3c0d0b4ea9d1fdb5ffd58e7e3fa90ce40e8dcf9795d7a7f3636a3",
+    "OUTCOMES_prior.json": "7c3d218f8cf6c86f1186598c48d7817cf9dc71541d42964510dba5f3c3a5c84b",
+    "weekly_fit.py": "07b9870908a7f4035539af4ca550702c1f8c7c7c7ad61b0437305f5d89f64f38",
+    "weekly_score.py": "7bddeda967ead044eb1a51458d64802a7074c6dc817c2c57932f301c5db59bc1",
+    "MODELS.joblib": "3d184c311871f83aba8ce19710914d2226330d7a5582869b7e38f513e0ebc044",
+    "TRAINING.csv": "d2168fe7799f6005d71b8f77aefa2f76a5289e3c4aa357711766b44071d02282",
+    "CALLS.parquet": "1ddb1bd6d8571ba2760c61eb3681c81b1fd83e3247a8f52ee3574974a3d09fb9"
+  },
+  "new_forward_labels_joined": 0,
+  "fitted_models": 981,
+  "supported_call_rows": 31465,
+  "utc": "2026-11-29T11:15:18.970214+00:00"
+}

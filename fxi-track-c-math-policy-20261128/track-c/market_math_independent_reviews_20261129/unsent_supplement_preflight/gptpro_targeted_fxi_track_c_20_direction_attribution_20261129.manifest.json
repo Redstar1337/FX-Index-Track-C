@@ -1,0 +1,71 @@
+{
+  "study": "Track C saved-score attribution appendix",
+  "first_zip_sha256": "45c6ae31d02b4510d2237fe67f423db844d85e90554b956dd9aee416a10e6e3d",
+  "members": [
+    {
+      "path": "README_GPTPRO_CONTEXT.md",
+      "sha256": "b6ad33492733df1ae17e8f02f6213570c90b93981d246cb701420c365747e188",
+      "bytes": 449
+    },
+    {
+      "path": "SUPPLEMENTAL_BRIEF.md",
+      "sha256": "7fc254c586df445cd00154fc16389a8df360f2a3babc781400b0abd8b6cb5d28",
+      "bytes": 2250
+    },
+    {
+      "path": "ATTRIBUTION_READBACK.md",
+      "sha256": "8c977bd1531001c62ecd6759c29a3d38d6d651ef2afa5fd15af48c63ceec902d",
+      "bytes": 2819
+    },
+    {
+      "path": "ATTRIBUTION_READBACK_DESIGN.md",
+      "sha256": "795117a7be54ff50906fb9d9afc657398893498c2c6d128fe893aae2978474cb",
+      "bytes": 1867
+    },
+    {
+      "path": "ATTRIBUTION_CONTROL_ADDENDUM.md",
+      "sha256": "eee5b879b15ed100e6521cbac2fd17b7f3ba869e81abc2d553f83dd02c8e38eb",
+      "bytes": 839
+    },
+    {
+      "path": "ATTRIBUTION_INTERVALS.csv",
+      "sha256": "a2bfdb7bd918b029fff38fb0d2b24770bccb105005f289dea4a54247cbd4a645",
+      "bytes": 23692
+    },
+    {
+      "path": "ATTRIBUTION_ABSOLUTE.csv",
+      "sha256": "7ac5d055f00d2047c1b3c51ac2cc372266936a211b638188293d5f31d5d2c8c3",
+      "bytes": 5628
+    },
+    {
+      "path": "ATTRIBUTION_VERIFIED.json",
+      "sha256": "e17975538929b20882f38a87e2e8affa88e55722f845fd657d598c5b6641a60f",
+      "bytes": 1331
+    },
+    {
+      "path": "attribute_saved_scores.py",
+      "sha256": "8971ba44991c8d8c9f1d01f2c454bf1b35db4b3aa5c5d205af2445fec86146d7",
+      "bytes": 7323
+    },
+    {
+      "path": "HYBRID_CHECK_DESIGN.md",
+      "sha256": "218b2d97ff3d5c223d80578a7192db787f2f0e08dddc7b8fdea48897fe945288",
+      "bytes": 1156
+    },
+    {
+      "path": "HYBRID_INTERVALS.csv",
+      "sha256": "e16608749e06abfad6f0d2cf436a06b65295d1fcc8bc3b3c95fe6a7ff2e22a71",
+      "bytes": 13111
+    },
+    {
+      "path": "HYBRID_VERIFIED.json",
+      "sha256": "b904a4e5a24ff4777a1bc21725354b810a22d131a574d76821c70fbdb7032797",
+      "bytes": 506
+    },
+    {
+      "path": "hybrid_direction_check.py",
+      "sha256": "af75a5f21a243a5dba07c066df9b74f7ee6bdc980bb090dca48e475241844896",
+      "bytes": 4464
+    }
+  ]
+}

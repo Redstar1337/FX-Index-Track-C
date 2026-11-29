@@ -1,0 +1,16 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "9335dac06c591ff38777ee2ba443ec8fa8411d3546c96d271889f7502ff11035",
+    "OUTCOMES_forward.json": "66caafb34b7b2a4f389085b8217a2c8da1204a9f65afc67d45f03a583a6194c9",
+    "SCORECARD.csv": "d0f084b58ac0088a1b527a908a047074d93dc689ff6d4174fbfb792f64cc87e6",
+    "SUPPORT.csv": "684171f070dcde6b3e33f051277f72166be012e953214148af8e732552a2cfe1",
+    "EXTENSIONS.csv": "e1a6e592222c24bc007bc57f84c3149a6b83b307da9d4aec881e117806499492",
+    "CONTRASTS.csv": "8889b1e0b88b7d687e0f21cc44ca1a79db4b639270ff1c0463d1c98df64e5e25",
+    "CALIBRATION.csv": "aac09362891b0f58875527569fbe292470a9479756e883194a29ee8498f9ecf2",
+    "PRIMARY_INTERVALS.csv": "9bfa8fe1cdb299ff4a09484ba0e7db4ffd57b4a52202e962a868d8f25cb538fd"
+  },
+  "primary_tests": 93,
+  "retained": 1,
+  "forward_period_reused": true,
+  "utc": "2026-11-29T11:15:54.739531+00:00"
+}

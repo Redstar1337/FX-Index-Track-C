@@ -1,0 +1,33 @@
+{
+  "audit": "track_c_macd_semantics",
+  "confirmed_affected_outcomes_or_action_rows": 0,
+  "confirmed_substitutions": 0,
+  "counterfactual_decision_effect_quantified_rows": 0,
+  "files": {
+    "EVIDENCE.json": "59269b6149e2793cf9156a7e2d2b83165cd77b9e2963968d8b448b501e51ce34",
+    "INVENTORY.csv": "a68f54e23391ef785ea7ea26c5b2a22986acad7a4e8d36644d40ab1100672405",
+    "INVENTORY.json": "7a0409e9e76b67807bbb884cb7901beb1c0b38d021cc26b265a8df87a5297967",
+    "REPORT.md": "78b15a85102381ec5ae6488413caf6a573c458c33104c85d12eedffc18ec6284",
+    "inventory_rows.py": "8d5566fd53b7516fa3576d13d77533964cbdcd00899b826041ca9ef1c04e9e1f",
+    "verify_inventory.py": "2172236792b201d76f553e0068a2e9d3d7ddfeac7788c2cfb65d16c418926ffe"
+  },
+  "historical_rows_refit": 0,
+  "per_wave": {
+    "deep": {
+      "verified_no_value": 1,
+      "verified_source_semantics": 19
+    },
+    "wave1": {
+      "verified_no_value": 19,
+      "verified_source_semantics": 1
+    }
+  },
+  "raw_price_outcome_or_forecast_bodies_read": 0,
+  "reserve_rows_read": 0,
+  "row_20_direct_numeric_fixture": "separate coordinator-owned check",
+  "small_as_run_files_compared_twice": 268,
+  "status": "READBACK_VERIFIED",
+  "study_rows": 40,
+  "unresolved_operand_rows": 0,
+  "utc": "2026-11-29T16:54:50.949988+00:00"
+}

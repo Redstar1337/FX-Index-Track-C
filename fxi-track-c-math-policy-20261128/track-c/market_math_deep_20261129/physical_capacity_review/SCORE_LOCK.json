@@ -1,0 +1,17 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "468614b25be4dead6bc6b7d5bfb2e0e4acf021332a9c1cb78b59f34376d09659",
+    "LABEL_RECEIPT.json": "d89017ad921ee6a435f39ae1c847ffd7eea9a96f441672ed553b908f704e13e4",
+    "GAINS_BY_YEAR.csv": "994620c7b0d0eccad153fd2975b5082e7354039b758a75af0489666e89095410",
+    "SCORECARD.csv": "a8a9e97bca326d139d02ef31b2d4528e48bf0afdfad3f9032ac40d2f06eaa8ca",
+    "COVERAGE.csv": "f4674537d0d48e535d64616a09f41d398ed7be1268f76af6c412bd0f6c9e121d",
+    "WITHIN_HEAD.csv": "fe2fb65d7cc78f519109d971cd9569e8d7b8d30de978d80a276fd4b173f39739",
+    "PRIMARY_ADVERSE.csv": "79736f6d92062e5ca47a4c0d8e44b0dd9e8b54a7b4d685d8dc714e0386fc3712",
+    "PRIMARY_RESOLVED.csv": "647f512700ee0086a5ac982fc01767ac61878b8a77c9e97281cf125b7183442c",
+    "CAPACITY_EFFECT.csv": "b520dc6a63ce391ddbdc0256f469b1d46232fd9b5ea37a29ddc9ba386f9a2044"
+  },
+  "forecast_cells_per_family": 8,
+  "resamples": 8192,
+  "coherent_path_marginals": true,
+  "utc": "2026-11-29T12:25:17.724218+00:00"
+}

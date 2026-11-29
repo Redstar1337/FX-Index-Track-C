@@ -1,0 +1,9 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "d7e1e9fd17aa6c586d9a6ea327f307a8b765720387b1951c1e71de3095705b37",
+    "LABELS.parquet": "3eff73f7254062503836e0a180b6c9ebc93e87ba87a5293e94651cf31f45fbfe",
+    "QUOTE_TRACE.json": "cf8cf1ac0b90da16d45a8c8a66cbd6475a08f5c2f47d0ef79bd8dbea593812a5"
+  },
+  "reserve_decoded": false,
+  "utc": "2026-11-29T11:37:17.779895+00:00"
+}

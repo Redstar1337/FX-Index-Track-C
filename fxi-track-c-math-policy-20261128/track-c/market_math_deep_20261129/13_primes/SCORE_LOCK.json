@@ -1,0 +1,18 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "cb34ff3fe51641047660f305ae08f7bc8431832701c66dc9e8bec4e695c9ad41",
+    "FORWARD_PATHS.parquet": "e6c640c234e200fa346ce44bb75ef37ca31bcecc79cd8ffe151665e086609f2b",
+    "SCORES.csv": "70ee219ebdb323eda9c71d9abdd8f911dfa929587201d7d00387d470c4a07ff9",
+    "PAIRED_LOG_LOSS.csv": "9a2b0bf1cef74d701257536f572636aa93f73c8a1e45a660f2c41a8ac33115ee",
+    "PLACEBO_SCORES.csv": "a8f5ce05a8a8f327aba1a4a733fc09dfeb9da05f8c57c59f0340378cfb38aab4",
+    "RANKS.csv": "28c02c6430ddb137f9f96183643445de7f47e67ea97fd29ecf0c9f3860b2bcc9",
+    "AGE_SUPPORT.csv": "db8edfc885d9c4ea54787807b7bac856309892eb7dc71712c758546bf0ec4fd7",
+    "EPISODE_COVERAGE.parquet": "92cca49552baba497d85dd5246d0b5c93a535f953ee8502b18c0b5d93160e756",
+    "ORIGIN_COVERAGE.csv": "0d5e6444bf04b5a8fb5549599c8897ae6af8c915e523b9d529daf95f508ba291",
+    "CROSS_ORIGIN_TIME.csv": "e506e48fb87ab956755162fb7665f75c4f0ce7aafb1824e0ee8ef756bf193049",
+    "RAW_TRACES.json": "a65a66b576b3400e3821f087608922e0bc19e9bc9612626a1fe82c7a7e1deac7"
+  },
+  "uncertainty": "shared simultaneous 28-calendar-day multiplier blocks",
+  "reserve_rows": 0,
+  "utc": "2026-11-29T11:36:11.464706+00:00"
+}

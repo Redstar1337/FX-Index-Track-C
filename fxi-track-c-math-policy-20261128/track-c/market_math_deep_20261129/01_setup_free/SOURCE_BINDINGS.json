@@ -1,0 +1,144 @@
+{
+  "sources": {
+    "../BRIEF.md": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\BRIEF.md",
+      "sha256": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd"
+    },
+    "../SOURCE_MAP.md": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\SOURCE_MAP.md",
+      "sha256": "1d7c638657eee22d47d0795e31ccf7f65b07e52031a9c36ded89c22328bf9eca"
+    },
+    "../project_features.py": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\project_features.py",
+      "sha256": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a"
+    },
+    "wave/DELIVERY.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\DELIVERY.json",
+      "sha256": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098"
+    },
+    "old/DELIVERY.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\DELIVERY.json",
+      "sha256": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a"
+    },
+    "tape/DELIVERY.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\DELIVERY.json",
+      "sha256": "84b41a18f46e287835114b9ebeead56ded0c321f136cf8c8bd224625f6bbac3b"
+    },
+    "agenda/EXPERIMENTS_01_20.csv": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_research_agenda_shopster_20261129\\EXPERIMENTS_01_20.csv",
+      "sha256": "15fc6d2cf2008058ecce6e450f20ed865b99eb88ab86f7e19dbb0a3e9945adad"
+    },
+    "indicator/INDICATOR_SOURCES.md": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-feature-handoff-20261129\\INDICATOR_SOURCES.md",
+      "sha256": "3175508680b8b5d6ffad0dbf4d8069152198b4ace1db403e1d3f9f7be6ec941b"
+    },
+    "feature_archive/DELIVERY.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-b-cross-timeframe-20261126\\run\\DELIVERY.json",
+      "sha256": "4178b9c2408a1f4bc276e5e28b00578a62640bac6b62e8cb8e598f80f51464de"
+    },
+    "wave/market_io.py": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\market_io.py",
+      "sha256": "9c23258017c5bc8ac99915c0284ff2d7467f265b67a695e18ec385e2ba48c3b5"
+    },
+    "wave/paths.py": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\paths.py",
+      "sha256": "04b3337b4712641b176b7aaa05d40636ddf2c5e48542174b33fdbb11dfb8efe3"
+    },
+    "wave/common.py": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\common.py",
+      "sha256": "1af515c95e5928b27d180d379ed783b7b7459aa829fcdc2bb31b14f512e15476"
+    },
+    "wave/rulers.py": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\rulers.py",
+      "sha256": "9847fb847583df0a96bb7473593e03e494b370ef3c7930be35b486ceca5fdd93"
+    },
+    "wave/verify_wave.py": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\verify_wave.py",
+      "sha256": "90bac9a8824fe983c377fef3c6569cbe4838e204bdec20d285ecb17794a4eb24"
+    },
+    "wave/FORECAST_LOCK.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\FORECAST_LOCK.json",
+      "sha256": "595578cf43cf09bbb9b1ce23619c4fe4f7f7454c4cd81a8d6c59216997b6cf66"
+    },
+    "wave/PROTOCOL.md": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\PROTOCOL.md",
+      "sha256": "4f7bce6d631044dd199f30c8c97e533cbc9fbbf9ee4e31128b3a4baab86c3772"
+    },
+    "wave/REVIEWED_20.csv": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\REVIEWED_20.csv",
+      "sha256": "709fd5ee975ad0b5608b40abf1f60717037c061b4bb8362e30df701fdf498bf5"
+    },
+    "wave/SOURCE_LIMITS.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\SOURCE_LIMITS.json",
+      "sha256": "da5cf7171ffdb39289713d2cc57e97e075e078b4d444658faa3d895c3789726b"
+    },
+    "old/leg_sources.py": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\leg_sources.py",
+      "sha256": "7f5b4feb26810a9a8d4f0215109917be001e878218ebe8cff5a5179e2cdc1865"
+    },
+    "old/SOURCES.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\SOURCES.json",
+      "sha256": "f12f408453bd37187926a8365dbdc398a87a6921440407f272e77d14b63ed431"
+    },
+    "old/SESSIONS_EURUSD.parquet": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\SESSIONS_EURUSD.parquet",
+      "sha256": "954d1678ea423e392693ae9cebcbaefbe94a8a0f544ecb94e3a72acd6278e109"
+    },
+    "old/SESSIONS_USTech.parquet": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\SESSIONS_USTech.parquet",
+      "sha256": "98c46edeac820ab7d0a81db7813d99444c556299bf6852f0e9eb7c6a2ffe6b80"
+    },
+    "tape/panel_market.py": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\panel_market.py",
+      "sha256": "745b5fb1cb01bcf8e8c473a31a8fb339b3510fdf764f41e2936ecf984dc5adcb"
+    },
+    "tape/bind_inputs.py": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\bind_inputs.py",
+      "sha256": "3ae6078cbd17927a313472838e1003d6e64361adc2ea12ac1c47b35e4c5ff752"
+    },
+    "tape/SOURCES.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\SOURCES.json",
+      "sha256": "204bf7247ccd48efe5fd638b3466efe5aae19dfe963943cf2edc1c09ee7b4fff"
+    },
+    "wave/FEATURES_EURUSD.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\FEATURES_EURUSD.json",
+      "sha256": "24d39b07baddb6301e5f2a1420703244be6a83dbea33ff231219b4eb4fd808d0"
+    },
+    "wave/PRIOR_EURUSD.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\PRIOR_EURUSD.json",
+      "sha256": "607a5c9e76d87daf5fc822ad74e8127459efe4405765f5ff13226937f0f03381"
+    },
+    "wave/FORWARD_EURUSD.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\FORWARD_EURUSD.json",
+      "sha256": "bea730f29b8608aacf68a34ace696b9b5c61bcd20f1f16d17e0713ad41e0ae1e"
+    },
+    "wave/FEATURES_USTech.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\FEATURES_USTech.json",
+      "sha256": "3959ee9d00b854eeaa6e410b856c6c3b264abd9d57c7df110037f886efc3dbdd"
+    },
+    "wave/PRIOR_USTech.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\PRIOR_USTech.json",
+      "sha256": "9200eebe812367c5daafb0d93445210e0b16dc3adb7daf450d22235f94fd6771"
+    },
+    "wave/FORWARD_USTech.json": {
+      "path": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\FORWARD_USTech.json",
+      "sha256": "849446008095fd72e8272f944f74156d2884a925c7bb8638ea14a9c89fe2d7d9"
+    }
+  },
+  "expected_wave_parquet_sha256": {
+    "FEATURES_EURUSD_5.parquet": "adff858fb80dce47b5c502a9ffb4955b81b6c1d70e1103f68f6b76695ece792e",
+    "FEATURES_EURUSD_15.parquet": "ee8fef200961702d8b94253ca20c926263c8dea2a372d6b63663c09b10ca2494",
+    "PRIOR_EURUSD_5.parquet": "f8907c19e25518a76107b6c5bdb330d7ab758e4965c3acfc81e08a4e148c9e5e",
+    "PRIOR_EURUSD_15.parquet": "50715cb128df0b81c5178a4edc080eaefcf2870a13a340c26ca3769e6cd58ab0",
+    "FORWARD_EURUSD_5.parquet": "784d767adc976b4af41fe7ce4c60efbacde62a35e1ade3f3bbffa419ac0d81d2",
+    "FORWARD_EURUSD_15.parquet": "710c1e3e224347b6c320199a832de75a023f02fa90a46927813ab403f21716be",
+    "FEATURES_USTech_5.parquet": "9818639173e847988955aad97f027378f3902df44aae9e75e16158ad39c0c0fe",
+    "FEATURES_USTech_15.parquet": "6716928df9e1b5baeb19fde9367c8bf5feab2abaed8b064701fb8c90955b385b",
+    "PRIOR_USTech_5.parquet": "b651a9e82afc571ef6d32a3b90e80c458c5ce9d37970fc7c36e01564a94b8ef1",
+    "PRIOR_USTech_15.parquet": "5e320442a8647ea42bb92dced1cc17bb652a1a68446a14981c6b6fcf89d331bd",
+    "FORWARD_USTech_5.parquet": "3698b2a593060f43ea152264a0dff5805d2ccabbd76427ac9b60271c7cbfce01",
+    "FORWARD_USTech_15.parquet": "fb83829deb9096d350fe7ba52d8c901828f85fa1885cdec760d4ca4bbb4ff13a"
+  },
+  "reserve_begin": "2022-01-01",
+  "last_eligible_session": "2021-12-20"
+}

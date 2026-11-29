@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checked_core_and_calibration_blocks": 64,
+  "states_in_sealed_2017_support": 80,
+  "replica_split_action_changes": 0,
+  "raw_score_matched_gain_positive_cells": 1,
+  "extra_known_crossings_on_forward_gaps_in_cell_views": 32,
+  "nonzero_long_or_short_probe": "All-eligible shadow marks written per market, frame, year and side."
+}

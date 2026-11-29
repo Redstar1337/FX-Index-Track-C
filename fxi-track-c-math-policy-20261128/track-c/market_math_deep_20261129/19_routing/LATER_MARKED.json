@@ -1,0 +1,8 @@
+{
+  "files": {
+    "LATER_OUTCOMES.parquet": "3d7541d879ee6b1f31b2f5a65a3659cba1c3f14d1c74dab4c7aad0f06d06fecc",
+    "LATER_TICK_HOURS.json": "9563a24414ff3a85be73f8e0e1a62503dd9d2a61f11f61ca59c789020fce4df0"
+  },
+  "observations": 10599,
+  "utc": "2026-11-29T11:59:05.733896+00:00"
+}

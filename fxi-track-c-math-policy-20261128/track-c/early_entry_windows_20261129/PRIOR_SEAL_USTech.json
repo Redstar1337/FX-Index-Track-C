@@ -1,0 +1,11 @@
+{
+  "files": {
+    "PRIOR_USTech_5.parquet": "c173800054e3f25bd9c3dff496306b0eb399618c861aec1434068ee8abd25281",
+    "PRIOR_USTech_15.parquet": "4fd95b6d6f78ae14a7a62f8e8198e8a9d1daec99ea76cbf9891847cec3cac085"
+  },
+  "max_decoded_minute": "2021-12-30T13:13:00+00:00",
+  "tape_sha256": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+  "phase": "prior",
+  "code": "d5607258b3ce27584918012e6a68c90e830ff3a30c99c95d4c19535df6fbfb07",
+  "utc": "2026-11-29T07:35:45.144320+00:00"
+}

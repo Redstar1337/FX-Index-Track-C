@@ -1,0 +1,26 @@
+{
+  "track": "C",
+  "owner": "Track C",
+  "coordinator": "Shopster",
+  "recipient_thread": "01a222f1-7ceb-76c0-99be-99f706acd2b5",
+  "picked_up_utc": "2026-11-28 16:28:39 UTC",
+  "scope": "Mathematical forecasts and learned long, short, flat, hold and exit decisions for FX/index.",
+  "write_root": "H:/FX-Index-Research-evidence/fxi-track-c-math-policy-20261128/track-c",
+  "role_sha256": "8882d76642cf036830e742aaddddce42fd8860d43b4b45e2f6c56fb2a681fada",
+  "framework_main": "10e4cf1c032222a519db8f633043fbed235f8baf",
+  "owner_files": [
+    {
+      "path": "C:/Users/Ahmed/Downloads/RESEARCH_REPORT.pdf",
+      "verified_bytes": 96442,
+      "sha256": "2ad594b635f285ed231aeaee779487f7b652f3be1c13c5262d4e498872a987b2"
+    },
+    {
+      "path": "C:/Users/Ahmed/Downloads/SAT_Research_Complete_Archive_2026-11-28.zip",
+      "verified_bytes": 20813115,
+      "sha256": "552821cec611dda5a2340cd6c39988c5c9b760891e1a34efe38931fc78ec7370"
+    }
+  ],
+  "first_runnable_task": "Freeze the EURUSD 5m feature and control map, replay one completed-bar swing from the historical prefix, price the next long and short orders on their proper quote sides, and trace exit-now versus holding one previously entered position. Compare price, plain swing, matched ordinary levels and Fibonacci levels on the same pre-2022 development opportunities.",
+  "attribution": "Ahmed supplied the finite-instance SAT experiments. The financial translation and the Fibonacci, prime-lag and zeta-frequency constructions are Track C proposals.",
+  "status": "accepted"
+}

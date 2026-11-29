@@ -1,0 +1,19 @@
+{
+  "files": {
+    "LABEL_LOCK.json": "7b4f00de8c0109bbd9c27cf21b5eba50570f42d3afcd1cb7846a4bb46928b528",
+    "BOOK_EURUSD.parquet": "a91db51788c71fdd3998c4e1d3806bbf84e3f23642ce7dd9c7fa1c0337534bb7",
+    "BOOK_USTech.parquet": "d1ea1c0001d006725c581a955008288cdcf5ada6613f98fd89d40b7c95632f02",
+    "COVERAGE.csv": "73bb4695a3a58ea356d0777347ac0177c44cb040c3f9aaf4fd047ad48d4ce5a1",
+    "FORECAST_SCORES.csv": "70bb58f3468bb1f8a20e446c1cd7f5f87a3aacfad92cba042e096ecb56b29f5c",
+    "RELIABILITY.csv": "f736d344fde15acb665b178010a95bbe63ddcd032f94c805be925302f7dbfe50",
+    "CALIBRATION.csv": "a54d07830965d0d52c6730a765643076b2ffa5990219ada78325b335cbf590a1",
+    "ACTIVATIONS.csv": "fd6504494327db09a70a8ba168a3f352195db952c8195194dd436f4b6bd761fa",
+    "PAIRED_FORECAST.csv": "c4badeb725579294ffc3d4d16e9424d03c7321f0d1f6810a2a2c519b5c224175",
+    "ECONOMICS.csv": "936888706a10ce812cdd7f245dccf3c9bea8dabee06964746b26a50fb57cfc05",
+    "PAIRED_ECONOMICS.csv": "71ec4fbccebd41cbddf5b4c6c6678555a8078dc0a89b9581949e55d02a28717e"
+  },
+  "paired_probability_rows": 408,
+  "paired_economics_rows": 112,
+  "resamples": 8192,
+  "utc": "2026-11-29T12:00:00.492549+00:00"
+}

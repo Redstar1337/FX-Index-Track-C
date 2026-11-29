@@ -1,0 +1,21 @@
+{
+  "files": {
+    "VISUALS.json": "4b9df5ef6c97789dbb103d6d57770d7c63f33c48caf87f6e22a3ee651489204f",
+    "EARLIER_NUMERIC.json": "987b658e63fd9ea4dc7b5c4c0aaf60a3f117682298f2671e19e71b2b7e6c4ca9",
+    "REPORT.md": "e8903c59ff117c30cb35723103f01cd5e2824bbecc54c1b61c9122c7bf30d9ff"
+  },
+  "owner_request": {
+    "path": "H:/FX-Index-Research-evidence/fxi-shopster-corrected-references-20261129/coordinator/CROSS_REQUESTS.json",
+    "sha256": "4cbe4213dd2447b80bf2755a4d9dd1a4c7ef72f02addd835714378bf8d10ea71"
+  },
+  "distinct_source_hashes_rechecked": 89,
+  "preexisting_publication_checks": 12,
+  "current_chart_checks": 1,
+  "direct_render_checks": 3,
+  "source_families": 7,
+  "additional_oscillator_implementation": "wave-one #20",
+  "macd_display_panels": 0,
+  "human_recognition_panels": 0,
+  "market_and_outcome_bodies_read": 0,
+  "new_fits_or_scores": 0
+}

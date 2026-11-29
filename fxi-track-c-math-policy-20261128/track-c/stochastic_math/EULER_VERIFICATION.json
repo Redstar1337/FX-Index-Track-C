@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "direct_complex_product_posteriors_rebuilt": 24,
+  "independent_adjusted_intervals": 64,
+  "phase_sensitivity_clocks": 320,
+  "core_and_rehearsal_readbacks": 8
+}

@@ -1,0 +1,38 @@
+{
+  "ES": {
+    "basis": "continuous root trade OHLCV; delivery contract and executable two-sided quote unavailable",
+    "clock": "witnessed Chicago minute end, converted to UTC opening",
+    "first_utc_minute": 24723300,
+    "last_published_label": "2021-12-31,16:00:00",
+    "last_utc_minute": 27334079,
+    "rows": 1733684,
+    "source": "60eda885760f6a384f6df4820979b0837bf46a70309389fbabe3bae365ed3980",
+    "symbol": "ES"
+  },
+  "MES": {
+    "basis": "continuous root trade OHLCV; delivery contract and executable two-sided quote unavailable",
+    "clock": "witnessed Chicago minute end, converted to UTC opening",
+    "first_utc_minute": 25951560,
+    "last_published_label": "2021-12-31,16:00:00",
+    "last_utc_minute": 27334079,
+    "rows": 914826,
+    "source": "841b431ca5ad89dd334b9aeac63211fc2e7b037756479c9e62fe752c26865511",
+    "symbol": "MES"
+  },
+  "NQ": {
+    "basis": "continuous root trade OHLCV; delivery contract and executable two-sided quote unavailable",
+    "clock": "UTC minute opening",
+    "first_utc_minute": 24409321,
+    "included_groups": [
+      0,
+      1,
+      2
+    ],
+    "last_utc_minute": 26710367,
+    "latest_group": "2020-10-13 20:47:00+00:00",
+    "rows": 1500000,
+    "source": "35071bdad8b4abefabdf2543543d56b39c54dd56ee0ae7251ffed73107fb1681",
+    "symbol": "NQ"
+  },
+  "implementation_sha256": "35c74d12c90d581a7f45860a3ec62086f283acc15c682b00937a1cfd70252556"
+}

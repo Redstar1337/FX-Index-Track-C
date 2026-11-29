@@ -1,0 +1,50 @@
+{
+  "market": "USTech",
+  "frame": 5,
+  "feature_source_sha256": "b3ce56f4af26eaaff262c8ce1ce1dbd6f611a8ef4044694c1d126c0ebc34b255",
+  "clock_source_sha256": "f3f71ac2da5acbd9895b8ce56c3433728d90dae46f0b6777bbb8757328259ce8",
+  "cases": [
+    {
+      "decision_utc_minute": 25393785,
+      "last_admitted_minute_before_decision": 25393784,
+      "completed_prefix_bars": 935,
+      "appended_bars": 12,
+      "stored": {
+        "macd": -0.34765657782554626,
+        "macd_change": -0.032286979258060455,
+        "rads_level": 0.38059836626052856,
+        "rads_gap": -0.017578069120645523,
+        "ema174_distance": 6.280938625335693
+      },
+      "rebuilt": {
+        "macd": -0.34765657782554626,
+        "macd_change": -0.032286979258060455,
+        "rads_level": 0.38059836626052856,
+        "rads_gap": -0.017578069120645523,
+        "ema174_distance": 6.280938625335693
+      },
+      "unchanged_after_append": true
+    },
+    {
+      "decision_utc_minute": 25767105,
+      "last_admitted_minute_before_decision": 25767104,
+      "completed_prefix_bars": 1032,
+      "appended_bars": 12,
+      "stored": {
+        "macd": 0.9292619228363037,
+        "macd_change": 0.07343695312738419,
+        "rads_level": 0.5105541944503784,
+        "rads_gap": 0.02349267154932022,
+        "ema174_distance": 3.716667652130127
+      },
+      "rebuilt": {
+        "macd": 0.9292619228363037,
+        "macd_change": 0.07343695312738419,
+        "rads_level": 0.5105541944503784,
+        "rads_gap": 0.02349267154932022,
+        "ema174_distance": 3.716667652130127
+      },
+      "unchanged_after_append": true
+    }
+  ]
+}

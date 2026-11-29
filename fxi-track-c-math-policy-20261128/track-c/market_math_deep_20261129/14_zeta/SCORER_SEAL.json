@@ -1,0 +1,9 @@
+{
+  "block_days": 28,
+  "draws": 4000,
+  "files": {
+    "zeta_score.py": "f5e967a178d8c32e846a46044a4355683cda21e4560272191c6b84448cc29972"
+  },
+  "forward_labels": 0,
+  "utc": "2026-11-29T12:00:53.660782+00:00"
+}

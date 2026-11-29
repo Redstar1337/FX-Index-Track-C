@@ -1,0 +1,16 @@
+[
+  {
+    "comparator": "ordinary",
+    "high": 0.0109436573382036,
+    "low": -0.0026007762697858,
+    "paired_pinball_gain": 0.004171440534208897,
+    "weeks": 60
+  },
+  {
+    "comparator": "awr10",
+    "high": 0.0040443366104577,
+    "low": 0.0001292304568692,
+    "paired_pinball_gain": 0.0020867835336634945,
+    "weeks": 60
+  }
+]

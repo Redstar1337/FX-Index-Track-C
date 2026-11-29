@@ -1,0 +1,17 @@
+{
+  "files": {
+    "OUTCOMES_forward_EURUSD.json": "dcae08a0a8050f5b62ed1cc1aca7822adcba9e4750d61edb16b962b32e5c1a10",
+    "OUTCOMES_forward_USTech.json": "cf0926a09e7fa85356c6dd565671fcda647e0ad8eeb53b4f1ff1bd0d9cfb24be",
+    "FORECAST_LOCK.json": "5ab3fe13006282c1b2b4affcbac2e0dc5e51a3d7999f3d4b1fb601e905794cce",
+    "PRIMARY_INTERVALS.csv": "95363626af9aeaecb4db3735601404cc9278a8652a66ddb869c3733fe01440a8",
+    "SCORECARD.csv": "dcd6ebacab58b68ae3aa4f30d76435bf1f8322908ad5c06786172b9e98981198",
+    "CALIBRATION.csv": "8e7223548192a24f215f8a76d1b2f2667a0229832fc2b7aa82ec4afeb7efe225",
+    "CONTRASTS.csv": "3f11a53cabc44f615e237647cba00e6f167591ee26c9dcf3800c7f5a3ca9bee3",
+    "SUPPORT.csv": "64bf0141153d257176756a0abcc169ef002684d6a24faba409ea7afb1ce8403d",
+    "TIMING.csv": "8e1364ad5a9ed04fc7f010226a41bea29dc367cb2b4867eafec52d85046d6177",
+    "TERMINAL.csv": "cd5e9bf6a47f3e482e1daf08c86f419a602fdeb2576c01d5ec9db95bf9b34e3d"
+  },
+  "primary_contrasts": 72,
+  "development_reused": true,
+  "utc": "2026-11-29T10:54:53.841872+00:00"
+}

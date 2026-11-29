@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-29T15:35:55.510912+00:00",
+  "files": {
+    "grade.py": "15a7ce2232bf6ddc2e568d00598b9142a192a7ff8b5db9dfc800ab5c6c480c0d",
+    "PARITY_LOCK.json": "4c85405e519802bd43e13f9d5e1d22da7a26f2591005efa867e30737b68cf68a"
+  },
+  "scoring_code_exercised": "constructed six-row missing-label fixture",
+  "comparator_family": [
+    "price_vol",
+    "simple"
+  ],
+  "primary_intervals": "adverse labels",
+  "block_anchor": "2021-12-27",
+  "block_days": 28,
+  "rademacher_draws": 8192,
+  "seed": 291129,
+  "quantile": "higher",
+  "park_criterion": "adverse primary upper interval against price_vol below registered size floor",
+  "auxiliary_families": [
+    "resolved",
+    "favorable"
+  ],
+  "labels_opened": 0
+}

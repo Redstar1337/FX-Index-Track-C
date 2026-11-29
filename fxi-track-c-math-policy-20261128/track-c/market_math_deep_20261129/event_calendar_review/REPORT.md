@@ -1,0 +1,20 @@
+# Experiment 8 review · Natural calendar prevalence
+
+The known FOMC flag improved the 14:00–14:05 expansion forecast when both logistic models trained at the observed event frequency. The resolved gain was positive in all four markets and every development year. Adverse assignments on issued calls with missing outcomes retained positive lower bounds. The natural-roster calendar model also beat the simple calendar-state rate across all admitted dates. On scheduled dates alone, it showed no reliable improvement over that rate. [Paired Brier results](PAIRED_BRIER.csv)
+
+There were **971 distinct admitted dates**, including 31 scheduled statements and 940 ordinary dates. The scheduled prevalence was **3.19%**. The four feeds share those dates. Grading uses the same priced paths with a usable earlier feature window for both forecasts. Intervals are simultaneous 95% limits using shared 28-day calendar blocks.
+
+| Market | Common dates | Expansion frequency, scheduled / ordinary | Frozen matched calendar Brier | Natural price Brier | Natural calendar Brier | Natural flag gain and 95% interval |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| EURUSD | 951 | 96.8% / 9.7% | 0.08278 | 0.09295 | 0.07596 | +0.016994 [+0.008905, +0.025083] |
+| GBPUSD | 928 | 96.4% / 20.7% | 0.14396 | 0.14618 | 0.13710 | +0.009078 [+0.002439, +0.015718] |
+| USA500 | 905 | 90.3% / 31.4% | 0.16948 | 0.16859 | 0.14846 | +0.020133 [+0.008100, +0.032167] |
+| USTech | 971 | 93.5% / 37.0% | 0.19752 | 0.20748 | 0.17810 | +0.029387 [+0.017917, +0.040857] |
+
+The frozen matched flag also beat the frozen matched price head on this calendar, with gains from +0.02690 to +0.08602 Brier. Natural training reduced calendar-forecast Brier versus the frozen matched calendar head in EURUSD, USA500 and USTech within simultaneous intervals. GBPUSD's point was positive and its interval crossed zero. USTech was the only market with a reliable flag gain on ordinary dates alone, +0.00822 [+0.00473, +0.01171]. Its full-calendar natural forecast averaged 24.30% against 38.83% actual expansion, so lower Brier coexisted with an average underforecast of 14.53 percentage points. [Forecast scores and calibration](SCORES.csv)
+
+The original ordinary roster requires a regular cash session and an inherited USTech clock through 14:25. Its separately audited exclusions limit application to a real-time calendar of every date. January 30, 2013 had an unknown scheduled release time. The March 15, 2020 Sunday announcement superseded the planned March 18 statement before the March 18 09:45 gate. The March 3 and March 15 unscheduled releases and the March 23 outside-calendar statement were audit exclusions, as was October 11, 2019. There was no regular March 2020 statement in the scored event group, and eligible ordinary March dates remained. The flags indicate dated schedule state. Surprise and actual publication timing are outside the test. [Dated exclusions](CALENDAR_EXCEPTIONS.csv)
+
+Training reused 3,485 supported rows across 975 physical dates in 2013–16, under the original maturity cutoff, thresholds, feature mask and fixed C=0.2. The price fits issued on 953 EURUSD, 929 GBPUSD, 921 USA500 and 971 USTech dates. The underlying path was priced on an additional 4 EURUSD and 33 USA500 dates where the price forecasts lacked a usable prefix. The state-rate-only scores on all priced paths are separately available. All 428 archived pre-clock rows from rehearsal and development matched the original two forecasts exactly, including missing masks. The new calls were sealed before the outcome join over 1 January 2018 to 20 December 2021. Verification recomputed 84 contrasts. This is a sensitivity on the reused Experiment 8 development window, which kept the 2022 reserve closed. [Coverage](COVERAGE.csv) · [Forecast lock](FORECAST_LOCK.json) · [Readback](VERIFICATION.json)
+
+To reproduce in a fresh sibling directory with the same base inputs, copy the brief and runner there. Run review_events.py with python -B, using register, issue, score and verify in that order.

@@ -1,0 +1,36 @@
+{
+  "files": {
+    "EARLIER_POSITIONS_USTech_15.parquet": "f0d997af2bcf9dd5dc00028f4d1130bcf8f6aebeaeb7d87a96a3908f97360513",
+    "EARLIER_STATES_USTech_15.parquet": "cfafba7118a83a7efeca3cf0281f74b81281abd836c0eb2a991e838f8f881a69",
+    "EXIT_ISSUED_USTech_15.json": "7aef915f290f2c2462919b98c1bd7054b6550ad576fee5eb150b26749e72a9c5"
+  },
+  "positions": 5672,
+  "states": 15776,
+  "quote_trace": {
+    "market": "USTech",
+    "frame": 15,
+    "session": "2015-01-23",
+    "side": 1,
+    "decision_utc": "2015-01-23T14:45:00+00:00",
+    "entry_open_utc": "2015-01-23T14:46:00+00:00",
+    "review_utc": "2015-01-23T15:00:00+00:00",
+    "competing_exit_utc": "2015-01-23T15:01:00+00:00",
+    "entry_archive_bid_ask": [
+      4270.869,
+      4272.953
+    ],
+    "exit_archive_bid_ask": [
+      4276.978,
+      4278.224
+    ],
+    "entry_source_open_ms": null,
+    "exit_source_open_ms": null,
+    "entry_price": 4272.286,
+    "competing_exit_price": 4277.226000000001,
+    "early_net_bps": 10.135089270710129,
+    "fixed_net_bps": -26.750315873048557,
+    "protected_exit_priority": false,
+    "verified_visible_minutes": 14
+  },
+  "utc": "2026-11-29T10:50:58.804211+00:00"
+}

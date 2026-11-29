@@ -1,0 +1,10 @@
+{
+  "bootstrap_draws": 4000,
+  "common_calendar_block_days": 28,
+  "files": {
+    "period_score.py": "e35713aeba63b7273831b613dc8a0af02fbc7e8dba47221335ade405a2d4b934"
+  },
+  "forward_outcomes_opened": 0,
+  "horizon_minutes": 15,
+  "utc": "2026-11-29T11:38:36.439073+00:00"
+}

@@ -1,0 +1,131 @@
+{
+  "result": "PASS",
+  "forecast_calls_checked": 138380,
+  "known_matched_positions_recomputed": {
+    "EURUSD_60_1": 477,
+    "EURUSD_60_3": 225,
+    "EURUSD_60_5": 138,
+    "EURUSD_240_1": 477,
+    "EURUSD_240_3": 225,
+    "EURUSD_240_5": 138,
+    "GBPUSD_60_1": 357,
+    "GBPUSD_60_3": 149,
+    "GBPUSD_60_5": 82,
+    "GBPUSD_240_1": 357,
+    "GBPUSD_240_3": 149,
+    "GBPUSD_240_5": 82,
+    "USA500_60_1": 365,
+    "USA500_60_3": 178,
+    "USA500_60_5": 120,
+    "USA500_240_1": 373,
+    "USA500_240_3": 183,
+    "USA500_240_5": 120,
+    "USTech_60_1": 381,
+    "USTech_60_3": 187,
+    "USTech_60_5": 121,
+    "USTech_240_1": 381,
+    "USTech_240_3": 187,
+    "USTech_240_5": 121
+  },
+  "unresolved_attempts_retained": 632,
+  "primary_carry_subtotals_checked": 8,
+  "exact_open_and_closure_quote_tracers": {
+    "EURUSD": {
+      "minutes_utc": [
+        25290541,
+        25290599,
+        25290600
+      ],
+      "bid": [
+        1.24172,
+        1.24133,
+        1.24131
+      ],
+      "ask": [
+        1.24175,
+        1.2414,
+        1.24139
+      ],
+      "open_ms": [
+        1517432460117,
+        1517435940107,
+        1517436000267
+      ],
+      "side": -1,
+      "modeled_index": false
+    },
+    "GBPUSD": {
+      "minutes_utc": [
+        25290541,
+        25290599,
+        25290600
+      ],
+      "bid": [
+        1.42028,
+        1.41929,
+        1.4189
+      ],
+      "ask": [
+        1.42036,
+        1.41943,
+        1.41948
+      ],
+      "open_ms": [
+        1517432460892,
+        1517435940073,
+        1517436000084
+      ],
+      "side": 1,
+      "modeled_index": false
+    },
+    "USA500": {
+      "minutes_utc": [
+        25248721,
+        25248779,
+        25249830
+      ],
+      "bid": [
+        2690.469,
+        2694.469,
+        2697.169
+      ],
+      "ask": [
+        2690.931,
+        2694.931,
+        2697.831
+      ],
+      "open_ms": [
+        null,
+        null,
+        null
+      ],
+      "side": -1,
+      "modeled_index": true
+    },
+    "USTech": {
+      "minutes_utc": [
+        25248721,
+        25248779,
+        25249830
+      ],
+      "bid": [
+        6503.97,
+        6512.07,
+        6518.17
+      ],
+      "ask": [
+        6505.03,
+        6513.13,
+        6519.23
+      ],
+      "open_ms": [
+        null,
+        null,
+        null
+      ],
+      "side": -1,
+      "modeled_index": true
+    }
+  },
+  "reserve_payoffs_read": 0
+}

@@ -1,0 +1,13 @@
+{
+  "files": {
+    "OPUS_DESIGN.txt": "e37a75abc986e1b1ed126c81a1d0bf246879c9570703cf474cb5be3f141d612d"
+  },
+  "run_id": "20261129-093312-95e445f8",
+  "model": "claude-opus-5",
+  "effort": "xhigh",
+  "exit": 0,
+  "source_result_sha256": "18314d86677a50b6d21e9b64ad7f0f95f611dab8b247e0b20ea2101fedf9c886",
+  "source_summary_sha256": "f2ed2f637a0516fad38104f9c61cce282f409b67877372eac8622e722b892fe4",
+  "finished": "2026-11-29T09:40:02.7219367Z",
+  "utc": "2026-11-29T09:53:47.949657+00:00"
+}

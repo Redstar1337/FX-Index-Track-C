@@ -1,0 +1,21 @@
+{
+  "files": {
+    "BRIEF.md": "157efe83867aef9f89d5c0a10092efae6a1ac6f4832d1e97dde3420dbb516979",
+    "review_events.py": "72036e96684fce8c7f5733e6d22e393ba79f72580126fe38d21b461a68c05d9f",
+    "REGISTRATION.json": "d6388fdbe725afc2f58779433220b29f3af95884985cae73f23c3f623a8f6031",
+    "FORECAST_LOCK.json": "27c85279a91af9a5fb98cff0d0a9b0a8862c8d2f13b1c89fb07d7d7cc3c3d1c6",
+    "SCORE_LOCK.json": "36c8585c20404edb0834979742172d6b750a24cf9ecbd86817bbe31d6ec4254f",
+    "COVERAGE.csv": "7bb548764fd1cf364713e33aa143f60ecc5d5797fe2f764a75eaa3c57cb52e03",
+    "SCORES.csv": "1bbac605a43663cd3f34858357f38b4efbb30e6dfad943c437afa20949410712",
+    "PAIRED_BRIER.csv": "02204bb09bdbef3377fcc3890bc96a985ea26b2ff9071945d67b11b21031fe4f",
+    "CALENDAR_EXCEPTIONS.csv": "6986b591e348b93b588779df3e075fb6ce9726418cde3772e241dca71b0578c0",
+    "EARLIER_RATES.csv": "0536b2a80a7a760d4738de60eadb34979c4b446ed937bb17defaad98a11ce815",
+    "ORIGINAL_FORECAST_PARITY.csv": "261103148800616c4c9f2436bf23923e48cc1dc248341e9250d227ec81dc94f3",
+    "VERIFICATION.json": "560f96f323c6cc2c891d9c175de24c74b5b864ac5b9c485f720a617be4f8856e",
+    "REPORT.md": "86e0a10babcfca9176fecc2e610ab12f5fda310d4a306710809b21d7691aabf7"
+  },
+  "relationship": "post-review sensitivity of experiment 8",
+  "original_08_receipt": "4ac0a1d7edc09d311b82a446f33267b822fac758cc2f8efd89ff5da8b4b444d6",
+  "reserve_used": false,
+  "utc": "2026-11-29T12:23:30.412786+00:00"
+}

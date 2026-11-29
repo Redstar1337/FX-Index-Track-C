@@ -1,0 +1,9 @@
+{
+  "file": "LABELS_USA500.parquet",
+  "sha256": "a1a1f41a9816155d975d1b473b42405efaeb7cb586ac34923268922e44fec04a",
+  "rows": 3900,
+  "eligible_entry_quotes": 3865,
+  "eligible_mark_quotes": 3860,
+  "complete": 3826,
+  "last_year_seal": "33d84bfc6f091d65cc728bdd2e6d5c48d0e22ea011379af8fe4b572fa8433e18"
+}

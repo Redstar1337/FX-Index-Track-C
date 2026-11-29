@@ -1,0 +1,10 @@
+{
+  "files": {
+    "BRIEF.md": "122b973e096ac4c3b8b13577dabfb4ac98e1942aa8da612e036c158537a92e15",
+    "INPUT_PINS.json": "1cdc4ead83eaa9884ef95a3ddda4c83ac8d6a5c42f1426bb77aa41165184f9b0",
+    "review_solver.py": "383cb3e67a80057de1e2de2fc133faff91d70834a1055c5972c4ccf3cedfc243"
+  },
+  "forward_label_tables_opened": 0,
+  "one_numeric_thread": true,
+  "utc": "2026-11-29T12:22:52.762168+00:00"
+}

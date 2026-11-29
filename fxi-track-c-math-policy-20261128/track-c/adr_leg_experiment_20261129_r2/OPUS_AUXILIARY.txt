@@ -1,0 +1,3 @@
+Only partly. The probability heads and adaptive distance maps move together, so any delta attributes to the bundle, not to either component — single-component ablations are needed. The contrast also pits a two-stage stacking pipeline against plain structure, so a gain may reflect added capacity rather than new information.
+
+Interpretation risks: the OOF test fits through y−1 while forward calls use a frozen 2013–16 refit, a regime mismatch that can break transfer; the 10-weekday purge must exceed the distance maps' lookback or residual leakage remains; and with this few supported dates, a null is underpowered, not evidence of no value.

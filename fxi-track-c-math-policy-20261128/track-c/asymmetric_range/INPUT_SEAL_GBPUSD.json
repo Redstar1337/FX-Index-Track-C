@@ -1,0 +1,7 @@
+{
+  "file": "INPUTS_GBPUSD.parquet",
+  "sha256": "6b9b70a6e1a72213d8662155d0b7940f4ba604bace5c17e320220a58daa061af",
+  "data_code": "ee82eff532743d31599449a9668e67589dca74813d7cf7f41b7599ab388e80fd",
+  "latest_decoded_normalized_minute": "2021-12-20T12:49:00+00:00",
+  "source_archive": "bc197013084c59034bcba12bedde557e4f38cbf1cb6322415e98ed9d6d652fab"
+}

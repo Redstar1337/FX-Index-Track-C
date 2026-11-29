@@ -1,0 +1,9 @@
+**Audit**
+
+"Replication" is the wrong word. Same instruments, same 2018–21 dates, watches pre-selected on earlier nominal results — disjointness of windows removes label overlap, not shared-sample or selection dependence. Call it a re-test on a new clock.
+
+All three primary intervals straddle zero, and under 72 simultaneous max-t contrasts nothing survives. "Beats all named controls on point estimates with ≥3 positive years" is a ranking, not evidence; 3-of-4 years is near coin-flip and not independent of the pooled figure.
+
+Refit dependence is the finding, not a caveat. EURUSD's NLL is *worse* than the relocated benchmark (1.06970 vs 1.05666); USTech's downside gain flips sign against both slot-skew controls. The default report should therefore be the signed range across schedules and controls, with the headline being "no variant passed every control on either schedule."
+
+Two omitted implications: USTech's 285 shorts at −4.28 bps/order means the statistical gain is not a realized edge; and sparse pre-2018 support makes the relocated schedule weakly powered — the refit failure is not a clean falsification either.

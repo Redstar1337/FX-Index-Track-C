@@ -1,0 +1,7 @@
+view,family,flagged,retained
+EURUSD,hgb,64,False
+EURUSD,linear,64,False
+GBPUSD_bid,hgb,50,False
+GBPUSD_bid,linear,50,False
+USTech,hgb,10,False
+USTech,linear,10,False

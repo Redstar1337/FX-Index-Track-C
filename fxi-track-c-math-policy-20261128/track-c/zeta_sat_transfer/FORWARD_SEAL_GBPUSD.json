@@ -1,0 +1,7 @@
+{
+  "file": "FORWARD_GBPUSD.parquet",
+  "sha256": "e8296846d3f960bb75efe8549a1cf67dfb2647b36fc9e0339152c9fe666ca0ec",
+  "last_maturity_ms": 1640004420000,
+  "max_future_label_clock": 45,
+  "input_code": "08662786619c668e68b8fbd0638f7b70815662c51df7de2f1a38a3edfe20df8a"
+}

@@ -1,0 +1,17 @@
+market,frame_a,frame_b,clock_a,clock_b,shared_decisions,shared_ready,shared_same_outcome_mask,off_frame_a,off_frame_b
+EURUSD,5,15,physical,physical,8184,6727,True,15345,8184
+EURUSD,5,1,physical,physical,3069,2856,True,20460,10230
+EURUSD,15,1,physical,physical,2046,1994,True,14322,11253
+EURUSD,5,5,physical,variance,23529,19468,True,0,0
+EURUSD,15,15,physical,variance,16368,13113,True,0,0
+GBPUSD,5,15,physical,physical,8184,6520,True,15345,8184
+GBPUSD,5,1,physical,physical,3069,2781,True,20460,10230
+GBPUSD,15,1,physical,physical,2046,1929,True,14322,11253
+USA500,5,15,physical,physical,4875,2931,True,9750,5850
+USA500,5,1,physical,physical,1950,1486,True,12675,6825
+USA500,15,1,physical,physical,975,761,True,9750,7800
+USTech,5,15,physical,physical,4875,3581,True,9750,5850
+USTech,5,1,physical,physical,1950,1792,True,12675,6825
+USTech,15,1,physical,physical,975,938,True,9750,7800
+USTech,5,5,physical,variance,14625,11007,True,0,0
+USTech,15,15,physical,variance,10725,7797,True,0,0

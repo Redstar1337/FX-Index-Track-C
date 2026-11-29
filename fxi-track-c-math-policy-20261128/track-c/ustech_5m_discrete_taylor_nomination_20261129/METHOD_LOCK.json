@@ -1,0 +1,29 @@
+{
+  "utc": "2026-11-29T17:22:13.948124+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "c606fa1b7aec646d8dad6415fdcbdc55087b799ca5c6d2bedd2746893f0dfc36",
+    "PREFIX_LOCK.json": "2df2abd090b4c3eb0745d1fd3e566caab24c11c73fbe2dece0bd3af73561f66c",
+    "source.py": "e698b3649d2b32c89cc8cbdf4e77716e7c9a065af7588b83f5b4010d3c43c0f4",
+    "labels.py": "534373e58e3b9db86639119fa6eb81ae81deafff679980c79220f85e6defff48",
+    "learn.py": "fa34514c624c9c8861d70e8d4af1c5358749df6f4520e770dc7d9cd9b992821e",
+    "common.py": "d2a72bc575174efca938e520a773f6383d1153c4dd9ab5007b8cdeac7991ef4f"
+  },
+  "label_entrypoint": "labels.py exact integral threshold",
+  "nomination_budget": {
+    "pairs": 3,
+    "triples": 2
+  },
+  "min_cells_all_three_folds": 100,
+  "folds": [
+    2014,
+    2015,
+    2016
+  ],
+  "train_labels_created": 0,
+  "forecast_years": [
+    2018,
+    2019,
+    2020,
+    2021
+  ]
+}

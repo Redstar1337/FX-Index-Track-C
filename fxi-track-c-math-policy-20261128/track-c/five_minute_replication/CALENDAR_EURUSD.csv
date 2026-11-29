@@ -1,0 +1,5 @@
+market,schedule,period,eligible,shared_discovery_timestamps,overlapping_discovery_15m_envelopes,overlapping_old_45m_envelopes,overlaps_other_new_schedule,min_spacing_within_schedule_minutes
+EURUSD,separate,all,9360,0,0,0,0,60
+EURUSD,nearby,all,9360,0,0,9360,0,60
+EURUSD,separate,forward,4144,0,0,0,0,60
+EURUSD,nearby,forward,4144,0,0,4144,0,60

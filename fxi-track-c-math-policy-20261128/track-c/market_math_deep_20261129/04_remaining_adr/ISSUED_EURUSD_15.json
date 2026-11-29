@@ -1,0 +1,15 @@
+{
+  "files": {
+    "MODEL_EURUSD_15.joblib": "bfa456c2297071186a145d67520ac667b2c7f8236428a70b4cbbcf989eb30184",
+    "ISSUED_EURUSD_15.parquet": "d4411b19de5aa60b93eb3b69b49fe1209a3600c578c636892cd75869e9c6ddfd",
+    "GATE_EURUSD_15.csv": "d651a14f3a6484e55e2cd4766d2627f33efeef239b78c4d4b2232c176ac9fab0"
+  },
+  "train_rows": 74966,
+  "gate_rows": 30006,
+  "last_train_maturity": 24698760,
+  "last_gate_maturity": 25222920,
+  "forward_rows": 194370,
+  "forward_issued": 173662,
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T10:50:53.510710+00:00"
+}

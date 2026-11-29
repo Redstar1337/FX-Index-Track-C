@@ -1,0 +1,7 @@
+date,decision_et,cash_calendar_status,schedule_state_at_gate,gate_role,control_time_admitted,same_day_schedule_revision_notice,archived_audit_notice,archived_audit_notice_et
+2013-01-30,2013-01-30T09:45:00-05:00,regular,preannounced_stmt_day_unknown_clock,announced_clock_unknown,False,,,
+2019-10-11,2019-10-11T09:45:00-04:00,regular,no_regular_statement_listed_in_dated_fomc_calendar,outside_regular_calendar_statement_audit,False,,,
+2020-03-03,2020-03-03T09:45:00-05:00,regular,no_regular_statement_listed_in_dated_fomc_calendar,outside_regular_calendar_statement_audit,False,,Unscheduled statement at 10:00 following a separate call,2020-03-03T10:00:00-05:00
+2020-03-15,2020-03-15T09:45:00-04:00,weekend,no_regular_statement_listed_in_dated_fomc_calendar,outside_regular_calendar_statement_audit,False,,Unscheduled Sunday replacement announcement at 17:00,2020-03-15T17:00:00-04:00
+2020-03-18,2020-03-18T09:45:00-04:00,regular,scheduled_march_statement_superseded_known,cancelled_known,False,https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20200315.pdf,,
+2020-03-23,2020-03-23T09:45:00-04:00,regular,no_regular_statement_listed_in_dated_fomc_calendar,outside_regular_calendar_statement_audit,False,,,

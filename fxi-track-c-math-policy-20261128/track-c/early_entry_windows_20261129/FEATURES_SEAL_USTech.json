@@ -1,0 +1,11 @@
+{
+  "files": {
+    "FEATURES_USTech_5.parquet": "9c8f4a33dcb2142e8d7cd983311ee8dee785b62e21fc885a13626945d861bae3",
+    "FEATURES_USTech_15.parquet": "f065f8972d7dd55cac7624aa1d896d02a83a0be0de7838ef6c52435d83999721"
+  },
+  "max_decoded_minute": "2021-12-30T13:13:00+00:00",
+  "tape_sha256": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+  "phase": "features",
+  "code": "d5607258b3ce27584918012e6a68c90e830ff3a30c99c95d4c19535df6fbfb07",
+  "utc": "2026-11-29T07:35:42.577017+00:00"
+}

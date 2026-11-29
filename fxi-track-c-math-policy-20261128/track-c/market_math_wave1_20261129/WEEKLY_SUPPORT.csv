@@ -1,0 +1,9 @@
+phase,region,issued,scored
+gate,EURUSD,50,50
+gate,GBPUSD,0,0
+gate,USA500,0,0
+gate,USTech,17,17
+forward,EURUSD,145,144
+forward,GBPUSD,0,0
+forward,USA500,0,0
+forward,USTech,24,22

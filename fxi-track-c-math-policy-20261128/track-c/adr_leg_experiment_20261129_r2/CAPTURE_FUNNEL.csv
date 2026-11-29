@@ -1,0 +1,11 @@
+market,frame,ruler,scheduled,adr_days,any_causal_bar_clean_day,break_watch_days,any_registered_action_clean_day,selected_filled_days,selected_clean_fills,selected_clean_days,selected_clean_positive_fills,selected_clean_positive_days,same_retrospective_leg_clean_positive_days
+EURUSD,5,primary,1023,957,790,946,382,229,17,17,9,9,8
+EURUSD,15,primary,1023,957,695,946,338,268,11,11,8,8,7
+GBPUSD,5,primary,1023,7,6,7,2,2,0,0,0,0,0
+GBPUSD,5,bid_only,1023,958,770,930,332,239,15,15,7,7,6
+GBPUSD,15,primary,1023,7,3,7,1,2,0,0,0,0,0
+GBPUSD,15,bid_only,1023,958,684,927,294,419,15,14,8,8,7
+USA500,5,primary,975,185,138,185,37,125,10,10,10,10,10
+USA500,15,primary,975,185,113,184,42,120,8,7,6,6,5
+USTech,5,primary,975,927,777,926,243,712,52,52,36,36,29
+USTech,15,primary,975,927,675,923,237,648,39,38,26,26,24

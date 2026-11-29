@@ -1,0 +1,14 @@
+{
+  "calibration_maturity_exclusive": "2017-12-18T00:00Z",
+  "files": {
+    "FEATURES.md": "ceff16056bbd448a7ae04ad27fad77e6cf1e719a4689ab165e428444408eb241",
+    "INPUTS.json": "dd0c91eddb533010e6591db48a3169081702bfc8e9f4883811494bffeac4a527",
+    "MODEL_SPEC.json": "91995e65a1ca479fed466f61854b3b75fb4cc487091471f139dc2c4aa6d59598",
+    "PROTOCOL.md": "9ca06d2d2a2aecb8f846aa5d29d74f1c970de471f665cbfb48f06c81aceddb1a",
+    "memory_data.py": "3f8a9aa7ec92c958ec950f0c7c45a08a387b608e34e78f08b958d9b9c1773403",
+    "memory_fit.py": "b236a7089d87adc9f93954e9687163a897b0180169777442e9e0a544c7ea4559"
+  },
+  "fit_maturity_exclusive": "2016-12-19T00:00Z",
+  "forward_labels_opened": 0,
+  "utc": "2026-11-29T10:48:32.959799+00:00"
+}

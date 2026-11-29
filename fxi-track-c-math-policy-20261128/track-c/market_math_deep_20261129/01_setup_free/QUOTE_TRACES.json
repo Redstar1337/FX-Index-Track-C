@@ -1,0 +1,218 @@
+{
+  "EURUSD_5": {
+    "forward": {
+      "market": "EURUSD",
+      "frame": 5,
+      "session": "2018-03-01",
+      "side": 1,
+      "decision_utc": "2018-02-28T22:05:00+00:00",
+      "entry_open_utc": "2018-02-28T22:06:00+00:00",
+      "review_utc": "2018-02-28T22:10:00+00:00",
+      "competing_exit_utc": "2018-02-28T22:11:00+00:00",
+      "entry_archive_bid_ask": [
+        1.21966,
+        1.21972
+      ],
+      "exit_archive_bid_ask": [
+        1.21952,
+        1.21962
+      ],
+      "entry_source_open_ms": 1519855560243.0,
+      "exit_source_open_ms": 1519855860520.0,
+      "entry_price": 1.21972,
+      "competing_exit_price": 1.21952,
+      "early_net_bps": -2.6396386055814283,
+      "fixed_net_bps": -2.2297289541851613,
+      "protected_exit_priority": false,
+      "verified_visible_minutes": 4
+    },
+    "earlier": {
+      "market": "EURUSD",
+      "frame": 5,
+      "session": "2015-01-23",
+      "side": 1,
+      "decision_utc": "2015-01-22T22:05:00+00:00",
+      "entry_open_utc": "2015-01-22T22:06:00+00:00",
+      "review_utc": "2015-01-22T22:10:00+00:00",
+      "competing_exit_utc": "2015-01-22T22:11:00+00:00",
+      "entry_archive_bid_ask": [
+        1.13593,
+        1.13595
+      ],
+      "exit_archive_bid_ask": [
+        1.13608,
+        1.13617
+      ],
+      "entry_source_open_ms": 1421964362341.0,
+      "exit_source_open_ms": 1421964664604.0,
+      "entry_price": 1.13595,
+      "competing_exit_price": 1.13608,
+      "early_net_bps": 0.14435934680191445,
+      "fixed_net_bps": 4.45771380782662,
+      "protected_exit_priority": false,
+      "verified_visible_minutes": 4
+    }
+  },
+  "EURUSD_15": {
+    "forward": {
+      "market": "EURUSD",
+      "frame": 15,
+      "session": "2018-03-01",
+      "side": -1,
+      "decision_utc": "2018-02-28T22:15:00+00:00",
+      "entry_open_utc": "2018-02-28T22:16:00+00:00",
+      "review_utc": "2018-02-28T22:30:00+00:00",
+      "competing_exit_utc": "2018-02-28T22:31:00+00:00",
+      "entry_archive_bid_ask": [
+        1.21963,
+        1.21973
+      ],
+      "exit_archive_bid_ask": [
+        1.21951,
+        1.21959
+      ],
+      "entry_source_open_ms": 1519856161487.0,
+      "exit_source_open_ms": 1519857068193.0,
+      "entry_price": 1.21963,
+      "competing_exit_price": 1.21959,
+      "early_net_bps": -0.672015283323303,
+      "fixed_net_bps": 0.5579274042120351,
+      "protected_exit_priority": false,
+      "verified_visible_minutes": 14
+    },
+    "earlier": {
+      "market": "EURUSD",
+      "frame": 15,
+      "session": "2015-01-22",
+      "side": -1,
+      "decision_utc": "2015-01-21T22:30:00+00:00",
+      "entry_open_utc": "2015-01-21T22:31:00+00:00",
+      "review_utc": "2015-01-21T22:45:00+00:00",
+      "competing_exit_utc": "2015-01-21T22:46:00+00:00",
+      "entry_archive_bid_ask": [
+        1.16142,
+        1.16151
+      ],
+      "exit_archive_bid_ask": [
+        1.16151,
+        1.16159
+      ],
+      "entry_source_open_ms": 1421879460992.0,
+      "exit_source_open_ms": 1421880360470.0,
+      "entry_price": 1.16142,
+      "competing_exit_price": 1.16159,
+      "early_net_bps": -2.4637986258201474,
+      "fixed_net_bps": -7.888464121507586,
+      "protected_exit_priority": false,
+      "verified_visible_minutes": 14
+    }
+  },
+  "USTech_5": {
+    "forward": {
+      "market": "USTech",
+      "frame": 5,
+      "session": "2018-03-09",
+      "side": -1,
+      "decision_utc": "2018-03-09T14:35:00+00:00",
+      "entry_open_utc": "2018-03-09T14:36:00+00:00",
+      "review_utc": "2018-03-09T14:40:00+00:00",
+      "competing_exit_utc": "2018-03-09T14:41:00+00:00",
+      "entry_archive_bid_ask": [
+        7016.47,
+        7017.53
+      ],
+      "exit_archive_bid_ask": [
+        7008.469,
+        7009.541
+      ],
+      "entry_source_open_ms": null,
+      "exit_source_open_ms": null,
+      "entry_price": 7016.625,
+      "competing_exit_price": 7009.38,
+      "early_net_bps": 9.456113159816708,
+      "fixed_net_bps": -31.446742557853565,
+      "protected_exit_priority": false,
+      "verified_visible_minutes": 4
+    },
+    "earlier": {
+      "market": "USTech",
+      "frame": 5,
+      "session": "2015-01-23",
+      "side": -1,
+      "decision_utc": "2015-01-23T14:35:00+00:00",
+      "entry_open_utc": "2015-01-23T14:36:00+00:00",
+      "review_utc": "2015-01-23T14:40:00+00:00",
+      "competing_exit_utc": "2015-01-23T14:41:00+00:00",
+      "entry_archive_bid_ask": [
+        4263.792,
+        4264.014
+      ],
+      "exit_archive_bid_ask": [
+        4261.919,
+        4262.954
+      ],
+      "entry_source_open_ms": null,
+      "exit_source_open_ms": null,
+      "entry_price": 4263.528,
+      "competing_exit_price": 4262.8115,
+      "early_net_bps": 0.24979312907163065,
+      "fixed_net_bps": -35.31816842765034,
+      "protected_exit_priority": false,
+      "verified_visible_minutes": 4
+    }
+  },
+  "USTech_15": {
+    "forward": {
+      "market": "USTech",
+      "frame": 15,
+      "session": "2018-03-09",
+      "side": 1,
+      "decision_utc": "2018-03-09T14:45:00+00:00",
+      "entry_open_utc": "2018-03-09T14:46:00+00:00",
+      "review_utc": "2018-03-09T15:00:00+00:00",
+      "competing_exit_utc": "2018-03-09T15:01:00+00:00",
+      "entry_archive_bid_ask": [
+        7007.859,
+        7008.931
+      ],
+      "exit_archive_bid_ask": [
+        7023.859,
+        7024.931
+      ],
+      "entry_source_open_ms": null,
+      "exit_source_open_ms": null,
+      "entry_price": 7008.77,
+      "competing_exit_price": 7024.02,
+      "early_net_bps": 20.888115889093235,
+      "fixed_net_bps": 30.026666590571164,
+      "protected_exit_priority": false,
+      "verified_visible_minutes": 14
+    },
+    "earlier": {
+      "market": "USTech",
+      "frame": 15,
+      "session": "2015-01-23",
+      "side": 1,
+      "decision_utc": "2015-01-23T14:45:00+00:00",
+      "entry_open_utc": "2015-01-23T14:46:00+00:00",
+      "review_utc": "2015-01-23T15:00:00+00:00",
+      "competing_exit_utc": "2015-01-23T15:01:00+00:00",
+      "entry_archive_bid_ask": [
+        4270.869,
+        4272.953
+      ],
+      "exit_archive_bid_ask": [
+        4276.978,
+        4278.224
+      ],
+      "entry_source_open_ms": null,
+      "exit_source_open_ms": null,
+      "entry_price": 4272.286,
+      "competing_exit_price": 4277.226000000001,
+      "early_net_bps": 10.135089270710129,
+      "fixed_net_bps": -26.750315873048557,
+      "protected_exit_priority": false,
+      "verified_visible_minutes": 14
+    }
+  }
+}

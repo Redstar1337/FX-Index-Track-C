@@ -1,0 +1,14 @@
+{
+  "bootstrap_draws": 4000,
+  "files": {
+    "SCORE_ADDENDUM.md": "aaa21293d6db19818aaf30849c63b6ce62c4ce24e526a4c0aef08a9be289089c",
+    "memory_score.py": "6ad8666433bdd8afba633f15dc8d046f467dd7b260aca3b720ab97a0b74b01cc"
+  },
+  "forward_labels_opened": 0,
+  "paired_day_block_length": 28,
+  "simultaneous_axis": [
+    "endpoint",
+    "test_family"
+  ],
+  "utc": "2026-11-29T10:55:29.282177+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "clean_fixtures": [
+    "clean ordered close",
+    "choppy passage fails efficiency",
+    "wick alone fails clean close",
+    "possible structural failure bounds later clean close",
+    "gap before closing passage stays unknown"
+  ],
+  "gbp_primary_equals_strict_all_dates": true,
+  "gbp_paired_training_sessions": 0,
+  "gbp_primary_session_dates": [
+    "2018-02-12",
+    "2018-02-13",
+    "2018-02-14",
+    "2018-02-15",
+    "2018-02-16",
+    "2018-02-19",
+    "2018-02-20"
+  ],
+  "index_valid_minutes_with_ordered_envelopes": {
+    "USA500": 797195,
+    "USTech": 812964
+  },
+  "gate_critical_corrected": 2.4586308387347007,
+  "changed_held_gate_decisions": 0,
+  "source_data_seal_reproduced": true
+}

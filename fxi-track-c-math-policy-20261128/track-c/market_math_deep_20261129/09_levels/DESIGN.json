@@ -1,0 +1,12 @@
+{
+  "files": {
+    "PROTOCOL.md": "8703a70e9e22ac22c5ea373b0bf120455d01bb19820509ac7665af1c83b11384",
+    "levels.py": "a6496f2d76d42c078a51d3d844ddda82b7c3b005ff38e998cf48d394b329f5bc",
+    "level_data.py": "8c55dfc8685be070fce01c5bda986d96c2a1737e5b551cc56d9296992a200cba",
+    "level_models.py": "10daee0a5d7e318d84569577b83143f6ccb2b6de2f20b0474e42f15b8c1813a0",
+    "level_score.py": "9e290adef375ac6c85deb6012e5fb9feaa899efc80f4e67e9105d44442fc0ac0",
+    "SOURCE_BINDINGS.json": "45882a5e2fc2f23b64551d5b12cdac5c24c0340fb6299a4c0f60b1c94296855b"
+  },
+  "evaluation_payoff_reads": 0,
+  "utc": "2026-11-29T11:35:15.925530+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-29T18:01:35.756092+00:00",
+  "files": {
+    "PROTOCOL.md": "aebd37d9a42be46be4534916160376c0a3292bf44c490b71ad94230c3f0527f5"
+  },
+  "inputs": {
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\taylor_opus_gptpro_review_20261129\\NEXT_TEST.md": "c53fb632ff2cc9d0b2246dfdb32b6469a942548c02e7cbe7fe3cbfbc58182475",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\taylor_opus_gptpro_review_20261129\\DELIVERY.json": "aa5224d90a7f0a670483e7487d987ec85ca628c696068502ee6cb5f1f37e4097",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\ustech_5m_discrete_taylor_nomination_20261129\\DELIVERY.json": "1523e43b8e0dbbf880d7c2f0d7a294372dede313113ccc25b45eabde510eabff"
+  },
+  "first_score_year": 2019,
+  "last_permitted_date": "2021-12-20",
+  "price_and_outcome_reads_by_coordinator": 0,
+  "probability_arms": 4,
+  "primary_calibration_contrasts": 7,
+  "primary_economic_contrasts": 4
+}

@@ -1,0 +1,7 @@
+# Track C Taylor nomination review
+
+Read COMMON_BRIEF.md for Ahmed's question. The contents are a targeted copy of a sealed experiment's methods, implementation, aggregate tables and verification, plus short reports needed to interpret earlier work. The research source checkout is FX-Index-Research at `10e4cf1c032222a519db8f633043fbed235f8baf`. The outputs are external, separately hashed historical evidence. Each copied source member matches its parent delivery digest. The top-level pages and manifest were prepared for this advisory question.
+
+Start with taylor/REPORT.md, taylor/PROTOCOL.md, taylor/PAIRED_INTERVALS.csv, taylor/CANDIDATES.csv and taylor/NOMINATIONS.json. Further aggregate evidence covers calibration, economics, fold support and sparse-selection coefficients. Methods in taylor/learn.py, taylor/labels.py and taylor/grade.py identify the exact learning, path and inference conventions. Context reports are keyed by the phase they describe. No current reviewer responses are included.
+
+The archive excludes raw quotes, per-transaction or per-decision ledgers, model binaries, account information, and protected price observations. The complete inventory resides in MANIFEST.json and its identical external sidecar. Links inside a copied historical report preserve the original source's naming and may point to artifacts outside this bounded packet. Answer the advisory question using selected entries in place.

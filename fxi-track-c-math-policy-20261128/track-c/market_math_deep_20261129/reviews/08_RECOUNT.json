@@ -1,0 +1,38 @@
+[
+  {
+    "control_expanded": 1,
+    "event_expanded": 30,
+    "gain": 0.097685740147898,
+    "high": 0.140288854549075,
+    "low": 0.0550826257467215,
+    "market": "EURUSD",
+    "physical_pairs": 31
+  },
+  {
+    "control_expanded": 4,
+    "event_expanded": 26,
+    "gain": 0.06458241540846565,
+    "high": 0.119118423450402,
+    "low": 0.0100464073665295,
+    "market": "GBPUSD",
+    "physical_pairs": 27
+  },
+  {
+    "control_expanded": 7,
+    "event_expanded": 25,
+    "gain": 0.13828735871796372,
+    "high": 0.223133811259524,
+    "low": 0.0534409061764038,
+    "market": "USA500",
+    "physical_pairs": 28
+  },
+  {
+    "control_expanded": 9,
+    "event_expanded": 29,
+    "gain": 0.17229923961307467,
+    "high": 0.247938291004658,
+    "low": 0.0966601882214916,
+    "market": "USTech",
+    "physical_pairs": 31
+  }
+]

@@ -1,0 +1,14 @@
+phase,scope,region,issued,graded,missing,members,days
+gate,all,EURUSD,249,249,0,1,249
+gate,all,US,723,723,0,3,241
+gate,all,USTech,177,174,3,1,174
+forward,all,EURUSD,936,933,3,1,933
+forward,common_2018_20,EURUSD,705,702,3,1,702
+forward,all,GBPUSD,1,0,1,0,0
+forward,common_2018_20,GBPUSD,1,0,1,0,0
+forward,all,US,2265,2265,0,3,755
+forward,common_2018_20,US,2265,2265,0,3,755
+forward,all,USA500,45,0,45,0,0
+forward,common_2018_20,USA500,41,0,41,0,0
+forward,all,USTech,578,565,13,1,565
+forward,common_2018_20,USTech,430,420,10,1,420

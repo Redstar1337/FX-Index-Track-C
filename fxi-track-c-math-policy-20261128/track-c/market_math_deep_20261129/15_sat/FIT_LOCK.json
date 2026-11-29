@@ -1,0 +1,18 @@
+{
+  "files": {
+    "REGISTRATION.json": "f3cbb44f92752577186266c769b322d0ada57c78dbeb24b7b3d30e6ba966a7b1",
+    "MODEL_EURUSD.joblib": "2dc1fad12a8f92735f9948e75bd8929867def980525d52ed9587d12a28454825",
+    "TRAINING_EURUSD.json": "883a6ce84e9063eafcae862ee9c8142c658935cbcbd94dac7c69f128c374f369",
+    "SCREEN_EURUSD.json": "8a2eb3e5dc3290c6905e6d4939a54703b1431ed2124edca0f00cdcd3af5650b0",
+    "GATE_CALLS_EURUSD.parquet": "00df1fb99351e276411905b7b692105a25149096767f7778706fd5b7c88b3a1a",
+    "GATE_LABELS_EURUSD.parquet": "4d815cb2d465d76ee05d3cc91171f8a5011d4b08233c83a33c76f1eb38ccc46e",
+    "MODEL_USTech.joblib": "6120406b88a6c71486789d3cef61df3dde487ec7535dd18480831ca0f4b7ad5e",
+    "TRAINING_USTech.json": "e0a55dbabe784ce5bbd00125e7e8a04afecb193fd4545047663d3dd1586fd567",
+    "SCREEN_USTech.json": "58631ca2375e95adc3e5645d4d5ebfb9b3cc70dbec162cda2a61ebd0adaafb1e",
+    "GATE_CALLS_USTech.parquet": "c0143427f2edbd4c12f78ec987a90bb3a7715ac792e0dcb133ffa8b7ab62cfad",
+    "GATE_LABELS_USTech.parquet": "5578274f0ea68c1d9f6c95080a7957fae78a2789a333d593bbffc0602ae3f799"
+  },
+  "hold_cutoff": 2017,
+  "forward_target_rows": 0,
+  "utc": "2026-11-29T11:59:04.529926+00:00"
+}

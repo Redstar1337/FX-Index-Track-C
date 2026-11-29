@@ -1,0 +1,20 @@
+{
+  "study": "Proposed USTech 5m movement confirmation",
+  "status": "protocol and historical parity verified; independent evaluation unopened",
+  "proposed_window": [
+    "2022-01-01",
+    "2023-12-31"
+  ],
+  "reserve_release_granted": false,
+  "confirmation_observations_opened": 0,
+  "earlier_forecasts_reproduced": 69171,
+  "normal_binary_brier_gain_floor": 0.0037407161984403664,
+  "files": {
+    "PROTOCOL.md": "ea6f99b595f2f69a19912e57b0ea8ed834c51f8954c00ff54c66d8ddc06a39d3",
+    "freeze.py": "c92c8bad40519cdcd45ab82a072af201d2c466d30fa62f3bf2f8b1295678c3dc",
+    "DESIGN_LOCK.json": "a6845ef7a6c45a1610ad2146460ae0f5883d600bce826a159547016dabed3fe8",
+    "FROZEN_SETTINGS.json": "433a8e4a4b0366d207e20fdfe2fd3c1140168f2e5a05a3b484a1767f01a01038",
+    "VERIFICATION.json": "35a35361d561231b169265e845f2f9f5d2483c9c49b095012acdf9bc60cf8011",
+    "PICKUP.md": "7b37c248123c969a997c1cd6ccb26782a7732dba0bd3c1d523593a6d8b086b36"
+  }
+}

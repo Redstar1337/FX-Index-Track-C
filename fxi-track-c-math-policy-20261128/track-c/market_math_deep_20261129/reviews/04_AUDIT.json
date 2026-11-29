@@ -1,0 +1,171 @@
+{
+  "date_checks": [
+    {
+      "file": "ISSUED_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "decision_minute": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 194370
+    },
+    {
+      "file": "ISSUED_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "decision_minute": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 587202
+    },
+    {
+      "file": "ISSUED_USTech_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "decision_minute": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 48750
+    },
+    {
+      "file": "ISSUED_USTech_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "decision_minute": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 150150
+    },
+    {
+      "file": "OUTCOMES_forward_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 194370
+    },
+    {
+      "file": "OUTCOMES_forward_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 587202
+    },
+    {
+      "file": "OUTCOMES_forward_USTech_15.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 48750
+    },
+    {
+      "file": "OUTCOMES_forward_USTech_5.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 150150
+    },
+    {
+      "file": "OUTCOMES_prior_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2017-12-29"
+      },
+      "rows": 246016
+    },
+    {
+      "file": "OUTCOMES_prior_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2017-12-29"
+      },
+      "rows": 743232
+    },
+    {
+      "file": "OUTCOMES_prior_USTech_15.parquet",
+      "last": {
+        "date_id": "2017-12-29"
+      },
+      "rows": 61600
+    },
+    {
+      "file": "OUTCOMES_prior_USTech_5.parquet",
+      "last": {
+        "date_id": "2017-12-29"
+      },
+      "rows": 189728
+    },
+    {
+      "file": "TRANSFER_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-17"
+      },
+      "rows": 217096
+    },
+    {
+      "file": "TRANSFER_USTech_5.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 138168
+    }
+  ],
+  "delivery_sha256": "7ab1910bafe6742a500af4bc9dc54a68a8ce3756cfe6322912ae419a7f042c43",
+  "directory": "04_remaining_adr",
+  "id": 4,
+  "local_artifacts": {
+    "CALIBRATION.csv": "8e7223548192a24f215f8a76d1b2f2667a0229832fc2b7aa82ec4afeb7efe225",
+    "CONTRASTS.csv": "3f11a53cabc44f615e237647cba00e6f167591ee26c9dcf3800c7f5a3ca9bee3",
+    "DELIVERY.json": "7ab1910bafe6742a500af4bc9dc54a68a8ce3756cfe6322912ae419a7f042c43",
+    "FORECAST_LOCK.json": "5ab3fe13006282c1b2b4affcbac2e0dc5e51a3d7999f3d4b1fb601e905794cce",
+    "GATE_EURUSD_15.csv": "d651a14f3a6484e55e2cd4766d2627f33efeef239b78c4d4b2232c176ac9fab0",
+    "GATE_EURUSD_5.csv": "25384c5d7785890a6e35112a27f15af82b5ced1aee45c39486d76fe1ec634d19",
+    "GATE_USTech_15.csv": "fbf06c3dbe6e0fb7d5b2a96fe11ad04826fa8cb88ec489ce039b783a05d28aa3",
+    "GATE_USTech_5.csv": "e9f2c0e82524f0a1f12764519b52e6cac6b90febf8ce90654aaceef5f4df8661",
+    "ISSUED_EURUSD_15.json": "0207000b66d70097a75ef099437af6eab661f67412b56cae634bb45a243f149b",
+    "ISSUED_EURUSD_15.parquet": "d4411b19de5aa60b93eb3b69b49fe1209a3600c578c636892cd75869e9c6ddfd",
+    "ISSUED_EURUSD_5.json": "425a93d6c92e5127dfc3986b04b691179f7df6ec6be37c822ec31e7788f5c048",
+    "ISSUED_EURUSD_5.parquet": "685d631a7252471ac9dfefdf798e2aef70832a0f41aed68dda4c43db32f7e3ab",
+    "ISSUED_USTech_15.json": "f5f5eea308657af03c559844d48608e0c8bd6517778ee5e08080da8750badd92",
+    "ISSUED_USTech_15.parquet": "279ed1f5a1dfb6d1691315153023e9d3bb0052559ee4ac889b609c75d9c404ec",
+    "ISSUED_USTech_5.json": "2822050ac154037ffd3859e86b645744cfed53f560cb0117563ac322234e7cbe",
+    "ISSUED_USTech_5.parquet": "46f26ad69c7a23ed9e1fa395458122ba725f2700da58a2fc269572c232fac5a4",
+    "MODEL_EURUSD_15.joblib": "bfa456c2297071186a145d67520ac667b2c7f8236428a70b4cbbcf989eb30184",
+    "MODEL_EURUSD_5.joblib": "328252a6ea6b843c693479dc1db4a16ace48fa012549f3bb7b34c4d2ed8d01dc",
+    "MODEL_USTech_15.joblib": "078e807238fbeba4a78efca4e0f5079174236c77027e043d2130db8f9b232bbe",
+    "MODEL_USTech_5.joblib": "dc8220a2d76b3f25aeba4424ba288038b4fc4c87a7b63a2b8d38dfb652be3f6f",
+    "OUTCOMES_forward_EURUSD.json": "dcae08a0a8050f5b62ed1cc1aca7822adcba9e4750d61edb16b962b32e5c1a10",
+    "OUTCOMES_forward_EURUSD_15.parquet": "7f1bddea2d3093b3bf816ff296fa3fbd8de5e555d5f9ad54d3f4b35eb3777551",
+    "OUTCOMES_forward_EURUSD_5.parquet": "c84039b6b36d0563c1ef5e673ba821f3c065cd00d2ecd63d2e1c5855779b341e",
+    "OUTCOMES_forward_USTech.json": "cf0926a09e7fa85356c6dd565671fcda647e0ad8eeb53b4f1ff1bd0d9cfb24be",
+    "OUTCOMES_forward_USTech_15.parquet": "9e86296df7f6f66e87c228911ff81b1ac0bfaddbf348ab54978d4099d3a708db",
+    "OUTCOMES_forward_USTech_5.parquet": "91ad6a8c46813ec6e9618978bfb663a380a314812fe7c893c0b5e46edd7624db",
+    "OUTCOMES_prior_EURUSD.json": "d12e70117a000a44987592681b3dd02d7cd09ca3e8a8e3b03596a2d316bfb61c",
+    "OUTCOMES_prior_EURUSD_15.parquet": "0457d9f530aa2bb032244c0c3e9836d246859a4a00569fe8e11e6258ed702c4c",
+    "OUTCOMES_prior_EURUSD_5.parquet": "c7c7fa8a849497426fd69fec3aef2779c4f0f674fc89c13b555b452cfb8ff6e7",
+    "OUTCOMES_prior_USTech.json": "66fae5993f5c320dc6050f206c802c94808153a3deef8c62b810fa93635073a3",
+    "OUTCOMES_prior_USTech_15.parquet": "c62bb657b584fe692f80870c44b13bd0295e044e664b1d8a20eb807b8b15b5b8",
+    "OUTCOMES_prior_USTech_5.parquet": "ea8d579764e3a8b347cf960bd06dcd2cd9223d879985e8f627b0f1e91029bbbe",
+    "PRIMARY_INTERVALS.csv": "95363626af9aeaecb4db3735601404cc9278a8652a66ddb869c3733fe01440a8",
+    "PROTOCOL.md": "3c7a6b86c039fb1f08d0ee7640777cf511147257ff56034342bd09b4b031867d",
+    "RAW_TRACES.csv": "6a3bb27bff3c233f6e8fd9a8d96cf6f60607c9002d44f41dc98dd33b9b24fc48",
+    "REGISTRATION.json": "764bf3422c688713111e7cabe94fa03cb2b97e02fe6bc1c14738ba86e6d2bf28",
+    "REPORT.md": "e7409c92b7778ed0a775fb27751ec6ff44b860e41c8f6ef27e2bd0e59c4fe3d8",
+    "SCORECARD.csv": "dcd6ebacab58b68ae3aa4f30d76435bf1f8322908ad5c06786172b9e98981198",
+    "SCORES.json": "d57cc8b08aa1709efe2b98e1e85c86451af4ff0c65c019fd49461ba29d791502",
+    "SUPPORT.csv": "64bf0141153d257176756a0abcc169ef002684d6a24faba409ea7afb1ce8403d",
+    "TERMINAL.csv": "cd5e9bf6a47f3e482e1daf08c86f419a602fdeb2576c01d5ec9db95bf9b34e3d",
+    "TIMING.csv": "8e1364ad5a9ed04fc7f010226a41bea29dc367cb2b4867eafec52d85046d6177",
+    "TRANSFER_EURUSD_5.parquet": "bd6a2e38365856d4a8cc2244bb89cc585de15c50f0f6d9ac2ba6353b695e0b0c",
+    "TRANSFER_USTech_5.parquet": "1722e7a1019ba161d55054916107a43ed29dfc030413bdfb821558cdd4c2adfe",
+    "VERIFICATION.json": "df1b6f6243d1b027959821fd61c60ad29e5246ee1aef560543c807d5d0408ad9",
+    "fit_remaining.py": "d3e84a584136e0c0b90c2c709cccdf1f7b9b9f738af7917fb807fda88b01971c",
+    "path_bounds.py": "b7a3fb9d2a1f53695fb8d52bed71378a8c81bbaa0b45b4e71e9ea57c2739448f",
+    "remaining_adr.py": "78ba2fbc6d60895208e8b3b33495987d2216340d310db9c9537c40329ea2cfaa",
+    "score_remaining.py": "f338d502a7620e35b314dfbe86f70de11ff6b3dbf760a7af1905506eb2666da9",
+    "verify_remaining.py": "5971e9e33637cdb237fa51c9d1f0cc3188ab6e7dd67a873d04bb65c43d4758cf"
+  },
+  "observed_bytes": 482411555,
+  "observed_files": 50,
+  "parquet_with_date_stats": 14,
+  "parquet_with_uninterpreted_date_axis": [],
+  "scope": "Hash-verified local artifacts and parquet footer clock checks. Scientific decisions are in the adjacent review.",
+  "verified_declared_local_files": 49
+}

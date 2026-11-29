@@ -1,0 +1,5 @@
+market,frame,phase,delayed_known_fills,definite_overlap_starts,possible_overlap_starts_including_unknown,unknown_delayed_exposure
+EURUSD,5,gate,18,0,0,0
+EURUSD,15,gate,16,0,0,0
+USTech,5,gate,16,0,0,0
+USTech,15,gate,5,0,0,0

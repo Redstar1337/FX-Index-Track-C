@@ -1,0 +1,53 @@
+[
+  {
+    "base": "best_fixed",
+    "changed": 593,
+    "lower": {
+      "bounded_watches": 6133,
+      "equal_date_gain": -0.07875500454143274,
+      "lower95": -0.162535819623608,
+      "upper95": 0.0050258105407428
+    },
+    "planned": 6138,
+    "upper": {
+      "bounded_watches": 6133,
+      "equal_date_gain": -0.07200199617855564,
+      "lower95": -0.154355281250752,
+      "upper95": 0.0103512888936405
+    }
+  },
+  {
+    "base": "same_mix",
+    "changed": 1026,
+    "lower": {
+      "bounded_watches": 6129,
+      "equal_date_gain": 0.023641544665427266,
+      "lower95": -0.100956290285089,
+      "upper95": 0.148239379615944
+    },
+    "planned": 6138,
+    "upper": {
+      "bounded_watches": 6129,
+      "equal_date_gain": 0.03815488918826498,
+      "lower95": -0.0900358763792719,
+      "upper95": 0.166345654755802
+    }
+  },
+  {
+    "base": "ridge",
+    "changed": 636,
+    "lower": {
+      "bounded_watches": 6125,
+      "equal_date_gain": -0.0840498722585412,
+      "lower95": -0.197486076727681,
+      "upper95": 0.0293863322105982
+    },
+    "planned": 6138,
+    "upper": {
+      "bounded_watches": 6125,
+      "equal_date_gain": -0.07729686389566412,
+      "lower95": -0.18864331101873,
+      "upper95": 0.0340495832274018
+    }
+  }
+]

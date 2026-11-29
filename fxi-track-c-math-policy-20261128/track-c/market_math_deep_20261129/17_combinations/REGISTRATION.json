@@ -1,0 +1,13 @@
+{
+  "files": {
+    "PROTOCOL.md": "e9cca7b76b59a8114dc098682ba213f364d57c8c5c0ca611057e7adcbe9ecdc8",
+    "build_combinations.py": "75c444da946a2de7c20db3073ee9db2db0f3fcb44384d56cfa0577ec9128acf0"
+  },
+  "wave_input": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098",
+  "final_batch_input": "1f383234c3645c7e602314e01d09484f4fed2e8c0715b80dfbedac93512941cf",
+  "prior_safe_clock_features": "20226702ed8f5d78c49dd3c491e15e4878f437f389cccd9d85c0914a5ee37529",
+  "archived_feature_reader": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+  "reserved_from": "2022-01-01",
+  "new_forward_outcomes": 0,
+  "utc": "2026-11-29T11:53:10.821873+00:00"
+}

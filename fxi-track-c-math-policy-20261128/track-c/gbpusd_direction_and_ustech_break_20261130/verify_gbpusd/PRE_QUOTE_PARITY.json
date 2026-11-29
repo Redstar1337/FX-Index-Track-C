@@ -1,0 +1,59 @@
+{
+  "sealed_worker_call_table_sha256": "d32af41200ed2fa2f404bbc1e350330877e79fc71f0ade483c976fc95cdd5edf",
+  "independently_rebuilt_call_table_sha256": "135d1ae5ebdfcc4df314a6919dad650c6e7e07052a44b9b2693221dea2bf49f9",
+  "rows_compared": 598310,
+  "method_and_call_seals": {
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\DESIGN_LOCK.json": {
+      "sha256": "9a3cab29769fe5043ed6b77d1e69dd0c7935c44ee3e9040dce877706a539e1a7",
+      "files": {
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\DESIGN.md": "19153b70b8c74008fc73bf543f7d9a57cebfe5d7a9ca3880b9e426dd559167c0",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\freeze_calls.py": "6ede8e4719f2b8dae3cab5d40e4301ee9ee06cbe461449fa5cc02b965868fce0",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\settle.py": "c1db490b20e6c06902d4e03067a7eb35d979e8e621ca9c9ab3aa21a558c06616",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\PROTOCOL.md": "3829181eb704ff5c83453695ffaf947138a82c4203c4f1c20f1d02fdf60e6761",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\PROTOCOL.md": "72fb92bf84bd85aea46f89247898866109e8054c06f34a37a82adb02ec0aa1f7",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\build_transfer.py": "2a079391a006c5d0caf8740b108b05e4ca39df46500ef9d6fa686c11b8c6ab03",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\fit_transfer.py": "6639142336507d7e1ef79df9b0863ad94c6b1c28a57d9ba58633fb77071984f0",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\FORECAST_LOCK.json": "4722041c40bf3104eb9d1b40792eab08805c9ee23a2c9f9adabf239168bf6dd1",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\SOURCE_GBPUSD.json": "ee90f9ef6b560ef7c65378bbfb225cf3a001dafb9ff52d81bd9132bea2185b3b",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\DELIVERY.json": "0ff7315ae63ff4d3da12830623e8cc51ff4bd0663df1add48b66a6317fe3cbea",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\16_transfer\\CALLS_GBPUSD_3.parquet": "38f2f317b85e9b491b9ee2e7eaa34b49eb43cd87958d328aa5879f448ba5cf23",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\DELIVERY.json": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\SESSIONS_GBPUSD.parquet": "9a77f03e43051afef34fab1ba119ef596715e88f63b77cb44a8c1e27637bd30a",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\leg_sources.py": "7f5b4feb26810a9a8d4f0215109917be001e878218ebe8cff5a5179e2cdc1865",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\SOURCES.json": "204bf7247ccd48efe5fd638b3466efe5aae19dfe963943cf2edc1c09ee7b4fff",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\panel_market.py": "745b5fb1cb01bcf8e8c473a31a8fb339b3510fdf764f41e2936ecf984dc5adcb",
+        "H:\\FX-Index-Research\\data\\derived\\shopster\\shopster-paired-m1-development-20261122\\manifest-GBPUSD.json": "3c91274ae2bcafbd793d2b40af198ea8bd0574e229d6bf00829a1ee6ba03daae",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\post_hold_adviser_review_20261129\\GPTPRO.md": "6758f557b66564cc342342fc84706b667f7d4a8d4da38a596c62085e867a4a4b",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\post_hold_adviser_review_20261129\\COMPARISON.md": "5637d8fb99ac0ec6277755504d3b3b9302285df013d589d0333f0fa117aef3c1",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\post_hold_adviser_review_20261129\\GBPUSD_READBACK.json": "e3f39664c42fb53efd3f06d986b2727db6a8e7baae7c93106e1fc2678b6d00c8"
+      }
+    },
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\CALL_LOCK.json": {
+      "sha256": "db84300ef13752b507bc4ba7b36faefb439556d67a3c9ecdfcef9756a492e44b",
+      "files": {
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\DESIGN_LOCK.json": "9a3cab29769fe5043ed6b77d1e69dd0c7935c44ee3e9040dce877706a539e1a7",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\PRE_OUTCOME_CALLS.parquet": "d32af41200ed2fa2f404bbc1e350330877e79fc71f0ade483c976fc95cdd5edf",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\CALENDAR.csv": "9242e7621c20d8758cef2db8d04ed288593edccdf4970f00fcd0d4dd7040f686",
+        "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\CUTOFFS.json": "4bae1506ca56696bf1bb15a13847db4bdb0ee0d4898a4053bcba2f4fd200a791"
+      }
+    },
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\DESIGN_LOCK.json": {
+      "sha256": "858afd44e1717b79d8692c9081d9434739a880c820720b02e4cb6956a4d1e976",
+      "protocol_sha256": "3829181eb704ff5c83453695ffaf947138a82c4203c4f1c20f1d02fdf60e6761"
+    }
+  },
+  "exact_matches": [
+    "decision_time",
+    "original_maturity",
+    "NY17_calendar_date",
+    "as_of_clock",
+    "entry_slot",
+    "exit_slot",
+    "in_session_mask",
+    "combined_forecast_mask",
+    "frozen_cutoffs",
+    "every_direction",
+    "every_gate"
+  ],
+  "forward_price_rows_opened": 0
+}

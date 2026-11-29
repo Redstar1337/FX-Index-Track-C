@@ -1,0 +1,17 @@
+{
+  "files": {
+    "verify_weekly.py": "105bda50bf6aa5e3bdca463539270156a03c21c702fff055240fa7378c3b1a38",
+    "SOURCE_TRACES.csv": "07e6a0c6be4c237dc436d3d47c09b9208da73da5096210ecf8babefaf0883373",
+    "SCORES.json": "6b0263556abe11098a6db4c30c9cd184cfaf0dc62f7090c6727325d6268469b0"
+  },
+  "exact_primary_intervals": 93,
+  "raw_checkpoints": 369,
+  "path_fixtures": [
+    "exact_zero",
+    "censored_with_witnessed_barrier",
+    "conflicting_intraday_remainder"
+  ],
+  "outer_source_test": "literal closed UTC minutes, as-of week windows and retained limits",
+  "reserve": "2022-01-01",
+  "utc": "2026-11-29T11:17:13.036926+00:00"
+}

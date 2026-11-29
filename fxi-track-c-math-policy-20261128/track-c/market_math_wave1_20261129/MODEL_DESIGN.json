@@ -1,0 +1,9 @@
+{
+  "files": {
+    "INPUTS.json": "e0f3785cde3f9bccbdef724f98e6ef3ed668a7c183712a8abad65263d1d3b3b1",
+    "MODEL_DETAILS.md": "ca1cc57845a5e53173e9bc31728de66414fbfc2d457a020613231b6daa32a2f0",
+    "forecast.py": "9468a1a08a7dd4afad0bba6c67bbd9a5b6e6f71d5fac9e8a91b447b2d67a2ab1"
+  },
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T09:37:37.987552+00:00"
+}

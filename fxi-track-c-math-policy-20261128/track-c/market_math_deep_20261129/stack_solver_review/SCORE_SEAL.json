@@ -1,0 +1,15 @@
+{
+  "files": {
+    "ANNUAL.csv": "9bc45b7476384ca11df8e5e09475677a8b805f2c2e89653179ed5379fdce223d",
+    "EQUAL_DATE_BRIER.csv": "9d2e10ea284472bef507f956e4fdb36932ea54227b25fedf75be252ede9307d5",
+    "FORECAST_LOCK.json": "f48f2ce9bb956ea213d3efb7c551cbb1b33ce08e275707b379bc68ae0e1f2352",
+    "LABEL_BINDING.json": "47101e59cb55d5f5aeddc74df5703bdfa07fe43a3488ba77c0ade1ab0adcb263",
+    "ORIGINAL_READBACK.csv": "8e21bec886398937e233d6ceb87c43df71e9863e7b1d474ef192332739fe20e4",
+    "PAIRED.csv": "a49f6d1dbf7c04173789276f7dba94ca7c5b56f82d3f39c069fd2ee0a479ec51"
+  },
+  "primary_family_comparisons": 24,
+  "readback_comparisons": 12,
+  "reserve_rows": 0,
+  "stocked_common_market_timestamps": 22375,
+  "utc": "2026-11-29T12:23:08.954077+00:00"
+}

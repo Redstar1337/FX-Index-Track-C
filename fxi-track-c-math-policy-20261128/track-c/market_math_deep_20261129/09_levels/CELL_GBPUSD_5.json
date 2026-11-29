@@ -1,0 +1,9 @@
+{
+  "files": {
+    "SCORED_GBPUSD_5.parquet": "982c152a3164def5c5a15454739463bcf83569b5bae3cc7ba54174acc14a2f4e",
+    "BOOK_gate_GBPUSD_5.parquet": "69daab593c956892aef4af05064efbb19383a8b3090d404d2200e7444af46d67",
+    "BOOK_forward_GBPUSD_5.parquet": "c682d842f1d07f55d0cab7c79ff920e6084b4801148d1a6c48ebc1f27722cb97"
+  },
+  "scored_visits": 91,
+  "utc": "2026-11-29T11:36:24.148708+00:00"
+}

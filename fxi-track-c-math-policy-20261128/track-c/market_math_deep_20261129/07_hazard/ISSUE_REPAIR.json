@@ -1,0 +1,9 @@
+{
+  "files": {
+    "FIT_LOCK.json": "eccf35597a700fdf0e448f777abc3fadbc08091998af993480641dd4d1c8c430",
+    "issue.py": "7e7c1f5a79234b32c6498efe9dbf2c717a635f84624bc2ab81f13b01f27f08f6"
+  },
+  "forward_labels_joined": 0,
+  "reason": "The earlier same-clock join selected the side column twice. Select it once and reuse it in both native feature views.",
+  "utc": "2026-11-29T10:51:25.138183+00:00"
+}

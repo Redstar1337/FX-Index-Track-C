@@ -1,0 +1,5 @@
+# Boosted frequency-specificity sensitivity
+
+The primary run found a USTech 5m gain from adding the named pair in shallow boosting. The registered frequency library used isotropic logistic fits. Extend the library to the same boosted model family in all four primary 5m cells. This is a post-primary sensitivity on the same reused years.
+
+Freeze the same feature axis, fit and rehearsal rows, calibrator, tree budget, 19 paired translations, two neighbors and seven-minute fixed origin shift. Fit a fixed ordinary frequency pair translated by +0.05. Conduct the same two 19-choice, source-only searches from 2013–15 to purged 2016, now under the same boosting algorithm. Lock every supplementary probability file before joining the already sealed forward labels. Compare all methods with the original boosted baseline and nominated pair using the prior block scorer and ambiguity bounds. The rotating coordinates preserve the linear predictor span, while shallow axis-aligned trees can represent different finite partitions. The shift tests how much this choice of basis affects the observed fit.

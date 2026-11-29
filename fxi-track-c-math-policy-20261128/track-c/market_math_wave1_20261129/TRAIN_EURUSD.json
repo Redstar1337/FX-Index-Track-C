@@ -1,0 +1,10 @@
+{
+  "train_rows": 530408,
+  "train_days": 939,
+  "eq_decided": 497549,
+  "net_decided": 497729,
+  "range_common": 227240,
+  "range_decided": 223501,
+  "range_days": 858,
+  "last_train_session": "2016-12-16"
+}

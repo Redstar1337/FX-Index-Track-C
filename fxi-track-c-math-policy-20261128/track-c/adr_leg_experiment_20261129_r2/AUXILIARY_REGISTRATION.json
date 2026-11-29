@@ -1,0 +1,11 @@
+{
+  "files": {
+    "AUXILIARY_PROTOCOL.md": "fc610b893486d4ca29c424b3512a9e8962f7b639c9bfac88205dfd083bd6ba7b",
+    "auxiliary.py": "fec31090f10c2dd081dd8cc0714835f06531fdba70d952802b6ccf19b28eabee",
+    "MODEL_CODE.json": "b5c34fc51f07f27a575292be8c4784b0dc04d252a497488095a89828de8e9aa5",
+    "HELD_GATE.json": "5b30de0058a8157f4b4603b6893f5a9c52c61cb186057b4e4a40643f321199c1"
+  },
+  "primary_rehearsal_known": true,
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T06:05:07.074661+00:00"
+}

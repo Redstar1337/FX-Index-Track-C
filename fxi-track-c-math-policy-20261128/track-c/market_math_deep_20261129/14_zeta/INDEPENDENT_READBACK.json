@@ -1,0 +1,206 @@
+{
+  "manual_quote_masks": [
+    {
+      "case": "EURUSD_5_physical",
+      "decision": 25248100,
+      "mark": 1,
+      "possible_mask": 1
+    },
+    {
+      "case": "EURUSD_5_physical",
+      "decision": 25373420,
+      "mark": -1,
+      "possible_mask": 5120
+    },
+    {
+      "case": "EURUSD_5_variance",
+      "decision": 25248100,
+      "mark": 1,
+      "possible_mask": 1
+    },
+    {
+      "case": "EURUSD_5_variance",
+      "decision": 25373420,
+      "mark": -1,
+      "possible_mask": 5120
+    },
+    {
+      "case": "EURUSD_15_physical",
+      "decision": 25248120,
+      "mark": 1,
+      "possible_mask": 8
+    },
+    {
+      "case": "EURUSD_15_physical",
+      "decision": 25373430,
+      "mark": -1,
+      "possible_mask": 4352
+    },
+    {
+      "case": "EURUSD_15_variance",
+      "decision": 25248120,
+      "mark": 1,
+      "possible_mask": 8
+    },
+    {
+      "case": "EURUSD_15_variance",
+      "decision": 25373430,
+      "mark": -1,
+      "possible_mask": 4352
+    },
+    {
+      "case": "EURUSD_1_physical",
+      "decision": 25248105,
+      "mark": 1,
+      "possible_mask": 4
+    },
+    {
+      "case": "EURUSD_1_physical",
+      "decision": 25373430,
+      "mark": -1,
+      "possible_mask": 4352
+    },
+    {
+      "case": "GBPUSD_5_physical",
+      "decision": 25248220,
+      "mark": 0,
+      "possible_mask": 4
+    },
+    {
+      "case": "GBPUSD_5_physical",
+      "decision": 25579400,
+      "mark": -1,
+      "possible_mask": 4864
+    },
+    {
+      "case": "GBPUSD_15_physical",
+      "decision": 25248210,
+      "mark": 0,
+      "possible_mask": 8
+    },
+    {
+      "case": "GBPUSD_15_physical",
+      "decision": 25579410,
+      "mark": -1,
+      "possible_mask": 4288
+    },
+    {
+      "case": "GBPUSD_1_physical",
+      "decision": 25248210,
+      "mark": 0,
+      "possible_mask": 8
+    },
+    {
+      "case": "GBPUSD_1_physical",
+      "decision": 25579385,
+      "mark": -1,
+      "possible_mask": 6144
+    },
+    {
+      "case": "USA500_5_physical",
+      "decision": 25251350,
+      "mark": 0,
+      "possible_mask": 32
+    },
+    {
+      "case": "USA500_5_physical",
+      "decision": 25251470,
+      "mark": -1,
+      "possible_mask": 48
+    },
+    {
+      "case": "USA500_15_physical",
+      "decision": 25251360,
+      "mark": 0,
+      "possible_mask": 8
+    },
+    {
+      "case": "USA500_15_physical",
+      "decision": 25251480,
+      "mark": -1,
+      "possible_mask": 20
+    },
+    {
+      "case": "USA500_1_physical",
+      "decision": 25251340,
+      "mark": 0,
+      "possible_mask": 8
+    },
+    {
+      "case": "USA500_1_physical",
+      "decision": 25251480,
+      "mark": -1,
+      "possible_mask": 20
+    },
+    {
+      "case": "USTech_5_physical",
+      "decision": 25248470,
+      "mark": 0,
+      "possible_mask": 32
+    },
+    {
+      "case": "USTech_5_physical",
+      "decision": 25309050,
+      "mark": -1,
+      "possible_mask": 572
+    },
+    {
+      "case": "USTech_5_variance",
+      "decision": 25248470,
+      "mark": 0,
+      "possible_mask": 32
+    },
+    {
+      "case": "USTech_5_variance",
+      "decision": 25309050,
+      "mark": -1,
+      "possible_mask": 572
+    },
+    {
+      "case": "USTech_15_physical",
+      "decision": 25248480,
+      "mark": 0,
+      "possible_mask": 8
+    },
+    {
+      "case": "USTech_15_physical",
+      "decision": 25309050,
+      "mark": -1,
+      "possible_mask": 572
+    },
+    {
+      "case": "USTech_15_variance",
+      "decision": 25248480,
+      "mark": 0,
+      "possible_mask": 8
+    },
+    {
+      "case": "USTech_15_variance",
+      "decision": 25309050,
+      "mark": -1,
+      "possible_mask": 572
+    },
+    {
+      "case": "USTech_1_physical",
+      "decision": 25248495,
+      "mark": 0,
+      "possible_mask": 4096
+    },
+    {
+      "case": "USTech_1_physical",
+      "decision": 25309045,
+      "mark": -1,
+      "possible_mask": 1144
+    }
+  ],
+  "numeric_score_points": 32,
+  "safe_archive_reserve_opened": false,
+  "status": "PASS",
+  "totals": {
+    "ambiguous": 1288,
+    "exact": 181170,
+    "issued": 182458,
+    "scheduled": 239889,
+    "survived": 29611
+  }
+}

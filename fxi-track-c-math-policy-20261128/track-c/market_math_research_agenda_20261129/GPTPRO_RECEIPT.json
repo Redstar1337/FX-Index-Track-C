@@ -1,0 +1,17 @@
+{
+  "model": "gpt-6-astra",
+  "intelligence": "pro",
+  "workspace": "fxi-track-c-math-agenda-20261129",
+  "conversation_url": "https://chatgpt.com/c/6b0be3f0-9f70-83ed-8871-a8e38c776904",
+  "state": "completed",
+  "completed_utc": "2026-11-29T08:47:51.634Z",
+  "common_prompt_verified": true,
+  "normalized_prompt_sha256": "0a39cd0dcc932a1450d7ff28f37559524c53a74dabd447b7856e3f24b8c96d3c",
+  "prior_role_count": 0,
+  "new_role_count": 2,
+  "pre_send_proof": "proved selected immediately before send: gpt-6-astra -> 6 Pro / GPT-6 / Pro",
+  "answer_bytes": 45834,
+  "answer_sha256": "c4b724eff79676f2c0d18ee270fcd0a98ad66d36cab27228ab24882088e390c1",
+  "answer_format": "assistant_accessibility_tree",
+  "completion_evidence_sha256": "2869f12bce3468368b48c76cf2f46d06e80e15ee8db794fe1c50da8f57e437b6"
+}

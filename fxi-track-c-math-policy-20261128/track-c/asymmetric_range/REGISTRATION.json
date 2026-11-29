@@ -1,0 +1,33 @@
+{
+  "parent_delivery_sha256": "bdb6af6456c0baceb98544e0c4e51fe55d1ff05d20abd9787e9f7646de4983e8",
+  "files": {
+    "PROTOCOL.md": "571a0a6c9030d465f5e3fb46f3a42ced9a92b37cc19752af74df0c866a3c60bf",
+    "METHODS.md": "05fc2d87fb13b9cbfafbc9268d3a2cb41b517784478b62720e4507a9987e701f",
+    "OPUS_DESIGN.txt": "8d47efea305a5362c5c1d982f7ab9353cf40afe4d2ae4e1861fee1e49def7989",
+    "DESIGN_REVIEW.json": "fdcdf2e53a89b3b0d33578eec1b677084bf1664d1583cf11469cd66fe92e50d8"
+  },
+  "new_forward_outcomes_joined": 0,
+  "markets": [
+    "EURUSD",
+    "GBPUSD",
+    "USA500",
+    "USTech"
+  ],
+  "frames": [
+    5,
+    15
+  ],
+  "terminal_clock_minutes": 15,
+  "fill_slots": [
+    1,
+    16
+  ],
+  "forward_years": [
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "reserved_years_decoded": 0,
+  "registered_utc": "2026-11-28T18:35:12.829460+00:00"
+}

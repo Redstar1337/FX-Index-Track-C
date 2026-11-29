@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-11-29T20:32:31.072744+00:00",
+  "development_payoff_bodies_opened": 0,
+  "files": {
+    "PROTOCOL.md": "b010939ecd9727c2f5eb7748da758ede73c26d2999f3cefbf7da696c21570263",
+    "SOURCE_BINDINGS.json": "fe2bb93a4d608de480ee648f396a32496c6d3a18d4b0a4607573a000b8b341af",
+    "break_decisions.py": "b330999364a3c8c95a8c02402db19c4c6053b8e6be2f38d08386595efe527b8c",
+    "break_score.py": "4df573525dbd1d5dce14abaf9030c388ca3ee2dda1bde0c74c678b0dae134920",
+    "break_sources.py": "82c2a002871895cda9bc9e34a647b5dbebb42c073875e2a3b1fd34b34db0f40d"
+  },
+  "primary_cost": "original_r2_stress",
+  "raw_quote_bodies_opened": 0,
+  "reserved_years_opened": 0,
+  "score_threshold": 0.6689034584438935
+}

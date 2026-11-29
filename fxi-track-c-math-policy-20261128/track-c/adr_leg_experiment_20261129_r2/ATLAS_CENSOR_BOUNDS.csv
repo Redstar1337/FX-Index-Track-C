@@ -1,0 +1,11 @@
+market,frame,ruler,eligible_days,scale_known,certified_clean_days,policy_outer_upper_days,alternative_latency_outer_upper_days,possible_only_latency_days
+EURUSD,5,primary,1023,957,790,972,972,0
+EURUSD,15,primary,1023,957,695,936,936,0
+GBPUSD,5,bid_only,1023,958,770,964,964,0
+GBPUSD,5,primary,1023,7,6,1022,1022,0
+GBPUSD,15,bid_only,1023,958,684,941,941,0
+GBPUSD,15,primary,1023,7,3,1019,1019,0
+USA500,5,primary,975,185,138,932,975,954
+USA500,15,primary,975,185,113,909,953,597
+USTech,5,primary,975,927,777,837,975,971
+USTech,15,primary,975,927,675,734,915,681

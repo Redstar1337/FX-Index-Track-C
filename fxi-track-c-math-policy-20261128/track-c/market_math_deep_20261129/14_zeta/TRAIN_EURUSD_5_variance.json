@@ -1,0 +1,45 @@
+{
+  "cal_days": 250,
+  "cal_risk_rows": 12782,
+  "cap_at_4096_rows": 0,
+  "clock": "variance",
+  "fit_days": 1019,
+  "fit_origin_rows": 8134,
+  "fit_risk_rows": 53093,
+  "frame": 5,
+  "issued": 19468,
+  "market": "EURUSD",
+  "max_cal_maturity": 25222620,
+  "max_fit_maturity": 24698460,
+  "sample_age0": 0.0,
+  "sample_barrier_bps": 4.327665040380851,
+  "sample_decision": 25248100,
+  "sample_forecasts": {
+    "boost.ordinary": {
+      "hit15": 0.29257000314878906,
+      "hit30": 0.5436691852436024,
+      "hit60": 0.8101229624530913,
+      "no_hit60": 0.18987703754690863
+    },
+    "boost.zeta": {
+      "hit15": 0.288018842077665,
+      "hit30": 0.5452299047684149,
+      "hit60": 0.814721563559088,
+      "no_hit60": 0.18527843644091205
+    },
+    "linear.ordinary": {
+      "hit15": 0.21263003609338577,
+      "hit30": 0.4326373710816068,
+      "hit60": 0.7066259217114597,
+      "no_hit60": 0.2933740782885404
+    },
+    "linear.zeta": {
+      "hit15": 0.21024108084676582,
+      "hit30": 0.4359299873922011,
+      "hit60": 0.7115792542220133,
+      "no_hit60": 0.2884207457779867
+    }
+  },
+  "sample_midpoint": 1.20528,
+  "scheduled": 23529
+}

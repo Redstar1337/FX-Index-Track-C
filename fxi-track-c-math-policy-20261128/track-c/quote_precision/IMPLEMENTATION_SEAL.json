@@ -1,0 +1,11 @@
+{
+  "files": {
+    "../REGISTRATION.json": "bf0384f75f281bc7154531c6ac76fede55d0762e2172bce6d6d4b299d1396b28",
+    "CHANGE.md": "bfc65d4c7c02039f352ddc825bb6ff44c26f3126fb082c490f68b8ad071380ac",
+    "PRECISION_PIN.json": "0dbf62801e5bf534037c141a676ac54ecebc767c7a0bd043f765c7d32c44b72b",
+    "TRACER.json": "023137c3f57b3a522ea843fd85c848ae1f8dc5696b2225227e29d8d1dbd430cb",
+    "track_c_market.py": "aadda957f91a76e89f100c12d6adbde08cccd9214f5cba8887d04529ed6af24c",
+    "first_comparison.py": "3bbf45ffad0f84605c8828d57d88d4f17f4ff2013b66e44366091239a85e9478"
+  },
+  "sealed_utc": "2026-11-28T16:43:14.004013+00:00"
+}

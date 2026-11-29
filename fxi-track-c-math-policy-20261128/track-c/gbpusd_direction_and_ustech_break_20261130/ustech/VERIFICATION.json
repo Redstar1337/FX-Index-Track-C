@@ -1,0 +1,105 @@
+{
+  "absolute_max_bps_cost_reconstruction_error": {
+    "gross": 0.0,
+    "net": 0.0,
+    "stress": 1.7763568394002505e-15
+  },
+  "archive_reconciliation": [
+    {
+      "absolute_error_bps_per_session": 8.881784197001252e-16,
+      "all_counts_equal": true,
+      "cost": "normal",
+      "period": "all"
+    },
+    {
+      "absolute_error_bps_per_session": 3.3306690738754696e-16,
+      "all_counts_equal": true,
+      "cost": "stress",
+      "period": "all"
+    },
+    {
+      "absolute_error_bps_per_session": 8.881784197001252e-16,
+      "all_counts_equal": true,
+      "cost": "normal",
+      "period": "2018"
+    },
+    {
+      "absolute_error_bps_per_session": 2.6645352591003757e-15,
+      "all_counts_equal": true,
+      "cost": "stress",
+      "period": "2018"
+    },
+    {
+      "absolute_error_bps_per_session": 4.440892098500626e-15,
+      "all_counts_equal": true,
+      "cost": "normal",
+      "period": "2019"
+    },
+    {
+      "absolute_error_bps_per_session": 8.881784197001252e-16,
+      "all_counts_equal": true,
+      "cost": "stress",
+      "period": "2019"
+    },
+    {
+      "absolute_error_bps_per_session": 2.6645352591003757e-15,
+      "all_counts_equal": true,
+      "cost": "normal",
+      "period": "2020"
+    },
+    {
+      "absolute_error_bps_per_session": 1.3322676295501878e-15,
+      "all_counts_equal": true,
+      "cost": "stress",
+      "period": "2020"
+    },
+    {
+      "absolute_error_bps_per_session": 2.886579864025407e-15,
+      "all_counts_equal": true,
+      "cost": "normal",
+      "period": "2021"
+    },
+    {
+      "absolute_error_bps_per_session": 4.440892098500626e-16,
+      "all_counts_equal": true,
+      "cost": "stress",
+      "period": "2021"
+    },
+    {
+      "absolute_error_bps_per_session": 4.440892098500626e-16,
+      "all_counts_equal": true,
+      "cost": "normal",
+      "period": "ex2020"
+    },
+    {
+      "absolute_error_bps_per_session": 1.1102230246251565e-16,
+      "all_counts_equal": true,
+      "cost": "stress",
+      "period": "ex2020"
+    }
+  ],
+  "archived_settlement_sha256": "2ce68b279ccdf222a023cb2582a3d4573a00063267b2c1a1b6bd57b02ebe6889",
+  "disposition": "stop_this_specification",
+  "filled_unresolved_payoffs": 0,
+  "new_bracket_orders": 0,
+  "paired_inference": {
+    "block_calendar_days": 28,
+    "block_origin": "2018-01-01",
+    "blocks": 52,
+    "critical_95_high_quantile": {
+      "normal": 2.39614424528392,
+      "stress": 2.396258500184695
+    },
+    "last_scheduled_date": "2021-12-20",
+    "multiplier_draws": 8192,
+    "occupied_blocks": 52,
+    "seed": 291129
+  },
+  "primary_full_roster_point_identified": false,
+  "primary_joint_lower_limits_all_positive": false,
+  "raw_quote_bodies_opened": 0,
+  "reserved_years_opened": 0,
+  "route_id": 0,
+  "scheduled_session_count": 975,
+  "settled_original_watch_count": 4148
+}

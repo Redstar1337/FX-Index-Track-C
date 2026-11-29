@@ -1,0 +1,26 @@
+{
+  "AAPL": {
+    "ancestry_sha256": "7a8f6e2d71fe25ab1d7d7cbeb4a42b2aad42f7eee9469892daa4772e94ebaff3",
+    "identity": "8590932301",
+    "source_end": "2020-12-31",
+    "source_identifier": "AAPL.OQ",
+    "valid_dates": 2015,
+    "witness_2020_rows": 253
+  },
+  "HBI": {
+    "ancestry_sha256": "3136decc5dce85e28f75bf939faa479362819099b79ba49f14fdc0d508a46bc9",
+    "identity": "8589950755",
+    "source_end": "2020-12-31",
+    "source_identifier": "HBI.N^L25",
+    "valid_dates": 2015,
+    "witness_2020_rows": 253
+  },
+  "MSFT": {
+    "ancestry_sha256": "394d0c9744cb0fee5678033c5f5cb9e88f66c3ad0ba8c2ea0af2e6e9b93c0a60",
+    "identity": "8590921450",
+    "source_end": "2020-12-31",
+    "source_identifier": "MSFT.OQ",
+    "valid_dates": 2015,
+    "witness_2020_rows": 253
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "registered_claims": 128,
+  "matched_comparisons": 576,
+  "shared_four_week_blocks": 52,
+  "draws": 8192,
+  "critical": 3.5837311996327714,
+  "tiers": {
+    "not_selected": 104,
+    "unsupported_or_incomplete": 23,
+    "lead": 1
+  }
+}

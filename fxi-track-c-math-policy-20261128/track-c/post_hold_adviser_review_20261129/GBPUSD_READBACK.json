@@ -1,0 +1,64 @@
+{
+  "utc": "2026-11-29T20:17:44.405473+00:00",
+  "source_files": {
+    "DIRECT_BASELINES.csv": "76842f11a3b9d8c17ab8005eb496f6b37476384a9f9752c6f10bb806542872e9",
+    "build_transfer.py": "2a079391a006c5d0caf8740b108b05e4ca39df46500ef9d6fa686c11b8c6ab03",
+    "fit_transfer.py": "6639142336507d7e1ef79df9b0863ad94c6b1c28a57d9ba58633fb77071984f0",
+    "FORECAST_LOCK.json": "4722041c40bf3104eb9d1b40792eab08805c9ee23a2c9f9adabf239168bf6dd1",
+    "PROTOCOL.md": "72fb92bf84bd85aea46f89247898866109e8054c06f34a37a82adb02ec0aa1f7"
+  },
+  "calls_sha256": "38f2f317b85e9b491b9ee2e7eaa34b49eb43cd87958d328aa5879f448ba5cf23",
+  "source_delivery_sha256": "0ff7315ae63ff4d3da12830623e8cc51ff4bd0663df1add48b66a6317fe3cbea",
+  "label": "positive change in exact completed-minute paired midpoint at T and T+30; ties are not up",
+  "columns_for_availability": [
+    "t",
+    "u",
+    "up__hold_clock",
+    "up__price",
+    "up__seasonal"
+  ],
+  "by_year": {
+    "2017": {
+      "scheduled": 117500,
+      "all_three_forecasts_available": 109413
+    },
+    "2018": {
+      "scheduled": 120790,
+      "all_three_forecasts_available": 112334
+    },
+    "2019": {
+      "scheduled": 120790,
+      "all_three_forecasts_available": 118155
+    },
+    "2020": {
+      "scheduled": 121260,
+      "all_three_forecasts_available": 114810
+    },
+    "2021": {
+      "scheduled": 117970,
+      "all_three_forecasts_available": 113502
+    }
+  },
+  "published_contrasts": [
+    {
+      "control": "price",
+      "gain": 0.000601502749413,
+      "low": 0.00015329411706,
+      "high": 0.00104971138177,
+      "paired_graded": 458014,
+      "days": 1000,
+      "positive_years": 4
+    },
+    {
+      "control": "seasonal",
+      "gain": 0.000505103552517,
+      "low": 5.56481696418e-05,
+      "high": 0.000954558935393,
+      "paired_graded": 458014,
+      "days": 1000,
+      "positive_years": 4
+    }
+  ],
+  "latest_forecast_date": "2021-12-20",
+  "new_payoff_calculations": 0
+}

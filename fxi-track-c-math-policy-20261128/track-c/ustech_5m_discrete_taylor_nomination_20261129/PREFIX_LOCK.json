@@ -1,0 +1,65 @@
+{
+  "utc": "2026-11-29T17:19:07.728772+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "c606fa1b7aec646d8dad6415fdcbdc55087b799ca5c6d2bedd2746893f0dfc36",
+    "source.py": "e698b3649d2b32c89cc8cbdf4e77716e7c9a065af7588b83f5b4010d3c43c0f4",
+    "PREFIX.parquet": "fec21ef367466ba03ecac20c6b20ce5ff192c52babf0fd1cbe2d00b33915b409",
+    "FEATURE_SUPPORT.csv": "85854f2f399a6ab67cf3404485b5662d103a34d4331dee2de4c106ed5dc7a4a1",
+    "ASOF_DAY_BINDINGS.json": "3e2ce27abc0a291ce63f9337c94e0407ea3c4e4df6c4ce9c8631d04383bf20f9"
+  },
+  "sources": {
+    "native_commit": "482443ddc5774150d9b35dc48a8c557ed8c19cdc",
+    "native_files": {
+      "fx_index/track_b_features.py": "b3ce56f4af26eaaff262c8ce1ce1dbd6f611a8ef4044694c1d126c0ebc34b255",
+      "fx_index/cfd_quotes.py": "0e0df1ef9cadd0809c2212cd9efaab6c01f2275a25c2ce99cdc749e1ce2946d0"
+    },
+    "source17": "a78f230f0280b68b25800a880c6b2e2e01b849860f05f8ca714610da0353f635",
+    "r2": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+    "snapshot": "b0afd14e261b00f6abe160f4c4a5d579d04356049c7bec6d2477cd40b2f51144",
+    "archive_module": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+    "project_partition": "cac0fb2f0f3728e9789d5fac5f5e41f85b39e774c5c306b338eb0fa71f1cfa9d"
+  },
+  "shared_macd_fixture": {
+    "correct_all_fields": {
+      "rows": 120,
+      "checks": [
+        [
+          "main",
+          "main"
+        ],
+        [
+          "signal",
+          "signal"
+        ],
+        [
+          "gap",
+          "gap"
+        ]
+      ],
+      "failures": {}
+    },
+    "deliberate_substitution": {
+      "rows": 120,
+      "checks": [
+        [
+          "gap",
+          "main"
+        ]
+      ],
+      "failures": {
+        "gap as main": {
+          "count": 119,
+          "first_bar": 1
+        }
+      }
+    },
+    "shared_csv_sha256": "9c60815af99e0e0a6e58abf07f7949f2f596aca540018bce543a307d71fe3518",
+    "checker_sha256": "6678890b4ce29cef3e945026decfb7e470a3fdb715be47dae5122c1311200158"
+  },
+  "scheduled": 156697,
+  "scope": [
+    "2013-01-02",
+    "2021-12-20"
+  ],
+  "economic_or_event_outcomes_constructed": 0
+}

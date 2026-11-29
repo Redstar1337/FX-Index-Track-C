@@ -1,0 +1,55 @@
+{
+  "timing": [
+    {
+      "market": "USTech",
+      "offset": 0,
+      "graded": 38454,
+      "gain": 0.0015787820921042371
+    },
+    {
+      "market": "USTech",
+      "offset": 5,
+      "graded": 40256,
+      "gain": 0.0032399769442970983
+    },
+    {
+      "market": "USTech",
+      "offset": 10,
+      "graded": 40346,
+      "gain": 0.0032080062736198384
+    },
+    {
+      "market": "EURUSD",
+      "offset": 0,
+      "graded": 165789,
+      "gain": -0.00026851877861125054
+    },
+    {
+      "market": "EURUSD",
+      "offset": 5,
+      "graded": 167479,
+      "gain": -0.00012099094271253207
+    },
+    {
+      "market": "EURUSD",
+      "offset": 10,
+      "graded": 167405,
+      "gain": -5.788244624077893e-05
+    }
+  ],
+  "cash": [
+    {
+      "market": "USTech",
+      "short_policy_issued": 2288,
+      "both_expiries_priced": 2281,
+      "known_delta_bps": -835.5368017730796
+    },
+    {
+      "market": "EURUSD",
+      "short_policy_issued": 5282,
+      "both_expiries_priced": 5243,
+      "known_delta_bps": -95.96116760403271
+    }
+  ],
+  "reserve_decoded": false
+}

@@ -1,0 +1,8 @@
+market,view,full_weeks,weeks_with_prior_awr14,weeks_with_current_range_and_prior_awr14,decision_sessions,sessions_with_prior_adr14,sessions_with_prior_awr14
+EURUSD,track_c_primary,260,209,206,1296,1206,1040
+GBPUSD,track_c_primary,260,0,0,1296,0,0
+GBPUSD,gbp_bid_only_sensitivity,260,231,229,1296,1261,1150
+USA500,track_c_primary,260,0,0,1232,101,0
+USA500,cash_range_source_only,260,0,0,1232,101,0
+USTech,track_c_primary,260,49,46,1232,938,237
+USTech,cash_range_source_only,260,79,73,1232,938,373

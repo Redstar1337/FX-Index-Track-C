@@ -1,0 +1,58 @@
+{
+  "utc": "2026-11-29T18:05:39.433184+00:00",
+  "settings": {
+    "score_years": [
+      2019,
+      2020,
+      2021
+    ],
+    "first_fit_year": 2018,
+    "maturity_offset_minutes": 32,
+    "probability_epsilon": 1e-12,
+    "bisection_bracket": [
+      -64.0,
+      64.0
+    ],
+    "bisections": 52,
+    "mean_score_tolerance": 1e-12,
+    "archived_baseline_absolute_tolerance": 5e-14,
+    "block_anchor_utc": "2018-01-01",
+    "last_session_utc": "2021-12-20",
+    "block_days": 28,
+    "block_count": 52,
+    "multipliers": "Rademacher",
+    "draws": 8192,
+    "seed": 291129,
+    "higher_quantile": 0.95,
+    "standard_error_floor": 1e-15,
+    "pooled_adverse_family": [
+      "A_corrected_vs_A_original",
+      "B_corrected_vs_B_original",
+      "C_corrected_vs_C_original",
+      "D_corrected_vs_D_original",
+      "C_corrected_vs_A_corrected",
+      "C_corrected_vs_B_corrected",
+      "C_corrected_vs_D_corrected"
+    ]
+  },
+  "source_paths_base": "track-c",
+  "sources": {
+    "ustech_5m_discrete_taylor_nomination_20261129/PROTOCOL.md": "85f547dd8eddd15a6ad0e7840def1c755b4618919b93e9c5d679a14da20a772b",
+    "ustech_5m_discrete_taylor_nomination_20261129/FORECAST_LOCK.json": "4cd3410e52291e8f94ab1888bdccbcc611c1e4ad4df7cadf443d7274c62806ba",
+    "ustech_5m_discrete_taylor_nomination_20261129/FORWARD_LABEL_LOCK.json": "79be7468a439c138dd22f5cc76dd0e8f7ab3e285d04c58ab39a37b777c7a194d",
+    "ustech_5m_discrete_taylor_nomination_20261129/RESULTS_LOCK.json": "86fc041cfe7a9a163274dadc91c184c875508a3910093494a773e9423cb4badd",
+    "ustech_5m_discrete_taylor_nomination_20261129/FORECASTS.parquet": "9ee9c0affe7fea0b4ea7b7c36bee8c6cbd01c8c603ea8c67c73786864cb1207b",
+    "ustech_5m_discrete_taylor_nomination_20261129/FORWARD_LABELS.parquet": "dc6336508f526a3d109047242775a3dda0702c1d76d90beb910d1044577548b8",
+    "ustech_5m_discrete_taylor_nomination_20261129/PROBABILITY_LEVELS.csv": "1d5b5cba52762096d95a8763f027dff4d185851809946f42cf9814a8899ee69c",
+    "ustech_5m_discrete_taylor_nomination_20261129/DAILY_PROBABILITY_GAINS.parquet": "1a0e56d3156b35f475743b1a13b17d13f9d0f846d30bb82b950bcfb6f75cec5c",
+    "taylor_opus_gptpro_review_20261129/NEXT_TEST.md": "c53fb632ff2cc9d0b2246dfdb32b6469a942548c02e7cbe7fe3cbfbc58182475"
+  },
+  "files": {
+    "PROTOCOL.md": "06a0f2a96d2d808214ede72c48ef4c37b4f45789e94a90829e7b513822b3a640",
+    "calibrate.py": "caa0bab168fc38fae86eaf33b7f6d7e0d004297789dd06788b43f205a5bc2008",
+    "verify_calibration.py": "fa2b39c5f70458978879ed238bd980968bf96d4a46f9705b0e01f926d8bf6aa6"
+  },
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "pyarrow": "22.0.0"
+}

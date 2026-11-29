@@ -1,0 +1,7 @@
+{
+  "file": "FORWARD_EURUSD.parquet",
+  "sha256": "cca62d178d2c46258c005686d2b8c4888d9599decd640d2d2f860de60aa2d186",
+  "last_maturity_ms": 1640004420000,
+  "max_future_label_clock": 45,
+  "input_code": "08662786619c668e68b8fbd0638f7b70815662c51df7de2f1a38a3edfe20df8a"
+}

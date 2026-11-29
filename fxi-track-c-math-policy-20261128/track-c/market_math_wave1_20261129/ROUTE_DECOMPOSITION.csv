@@ -1,0 +1,3 @@
+fill_on_touch,original_watches,both_filled,missed,missed_cross_winners,mean_paid_entry_saving_bps_common,common_net_change_per_original,missed_net_change_per_original,mean_post_minus_cross,equal_quotes_skipped,simultaneous_invalidation_and_marketable
+False,100,77,23,17,1.08356529857965,0.834351516227357,-1.02101871165988,-0.18666719543252,34,0
+True,100,77,23,17,1.08356529857965,0.834351516227357,-1.02101871165988,-0.18666719543252,0,0

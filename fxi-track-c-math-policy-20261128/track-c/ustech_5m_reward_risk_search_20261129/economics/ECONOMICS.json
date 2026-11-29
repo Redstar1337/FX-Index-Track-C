@@ -1,0 +1,3391 @@
+{
+  "selected_config_ids": [
+    8
+  ],
+  "scheduled_roster": {
+    "2018": {
+      "role": "initial_fit",
+      "scheduled_sessions": 244,
+      "eligible_sessions": 229,
+      "scheduled_decisions": 17324,
+      "eligible_decisions": 16232,
+      "first_date_id": 17533,
+      "last_date_id": 17893
+    },
+    "2019": {
+      "role": "selection_and_refit",
+      "scheduled_sessions": 245,
+      "eligible_sessions": 231,
+      "scheduled_decisions": 17395,
+      "eligible_decisions": 16397,
+      "first_date_id": 17898,
+      "last_date_id": 18260
+    },
+    "2020": {
+      "role": "frozen_development",
+      "scheduled_sessions": 247,
+      "eligible_sessions": 228,
+      "scheduled_decisions": 17537,
+      "eligible_decisions": 16181,
+      "first_date_id": 18263,
+      "last_date_id": 18626
+    },
+    "2021": {
+      "role": "frozen_development",
+      "scheduled_sessions": 239,
+      "eligible_sessions": 239,
+      "scheduled_decisions": 16969,
+      "eligible_decisions": 16967,
+      "first_date_id": 18631,
+      "last_date_id": 18981
+    }
+  },
+  "scheduled_total_2018_2021": 975,
+  "scheduled_evaluation_total": 486,
+  "normal_joint_contrast_family": {
+    "block_anchor_utc": "2019-12-30",
+    "block_days": 28,
+    "block_count": 26,
+    "draws": 8192,
+    "seed": 291129,
+    "confidence_level": 0.95,
+    "critical_max_abs_standardized_statistic": 1.8291979855207168,
+    "family_size": 5,
+    "studentizable_contrasts": 5,
+    "intervals": {
+      "config_08.ordinary_minus_cash": {
+        "paired_sessions": 486,
+        "occupied_blocks": 26,
+        "mean_bps": -0.14032170201511643,
+        "standard_error_bps": 0.24145058040719936,
+        "lower_bps": -0.5819826172987733,
+        "upper_bps": 0.3013392132685405,
+        "inference_status": "complete_schedule"
+      },
+      "config_08.ordinary_minus_fixed": {
+        "paired_sessions": 486,
+        "occupied_blocks": 26,
+        "mean_bps": -0.14032170201511643,
+        "standard_error_bps": 0.24145058040719936,
+        "lower_bps": -0.5819826172987733,
+        "upper_bps": 0.3013392132685405,
+        "inference_status": "complete_schedule"
+      },
+      "config_08.augmented_minus_cash": {
+        "paired_sessions": 486,
+        "occupied_blocks": 26,
+        "mean_bps": -0.07031172433328026,
+        "standard_error_bps": 0.14443320909028323,
+        "lower_bps": -0.3345086594435188,
+        "upper_bps": 0.1938852107769583,
+        "inference_status": "complete_schedule"
+      },
+      "config_08.augmented_minus_ordinary": {
+        "paired_sessions": 486,
+        "occupied_blocks": 26,
+        "mean_bps": 0.07000997768183627,
+        "standard_error_bps": 0.11455827724692456,
+        "lower_bps": -0.13953979228296193,
+        "upper_bps": 0.27955974764663444,
+        "inference_status": "complete_schedule"
+      },
+      "config_08.augmented_minus_fixed": {
+        "paired_sessions": 486,
+        "occupied_blocks": 26,
+        "mean_bps": -0.07031172433328026,
+        "standard_error_bps": 0.14443320909028323,
+        "lower_bps": -0.3345086594435188,
+        "upper_bps": 0.1938852107769583,
+        "inference_status": "complete_schedule"
+      }
+    }
+  },
+  "by_config": {
+    "8": {
+      "geometry": {
+        "target_adr14_multiple": 0.1,
+        "stop_adr14_multiple_or_structure": 0.05,
+        "expiry_elapsed_minutes": 30
+      },
+      "frozen_fixed_side": 0,
+      "periods": {
+        "pooled_2020_2021": {
+          "books": {
+            "ordinary": {
+              "coverage": {
+                "scheduled_sessions": 486,
+                "eligible_sessions": 467,
+                "complete_sessions": 486,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 474,
+                "complete_priced_trade_sessions": 12,
+                "scheduled_decisions": 34506,
+                "eligible_decisions": 33148,
+                "unavailable_decisions": 1358,
+                "eligible_policy_passes": 33114,
+                "nominated_signals": 34,
+                "blocked_by_position_or_reservation": 4,
+                "blocked_after_unknown": 0,
+                "issued_orders": 30,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 30,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": -0.14032170201511643,
+                "complete_session_mean_net_bps": -0.14032170201511643,
+                "complete_session_net_bps_total": -68.19634717934659,
+                "full_schedule_known_net_bps_subtotal": -68.19634717934659,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 125.54928938015729,
+                "priced_trades": 30,
+                "priced_trade_dates": 12,
+                "wins": 10,
+                "losses": 20,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -2.273211572644887,
+                "average_net_win_bps": 17.49810185245206,
+                "absolute_average_net_loss_bps": 12.15886828519336,
+                "payoff_ratio": 1.4391225763799604,
+                "net_hit_rate": 0.3333333333333333,
+                "profit_factor": 0.7195612881899802,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": -0.15547444537582614,
+                "complete_session_mean_net_bps": -0.15547444537582614,
+                "complete_session_net_bps_total": -75.56058045265151,
+                "full_schedule_known_net_bps_subtotal": -75.56058045265151,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 128.43046251117758,
+                "priced_trades": 30,
+                "priced_trade_dates": 12,
+                "wins": 10,
+                "losses": 20,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -2.518686015088383,
+                "average_net_win_bps": 17.268795818939203,
+                "absolute_average_net_loss_bps": 12.412426932102177,
+                "payoff_ratio": 1.3912505518382576,
+                "net_hit_rate": 0.3333333333333333,
+                "profit_factor": 0.6956252759191287,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 30,
+                  "total_bps": -28.12400944469058,
+                  "mean_bps": -0.937466981489686,
+                  "min_bps": -32.896257848725625,
+                  "max_bps": 44.10291092862548
+                },
+                "sided_before_commission": {
+                  "count": 30,
+                  "total_bps": -50.22272510718473,
+                  "mean_bps": -1.6740908369061576,
+                  "min_bps": -33.73189521998872,
+                  "max_bps": 43.17220796867983
+                },
+                "modeled_crossing_drag": {
+                  "count": 30,
+                  "total_bps": 22.098715662494136,
+                  "mean_bps": 0.7366238554164712,
+                  "min_bps": 0.5403968631331102,
+                  "max_bps": 0.9307029599456484
+                },
+                "commission_drag": {
+                  "count": 30,
+                  "total_bps": 17.973622072161895,
+                  "mean_bps": 0.5991207357387298,
+                  "min_bps": 0.43952278201492945,
+                  "max_bps": 0.7569717407557945
+                },
+                "normal_total_drag": {
+                  "count": 30,
+                  "total_bps": 40.07233773465603,
+                  "mean_bps": 1.335744591155201,
+                  "min_bps": 0.9799196451480396,
+                  "max_bps": 1.687674700701443
+                },
+                "additional_stress_drag": {
+                  "count": 30,
+                  "total_bps": 7.364233273304883,
+                  "mean_bps": 0.24547444244349612,
+                  "min_bps": 0.1801914078455491,
+                  "max_bps": 0.3108874306827474
+                },
+                "stressed_total_drag": {
+                  "count": 30,
+                  "total_bps": 47.43657100796092,
+                  "mean_bps": 1.5812190335986973,
+                  "min_bps": 1.1601110529935887,
+                  "max_bps": 1.9985621313841904
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 24,
+                  "total_bps": 58.66275615707369,
+                  "mean_bps": 2.444281506544737,
+                  "min_bps": 0.0,
+                  "max_bps": 22.571202073909664
+                },
+                "adverse_stop_gap_count": 9,
+                "signed_target_trigger_gap_bps": {
+                  "count": 9,
+                  "total_bps": -25.462797389916645,
+                  "mean_bps": -2.829199709990738,
+                  "min_bps": -56.05328151214482,
+                  "max_bps": 9.855612515562893
+                },
+                "adverse_target_gap_count": 2,
+                "favorable_target_gap_count": 7
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 30,
+                "mean": 2.000000000000015,
+                "min": 1.9999999999998697,
+                "max": 2.0000000000001728
+              },
+              "exposure": {
+                "priced_long_trades": 13,
+                "priced_short_trades": 17,
+                "priced_holding_minutes": 83,
+                "mean_holding_minutes_per_priced_trade": 2.7666666666666666,
+                "max_holding_minutes_of_priced_trade": 11,
+                "complete_session_exposure_minutes": 83,
+                "complete_session_scheduled_minutes": 189540,
+                "complete_session_exposure_fraction": 0.00043790228975414163,
+                "unresolved_positions_or_fills": 0
+              }
+            },
+            "augmented": {
+              "coverage": {
+                "scheduled_sessions": 486,
+                "eligible_sessions": 467,
+                "complete_sessions": 486,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 476,
+                "complete_priced_trade_sessions": 10,
+                "scheduled_decisions": 34506,
+                "eligible_decisions": 33148,
+                "unavailable_decisions": 1358,
+                "eligible_policy_passes": 33119,
+                "nominated_signals": 29,
+                "blocked_by_position_or_reservation": 4,
+                "blocked_after_unknown": 0,
+                "issued_orders": 25,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 25,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": -0.07031172433328026,
+                "complete_session_mean_net_bps": -0.07031172433328026,
+                "complete_session_net_bps_total": -34.1714980259742,
+                "full_schedule_known_net_bps_subtotal": -34.1714980259742,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 88.34448970544298,
+                "priced_trades": 25,
+                "priced_trade_dates": 10,
+                "wins": 9,
+                "losses": 16,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.3668599210389671,
+                "average_net_win_bps": 17.262378166072047,
+                "absolute_average_net_loss_bps": 11.84580634503891,
+                "payoff_ratio": 1.4572564891964173,
+                "net_hit_rate": 0.36,
+                "profit_factor": 0.8197067751729846,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": -0.08269568347151607,
+                "complete_session_mean_net_bps": -0.08269568347151607,
+                "complete_session_net_bps_total": -40.19010216715681,
+                "full_schedule_known_net_bps_subtotal": -40.19010216715681,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 90.6472778854603,
+                "priced_trades": 25,
+                "priced_trade_dates": 10,
+                "wins": 9,
+                "losses": 16,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.607604086686272,
+                "average_net_win_bps": 17.03415126943404,
+                "absolute_average_net_loss_bps": 12.093591474503947,
+                "payoff_ratio": 1.4085270951434008,
+                "net_hit_rate": 0.36,
+                "profit_factor": 0.7922964910181629,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 25,
+                  "total_bps": -1.423626587264895,
+                  "mean_bps": -0.0569450634905958,
+                  "min_bps": -32.896257848725625,
+                  "max_bps": 44.10291092862548
+                },
+                "sided_before_commission": {
+                  "count": 25,
+                  "total_bps": -19.483114513023693,
+                  "mean_bps": -0.7793245805209478,
+                  "min_bps": -33.73189521998872,
+                  "max_bps": 43.17220796867983
+                },
+                "modeled_crossing_drag": {
+                  "count": 25,
+                  "total_bps": 18.059487925758795,
+                  "mean_bps": 0.7223795170303517,
+                  "min_bps": 0.5400734499891975,
+                  "max_bps": 0.9307029599456484
+                },
+                "commission_drag": {
+                  "count": 25,
+                  "total_bps": 14.688383512950484,
+                  "mean_bps": 0.5875353405180194,
+                  "min_bps": 0.4392597393245481,
+                  "max_bps": 0.7569717407557945
+                },
+                "normal_total_drag": {
+                  "count": 25,
+                  "total_bps": 32.747871438709275,
+                  "mean_bps": 1.309914857548371,
+                  "min_bps": 0.9793331893137456,
+                  "max_bps": 1.687674700701443
+                },
+                "additional_stress_drag": {
+                  "count": 25,
+                  "total_bps": 6.01860414118263,
+                  "mean_bps": 0.2407441656473052,
+                  "min_bps": 0.17988181196189146,
+                  "max_bps": 0.3108874306827474
+                },
+                "stressed_total_drag": {
+                  "count": 25,
+                  "total_bps": 38.7664755798919,
+                  "mean_bps": 1.550659023195676,
+                  "min_bps": 1.159215001275637,
+                  "max_bps": 1.9985621313841904
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 19,
+                  "total_bps": 46.41722939407773,
+                  "mean_bps": 2.443012073372512,
+                  "min_bps": 0.0,
+                  "max_bps": 22.571202073909664
+                },
+                "adverse_stop_gap_count": 7,
+                "signed_target_trigger_gap_bps": {
+                  "count": 8,
+                  "total_bps": -28.293808393212018,
+                  "mean_bps": -3.5367260491515022,
+                  "min_bps": -56.05328151214482,
+                  "max_bps": 9.855612515562893
+                },
+                "adverse_target_gap_count": 2,
+                "favorable_target_gap_count": 6
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 25,
+                "mean": 2.000000000000009,
+                "min": 1.9999999999998697,
+                "max": 2.000000000000144
+              },
+              "exposure": {
+                "priced_long_trades": 10,
+                "priced_short_trades": 15,
+                "priced_holding_minutes": 76,
+                "mean_holding_minutes_per_priced_trade": 3.04,
+                "max_holding_minutes_of_priced_trade": 11,
+                "complete_session_exposure_minutes": 76,
+                "complete_session_scheduled_minutes": 189540,
+                "complete_session_exposure_fraction": 0.00040097077134114173,
+                "unresolved_positions_or_fills": 0
+              }
+            },
+            "fixed": {
+              "coverage": {
+                "scheduled_sessions": 486,
+                "eligible_sessions": 467,
+                "complete_sessions": 486,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 486,
+                "complete_priced_trade_sessions": 0,
+                "scheduled_decisions": 34506,
+                "eligible_decisions": 33148,
+                "unavailable_decisions": 1358,
+                "eligible_policy_passes": 33148,
+                "nominated_signals": 0,
+                "blocked_by_position_or_reservation": 0,
+                "blocked_after_unknown": 0,
+                "issued_orders": 0,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 0,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "sided_before_commission": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "modeled_crossing_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "commission_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "normal_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "additional_stress_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "stressed_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_stop_gap_count": 0,
+                "signed_target_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_target_gap_count": 0,
+                "favorable_target_gap_count": 0
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 0,
+                "mean": null,
+                "min": null,
+                "max": null
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 0,
+                "priced_holding_minutes": 0,
+                "mean_holding_minutes_per_priced_trade": null,
+                "max_holding_minutes_of_priced_trade": null,
+                "complete_session_exposure_minutes": 0,
+                "complete_session_scheduled_minutes": 189540,
+                "complete_session_exposure_fraction": 0.0,
+                "unresolved_positions_or_fills": 0
+              }
+            },
+            "fixed_long": {
+              "coverage": {
+                "scheduled_sessions": 486,
+                "eligible_sessions": 467,
+                "complete_sessions": 482,
+                "unknown_sessions": 4,
+                "complete_cash_no_fill_sessions": 19,
+                "complete_priced_trade_sessions": 463,
+                "scheduled_decisions": 34506,
+                "eligible_decisions": 33148,
+                "unavailable_decisions": 1358,
+                "eligible_policy_passes": 0,
+                "nominated_signals": 33148,
+                "blocked_by_position_or_reservation": 17315,
+                "blocked_after_unknown": 161,
+                "issued_orders": 15672,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 1,
+                "exit_unknown_orders": 3,
+                "priced_orders": 15668,
+                "unknown_date_ids": [
+                  18295,
+                  18389,
+                  18715,
+                  18975
+                ]
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -34.71183648547645,
+                "complete_session_net_bps_total": -16731.105185999648,
+                "full_schedule_known_net_bps_subtotal": -16920.31051776466,
+                "breakeven_mean_unresolved_residual_bps": 4230.077629441165,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 15668,
+                "priced_trade_dates": 467,
+                "wins": 5440,
+                "losses": 10228,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.0799279115244231,
+                "average_net_win_bps": 13.671993498987716,
+                "absolute_average_net_loss_bps": 8.926080871358803,
+                "payoff_ratio": 1.5316905253297857,
+                "net_hit_rate": 0.3472044932346183,
+                "profit_factor": 0.8146652774534644,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -41.459947227383395,
+                "complete_session_net_bps_total": -19983.694563598798,
+                "full_schedule_known_net_bps_subtotal": -20190.21422652679,
+                "breakeven_mean_unresolved_residual_bps": 5047.553556631698,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 15668,
+                "priced_trade_dates": 467,
+                "wins": 5415,
+                "losses": 10253,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.2886274078712527,
+                "average_net_win_bps": 13.525966500759289,
+                "absolute_average_net_loss_bps": 9.112778974752592,
+                "payoff_ratio": 1.4842855882090034,
+                "net_hit_rate": 0.34560888435026804,
+                "profit_factor": 0.7839077792013802,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 15668,
+                  "total_bps": 869.1569535733156,
+                  "mean_bps": 0.055473382280655834,
+                  "min_bps": -50.89866346756105,
+                  "max_bps": 78.95599227513333
+                },
+                "sided_before_commission": {
+                  "count": 15668,
+                  "total_bps": -8941.211137238071,
+                  "mean_bps": -0.5706670370971453,
+                  "min_bps": -51.755158814221836,
+                  "max_bps": 78.01790127780501
+                },
+                "modeled_crossing_drag": {
+                  "count": 15668,
+                  "total_bps": 9810.368090811387,
+                  "mean_bps": 0.6261404193778011,
+                  "min_bps": 0.44774328429847854,
+                  "max_bps": 0.9640220542538813
+                },
+                "commission_drag": {
+                  "count": 15668,
+                  "total_bps": 7979.09938052659,
+                  "mean_bps": 0.5092608744272779,
+                  "min_bps": 0.36416453789609626,
+                  "max_bps": 0.7840712707931488
+                },
+                "normal_total_drag": {
+                  "count": 15668,
+                  "total_bps": 17789.46747133798,
+                  "mean_bps": 1.135401293805079,
+                  "min_bps": 0.8119078221945748,
+                  "max_bps": 1.74809332504703
+                },
+                "additional_stress_drag": {
+                  "count": 15668,
+                  "total_bps": 3269.9037087621255,
+                  "mean_bps": 0.20869949634682955,
+                  "min_bps": 0.14921646812316958,
+                  "max_bps": 0.32202518320412565
+                },
+                "stressed_total_drag": {
+                  "count": 15668,
+                  "total_bps": 21059.371180100105,
+                  "mean_bps": 1.3441007901519086,
+                  "min_bps": 0.9611264705578138,
+                  "max_bps": 2.0701185082511557
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 10495,
+                  "total_bps": 19612.69744693933,
+                  "mean_bps": 1.8687658358208035,
+                  "min_bps": 0.0,
+                  "max_bps": 39.467795000041605
+                },
+                "adverse_stop_gap_count": 5463,
+                "signed_target_trigger_gap_bps": {
+                  "count": 4551,
+                  "total_bps": 2035.5526677895612,
+                  "mean_bps": 0.44727591030313363,
+                  "min_bps": -56.05328151214482,
+                  "max_bps": 47.06254075279185
+                },
+                "adverse_target_gap_count": 2141,
+                "favorable_target_gap_count": 2410
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 15668,
+                "mean": 1.9999999999999993,
+                "min": 1.9999999999993863,
+                "max": 2.0000000000004547
+              },
+              "exposure": {
+                "priced_long_trades": 15668,
+                "priced_short_trades": 0,
+                "priced_holding_minutes": 106470,
+                "mean_holding_minutes_per_priced_trade": 6.795379116670921,
+                "max_holding_minutes_of_priced_trade": 29,
+                "complete_session_exposure_minutes": 106166,
+                "complete_session_scheduled_minutes": 187980,
+                "complete_session_exposure_fraction": 0.5647728481753378,
+                "unresolved_positions_or_fills": 4
+              }
+            },
+            "fixed_short": {
+              "coverage": {
+                "scheduled_sessions": 486,
+                "eligible_sessions": 467,
+                "complete_sessions": 482,
+                "unknown_sessions": 4,
+                "complete_cash_no_fill_sessions": 19,
+                "complete_priced_trade_sessions": 463,
+                "scheduled_decisions": 34506,
+                "eligible_decisions": 33148,
+                "unavailable_decisions": 1358,
+                "eligible_policy_passes": 0,
+                "nominated_signals": 33148,
+                "blocked_by_position_or_reservation": 17039,
+                "blocked_after_unknown": 159,
+                "issued_orders": 15950,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 1,
+                "exit_unknown_orders": 3,
+                "priced_orders": 15946,
+                "unknown_date_ids": [
+                  18263,
+                  18295,
+                  18389,
+                  18975
+                ]
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -41.30149150651134,
+                "complete_session_net_bps_total": -19907.318906138466,
+                "full_schedule_known_net_bps_subtotal": -19843.17828079092,
+                "breakeven_mean_unresolved_residual_bps": 4960.79457019773,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 15946,
+                "priced_trade_dates": 467,
+                "wins": 5269,
+                "losses": 10677,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.2443984874445577,
+                "average_net_win_bps": 14.01013776470963,
+                "absolute_average_net_loss_bps": 8.772369969377724,
+                "payoff_ratio": 1.5970755695001144,
+                "net_hit_rate": 0.33042769346544587,
+                "profit_factor": 0.7881419102459589,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -48.171821552909954,
+                "complete_session_net_bps_total": -23218.817988502597,
+                "full_schedule_known_net_bps_subtotal": -23171.628607394203,
+                "breakeven_mean_unresolved_residual_bps": 5792.907151848551,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 15946,
+                "priced_trade_dates": 467,
+                "wins": 5244,
+                "losses": 10702,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.4531311054430078,
+                "average_net_win_bps": 13.867859488771973,
+                "absolute_average_net_loss_bps": 8.960445128622167,
+                "payoff_ratio": 1.5476752872995285,
+                "net_hit_rate": 0.32885990216982314,
+                "profit_factor": 0.7583637830871545,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 15946,
+                  "total_bps": -1737.7630037045424,
+                  "mean_bps": -0.10897798844252743,
+                  "min_bps": -72.21397023775747,
+                  "max_bps": 69.77887054962198
+                },
+                "sided_before_commission": {
+                  "count": 15946,
+                  "total_bps": -11722.36701680365,
+                  "mean_bps": -0.7351289989215885,
+                  "min_bps": -72.79112177789789,
+                  "max_bps": 69.24416109754874
+                },
+                "modeled_crossing_drag": {
+                  "count": 15946,
+                  "total_bps": 9984.60401309911,
+                  "mean_bps": 0.6261510104790612,
+                  "min_bps": 0.4477633326009913,
+                  "max_bps": 0.9641149970658738
+                },
+                "commission_drag": {
+                  "count": 15946,
+                  "total_bps": 8120.81126398727,
+                  "mean_bps": 0.5092694885229694,
+                  "min_bps": 0.3641808438488061,
+                  "max_bps": 0.7841468642802454
+                },
+                "normal_total_drag": {
+                  "count": 15946,
+                  "total_bps": 18105.41527708638,
+                  "mean_bps": 1.1354204990020307,
+                  "min_bps": 0.8119441764497974,
+                  "max_bps": 1.7482618613461192
+                },
+                "additional_stress_drag": {
+                  "count": 15946,
+                  "total_bps": 3328.4503266032857,
+                  "mean_bps": 0.20873261799845014,
+                  "min_bps": 0.14920113520685163,
+                  "max_bps": 0.32181123135721634
+                },
+                "stressed_total_drag": {
+                  "count": 15946,
+                  "total_bps": 21433.865603689665,
+                  "mean_bps": 1.3441531170004806,
+                  "min_bps": 0.9611453116566491,
+                  "max_bps": 2.0700730927033355
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 10785,
+                  "total_bps": 18314.9908829793,
+                  "mean_bps": 1.6981910878979414,
+                  "min_bps": 0.0,
+                  "max_bps": 60.505340916379915
+                },
+                "adverse_stop_gap_count": 5739,
+                "signed_target_trigger_gap_bps": {
+                  "count": 4579,
+                  "total_bps": 1828.264985519887,
+                  "mean_bps": 0.39927167187593077,
+                  "min_bps": -32.123946764952976,
+                  "max_bps": 60.520004636592446
+                },
+                "adverse_target_gap_count": 2169,
+                "favorable_target_gap_count": 2410
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 15946,
+                "mean": 1.9999999999999984,
+                "min": 1.9999999999993863,
+                "max": 2.0000000000004547
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 15946,
+                "priced_holding_minutes": 105430,
+                "mean_holding_minutes_per_priced_trade": 6.611689451900163,
+                "max_holding_minutes_of_priced_trade": 29,
+                "complete_session_exposure_minutes": 105112,
+                "complete_session_scheduled_minutes": 187980,
+                "complete_session_exposure_fraction": 0.5591658687094372,
+                "unresolved_positions_or_fills": 4
+              }
+            },
+            "cash": {
+              "coverage": {
+                "scheduled_sessions": 486,
+                "eligible_sessions": 467,
+                "complete_sessions": 486,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 486,
+                "complete_priced_trade_sessions": 0,
+                "scheduled_decisions": 34506,
+                "eligible_decisions": 33148,
+                "unavailable_decisions": 1358,
+                "eligible_policy_passes": 33148,
+                "nominated_signals": 0,
+                "blocked_by_position_or_reservation": 0,
+                "blocked_after_unknown": 0,
+                "issued_orders": 0,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 0,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "sided_before_commission": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "modeled_crossing_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "commission_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "normal_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "additional_stress_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "stressed_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_stop_gap_count": 0,
+                "signed_target_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_target_gap_count": 0,
+                "favorable_target_gap_count": 0
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 0,
+                "mean": null,
+                "min": null,
+                "max": null
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 0,
+                "priced_holding_minutes": 0,
+                "mean_holding_minutes_per_priced_trade": null,
+                "max_holding_minutes_of_priced_trade": null,
+                "complete_session_exposure_minutes": 0,
+                "complete_session_scheduled_minutes": 189540,
+                "complete_session_exposure_fraction": 0.0,
+                "unresolved_positions_or_fills": 0
+              }
+            }
+          },
+          "contrasts": {
+            "ordinary_minus_cash": {
+              "normal": {
+                "scheduled_sessions": 486,
+                "complete_paired_sessions": 486,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.14032170201511643,
+                "complete_paired_mean_delta_bps": -0.14032170201511643,
+                "full_schedule_known_delta_bps_subtotal": -68.19634717934659,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 486,
+                "complete_paired_sessions": 486,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.15547444537582614,
+                "complete_paired_mean_delta_bps": -0.15547444537582614,
+                "full_schedule_known_delta_bps_subtotal": -75.56058045265151,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "ordinary_minus_fixed": {
+              "normal": {
+                "scheduled_sessions": 486,
+                "complete_paired_sessions": 486,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.14032170201511643,
+                "complete_paired_mean_delta_bps": -0.14032170201511643,
+                "full_schedule_known_delta_bps_subtotal": -68.19634717934659,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 486,
+                "complete_paired_sessions": 486,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.15547444537582614,
+                "complete_paired_mean_delta_bps": -0.15547444537582614,
+                "full_schedule_known_delta_bps_subtotal": -75.56058045265151,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "augmented_minus_cash": {
+              "normal": {
+                "scheduled_sessions": 486,
+                "complete_paired_sessions": 486,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.07031172433328026,
+                "complete_paired_mean_delta_bps": -0.07031172433328026,
+                "full_schedule_known_delta_bps_subtotal": -34.1714980259742,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 486,
+                "complete_paired_sessions": 486,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.08269568347151607,
+                "complete_paired_mean_delta_bps": -0.08269568347151607,
+                "full_schedule_known_delta_bps_subtotal": -40.19010216715681,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "augmented_minus_ordinary": {
+              "normal": {
+                "scheduled_sessions": 486,
+                "complete_paired_sessions": 486,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.07000997768183627,
+                "complete_paired_mean_delta_bps": 0.07000997768183627,
+                "full_schedule_known_delta_bps_subtotal": 34.02484915337243,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 486,
+                "complete_paired_sessions": 486,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.07277876190431004,
+                "complete_paired_mean_delta_bps": 0.07277876190431004,
+                "full_schedule_known_delta_bps_subtotal": 35.37047828549468,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "augmented_minus_fixed": {
+              "normal": {
+                "scheduled_sessions": 486,
+                "complete_paired_sessions": 486,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.07031172433328026,
+                "complete_paired_mean_delta_bps": -0.07031172433328026,
+                "full_schedule_known_delta_bps_subtotal": -34.1714980259742,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 486,
+                "complete_paired_sessions": 486,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.08269568347151607,
+                "complete_paired_mean_delta_bps": -0.08269568347151607,
+                "full_schedule_known_delta_bps_subtotal": -40.19010216715681,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            }
+          },
+          "matched_clock_equal_side_diagnostic": {
+            "ordinary": {
+              "all_nominated": {
+                "selected_clocks": 34,
+                "resolved_two_side_attempts": 34,
+                "two_side_attempts_with_both_priced": 34,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": -0.2884222791834144,
+                "normal_equal_side_blend_mean_bps": -1.0928585989198287,
+                "normal_selected_minus_blend_mean_bps": 0.8044363197364152,
+                "stressed_selected_mean_bps": -0.5328316723997769,
+                "stressed_equal_side_blend_mean_bps": -1.3373065096050185,
+                "stressed_selected_minus_blend_mean_bps": 0.8044748372052417
+              },
+              "issued": {
+                "selected_clocks": 30,
+                "resolved_two_side_attempts": 30,
+                "two_side_attempts_with_both_priced": 30,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": -2.273211572644887,
+                "normal_equal_side_blend_mean_bps": -1.6792324691823657,
+                "normal_selected_minus_blend_mean_bps": -0.5939791034625211,
+                "stressed_selected_mean_bps": -2.518686015088383,
+                "stressed_equal_side_blend_mean_bps": -1.9247411378622545,
+                "stressed_selected_minus_blend_mean_bps": -0.5939448772261291
+              }
+            },
+            "augmented": {
+              "all_nominated": {
+                "selected_clocks": 29,
+                "resolved_two_side_attempts": 29,
+                "two_side_attempts_with_both_priced": 29,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": 0.8351204021081505,
+                "normal_equal_side_blend_mean_bps": -1.068888534919446,
+                "normal_selected_minus_blend_mean_bps": 1.904008937027597,
+                "stressed_selected_mean_bps": 0.594972462893182,
+                "stressed_equal_side_blend_mean_bps": -1.309074896839965,
+                "stressed_selected_minus_blend_mean_bps": 1.9040473597331469
+              },
+              "issued": {
+                "selected_clocks": 25,
+                "resolved_two_side_attempts": 25,
+                "two_side_attempts_with_both_priced": 25,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": -1.3668599210389671,
+                "normal_equal_side_blend_mean_bps": -1.768701968994429,
+                "normal_selected_minus_blend_mean_bps": 0.40184204795546186,
+                "stressed_selected_mean_bps": -1.607604086686272,
+                "stressed_equal_side_blend_mean_bps": -2.0094793927062393,
+                "stressed_selected_minus_blend_mean_bps": 0.4018753060199672
+              }
+            }
+          }
+        },
+        "2020": {
+          "books": {
+            "ordinary": {
+              "coverage": {
+                "scheduled_sessions": 247,
+                "eligible_sessions": 228,
+                "complete_sessions": 247,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 238,
+                "complete_priced_trade_sessions": 9,
+                "scheduled_decisions": 17537,
+                "eligible_decisions": 16181,
+                "unavailable_decisions": 1356,
+                "eligible_policy_passes": 16153,
+                "nominated_signals": 28,
+                "blocked_by_position_or_reservation": 4,
+                "blocked_after_unknown": 0,
+                "issued_orders": 24,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 24,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": -0.28819924952231835,
+                "complete_session_mean_net_bps": -0.28819924952231835,
+                "complete_session_net_bps_total": -71.18521463201263,
+                "full_schedule_known_net_bps_subtotal": -71.18521463201263,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 125.54928938015729,
+                "priced_trades": 24,
+                "priced_trade_dates": 9,
+                "wins": 7,
+                "losses": 17,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -2.9660506096671937,
+                "average_net_win_bps": 21.778508790150457,
+                "absolute_average_net_loss_bps": 13.15498683312152,
+                "payoff_ratio": 1.6555325418735276,
+                "net_hit_rate": 0.2916666666666667,
+                "profit_factor": 0.6816898701832174,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": -0.3133621118197408,
+                "complete_session_mean_net_bps": -0.3133621118197408,
+                "complete_session_net_bps_total": -77.40044161947597,
+                "full_schedule_known_net_bps_subtotal": -77.40044161947597,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 128.43046251117758,
+                "priced_trades": 24,
+                "priced_trade_dates": 9,
+                "wins": 7,
+                "losses": 17,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -3.225018400811498,
+                "average_net_win_bps": 21.535955716716614,
+                "absolute_average_net_loss_bps": 13.420713625676015,
+                "payoff_ratio": 1.6046803707602266,
+                "net_hit_rate": 0.2916666666666667,
+                "profit_factor": 0.6607507409012697,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 24,
+                  "total_bps": -37.36364725445104,
+                  "mean_bps": -1.5568186356021265,
+                  "min_bps": -32.896257848725625,
+                  "max_bps": 44.10291092862548
+                },
+                "sided_before_commission": {
+                  "count": 24,
+                  "total_bps": -56.01524691119458,
+                  "mean_bps": -2.3339686212997743,
+                  "min_bps": -33.73189521998872,
+                  "max_bps": 43.17220796867983
+                },
+                "modeled_crossing_drag": {
+                  "count": 24,
+                  "total_bps": 18.651599656743535,
+                  "mean_bps": 0.7771499856976473,
+                  "min_bps": 0.6268591597914153,
+                  "max_bps": 0.9307029599456484
+                },
+                "commission_drag": {
+                  "count": 24,
+                  "total_bps": 15.169967720818075,
+                  "mean_bps": 0.6320819883674198,
+                  "min_bps": 0.5098454499636844,
+                  "max_bps": 0.7569717407557945
+                },
+                "normal_total_drag": {
+                  "count": 24,
+                  "total_bps": 33.82156737756161,
+                  "mean_bps": 1.409231974065067,
+                  "min_bps": 1.1367046097550997,
+                  "max_bps": 1.687674700701443
+                },
+                "additional_stress_drag": {
+                  "count": 24,
+                  "total_bps": 6.215226987463314,
+                  "mean_bps": 0.25896779114430474,
+                  "min_bps": 0.20876570033139785,
+                  "max_bps": 0.3108874306827474
+                },
+                "stressed_total_drag": {
+                  "count": 24,
+                  "total_bps": 40.03679436502492,
+                  "mean_bps": 1.6681997652093716,
+                  "min_bps": 1.3454703100864975,
+                  "max_bps": 1.9985621313841904
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 20,
+                  "total_bps": 56.330736392239004,
+                  "mean_bps": 2.81653681961195,
+                  "min_bps": 0.0,
+                  "max_bps": 22.571202073909664
+                },
+                "adverse_stop_gap_count": 7,
+                "signed_target_trigger_gap_bps": {
+                  "count": 6,
+                  "total_bps": -19.62707866431303,
+                  "mean_bps": -3.271179777385505,
+                  "min_bps": -56.05328151214482,
+                  "max_bps": 9.855612515562893
+                },
+                "adverse_target_gap_count": 1,
+                "favorable_target_gap_count": 5
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 24,
+                "mean": 1.9999999999999971,
+                "min": 1.9999999999998697,
+                "max": 2.0000000000001728
+              },
+              "exposure": {
+                "priced_long_trades": 13,
+                "priced_short_trades": 11,
+                "priced_holding_minutes": 72,
+                "mean_holding_minutes_per_priced_trade": 3.0,
+                "max_holding_minutes_of_priced_trade": 11,
+                "complete_session_exposure_minutes": 72,
+                "complete_session_scheduled_minutes": 96330,
+                "complete_session_exposure_fraction": 0.000747430706944877,
+                "unresolved_positions_or_fills": 0
+              }
+            },
+            "augmented": {
+              "coverage": {
+                "scheduled_sessions": 247,
+                "eligible_sessions": 228,
+                "complete_sessions": 247,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 240,
+                "complete_priced_trade_sessions": 7,
+                "scheduled_decisions": 17537,
+                "eligible_decisions": 16181,
+                "unavailable_decisions": 1356,
+                "eligible_policy_passes": 16158,
+                "nominated_signals": 23,
+                "blocked_by_position_or_reservation": 4,
+                "blocked_after_unknown": 0,
+                "issued_orders": 19,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 19,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": -0.17400077323246851,
+                "complete_session_mean_net_bps": -0.17400077323246851,
+                "complete_session_net_bps_total": -42.978190988419726,
+                "full_schedule_known_net_bps_subtotal": -42.978190988419726,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 88.34448970544298,
+                "priced_trades": 19,
+                "priced_trade_dates": 7,
+                "wins": 6,
+                "losses": 13,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -2.2620100520220903,
+                "average_net_win_bps": 21.168686831900246,
+                "absolute_average_net_loss_bps": 13.07617784460163,
+                "payoff_ratio": 1.6188741911796134,
+                "net_hit_rate": 0.3157894736842105,
+                "profit_factor": 0.74717270362136,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": -0.19379089453502857,
+                "complete_session_mean_net_bps": -0.19379089453502857,
+                "complete_session_net_bps_total": -47.866350950152054,
+                "full_schedule_known_net_bps_subtotal": -47.866350950152054,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 90.6472778854603,
+                "priced_trades": 19,
+                "priced_trade_dates": 7,
+                "wins": 6,
+                "losses": 13,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -2.5192816289553708,
+                "average_net_win_bps": 20.92245093939331,
+                "absolute_average_net_loss_bps": 13.33854281434707,
+                "payoff_ratio": 1.568570962405947,
+                "net_hit_rate": 0.3157894736842105,
+                "profit_factor": 0.7239558288027447,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 19,
+                  "total_bps": -16.38034739551876,
+                  "mean_bps": -0.8621235471325663,
+                  "min_bps": -32.896257848725625,
+                  "max_bps": 44.10291092862548
+                },
+                "sided_before_commission": {
+                  "count": 19,
+                  "total_bps": -31.048275847486185,
+                  "mean_bps": -1.6341197814466413,
+                  "min_bps": -33.73189521998872,
+                  "max_bps": 43.17220796867983
+                },
+                "modeled_crossing_drag": {
+                  "count": 19,
+                  "total_bps": 14.667928451967432,
+                  "mean_bps": 0.7719962343140754,
+                  "min_bps": 0.6268591597914153,
+                  "max_bps": 0.9307029599456484
+                },
+                "commission_drag": {
+                  "count": 19,
+                  "total_bps": 11.929915140933513,
+                  "mean_bps": 0.6278902705754481,
+                  "min_bps": 0.5098454499636844,
+                  "max_bps": 0.7569717407557945
+                },
+                "normal_total_drag": {
+                  "count": 19,
+                  "total_bps": 26.597843592900947,
+                  "mean_bps": 1.3998865048895235,
+                  "min_bps": 1.1367046097550997,
+                  "max_bps": 1.687674700701443
+                },
+                "additional_stress_drag": {
+                  "count": 19,
+                  "total_bps": 4.888159961732342,
+                  "mean_bps": 0.2572715769332811,
+                  "min_bps": 0.20876570033139785,
+                  "max_bps": 0.3108874306827474
+                },
+                "stressed_total_drag": {
+                  "count": 19,
+                  "total_bps": 31.48600355463329,
+                  "mean_bps": 1.6571580818228047,
+                  "min_bps": 1.3454703100864975,
+                  "max_bps": 1.9985621313841904
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 16,
+                  "total_bps": 44.08520962924304,
+                  "mean_bps": 2.75532560182769,
+                  "min_bps": 0.0,
+                  "max_bps": 22.571202073909664
+                },
+                "adverse_stop_gap_count": 5,
+                "signed_target_trigger_gap_bps": {
+                  "count": 5,
+                  "total_bps": -28.232128249158745,
+                  "mean_bps": -5.646425649831749,
+                  "min_bps": -56.05328151214482,
+                  "max_bps": 9.855612515562893
+                },
+                "adverse_target_gap_count": 1,
+                "favorable_target_gap_count": 4
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 19,
+                "mean": 1.9999999999999858,
+                "min": 1.9999999999998697,
+                "max": 2.000000000000144
+              },
+              "exposure": {
+                "priced_long_trades": 10,
+                "priced_short_trades": 9,
+                "priced_holding_minutes": 64,
+                "mean_holding_minutes_per_priced_trade": 3.3684210526315788,
+                "max_holding_minutes_of_priced_trade": 11,
+                "complete_session_exposure_minutes": 64,
+                "complete_session_scheduled_minutes": 96330,
+                "complete_session_exposure_fraction": 0.0006643828506176685,
+                "unresolved_positions_or_fills": 0
+              }
+            },
+            "fixed": {
+              "coverage": {
+                "scheduled_sessions": 247,
+                "eligible_sessions": 228,
+                "complete_sessions": 247,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 247,
+                "complete_priced_trade_sessions": 0,
+                "scheduled_decisions": 17537,
+                "eligible_decisions": 16181,
+                "unavailable_decisions": 1356,
+                "eligible_policy_passes": 16181,
+                "nominated_signals": 0,
+                "blocked_by_position_or_reservation": 0,
+                "blocked_after_unknown": 0,
+                "issued_orders": 0,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 0,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "sided_before_commission": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "modeled_crossing_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "commission_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "normal_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "additional_stress_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "stressed_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_stop_gap_count": 0,
+                "signed_target_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_target_gap_count": 0,
+                "favorable_target_gap_count": 0
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 0,
+                "mean": null,
+                "min": null,
+                "max": null
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 0,
+                "priced_holding_minutes": 0,
+                "mean_holding_minutes_per_priced_trade": null,
+                "max_holding_minutes_of_priced_trade": null,
+                "complete_session_exposure_minutes": 0,
+                "complete_session_scheduled_minutes": 96330,
+                "complete_session_exposure_fraction": 0.0,
+                "unresolved_positions_or_fills": 0
+              }
+            },
+            "fixed_long": {
+              "coverage": {
+                "scheduled_sessions": 247,
+                "eligible_sessions": 228,
+                "complete_sessions": 245,
+                "unknown_sessions": 2,
+                "complete_cash_no_fill_sessions": 19,
+                "complete_priced_trade_sessions": 226,
+                "scheduled_decisions": 17537,
+                "eligible_decisions": 16181,
+                "unavailable_decisions": 1356,
+                "eligible_policy_passes": 0,
+                "nominated_signals": 16181,
+                "blocked_by_position_or_reservation": 8419,
+                "blocked_after_unknown": 54,
+                "issued_orders": 7708,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 2,
+                "priced_orders": 7706,
+                "unknown_date_ids": [
+                  18295,
+                  18389
+                ]
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -42.908347511056164,
+                "complete_session_net_bps_total": -10512.54514020876,
+                "full_schedule_known_net_bps_subtotal": -10591.452436608237,
+                "breakeven_mean_unresolved_residual_bps": 5295.726218304118,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 7706,
+                "priced_trade_dates": 228,
+                "wins": 2644,
+                "losses": 5062,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.374442309448253,
+                "average_net_win_bps": 15.765072525848975,
+                "absolute_average_net_loss_bps": 10.326808414648939,
+                "payoff_ratio": 1.5266161521390935,
+                "net_hit_rate": 0.34310926550739684,
+                "profit_factor": 0.7973870221761681,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -50.522875008372665,
+                "complete_session_net_bps_total": -12378.104377051302,
+                "full_schedule_known_net_bps_subtotal": -12470.454678431284,
+                "breakeven_mean_unresolved_residual_bps": 6235.227339215642,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 7706,
+                "priced_trade_dates": 228,
+                "wins": 2631,
+                "losses": 5075,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.6182785723373068,
+                "average_net_win_bps": 15.598058936445868,
+                "absolute_average_net_loss_bps": 10.54363502270352,
+                "payoff_ratio": 1.4793815323518598,
+                "net_hit_rate": 0.3414222683623151,
+                "profit_factor": 0.7669463668212301,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 7706,
+                  "total_bps": -368.854643323436,
+                  "mean_bps": -0.04786590232590657,
+                  "min_bps": -50.89866346756105,
+                  "max_bps": 78.95599227513333
+                },
+                "sided_before_commission": {
+                  "count": 7706,
+                  "total_bps": -6006.316661679026,
+                  "mean_bps": -0.7794337739007301,
+                  "min_bps": -51.755158814221836,
+                  "max_bps": 78.01790127780501
+                },
+                "modeled_crossing_drag": {
+                  "count": 7706,
+                  "total_bps": 5637.46201835559,
+                  "mean_bps": 0.7315678715748235,
+                  "min_bps": 0.5806055003158885,
+                  "max_bps": 0.9640220542538813
+                },
+                "commission_drag": {
+                  "count": 7706,
+                  "total_bps": 4585.135774929211,
+                  "mean_bps": 0.5950085355475229,
+                  "min_bps": 0.4722258069235892,
+                  "max_bps": 0.7840712707931488
+                },
+                "normal_total_drag": {
+                  "count": 7706,
+                  "total_bps": 10222.5977932848,
+                  "mean_bps": 1.3265764071223463,
+                  "min_bps": 1.0528313072394777,
+                  "max_bps": 1.74809332504703
+                },
+                "additional_stress_drag": {
+                  "count": 7706,
+                  "total_bps": 1879.0022418230478,
+                  "mean_bps": 0.2438362628890537,
+                  "min_bps": 0.19347839921869348,
+                  "max_bps": 0.32202518320412565
+                },
+                "stressed_total_drag": {
+                  "count": 7706,
+                  "total_bps": 12101.60003510785,
+                  "mean_bps": 1.5704126700114,
+                  "min_bps": 1.2463097064581712,
+                  "max_bps": 2.0701185082511557
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 5214,
+                  "total_bps": 11256.062553531225,
+                  "mean_bps": 2.1588152193193757,
+                  "min_bps": 0.0,
+                  "max_bps": 39.467795000041605
+                },
+                "adverse_stop_gap_count": 2733,
+                "signed_target_trigger_gap_bps": {
+                  "count": 2221,
+                  "total_bps": 894.9235832531251,
+                  "mean_bps": 0.4029372279392729,
+                  "min_bps": -56.05328151214482,
+                  "max_bps": 44.43683449144413
+                },
+                "adverse_target_gap_count": 1038,
+                "favorable_target_gap_count": 1183
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 7706,
+                "mean": 1.9999999999999993,
+                "min": 1.9999999999993863,
+                "max": 2.0000000000004547
+              },
+              "exposure": {
+                "priced_long_trades": 7706,
+                "priced_short_trades": 0,
+                "priced_holding_minutes": 51932,
+                "mean_holding_minutes_per_priced_trade": 6.739164287568129,
+                "max_holding_minutes_of_priced_trade": 29,
+                "complete_session_exposure_minutes": 51699,
+                "complete_session_scheduled_minutes": 95550,
+                "complete_session_exposure_fraction": 0.5410675039246468,
+                "unresolved_positions_or_fills": 2
+              }
+            },
+            "fixed_short": {
+              "coverage": {
+                "scheduled_sessions": 247,
+                "eligible_sessions": 228,
+                "complete_sessions": 244,
+                "unknown_sessions": 3,
+                "complete_cash_no_fill_sessions": 19,
+                "complete_priced_trade_sessions": 225,
+                "scheduled_decisions": 17537,
+                "eligible_decisions": 16181,
+                "unavailable_decisions": 1356,
+                "eligible_policy_passes": 0,
+                "nominated_signals": 16181,
+                "blocked_by_position_or_reservation": 8246,
+                "blocked_after_unknown": 114,
+                "issued_orders": 7821,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 3,
+                "priced_orders": 7818,
+                "unknown_date_ids": [
+                  18263,
+                  18295,
+                  18389
+                ]
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -41.696655567663555,
+                "complete_session_net_bps_total": -10173.983958509907,
+                "full_schedule_known_net_bps_subtotal": -10163.588782265368,
+                "breakeven_mean_unresolved_residual_bps": 3387.862927421789,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 7818,
+                "priced_trade_dates": 228,
+                "wins": 2588,
+                "losses": 5230,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.3000241471303873,
+                "average_net_win_bps": 16.367573769589534,
+                "absolute_average_net_loss_bps": 10.042613708979557,
+                "payoff_ratio": 1.6298121429239623,
+                "net_hit_rate": 0.3310309542082374,
+                "profit_factor": 0.8064921273206912,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -49.45557180624494,
+                "complete_session_net_bps_total": -12067.159520723766,
+                "full_schedule_known_net_bps_subtotal": -12071.670224035493,
+                "breakeven_mean_unresolved_residual_bps": 4023.890074678498,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 7818,
+                "priced_trade_dates": 228,
+                "wins": 2579,
+                "losses": 5239,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.5440867516034147,
+                "average_net_win_bps": 16.180433980986525,
+                "absolute_average_net_loss_bps": 10.269328013170403,
+                "payoff_ratio": 1.5756078645297076,
+                "net_hit_rate": 0.3298797646456894,
+                "profit_factor": 0.7756237225848666,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 7818,
+                  "total_bps": 215.55830424187022,
+                  "mean_bps": 0.027572052218197775,
+                  "min_bps": -53.904494079791945,
+                  "max_bps": 66.6156197778378
+                },
+                "sided_before_commission": {
+                  "count": 7818,
+                  "total_bps": -5508.236044934917,
+                  "mean_bps": -0.7045582047755075,
+                  "min_bps": -54.75391882104301,
+                  "max_bps": 65.76040384436675
+                },
+                "modeled_crossing_drag": {
+                  "count": 7818,
+                  "total_bps": 5723.794349176787,
+                  "mean_bps": 0.7321302569937053,
+                  "min_bps": 0.580639212547938,
+                  "max_bps": 0.9641149970658738
+                },
+                "commission_drag": {
+                  "count": 7818,
+                  "total_bps": 4655.352737330451,
+                  "mean_bps": 0.5954659423548799,
+                  "min_bps": 0.47225322620565713,
+                  "max_bps": 0.7841468642802454
+                },
+                "normal_total_drag": {
+                  "count": 7818,
+                  "total_bps": 10379.147086507239,
+                  "mean_bps": 1.3275961993485852,
+                  "min_bps": 1.0528924387535952,
+                  "max_bps": 1.7482618613461192
+                },
+                "additional_stress_drag": {
+                  "count": 7818,
+                  "total_bps": 1908.081441770127,
+                  "mean_bps": 0.24406260447302724,
+                  "min_bps": 0.1934099502991078,
+                  "max_bps": 0.32181123135721634
+                },
+                "stressed_total_drag": {
+                  "count": 7818,
+                  "total_bps": 12287.228528277366,
+                  "mean_bps": 1.5716588038216124,
+                  "min_bps": 1.246302389052703,
+                  "max_bps": 2.0700730927033355
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 5282,
+                  "total_bps": 9710.588696469425,
+                  "mean_bps": 1.8384302719555898,
+                  "min_bps": 0.0,
+                  "max_bps": 43.99730498434571
+                },
+                "adverse_stop_gap_count": 2782,
+                "signed_target_trigger_gap_bps": {
+                  "count": 2290,
+                  "total_bps": 1157.7768924558504,
+                  "mean_bps": 0.5055794290200221,
+                  "min_bps": -32.123946764952976,
+                  "max_bps": 41.22238538294197
+                },
+                "adverse_target_gap_count": 1094,
+                "favorable_target_gap_count": 1196
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 7818,
+                "mean": 1.9999999999999984,
+                "min": 1.9999999999993863,
+                "max": 2.0000000000004547
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 7818,
+                "priced_holding_minutes": 50993,
+                "mean_holding_minutes_per_priced_trade": 6.522512151445382,
+                "max_holding_minutes_of_priced_trade": 29,
+                "complete_session_exposure_minutes": 50747,
+                "complete_session_scheduled_minutes": 95160,
+                "complete_session_exposure_fraction": 0.5332807902480033,
+                "unresolved_positions_or_fills": 3
+              }
+            },
+            "cash": {
+              "coverage": {
+                "scheduled_sessions": 247,
+                "eligible_sessions": 228,
+                "complete_sessions": 247,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 247,
+                "complete_priced_trade_sessions": 0,
+                "scheduled_decisions": 17537,
+                "eligible_decisions": 16181,
+                "unavailable_decisions": 1356,
+                "eligible_policy_passes": 16181,
+                "nominated_signals": 0,
+                "blocked_by_position_or_reservation": 0,
+                "blocked_after_unknown": 0,
+                "issued_orders": 0,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 0,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "sided_before_commission": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "modeled_crossing_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "commission_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "normal_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "additional_stress_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "stressed_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_stop_gap_count": 0,
+                "signed_target_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_target_gap_count": 0,
+                "favorable_target_gap_count": 0
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 0,
+                "mean": null,
+                "min": null,
+                "max": null
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 0,
+                "priced_holding_minutes": 0,
+                "mean_holding_minutes_per_priced_trade": null,
+                "max_holding_minutes_of_priced_trade": null,
+                "complete_session_exposure_minutes": 0,
+                "complete_session_scheduled_minutes": 96330,
+                "complete_session_exposure_fraction": 0.0,
+                "unresolved_positions_or_fills": 0
+              }
+            }
+          },
+          "contrasts": {
+            "ordinary_minus_cash": {
+              "normal": {
+                "scheduled_sessions": 247,
+                "complete_paired_sessions": 247,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.28819924952231835,
+                "complete_paired_mean_delta_bps": -0.28819924952231835,
+                "full_schedule_known_delta_bps_subtotal": -71.18521463201263,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 247,
+                "complete_paired_sessions": 247,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.3133621118197408,
+                "complete_paired_mean_delta_bps": -0.3133621118197408,
+                "full_schedule_known_delta_bps_subtotal": -77.40044161947597,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "ordinary_minus_fixed": {
+              "normal": {
+                "scheduled_sessions": 247,
+                "complete_paired_sessions": 247,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.28819924952231835,
+                "complete_paired_mean_delta_bps": -0.28819924952231835,
+                "full_schedule_known_delta_bps_subtotal": -71.18521463201263,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 247,
+                "complete_paired_sessions": 247,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.3133621118197408,
+                "complete_paired_mean_delta_bps": -0.3133621118197408,
+                "full_schedule_known_delta_bps_subtotal": -77.40044161947597,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "augmented_minus_cash": {
+              "normal": {
+                "scheduled_sessions": 247,
+                "complete_paired_sessions": 247,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.17400077323246851,
+                "complete_paired_mean_delta_bps": -0.17400077323246851,
+                "full_schedule_known_delta_bps_subtotal": -42.978190988419726,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 247,
+                "complete_paired_sessions": 247,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.19379089453502857,
+                "complete_paired_mean_delta_bps": -0.19379089453502857,
+                "full_schedule_known_delta_bps_subtotal": -47.866350950152054,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "augmented_minus_ordinary": {
+              "normal": {
+                "scheduled_sessions": 247,
+                "complete_paired_sessions": 247,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.11419847628984993,
+                "complete_paired_mean_delta_bps": 0.11419847628984993,
+                "full_schedule_known_delta_bps_subtotal": 28.207023643592933,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 247,
+                "complete_paired_sessions": 247,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.11957121728471215,
+                "complete_paired_mean_delta_bps": 0.11957121728471215,
+                "full_schedule_known_delta_bps_subtotal": 29.534090669323902,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "augmented_minus_fixed": {
+              "normal": {
+                "scheduled_sessions": 247,
+                "complete_paired_sessions": 247,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.17400077323246851,
+                "complete_paired_mean_delta_bps": -0.17400077323246851,
+                "full_schedule_known_delta_bps_subtotal": -42.978190988419726,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 247,
+                "complete_paired_sessions": 247,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": -0.19379089453502857,
+                "complete_paired_mean_delta_bps": -0.19379089453502857,
+                "full_schedule_known_delta_bps_subtotal": -47.866350950152054,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            }
+          },
+          "matched_clock_equal_side_diagnostic": {
+            "ordinary": {
+              "all_nominated": {
+                "selected_clocks": 28,
+                "resolved_two_side_attempts": 28,
+                "two_side_attempts_with_both_priced": 28,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": -0.4569723194607898,
+                "normal_equal_side_blend_mean_bps": -1.7606436402921737,
+                "normal_selected_minus_blend_mean_bps": 1.3036713208313846,
+                "stressed_selected_mean_bps": -0.7127192153006031,
+                "stressed_equal_side_blend_mean_bps": -2.0164347956895416,
+                "stressed_selected_minus_blend_mean_bps": 1.3037155803889386
+              },
+              "issued": {
+                "selected_clocks": 24,
+                "resolved_two_side_attempts": 24,
+                "two_side_attempts_with_both_priced": 24,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": -2.9660506096671937,
+                "normal_equal_side_blend_mean_bps": -2.6049084850157356,
+                "normal_selected_minus_blend_mean_bps": -0.36114212465145784,
+                "stressed_selected_mean_bps": -3.225018400811498,
+                "stressed_equal_side_blend_mean_bps": -2.8639161286918395,
+                "stressed_selected_minus_blend_mean_bps": -0.36110227211965923
+              }
+            },
+            "augmented": {
+              "all_nominated": {
+                "selected_clocks": 23,
+                "resolved_two_side_attempts": 23,
+                "two_side_attempts_with_both_priced": 23,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": 0.6700782042909058,
+                "normal_equal_side_blend_mean_bps": -2.099124790948962,
+                "normal_selected_minus_blend_mean_bps": 2.7692029952398673,
+                "stressed_selected_mean_bps": 0.4164327235176972,
+                "stressed_equal_side_blend_mean_bps": -2.352813543657153,
+                "stressed_selected_minus_blend_mean_bps": 2.7692462671748506
+              },
+              "issued": {
+                "selected_clocks": 19,
+                "resolved_two_side_attempts": 19,
+                "two_side_attempts_with_both_priced": 19,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": -2.2620100520220903,
+                "normal_equal_side_blend_mean_bps": -3.236823784422258,
+                "normal_selected_minus_blend_mean_bps": 0.9748137324001691,
+                "stressed_selected_mean_bps": -2.5192816289553708,
+                "stressed_equal_side_blend_mean_bps": -3.4941328586006057,
+                "stressed_selected_minus_blend_mean_bps": 0.9748512296452352
+              }
+            }
+          }
+        },
+        "2021": {
+          "books": {
+            "ordinary": {
+              "coverage": {
+                "scheduled_sessions": 239,
+                "eligible_sessions": 239,
+                "complete_sessions": 239,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 236,
+                "complete_priced_trade_sessions": 3,
+                "scheduled_decisions": 16969,
+                "eligible_decisions": 16967,
+                "unavailable_decisions": 2,
+                "eligible_policy_passes": 16961,
+                "nominated_signals": 6,
+                "blocked_by_position_or_reservation": 0,
+                "blocked_after_unknown": 0,
+                "issued_orders": 6,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 6,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": 0.01250572155927212,
+                "complete_session_mean_net_bps": 0.01250572155927212,
+                "complete_session_net_bps_total": 2.988867452666037,
+                "full_schedule_known_net_bps_subtotal": 2.988867452666037,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 19.542589540801394,
+                "priced_trades": 6,
+                "priced_trade_dates": 3,
+                "wins": 3,
+                "losses": 3,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": 0.4981445754443394,
+                "average_net_win_bps": 7.510485664489143,
+                "absolute_average_net_loss_bps": 6.5141965136004645,
+                "payoff_ratio": 1.1529412182774357,
+                "net_hit_rate": 0.5,
+                "profit_factor": 1.1529412182774355,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": 0.007698163877926648,
+                "complete_session_mean_net_bps": 0.007698163877926648,
+                "complete_session_net_bps_total": 1.8398611668244689,
+                "full_schedule_known_net_bps_subtotal": 1.8398611668244689,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 20.09640700555127,
+                "priced_trades": 6,
+                "priced_trade_dates": 3,
+                "wins": 3,
+                "losses": 3,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": 0.3066435278040783,
+                "average_net_win_bps": 7.312089390791914,
+                "absolute_average_net_loss_bps": 6.698802335183757,
+                "payoff_ratio": 1.09155174685287,
+                "net_hit_rate": 0.5,
+                "profit_factor": 1.09155174685287,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 6,
+                  "total_bps": 9.23963780976046,
+                  "mean_bps": 1.5399396349600767,
+                  "min_bps": -5.803610582061627,
+                  "max_bps": 12.406445475954918
+                },
+                "sided_before_commission": {
+                  "count": 6,
+                  "total_bps": 5.792521804009858,
+                  "mean_bps": 0.9654203006683096,
+                  "min_bps": -6.344992166209108,
+                  "max_bps": 11.810936093109081
+                },
+                "modeled_crossing_drag": {
+                  "count": 6,
+                  "total_bps": 3.4471160057506016,
+                  "mean_bps": 0.5745193342917669,
+                  "min_bps": 0.5403968631331102,
+                  "max_bps": 0.5956299819484396
+                },
+                "commission_drag": {
+                  "count": 6,
+                  "total_bps": 2.803654351343821,
+                  "mean_bps": 0.46727572522397015,
+                  "min_bps": 0.43952278201492945,
+                  "max_bps": 0.48444571865139885
+                },
+                "normal_total_drag": {
+                  "count": 6,
+                  "total_bps": 6.250770357094423,
+                  "mean_bps": 1.041795059515737,
+                  "min_bps": 0.9799196451480396,
+                  "max_bps": 1.0800757005998385
+                },
+                "additional_stress_drag": {
+                  "count": 6,
+                  "total_bps": 1.1490062858415693,
+                  "mean_bps": 0.19150104764026155,
+                  "min_bps": 0.1801914078455491,
+                  "max_bps": 0.19844391835317232
+                },
+                "stressed_total_drag": {
+                  "count": 6,
+                  "total_bps": 7.399776642935992,
+                  "mean_bps": 1.2332961071559987,
+                  "min_bps": 1.1601110529935887,
+                  "max_bps": 1.2785196189530108
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 4,
+                  "total_bps": 2.332019764834688,
+                  "mean_bps": 0.583004941208672,
+                  "min_bps": 0.0,
+                  "max_bps": 1.3617912367653533
+                },
+                "adverse_stop_gap_count": 2,
+                "signed_target_trigger_gap_bps": {
+                  "count": 3,
+                  "total_bps": -5.835718725603615,
+                  "mean_bps": -1.945239575201205,
+                  "min_bps": -8.457950044469545,
+                  "max_bps": 1.8692302230204314
+                },
+                "adverse_target_gap_count": 1,
+                "favorable_target_gap_count": 2
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 6,
+                "mean": 2.000000000000089,
+                "min": 2.0000000000000595,
+                "max": 2.000000000000133
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 6,
+                "priced_holding_minutes": 11,
+                "mean_holding_minutes_per_priced_trade": 1.8333333333333333,
+                "max_holding_minutes_of_priced_trade": 4,
+                "complete_session_exposure_minutes": 11,
+                "complete_session_scheduled_minutes": 93210,
+                "complete_session_exposure_fraction": 0.0001180130887243858,
+                "unresolved_positions_or_fills": 0
+              }
+            },
+            "augmented": {
+              "coverage": {
+                "scheduled_sessions": 239,
+                "eligible_sessions": 239,
+                "complete_sessions": 239,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 236,
+                "complete_priced_trade_sessions": 3,
+                "scheduled_decisions": 16969,
+                "eligible_decisions": 16967,
+                "unavailable_decisions": 2,
+                "eligible_policy_passes": 16961,
+                "nominated_signals": 6,
+                "blocked_by_position_or_reservation": 0,
+                "blocked_after_unknown": 0,
+                "issued_orders": 6,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 6,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": 0.0368480877089771,
+                "complete_session_mean_net_bps": 0.0368480877089771,
+                "complete_session_net_bps_total": 8.806692962445528,
+                "full_schedule_known_net_bps_subtotal": 8.806692962445528,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 6.373385409673194,
+                "priced_trades": 6,
+                "priced_trade_dates": 3,
+                "wins": 3,
+                "losses": 3,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": 1.467782160407588,
+                "average_net_win_bps": 9.44976083441564,
+                "absolute_average_net_loss_bps": 6.5141965136004645,
+                "payoff_ratio": 1.4506410444766669,
+                "net_hit_rate": 0.5,
+                "profit_factor": 1.4506410444766669,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": 0.032118195744749965,
+                "complete_session_mean_net_bps": 0.032118195744749965,
+                "complete_session_net_bps_total": 7.676248782995242,
+                "full_schedule_known_net_bps_subtotal": 7.676248782995242,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 6.566488085577025,
+                "priced_trades": 6,
+                "priced_trade_dates": 3,
+                "wins": 3,
+                "losses": 3,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": 1.2793747971658735,
+                "average_net_win_bps": 9.257551929515506,
+                "absolute_average_net_loss_bps": 6.698802335183757,
+                "payoff_ratio": 1.3819712041498176,
+                "net_hit_rate": 0.5,
+                "profit_factor": 1.3819712041498173,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 6,
+                  "total_bps": 14.95672080825386,
+                  "mean_bps": 2.4927868013756433,
+                  "min_bps": -5.803610582061627,
+                  "max_bps": 17.00943328292589
+                },
+                "sided_before_commission": {
+                  "count": 6,
+                  "total_bps": 11.565161334462498,
+                  "mean_bps": 1.9275268890770831,
+                  "min_bps": -6.344992166209108,
+                  "max_bps": 16.469359832936693
+                },
+                "modeled_crossing_drag": {
+                  "count": 6,
+                  "total_bps": 3.3915594737913595,
+                  "mean_bps": 0.5652599122985599,
+                  "min_bps": 0.5400734499891975,
+                  "max_bps": 0.5955093828458367
+                },
+                "commission_drag": {
+                  "count": 6,
+                  "total_bps": 2.7584683720169703,
+                  "mean_bps": 0.45974472866949506,
+                  "min_bps": 0.4392597393245481,
+                  "max_bps": 0.48434763138127934
+                },
+                "normal_total_drag": {
+                  "count": 6,
+                  "total_bps": 6.15002784580833,
+                  "mean_bps": 1.0250046409680549,
+                  "min_bps": 0.9793331893137456,
+                  "max_bps": 1.079857014227116
+                },
+                "additional_stress_drag": {
+                  "count": 6,
+                  "total_bps": 1.1304441794502884,
+                  "mean_bps": 0.18840736324171473,
+                  "min_bps": 0.17988181196189146,
+                  "max_bps": 0.1983926785318939
+                },
+                "stressed_total_drag": {
+                  "count": 6,
+                  "total_bps": 7.280472025258618,
+                  "mean_bps": 1.2134120042097696,
+                  "min_bps": 1.159215001275637,
+                  "max_bps": 1.27824969275901
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 3,
+                  "total_bps": 2.332019764834688,
+                  "mean_bps": 0.7773399216115626,
+                  "min_bps": 0.0,
+                  "max_bps": 1.3617912367653533
+                },
+                "adverse_stop_gap_count": 2,
+                "signed_target_trigger_gap_bps": {
+                  "count": 3,
+                  "total_bps": -0.06168014405327682,
+                  "mean_bps": -0.02056004801775894,
+                  "min_bps": -8.457950044469545,
+                  "max_bps": 6.527039677395837
+                },
+                "adverse_target_gap_count": 1,
+                "favorable_target_gap_count": 2
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 6,
+                "mean": 2.0000000000000835,
+                "min": 2.0000000000000595,
+                "max": 2.000000000000133
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 6,
+                "priced_holding_minutes": 12,
+                "mean_holding_minutes_per_priced_trade": 2.0,
+                "max_holding_minutes_of_priced_trade": 4,
+                "complete_session_exposure_minutes": 12,
+                "complete_session_scheduled_minutes": 93210,
+                "complete_session_exposure_fraction": 0.0001287415513356936,
+                "unresolved_positions_or_fills": 0
+              }
+            },
+            "fixed": {
+              "coverage": {
+                "scheduled_sessions": 239,
+                "eligible_sessions": 239,
+                "complete_sessions": 239,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 239,
+                "complete_priced_trade_sessions": 0,
+                "scheduled_decisions": 16969,
+                "eligible_decisions": 16967,
+                "unavailable_decisions": 2,
+                "eligible_policy_passes": 16967,
+                "nominated_signals": 0,
+                "blocked_by_position_or_reservation": 0,
+                "blocked_after_unknown": 0,
+                "issued_orders": 0,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 0,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "sided_before_commission": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "modeled_crossing_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "commission_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "normal_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "additional_stress_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "stressed_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_stop_gap_count": 0,
+                "signed_target_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_target_gap_count": 0,
+                "favorable_target_gap_count": 0
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 0,
+                "mean": null,
+                "min": null,
+                "max": null
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 0,
+                "priced_holding_minutes": 0,
+                "mean_holding_minutes_per_priced_trade": null,
+                "max_holding_minutes_of_priced_trade": null,
+                "complete_session_exposure_minutes": 0,
+                "complete_session_scheduled_minutes": 93210,
+                "complete_session_exposure_fraction": 0.0,
+                "unresolved_positions_or_fills": 0
+              }
+            },
+            "fixed_long": {
+              "coverage": {
+                "scheduled_sessions": 239,
+                "eligible_sessions": 239,
+                "complete_sessions": 237,
+                "unknown_sessions": 2,
+                "complete_cash_no_fill_sessions": 0,
+                "complete_priced_trade_sessions": 237,
+                "scheduled_decisions": 16969,
+                "eligible_decisions": 16967,
+                "unavailable_decisions": 2,
+                "eligible_policy_passes": 0,
+                "nominated_signals": 16967,
+                "blocked_by_position_or_reservation": 8896,
+                "blocked_after_unknown": 107,
+                "issued_orders": 7964,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 1,
+                "exit_unknown_orders": 1,
+                "priced_orders": 7962,
+                "unknown_date_ids": [
+                  18715,
+                  18975
+                ]
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -26.238649982240037,
+                "complete_session_net_bps_total": -6218.560045790889,
+                "full_schedule_known_net_bps_subtotal": -6328.858081156426,
+                "breakeven_mean_unresolved_residual_bps": 3164.429040578213,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 7962,
+                "priced_trade_dates": 239,
+                "wins": 2796,
+                "losses": 5166,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -0.7948829541768934,
+                "average_net_win_bps": 11.69270131478844,
+                "absolute_average_net_loss_bps": 7.55355225654373,
+                "payoff_ratio": 1.547973842990087,
+                "net_hit_rate": 0.35116804822908815,
+                "profit_factor": 0.8378116269841818,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -32.09109783353374,
+                "complete_session_net_bps_total": -7605.590186547495,
+                "full_schedule_known_net_bps_subtotal": -7719.759548095502,
+                "breakeven_mean_unresolved_residual_bps": 3859.879774047751,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 7962,
+                "priced_trade_dates": 239,
+                "wins": 2784,
+                "losses": 5178,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -0.9695754267891864,
+                "average_net_win_bps": 11.567749834706351,
+                "absolute_average_net_loss_bps": 7.710385300872535,
+                "payoff_ratio": 1.5002816828618541,
+                "net_hit_rate": 0.3496608892238131,
+                "profit_factor": 0.8066404413069529,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 7962,
+                  "total_bps": 1238.0115968967518,
+                  "mean_bps": 0.15549002724149105,
+                  "min_bps": -45.54573525219018,
+                  "max_bps": 72.20980263787689
+                },
+                "sided_before_commission": {
+                  "count": 7962,
+                  "total_bps": -2934.894475559045,
+                  "mean_bps": -0.36861271986423577,
+                  "min_bps": -46.13871691103027,
+                  "max_bps": 71.63268440620409
+                },
+                "modeled_crossing_drag": {
+                  "count": 7962,
+                  "total_bps": 4172.906072455797,
+                  "mean_bps": 0.5241027471057268,
+                  "min_bps": 0.44774328429847854,
+                  "max_bps": 0.6127010976907776
+                },
+                "commission_drag": {
+                  "count": 7962,
+                  "total_bps": 3393.9636055973797,
+                  "mean_bps": 0.4262702343126576,
+                  "min_bps": 0.36416453789609626,
+                  "max_bps": 0.4983302261218334
+                },
+                "normal_total_drag": {
+                  "count": 7962,
+                  "total_bps": 7566.869678053177,
+                  "mean_bps": 0.9503729814183844,
+                  "min_bps": 0.8119078221945748,
+                  "max_bps": 1.111031323812611
+                },
+                "additional_stress_drag": {
+                  "count": 7962,
+                  "total_bps": 1390.9014669390779,
+                  "mean_bps": 0.17469247261229312,
+                  "min_bps": 0.14921646812316958,
+                  "max_bps": 0.20426982987886788
+                },
+                "stressed_total_drag": {
+                  "count": 7962,
+                  "total_bps": 8957.771144992255,
+                  "mean_bps": 1.1250654540306777,
+                  "min_bps": 0.9611264705578138,
+                  "max_bps": 1.3151440612067802
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 5281,
+                  "total_bps": 8356.634893408109,
+                  "mean_bps": 1.5823963062692878,
+                  "min_bps": 0.0,
+                  "max_bps": 33.49576625778933
+                },
+                "adverse_stop_gap_count": 2730,
+                "signed_target_trigger_gap_bps": {
+                  "count": 2330,
+                  "total_bps": 1140.629084536436,
+                  "mean_bps": 0.4895403796293717,
+                  "min_bps": -32.374251137423194,
+                  "max_bps": 47.06254075279185
+                },
+                "adverse_target_gap_count": 1103,
+                "favorable_target_gap_count": 1227
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 7962,
+                "mean": 1.9999999999999996,
+                "min": 1.9999999999997113,
+                "max": 2.0000000000002385
+              },
+              "exposure": {
+                "priced_long_trades": 7962,
+                "priced_short_trades": 0,
+                "priced_holding_minutes": 54538,
+                "mean_holding_minutes_per_priced_trade": 6.849786485807586,
+                "max_holding_minutes_of_priced_trade": 29,
+                "complete_session_exposure_minutes": 54467,
+                "complete_session_scheduled_minutes": 92430,
+                "complete_session_exposure_fraction": 0.5892783728226766,
+                "unresolved_positions_or_fills": 2
+              }
+            },
+            "fixed_short": {
+              "coverage": {
+                "scheduled_sessions": 239,
+                "eligible_sessions": 239,
+                "complete_sessions": 238,
+                "unknown_sessions": 1,
+                "complete_cash_no_fill_sessions": 0,
+                "complete_priced_trade_sessions": 238,
+                "scheduled_decisions": 16969,
+                "eligible_decisions": 16967,
+                "unavailable_decisions": 2,
+                "eligible_policy_passes": 0,
+                "nominated_signals": 16967,
+                "blocked_by_position_or_reservation": 8793,
+                "blocked_after_unknown": 45,
+                "issued_orders": 8129,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 1,
+                "exit_unknown_orders": 0,
+                "priced_orders": 8128,
+                "unknown_date_ids": [
+                  18975
+                ]
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -40.89636532617041,
+                "complete_session_net_bps_total": -9733.334947628558,
+                "full_schedule_known_net_bps_subtotal": -9679.58949852555,
+                "breakeven_mean_unresolved_residual_bps": 9679.58949852555,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 8128,
+                "priced_trade_dates": 239,
+                "wins": 2681,
+                "losses": 5447,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.1908943772792262,
+                "average_net_win_bps": 11.734477794314552,
+                "absolute_average_net_loss_bps": 7.552730762820427,
+                "payoff_ratio": 1.5536735205866825,
+                "net_hit_rate": 0.3298474409448819,
+                "profit_factor": 0.7647142846875152,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": null,
+                "complete_session_mean_net_bps": -46.85570784781019,
+                "complete_session_net_bps_total": -11151.658467778825,
+                "full_schedule_known_net_bps_subtotal": -11099.95838335871,
+                "breakeven_mean_unresolved_residual_bps": 11099.95838335871,
+                "max_arithmetic_drawdown_bps": null,
+                "priced_trades": 8128,
+                "priced_trade_dates": 239,
+                "wins": 2665,
+                "losses": 5463,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": -1.3656444861415735,
+                "average_net_win_bps": 11.629912165912184,
+                "absolute_average_net_loss_bps": 7.7052305153788545,
+                "payoff_ratio": 1.509352918475322,
+                "net_hit_rate": 0.327878937007874,
+                "profit_factor": 0.736303409799878,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 8128,
+                  "total_bps": -1953.3213079464122,
+                  "mean_bps": -0.24032004280836763,
+                  "min_bps": -72.21397023775747,
+                  "max_bps": 69.77887054962198
+                },
+                "sided_before_commission": {
+                  "count": 8128,
+                  "total_bps": -6214.1309718687335,
+                  "mean_bps": -0.7645338302003856,
+                  "min_bps": -72.79112177789789,
+                  "max_bps": 69.24416109754874
+                },
+                "modeled_crossing_drag": {
+                  "count": 8128,
+                  "total_bps": 4260.80966392232,
+                  "mean_bps": 0.5242137873920177,
+                  "min_bps": 0.4477633326009913,
+                  "max_bps": 0.612738640254527
+                },
+                "commission_drag": {
+                  "count": 8128,
+                  "total_bps": 3465.458526656819,
+                  "mean_bps": 0.4263605470788409,
+                  "min_bps": 0.3641808438488061,
+                  "max_bps": 0.4983607607403471
+                },
+                "normal_total_drag": {
+                  "count": 8128,
+                  "total_bps": 7726.268190579139,
+                  "mean_bps": 0.9505743344708586,
+                  "min_bps": 0.8119441764497974,
+                  "max_bps": 1.111099400994874
+                },
+                "additional_stress_drag": {
+                  "count": 8128,
+                  "total_bps": 1420.368884833159,
+                  "mean_bps": 0.17475010886234732,
+                  "min_bps": 0.14920113520685163,
+                  "max_bps": 0.2044814218789952
+                },
+                "stressed_total_drag": {
+                  "count": 8128,
+                  "total_bps": 9146.637075412298,
+                  "mean_bps": 1.125324443333206,
+                  "min_bps": 0.9611453116566491,
+                  "max_bps": 1.3155808228738692
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 5503,
+                  "total_bps": 8604.402186509871,
+                  "mean_bps": 1.563583897239664,
+                  "min_bps": 0.0,
+                  "max_bps": 60.505340916379915
+                },
+                "adverse_stop_gap_count": 2957,
+                "signed_target_trigger_gap_bps": {
+                  "count": 2289,
+                  "total_bps": 670.4880930640365,
+                  "mean_bps": 0.292917471849732,
+                  "min_bps": -28.906970502925816,
+                  "max_bps": 60.520004636592446
+                },
+                "adverse_target_gap_count": 1075,
+                "favorable_target_gap_count": 1214
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 8128,
+                "mean": 1.9999999999999987,
+                "min": 1.999999999999567,
+                "max": 2.00000000000042
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 8128,
+                "priced_holding_minutes": 54437,
+                "mean_holding_minutes_per_priced_trade": 6.697465551181103,
+                "max_holding_minutes_of_priced_trade": 29,
+                "complete_session_exposure_minutes": 54365,
+                "complete_session_scheduled_minutes": 92820,
+                "complete_session_exposure_fraction": 0.5857035121741004,
+                "unresolved_positions_or_fills": 1
+              }
+            },
+            "cash": {
+              "coverage": {
+                "scheduled_sessions": 239,
+                "eligible_sessions": 239,
+                "complete_sessions": 239,
+                "unknown_sessions": 0,
+                "complete_cash_no_fill_sessions": 239,
+                "complete_priced_trade_sessions": 0,
+                "scheduled_decisions": 16969,
+                "eligible_decisions": 16967,
+                "unavailable_decisions": 2,
+                "eligible_policy_passes": 16967,
+                "nominated_signals": 0,
+                "blocked_by_position_or_reservation": 0,
+                "blocked_after_unknown": 0,
+                "issued_orders": 0,
+                "cancelled_orders": 0,
+                "entry_unknown_orders": 0,
+                "exit_unknown_orders": 0,
+                "priced_orders": 0,
+                "unknown_date_ids": []
+              },
+              "normal": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "stressed_same_action": {
+                "all_scheduled_mean_net_bps": 0.0,
+                "complete_session_mean_net_bps": 0.0,
+                "complete_session_net_bps_total": 0.0,
+                "full_schedule_known_net_bps_subtotal": 0.0,
+                "breakeven_mean_unresolved_residual_bps": null,
+                "max_arithmetic_drawdown_bps": 0.0,
+                "priced_trades": 0,
+                "priced_trade_dates": 0,
+                "wins": 0,
+                "losses": 0,
+                "flat_trades": 0,
+                "expected_net_bps_per_priced_trade": null,
+                "average_net_win_bps": null,
+                "absolute_average_net_loss_bps": null,
+                "payoff_ratio": null,
+                "net_hit_rate": null,
+                "profit_factor": null,
+                "profit_factor_is_infinite": false
+              },
+              "costs_priced_trades": {
+                "gross_midpoint": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "sided_before_commission": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "modeled_crossing_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "commission_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "normal_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "additional_stress_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "stressed_total_drag": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                }
+              },
+              "realized_gaps_priced_trades": {
+                "stop_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_stop_gap_count": 0,
+                "signed_target_trigger_gap_bps": {
+                  "count": 0,
+                  "total_bps": 0.0,
+                  "mean_bps": null,
+                  "min_bps": null,
+                  "max_bps": null
+                },
+                "adverse_target_gap_count": 0,
+                "favorable_target_gap_count": 0
+              },
+              "nominal_reward_risk_of_priced_trades": {
+                "count": 0,
+                "mean": null,
+                "min": null,
+                "max": null
+              },
+              "exposure": {
+                "priced_long_trades": 0,
+                "priced_short_trades": 0,
+                "priced_holding_minutes": 0,
+                "mean_holding_minutes_per_priced_trade": null,
+                "max_holding_minutes_of_priced_trade": null,
+                "complete_session_exposure_minutes": 0,
+                "complete_session_scheduled_minutes": 93210,
+                "complete_session_exposure_fraction": 0.0,
+                "unresolved_positions_or_fills": 0
+              }
+            }
+          },
+          "contrasts": {
+            "ordinary_minus_cash": {
+              "normal": {
+                "scheduled_sessions": 239,
+                "complete_paired_sessions": 239,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.01250572155927212,
+                "complete_paired_mean_delta_bps": 0.01250572155927212,
+                "full_schedule_known_delta_bps_subtotal": 2.988867452666037,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 239,
+                "complete_paired_sessions": 239,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.007698163877926648,
+                "complete_paired_mean_delta_bps": 0.007698163877926648,
+                "full_schedule_known_delta_bps_subtotal": 1.8398611668244689,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "ordinary_minus_fixed": {
+              "normal": {
+                "scheduled_sessions": 239,
+                "complete_paired_sessions": 239,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.01250572155927212,
+                "complete_paired_mean_delta_bps": 0.01250572155927212,
+                "full_schedule_known_delta_bps_subtotal": 2.988867452666037,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 239,
+                "complete_paired_sessions": 239,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.007698163877926648,
+                "complete_paired_mean_delta_bps": 0.007698163877926648,
+                "full_schedule_known_delta_bps_subtotal": 1.8398611668244689,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "augmented_minus_cash": {
+              "normal": {
+                "scheduled_sessions": 239,
+                "complete_paired_sessions": 239,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.0368480877089771,
+                "complete_paired_mean_delta_bps": 0.0368480877089771,
+                "full_schedule_known_delta_bps_subtotal": 8.806692962445528,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 239,
+                "complete_paired_sessions": 239,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.032118195744749965,
+                "complete_paired_mean_delta_bps": 0.032118195744749965,
+                "full_schedule_known_delta_bps_subtotal": 7.676248782995242,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "augmented_minus_ordinary": {
+              "normal": {
+                "scheduled_sessions": 239,
+                "complete_paired_sessions": 239,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.02434236614970499,
+                "complete_paired_mean_delta_bps": 0.02434236614970499,
+                "full_schedule_known_delta_bps_subtotal": 5.817825509779492,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 239,
+                "complete_paired_sessions": 239,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.02442003186682332,
+                "complete_paired_mean_delta_bps": 0.02442003186682332,
+                "full_schedule_known_delta_bps_subtotal": 5.836387616170773,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            },
+            "augmented_minus_fixed": {
+              "normal": {
+                "scheduled_sessions": 239,
+                "complete_paired_sessions": 239,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.0368480877089771,
+                "complete_paired_mean_delta_bps": 0.0368480877089771,
+                "full_schedule_known_delta_bps_subtotal": 8.806692962445528,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              },
+              "stressed_same_action": {
+                "scheduled_sessions": 239,
+                "complete_paired_sessions": 239,
+                "unresolved_sessions": 0,
+                "unresolved_date_ids": [],
+                "all_scheduled_mean_delta_bps": 0.032118195744749965,
+                "complete_paired_mean_delta_bps": 0.032118195744749965,
+                "full_schedule_known_delta_bps_subtotal": 7.676248782995242,
+                "breakeven_mean_unresolved_delta_residual_bps": null
+              }
+            }
+          },
+          "matched_clock_equal_side_diagnostic": {
+            "ordinary": {
+              "all_nominated": {
+                "selected_clocks": 6,
+                "resolved_two_side_attempts": 6,
+                "two_side_attempts_with_both_priced": 6,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": 0.4981445754443394,
+                "normal_equal_side_blend_mean_bps": 2.0234715941511134,
+                "normal_selected_minus_blend_mean_bps": -1.5253270187067747,
+                "stressed_selected_mean_bps": 0.3066435278040783,
+                "stressed_equal_side_blend_mean_bps": 1.8319588254560868,
+                "stressed_selected_minus_blend_mean_bps": -1.525315297652009
+              },
+              "issued": {
+                "selected_clocks": 6,
+                "resolved_two_side_attempts": 6,
+                "two_side_attempts_with_both_priced": 6,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": 0.4981445754443394,
+                "normal_equal_side_blend_mean_bps": 2.0234715941511134,
+                "normal_selected_minus_blend_mean_bps": -1.5253270187067747,
+                "stressed_selected_mean_bps": 0.3066435278040783,
+                "stressed_equal_side_blend_mean_bps": 1.8319588254560868,
+                "stressed_selected_minus_blend_mean_bps": -1.525315297652009
+              }
+            },
+            "augmented": {
+              "all_nominated": {
+                "selected_clocks": 6,
+                "resolved_two_side_attempts": 6,
+                "two_side_attempts_with_both_priced": 6,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": 1.467782160407588,
+                "normal_equal_side_blend_mean_bps": 2.8803504465270318,
+                "normal_selected_minus_blend_mean_bps": -1.412568286119443,
+                "stressed_selected_mean_bps": 1.2793747971658735,
+                "stressed_equal_side_blend_mean_bps": 2.691923249292588,
+                "stressed_selected_minus_blend_mean_bps": -1.4125484521267146
+              },
+              "issued": {
+                "selected_clocks": 6,
+                "resolved_two_side_attempts": 6,
+                "two_side_attempts_with_both_priced": 6,
+                "counterparty_side_unavailable_attempts": 0,
+                "unresolved_two_side_attempts": 0,
+                "normal_selected_mean_bps": 1.467782160407588,
+                "normal_equal_side_blend_mean_bps": 2.8803504465270318,
+                "normal_selected_minus_blend_mean_bps": -1.412568286119443,
+                "stressed_selected_mean_bps": 1.2793747971658735,
+                "stressed_equal_side_blend_mean_bps": 2.691923249292588,
+                "stressed_selected_minus_blend_mean_bps": -1.4125484521267146
+              }
+            }
+          }
+        }
+      },
+      "economics_gate_pending_independent_verification": {
+        "ordinary": {
+          "numeric_gate_passed": false,
+          "checks": {
+            "positive_all_scheduled_normal": false,
+            "positive_all_scheduled_stress": false,
+            "identified_cash_contrast": true,
+            "positive_lower_bound_vs_cash": false,
+            "identified_fixed_contrast": true,
+            "positive_lower_bound_vs_fixed": false
+          }
+        },
+        "augmented": {
+          "numeric_gate_passed": false,
+          "checks": {
+            "positive_all_scheduled_normal": false,
+            "positive_all_scheduled_stress": false,
+            "identified_cash_contrast": true,
+            "positive_lower_bound_vs_cash": false,
+            "identified_fixed_contrast": true,
+            "positive_lower_bound_vs_fixed": false
+          }
+        },
+        "incremental_movement": {
+          "numeric_gate_passed": false,
+          "checks": {
+            "augmented_absolute_numeric_gate": false,
+            "identified_ordinary_contrast": true,
+            "positive_lower_bound_vs_ordinary": false
+          }
+        }
+      }
+    }
+  }
+}

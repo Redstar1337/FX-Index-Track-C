@@ -1,0 +1,21 @@
+{
+  "files": {
+    "FORWARD_USA500_separate.parquet": "d9696c0e6dd0b8c4706b91ab42467e4c4455a005f98c8d401add1d87c4876f9d",
+    "FORWARD_USA500_nearby.parquet": "14cbaccf89364e83ae6d8956f88dc0966215f973ef73cc9b7c138f25a67b3814"
+  },
+  "market": "USA500",
+  "data_code": "52ccfbce7809d079e8e39749045666821ce517714db568423962e352e2ed334b",
+  "rosters": {
+    "separate": {
+      "eligible": 3900,
+      "joint_2018_21": 3210
+    },
+    "nearby": {
+      "eligible": 3900,
+      "joint_2018_21": 2975
+    }
+  },
+  "latest_decoded_normalized_minute": "2021-11-02T17:28:00+00:00",
+  "archive": "d39003b7d37670ec3dac0783b735842036af0d6d9b0f8a985814134e91257fd1",
+  "utc": "2026-11-28T19:41:26.207569+00:00"
+}

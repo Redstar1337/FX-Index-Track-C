@@ -1,0 +1,52 @@
+[
+  {
+    "historical_and_current_pins_checked": 228,
+    "id": 9,
+    "preserved_revisions": [],
+    "receipts": 28,
+    "unexplained": []
+  },
+  {
+    "historical_and_current_pins_checked": 178,
+    "id": 10,
+    "preserved_revisions": [],
+    "receipts": 15,
+    "unexplained": [
+      {
+        "actual": "4d7fed7fe445b0a5900662b60f6ba8eb2b6d4855a3b5074805ca943e21a27fc9",
+        "file": "fibonacci_data.py",
+        "receipt": "REGISTRATION_FIRST_ATTEMPT.json",
+        "stated": "bf110e5f4fb527425e4d7a6df89bcf27f020fa4f7a7f7671d0ff5621dae180fa",
+        "stored_copy": []
+      },
+      {
+        "actual": "4d7fed7fe445b0a5900662b60f6ba8eb2b6d4855a3b5074805ca943e21a27fc9",
+        "file": "fibonacci_data.py",
+        "receipt": "REGISTRATION_SECOND_ATTEMPT.json",
+        "stated": "bb70c5a552872df2d57c05e73edc017025c773fe8030f7577ff067b878c1334e",
+        "stored_copy": []
+      }
+    ]
+  },
+  {
+    "historical_and_current_pins_checked": 88,
+    "id": 11,
+    "preserved_revisions": [],
+    "receipts": 11,
+    "unexplained": []
+  },
+  {
+    "historical_and_current_pins_checked": 259,
+    "id": 12,
+    "preserved_revisions": [],
+    "receipts": 10,
+    "unexplained": []
+  },
+  {
+    "historical_and_current_pins_checked": 71,
+    "id": 13,
+    "preserved_revisions": [],
+    "receipts": 9,
+    "unexplained": []
+  }
+]

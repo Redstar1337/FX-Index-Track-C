@@ -1,0 +1,15 @@
+{
+  "registered_utc": "2026-11-28T19:08:51.832589+00:00",
+  "files": {
+    "PROTOCOL.md": "f539eca359006ddbb3c0589a46a1de35367d4d5fcaee13c4d3110d2c5405f00f",
+    "DESIGN_REVIEWS.json": "0919059408bbe01189fb4f92e5ef543ac192da49a151f04224e4d66cf416ec1b",
+    "FABLE_DESIGN.txt": "5432c6d65b4c037ca94bb0aef3b84cdc133da846dc8d09fe2d056a27b6594421",
+    "OPUS_DESIGN.txt": "ea1cc9cd03760722d8ccd99608e038b7521f6ad5da870a8355e26d4b3395e0dc"
+  },
+  "parent_delivery_sha256": "91ed3026934a006f4c93bb77fb9d51ad8c878717c3c62cae960dd3acf8736c19",
+  "parent_files_checked": 119,
+  "role_sha256": "8882d76642cf036830e742aaddddce42fd8860d43b4b45e2f6c56fb2a681fada",
+  "forward_labels_joined": 0,
+  "reserved_years": 0,
+  "scope": "2013-01-01 to 2021-12-20"
+}

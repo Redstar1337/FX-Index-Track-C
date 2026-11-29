@@ -1,0 +1,16 @@
+{
+  "files": {
+    "DESIGN_SEAL.json": "daefd5a3e71a934bfec045e1c3c40d00ee7f43ff7355ff2b2e155f6358f37493",
+    "leg_sources.py": "7f5b4feb26810a9a8d4f0215109917be001e878218ebe8cff5a5179e2cdc1865",
+    "leg_paths.py": "594faadebedf73816f6a0e3592d771f0e00dd2981d2b05fdb3690124f0375c69",
+    "leg_watch.py": "50941e1bbb528a376901b609728a2c304c3a128f65f233ae53832295ce9232d4",
+    "PRIOR_SEAL_EURUSD.json": "be947f6fac9b69f38321d632ed456d5d55bb0a05c0e3278ea45629ff3ed7df0f",
+    "PRIOR_SEAL_GBPUSD.json": "b05cf56bd8ca2e5da1a242291d5746e0381f011a39a924f07d4ad3749cf44fd3",
+    "PRIOR_SEAL_USA500.json": "baf0cf179223ccad0097dafafd5aa93d73047f9f753dd34ee75e39b410eb8f0e",
+    "PRIOR_SEAL_USTech.json": "a961e8166875326a694922ddd397bb0c376c828772c8b15869dc062d32fc5e17"
+  },
+  "new_forward_outcomes_joined": 0,
+  "screened_all_native_closes": true,
+  "version": 2,
+  "utc": "2026-11-29T05:57:17.358536+00:00"
+}

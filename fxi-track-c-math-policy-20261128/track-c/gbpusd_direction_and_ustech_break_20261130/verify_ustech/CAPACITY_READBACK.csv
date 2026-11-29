@@ -1,0 +1,7 @@
+alternative,baseline,shared_issued,alternative_only_issued,baseline_only_issued,alternative_issued_after_baseline_capacity_block,alternative_priced_after_baseline_capacity_block
+common_break,full_break,2160,0,222,0,0
+score,full_break,967,53,1415,53,52
+score,common_break,967,53,1193,53,52
+ordinary,full_break,906,54,1476,54,52
+ordinary,common_break,906,54,1254,54,52
+score,ordinary,922,98,38,3,3

@@ -1,0 +1,25 @@
+{
+  "files": {
+    "PRIOR_USTech_separate.parquet": "31319e594a1e7c6020a94bc91ac1f17483a666d267d37101c97766c03a03622b",
+    "PRIOR_USTech_nearby.parquet": "12824bb1936c2c3700892e7ef457e6e92a35534b4779752b68ed00af21415743",
+    "INPUT_USTech_separate.parquet": "a843ab8307bb13fb8c133010de7d72b7121f32bd31785ca11eea31ff07b7e46b",
+    "INPUT_USTech_nearby.parquet": "55c5e2d307428974b9ed95a780a51fdf1c4f42cbc755417852e68f64874e0642",
+    "COMPAT_USTech.json": "910ee7773a657b0b27243951de86d093915a346e1ad6cfc77ae951c2a66c7a25",
+    "CALENDAR_USTech.csv": "e5393423516ae97389edcd735a694dcec2e57ad476e5c0259d323028d256cb86"
+  },
+  "market": "USTech",
+  "data_code": "52ccfbce7809d079e8e39749045666821ce517714db568423962e352e2ed334b",
+  "rosters": {
+    "separate": {
+      "eligible": 4928,
+      "joint_2018_21": 3859
+    },
+    "nearby": {
+      "eligible": 4928,
+      "joint_2018_21": 3876
+    }
+  },
+  "latest_decoded_normalized_minute": "2021-12-30T13:13:00+00:00",
+  "archive": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+  "utc": "2026-11-28T19:38:03.965796+00:00"
+}

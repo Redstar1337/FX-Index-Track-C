@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "reconstructed_priced_route_payoffs": 153453,
+  "independent_one_position_instructions": 20887,
+  "minute_level_path_probes": 685,
+  "principal_intervals": 16,
+  "primary_critical": 2.731698556917535,
+  "forward_labels_postdate_forecast_lock": true
+}

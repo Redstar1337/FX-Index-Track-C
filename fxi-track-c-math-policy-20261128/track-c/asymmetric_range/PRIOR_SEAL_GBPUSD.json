@@ -1,0 +1,7 @@
+{
+  "file": "PRIOR_GBPUSD.parquet",
+  "sha256": "4ea2573d354ec41e2d91c7a6b0b0ef1ec28895184dad9fa0a6c760344897514b",
+  "max_maturity_ms": 1514549820000,
+  "outcomes": 5216,
+  "data_code": "ee82eff532743d31599449a9668e67589dca74813d7cf7f41b7599ab388e80fd"
+}

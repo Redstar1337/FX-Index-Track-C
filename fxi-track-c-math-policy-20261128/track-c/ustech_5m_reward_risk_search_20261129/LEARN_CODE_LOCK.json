@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-29T16:42:59.897669+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "6771a4649caea0251d016d1a64b5fbfdbe5a7903b2b256b1d36a12ee724fa6b2",
+    "learn/run_learning.py": "2770560beccb201052e7f7cfab6451c2299391515e569e0f44b60e94c42c0ba4",
+    "learn/pooled_model.py": "30e88eb0446f7b1a8f9b5b83210ec872504542ffeef557d520d0999b75d81527",
+    "economics/replay.py": "22be486fea1e2782f5e93fe762b9aeccf391b0d40edab84587a8c18c68a8ca83"
+  },
+  "design_lock_sha256": "6771a4649caea0251d016d1a64b5fbfdbe5a7903b2b256b1d36a12ee724fa6b2",
+  "design_sha256": "dea74442d1a6ac95ca65f3c3242efb83214ae875b7d04486ac94e15902cac9e7"
+}

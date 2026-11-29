@@ -1,0 +1,17 @@
+{
+  "files": {
+    "LABEL_LOCK.json": "1b1fff5882d07bdf65d3beec0b8538c3d602350d7635596009a2bf349966f866",
+    "COVERAGE.csv": "eba5138deb6c3ba53a6f7fca4975b8a7cff4fd6c6167c2361b0329e2b23c1445",
+    "SCORES.csv": "4a189fffaed28c9cab508c0e3dea2e65f337b62a9834b521083e23a6970bbb79",
+    "CALIBRATION.csv": "b57d37aad5baa53316fb4e1e64a3b9fe36b6d845a0ce170effb0f280a0af2161",
+    "CALIBRATION_SUMMARY.csv": "8467e745884843464bf7e3d096ae0267fad36b281acaf74cea6d328ff206c8fd",
+    "COHERENCE.csv": "3bb8c7dbede91a95bb3b3314c8db52115e1ea04cbf210796ae744a635a8db077",
+    "WAVE_MASK_REPLAY.csv": "1dd6ce95afab9c326bcd00b50368bc28c8304780a5b9e10df437719ce10a2c58",
+    "PAIRED_PHYSICAL.csv": "c442d63096674b6c89971c9a6490b41684c6f7c0999f2c746c5d41746d5e72d3",
+    "PAIRED_NATIVE.csv": "97fb334a3642ae7818271a2ababde77eb69cbf5b03dcadcdc5a25567344f38e2"
+  },
+  "forecast_contrasts": 1152,
+  "native_contrasts": 108,
+  "bootstrap_draws": 8192,
+  "utc": "2026-11-29T11:21:28.643886+00:00"
+}

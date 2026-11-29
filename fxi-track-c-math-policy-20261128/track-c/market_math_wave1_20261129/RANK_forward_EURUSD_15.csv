@@ -1,0 +1,6 @@
+market,frame,phase,method,paired_clocks,paired_decided,discordant,correct,wrong,ties,accuracy
+EURUSD,15,forward,full,86831,82723,17374,8821,8393,160,0.512317255669391
+EURUSD,15,forward,price,86831,82723,17374,8194,7717,1463,0.513727408771728
+EURUSD,15,forward,frozen_old_full,86831,82723,17374,8702,8641,31,0.501755496719236
+EURUSD,15,forward,frozen_old_price,86831,82723,17374,8633,8417,324,0.506216185104179
+EURUSD,15,forward,wider_old_stop,86831,82723,17374,8619,8621,134,0.499942442730517

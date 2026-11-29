@@ -1,0 +1,24 @@
+[
+  {
+    "role": "Fable",
+    "run": "20261128-190352-5ea14ae3",
+    "shard": "b",
+    "model": "claude-fable-5",
+    "status": "completed",
+    "file": "FABLE_DESIGN.txt",
+    "sha256": "5432c6d65b4c037ca94bb0aef3b84cdc133da846dc8d09fe2d056a27b6594421",
+    "raw_sha256": "6c738c583e9ca97b886ed4d6075a3a36836cd94b99db05c195f00a162117e31b",
+    "closed_utc": "2026-11-28T19:04:28.0690366Z"
+  },
+  {
+    "role": "Opus",
+    "run": "20261128-190603-01029857",
+    "shard": "a",
+    "model": "claude-opus-5",
+    "status": "completed",
+    "file": "OPUS_DESIGN.txt",
+    "sha256": "ea1cc9cd03760722d8ccd99608e038b7521f6ad5da870a8355e26d4b3395e0dc",
+    "raw_sha256": "fe2b49a3e7f485b33d76a6ed696b7ce7f8bccee9856dde1a718d1284d4b9271d",
+    "closed_utc": "2026-11-28T19:07:07.3342785Z"
+  }
+]

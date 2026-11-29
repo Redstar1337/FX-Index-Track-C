@@ -1,0 +1,235 @@
+{
+  "utc": "2026-11-29T17:42:52.874575+00:00",
+  "source_sha256": "1523e43b8e0dbbf880d7c2f0d7a294372dede313113ccc25b45eabde510eabff",
+  "source_files": {
+    "FORECASTS.parquet": "9ee9c0affe7fea0b4ea7b7c36bee8c6cbd01c8c603ea8c67c73786864cb1207b",
+    "FORWARD_LABELS.parquet": "dc6336508f526a3d109047242775a3dda0702c1d76d90beb910d1044577548b8",
+    "OOF.parquet": "747081c37830ec69293cc847642df0e92963f36bcea3d23d386aa730ead7875c",
+    "ORDERS.parquet": "209f1ff2cb722bece379b9d26c94331bb75952e2012e3511c621ee3a44fee598",
+    "NOMINATIONS.json": "f4b0bebcccffa28661c7990e46fd076d0895987657c0b8fccb4732a683c64a0d",
+    "CANDIDATES.csv": "ba5dae03c2b4a1aa4583c0000c7b93e76d3d71633318e722c6a21177c31a9f74",
+    "FEATURE_SUPPORT.csv": "85854f2f399a6ab67cf3404485b5662d103a34d4331dee2de4c106ed5dc7a4a1",
+    "CALIBRATION_2017_CALLS.parquet": "9ebf6aaa9449f21a25f7e4eeeb7afc626aaa14d8ceb638e1169f6c79a5b6d0ad",
+    "PAIRED_INTERVALS.csv": "4ce0d8f168798ef52e3aa33fbe506db36128f41008c74d2b0d7c78e5c9d901a2",
+    "CASH_LEVELS.csv": "2f7ba6a746cdcb627bc6357a2e5982c31d4b1293f9b0be63b113d877bd69fb63",
+    "PROBABILITY_LEVELS.csv": "1d5b5cba52762096d95a8763f027dff4d185851809946f42cf9814a8899ee69c"
+  },
+  "code_sha256": "53d1b64ee6e164c2abb2f8d3c8b73f93217ee1c20462f5c03bd567516ae21825",
+  "scope": "descriptive readback of already saved development predictions and outcomes",
+  "comparison_to_C": {
+    "A": {
+      "mean_absolute_probability_difference": 0.014971604588360143,
+      "correlation": 0.99784746653941,
+      "same_clock_flags": 24269,
+      "taylor_flags": 24888,
+      "comparator_flags": 24695,
+      "increment_pair_squared": 0.000347172253014823,
+      "increment_alignment": 0.00037139039238942643,
+      "paired_brier_check": 2.421813937460341e-05
+    },
+    "B": {
+      "mean_absolute_probability_difference": 0.004701054746814585,
+      "correlation": 0.9996227485888116,
+      "same_clock_flags": 24695,
+      "taylor_flags": 24888,
+      "comparator_flags": 24806,
+      "increment_pair_squared": 6.130946020888309e-05,
+      "increment_alignment": 2.617067045431877e-05,
+      "paired_brier_check": -3.513878975456428e-05
+    },
+    "D": {
+      "mean_absolute_probability_difference": 0.009756463714903574,
+      "correlation": 0.9989400200573879,
+      "same_clock_flags": 24519,
+      "taylor_flags": 24888,
+      "comparator_flags": 24781,
+      "increment_pair_squared": 0.00017086135490838373,
+      "increment_alignment": 0.0001343604149310595,
+      "paired_brier_check": -3.650093997732443e-05
+    }
+  },
+  "calibration": [
+    {
+      "period": "all",
+      "known": 63978,
+      "issued": 64878,
+      "observed_event_graded_clock": 0.431132576823283,
+      "predicted_all_clock": 0.37814360284145376,
+      "lower_all_clock": 0.42515182342242364,
+      "upper_all_clock": 0.43902401430377014,
+      "predicted_all_equal_date": 0.37818010531059876,
+      "lower_all_equal_date": 0.4249969667379124,
+      "upper_all_equal_date": 0.4406918516096157,
+      "alert_share_clock": 0.38361231850550265,
+      "flagged_fraction_equal_date": 0.3845318311383552
+    },
+    {
+      "period": "2018",
+      "known": 15489,
+      "issued": 15754,
+      "observed_event_graded_clock": 0.4851830331202789,
+      "predicted_all_clock": 0.427755678031333,
+      "lower_all_clock": 0.47702170877237526,
+      "upper_all_clock": 0.49384283356607844,
+      "predicted_all_equal_date": 0.424641352301837,
+      "lower_all_equal_date": 0.4721764916096983,
+      "upper_all_equal_date": 0.49379099133499105,
+      "alert_share_clock": 0.45353561000380854,
+      "flagged_fraction_equal_date": 0.4506824549651534
+    },
+    {
+      "period": "2019",
+      "known": 16058,
+      "issued": 16262,
+      "observed_event_graded_clock": 0.2931249221571802,
+      "predicted_all_clock": 0.27390791323423513,
+      "lower_all_clock": 0.28944779239945884,
+      "upper_all_clock": 0.30199237486164066,
+      "predicted_all_equal_date": 0.2739184548129773,
+      "lower_all_equal_date": 0.2895251668003225,
+      "upper_all_equal_date": 0.3022452058742911,
+      "alert_share_clock": 0.247140573115238,
+      "flagged_fraction_equal_date": 0.2473659194995422
+    },
+    {
+      "period": "2020",
+      "known": 15739,
+      "issued": 16002,
+      "observed_event_graded_clock": 0.5732257449647373,
+      "predicted_all_clock": 0.4698049736858274,
+      "lower_all_clock": 0.5638045244344457,
+      "upper_all_clock": 0.5802399700037495,
+      "predicted_all_equal_date": 0.46959209189439843,
+      "lower_all_equal_date": 0.5638091447444914,
+      "upper_all_equal_date": 0.5813535678686622,
+      "alert_share_clock": 0.5043744531933508,
+      "flagged_fraction_equal_date": 0.5044172739093645
+    },
+    {
+      "period": "2021",
+      "known": 16692,
+      "issued": 16860,
+      "observed_event_graded_clock": 0.3797627606038821,
+      "predicted_all_clock": 0.3453278789742869,
+      "lower_all_clock": 0.37597864768683276,
+      "upper_all_clock": 0.38594306049822064,
+      "predicted_all_equal_date": 0.3473704582224318,
+      "lower_all_equal_date": 0.37851670693617756,
+      "upper_all_equal_date": 0.3896705757557898,
+      "alert_share_clock": 0.33529062870699883,
+      "flagged_fraction_equal_date": 0.33956037480110796
+    }
+  ],
+  "economics": [
+    {
+      "period": "all",
+      "priced": 4275,
+      "gross_midmove_bp_per_trade": 0.6509614958855324,
+      "modeled_cost_bp_per_trade": 1.5159697590418568,
+      "net_bp_per_trade": -0.8650082631563236,
+      "gross_bp_per_scheduled_session": 2.8542157896519496,
+      "cost_bp_per_scheduled_session": 6.646944328106603,
+      "net_bp_per_scheduled_session": -3.79272853845465
+    },
+    {
+      "period": "2018",
+      "priced": 1201,
+      "gross_midmove_bp_per_trade": 0.19372159213146203,
+      "modeled_cost_bp_per_trade": 1.9875058616621197,
+      "net_bp_per_trade": -1.7937842695306565,
+      "gross_bp_per_scheduled_session": 0.9535230825814996,
+      "cost_bp_per_scheduled_session": 9.782764507607402,
+      "net_bp_per_scheduled_session": -8.829241425025895
+    },
+    {
+      "period": "2019",
+      "priced": 717,
+      "gross_midmove_bp_per_trade": 1.0385485887294998,
+      "modeled_cost_bp_per_trade": 1.8316708028675854,
+      "net_bp_per_trade": -0.793122214138085,
+      "gross_bp_per_scheduled_session": 3.039344237220618,
+      "cost_bp_per_scheduled_session": 5.360440676147179,
+      "net_bp_per_scheduled_session": -2.321096438926559
+    },
+    {
+      "period": "2020",
+      "priced": 1368,
+      "gross_midmove_bp_per_trade": 1.2551689550973764,
+      "modeled_cost_bp_per_trade": 1.3357600820185658,
+      "net_bp_per_trade": -0.08059112692118886,
+      "gross_bp_per_scheduled_session": 6.951704982077777,
+      "cost_bp_per_scheduled_session": 7.398055838872056,
+      "net_bp_per_scheduled_session": -0.4463508567942768
+    },
+    {
+      "period": "2021",
+      "priced": 989,
+      "gross_midmove_bp_per_trade": 0.0894745137194165,
+      "modeled_cost_bp_per_trade": 0.9637496685442616,
+      "net_bp_per_trade": -0.8742751548248446,
+      "gross_bp_per_scheduled_session": 0.3702522764372507,
+      "cost_bp_per_scheduled_session": 3.9880687120931997,
+      "net_bp_per_scheduled_session": -3.6178164356559472
+    }
+  ],
+  "nominee_support": [
+    {
+      "group": "BE",
+      "smallest_clock_cell": {
+        "year": 2014,
+        "pattern": "10",
+        "clocks": 1001,
+        "distinct_sessions": 168,
+        "disjoint_windows": 398
+      },
+      "minimum_disjoint_over_all_fold_cells": 398
+    },
+    {
+      "group": "AD",
+      "smallest_clock_cell": {
+        "year": 2014,
+        "pattern": "00",
+        "clocks": 2038,
+        "distinct_sessions": 171,
+        "disjoint_windows": 508
+      },
+      "minimum_disjoint_over_all_fold_cells": 508
+    },
+    {
+      "group": "AE",
+      "smallest_clock_cell": {
+        "year": 2014,
+        "pattern": "10",
+        "clocks": 1758,
+        "distinct_sessions": 168,
+        "disjoint_windows": 539
+      },
+      "minimum_disjoint_over_all_fold_cells": 539
+    },
+    {
+      "group": "ADE",
+      "smallest_clock_cell": {
+        "year": 2014,
+        "pattern": "001",
+        "clocks": 106,
+        "distinct_sessions": 73,
+        "disjoint_windows": 86
+      },
+      "minimum_disjoint_over_all_fold_cells": 86
+    },
+    {
+      "group": "CDF",
+      "smallest_clock_cell": {
+        "year": 2014,
+        "pattern": "001",
+        "clocks": 422,
+        "distinct_sessions": 72,
+        "disjoint_windows": 121
+      },
+      "minimum_disjoint_over_all_fold_cells": 121
+    }
+  ],
+  "source_end": "2021-12-20",
+  "new_fits": 0,
+  "new_market_paths": 0
+}

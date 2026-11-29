@@ -1,0 +1,134 @@
+{
+  "stocked": {
+    "earlier_candidate_keys": 60004,
+    "label_supported_training_keys": 58978,
+    "oof_keys": 46736,
+    "calibration_keys": 34493,
+    "selection_keys": 29296,
+    "calibration_market_roster": [
+      "EURUSD",
+      "GBPUSD",
+      "USA500",
+      "USTech"
+    ],
+    "selection_market_roster": [
+      "EURUSD",
+      "GBPUSD",
+      "USA500",
+      "USTech"
+    ],
+    "calibration_frames": [
+      5,
+      15
+    ],
+    "selection_frames": [
+      5,
+      15
+    ],
+    "calibration_last_maturity": 24980877,
+    "selection_first_t": 24994895,
+    "selection_last_maturity": 25222857,
+    "temperature": {
+      "price_vol": 0.9459925450581331,
+      "momentum_path": 0.9539313258787023,
+      "geometry_time": 0.934957716001152,
+      "additive": 0.8993818193418832,
+      "full": 0.8993364086935779,
+      "minus_trend": 0.8992927401150393,
+      "minus_approach": 0.8993380207200001,
+      "nonlinear": 0.8990639212666603
+    },
+    "best_single": "price_vol",
+    "selection_three_class_brier": {
+      "price_vol": 0.30942134327740584,
+      "momentum_path": 0.31590175593373315,
+      "geometry_time": 0.31490303544656845
+    },
+    "model_footprint": {
+      "additive": {
+        "probability_features": 24,
+        "payoff_features": 24
+      },
+      "full": {
+        "probability_features": 26,
+        "payoff_features": 26
+      },
+      "minus_trend": {
+        "probability_features": 25,
+        "payoff_features": 25
+      },
+      "minus_approach": {
+        "probability_features": 25,
+        "payoff_features": 25
+      },
+      "nonlinear": {
+        "probability_features": 26,
+        "payoff_features": 26
+      }
+    }
+  },
+  "held": {
+    "earlier_candidate_keys": 46182,
+    "label_supported_training_keys": 45864,
+    "oof_keys": 35618,
+    "calibration_keys": 26466,
+    "selection_keys": 23781,
+    "calibration_market_roster": [
+      "EURUSD",
+      "GBPUSD",
+      "USTech"
+    ],
+    "selection_market_roster": [
+      "EURUSD",
+      "GBPUSD",
+      "USTech"
+    ],
+    "calibration_frames": [
+      5
+    ],
+    "selection_frames": [
+      5
+    ],
+    "calibration_last_maturity": 24980877,
+    "selection_first_t": 24994895,
+    "selection_last_maturity": 25222857,
+    "temperature": {
+      "price_vol": 0.9968673390235371,
+      "momentum_path": 0.9923455917050471,
+      "geometry_time": 0.9870692769777801,
+      "additive": 0.9595908041504543,
+      "full": 0.9593133096183142,
+      "minus_trend": 0.9592788360349608,
+      "minus_approach": 0.9596651406460442,
+      "nonlinear": 0.9671963505689523
+    },
+    "best_single": "price_vol",
+    "selection_three_class_brier": {
+      "price_vol": 0.3035246506556291,
+      "momentum_path": 0.3071869232415016,
+      "geometry_time": 0.30598169857673807
+    },
+    "model_footprint": {
+      "additive": {
+        "probability_features": 24,
+        "payoff_features": 24
+      },
+      "full": {
+        "probability_features": 26,
+        "payoff_features": 26
+      },
+      "minus_trend": {
+        "probability_features": 25,
+        "payoff_features": 25
+      },
+      "minus_approach": {
+        "probability_features": 25,
+        "payoff_features": 25
+      },
+      "nonlinear": {
+        "probability_features": 26,
+        "payoff_features": 26
+      }
+    }
+  }
+}

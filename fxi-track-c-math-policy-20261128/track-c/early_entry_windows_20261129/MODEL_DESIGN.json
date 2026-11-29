@@ -1,0 +1,21 @@
+{
+  "files": {
+    "INPUTS.json": "6ac9207ef40d0adeb2d6342db0a6ab5bf9b7e0e63c0804a42e10e14ae448fcd3",
+    "DESIGN_DECISIONS.md": "c77df9f372d4225d773e97970e2181d512964256a107f6e60d1ab3fcc5c5d106",
+    "REVIEW_DESIGN.json": "b9e6fdfd5c4773da3f25f61a930fb060fe54855e1994ef99da31467e6d6a5388",
+    "OPUS_DESIGN.txt": "dfb0fd94eedb5956e7f841b5abacd92d9357565e80a61bea933c0dcb591c8686",
+    "models.py": "28cc1bd7a30a4e00f1b11ff86201f624d6c6b53f615650247e2274c095a7693d",
+    "windows.py": "71af7ce7e1e6fb5c29eb4515f8dea00f4b2109110ace8d645309ce83d0b25dba"
+  },
+  "knobs": {
+    "max_iter": 40,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 80,
+    "learning_rate": 0.055,
+    "l2_regularization": 5.0,
+    "early_stopping": false,
+    "random_state": 291129
+  },
+  "forward_outcomes_joined": 0,
+  "utc": "2026-11-29T07:38:28.082527+00:00"
+}

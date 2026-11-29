@@ -1,0 +1,122 @@
+{
+  "EURUSD_5": {
+    "decision_ms": 1514977200000,
+    "mid": 1.20178,
+    "symmetric_bps": 8.043315472378358,
+    "upper_bps": 7.693185057857814,
+    "lower_bps": 8.393445886898903,
+    "terminal_down_tie_up": [
+      0.47228848584553784,
+      0.0038975152786103473,
+      0.5238139988758518
+    ],
+    "expected_long_net_bps": -1.1717848670474482,
+    "expected_short_net_bps": -1.493921201243022,
+    "action": 0
+  },
+  "EURUSD_15": {
+    "decision_ms": 1514977200000,
+    "mid": 1.20178,
+    "symmetric_bps": 7.933696480845454,
+    "upper_bps": 7.692217610007706,
+    "lower_bps": 8.175175351683203,
+    "terminal_down_tie_up": [
+      0.41174528910321406,
+      0.004140873420250115,
+      0.5841138374765357
+    ],
+    "expected_long_net_bps": -0.7450912297173143,
+    "expected_short_net_bps": -1.9206859179673088,
+    "action": 0
+  },
+  "GBPUSD_5": {
+    "decision_ms": 1514977200000,
+    "mid": 1.357575,
+    "symmetric_bps": 7.852123702191526,
+    "upper_bps": 7.8084151654263145,
+    "lower_bps": 7.8958322389567375,
+    "terminal_down_tie_up": [
+      0.4158240147736257,
+      0.004735809683157303,
+      0.5794401755432171
+    ],
+    "expected_long_net_bps": -0.9459958398688675,
+    "expected_short_net_bps": -2.085370447450097,
+    "action": 0
+  },
+  "GBPUSD_15": {
+    "decision_ms": 1514977200000,
+    "mid": 1.357575,
+    "symmetric_bps": 7.305269826155212,
+    "upper_bps": 7.324649928412073,
+    "lower_bps": 7.28588972389835,
+    "terminal_down_tie_up": [
+      0.4635636461522801,
+      0.003430455949263163,
+      0.5330058978984568
+    ],
+    "expected_long_net_bps": -1.144296947778018,
+    "expected_short_net_bps": -1.8870290555249867,
+    "action": 0
+  },
+  "USA500_5": {
+    "decision_ms": 1515433500000,
+    "mid": 2743.6145,
+    "symmetric_bps": 4.56358524492992,
+    "upper_bps": 5.172529725060319,
+    "lower_bps": 3.9546407647995205,
+    "terminal_down_tie_up": [
+      0.39080468657334655,
+      0.00028876696505919725,
+      0.6089065464615943
+    ],
+    "expected_long_net_bps": -3.9035412817299937,
+    "expected_short_net_bps": -3.3422979328331905,
+    "action": 0
+  },
+  "USA500_15": {
+    "decision_ms": 1515433500000,
+    "mid": 2743.6145,
+    "symmetric_bps": 4.2426325190290655,
+    "upper_bps": 4.206152317473939,
+    "lower_bps": 4.279112720584192,
+    "terminal_down_tie_up": [
+      0.4539717639804428,
+      0.0003009328919650918,
+      0.5457273031275921
+    ],
+    "expected_long_net_bps": -3.6912326848338313,
+    "expected_short_net_bps": -3.554664574769778,
+    "action": 0
+  },
+  "USTech_5": {
+    "decision_ms": 1514915100000,
+    "mid": 6491.1,
+    "symmetric_bps": 6.851730686673421,
+    "upper_bps": 6.5715445530846495,
+    "lower_bps": 7.131916820262194,
+    "terminal_down_tie_up": [
+      0.43196728376281374,
+      0.0002585983966899405,
+      0.5677741178404963
+    ],
+    "expected_long_net_bps": -2.036027118357019,
+    "expected_short_net_bps": -2.15433266112235,
+    "action": 0
+  },
+  "USTech_15": {
+    "decision_ms": 1514915100000,
+    "mid": 6491.1,
+    "symmetric_bps": 6.867508286531436,
+    "upper_bps": 7.082018635137508,
+    "lower_bps": 6.652997937925364,
+    "terminal_down_tie_up": [
+      0.47679224619173455,
+      0.000258732212160414,
+      0.522949021596105
+    ],
+    "expected_long_net_bps": -1.9016095548675214,
+    "expected_short_net_bps": -2.288765756493512,
+    "action": 0
+  }
+}

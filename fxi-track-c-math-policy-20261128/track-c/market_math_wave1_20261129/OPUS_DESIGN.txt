@@ -1,0 +1,41 @@
+Read all four. Nothing written, no runs. Column semantics for `a`/`ex` are inferred from use (`ex[1]` carries sign-negated prices so "greater = favorable" holds on both sides; cols 2/5 = possible-contact extremes, 3/4 = certain-contact, 0 = opening, 1 = close, 6 = aggressive fill) — the four issues below don't depend on that inference except where noted.
+
+---
+
+## 1. The registered purge is shorter than the feature lookback, and no purge is implemented
+
+`market_io.py:12-14` is the only split that exists: `prior` = `year<=2017`, `forward` = `year>=2018`. The protocol's "fit through the ten-business-day purge in 2016, rehearse on purged 2017" has no realization here — 2016 and 2017 land in one undifferentiated `PRIOR_*` table, and the purge is left to an unspecified consumer.
+
+Worse, 10 business days is too narrow for the features actually built. `rulers.py:24` builds `adr20` over 20 prior sessions and `extra_day` consumes it (`paths.py:140`, `r[8]=span/d20`); `awr14` (`rulers.py:31`) reaches 14 weeks. And `market_io.py:26` carries ZeroLag EMA state across contiguous sessions, so `macd`/`flag20` at the start of any scored year depend on state seeded in the prior year with geometric (unbounded) memory. A 10-day gap leaves the rehearsal rows sharing ruler and oscillator inputs with the fit rows.
+
+**Fix:** set the purge from the longest realized lookback (≥20 sessions for `adr20`, and either re-seed the oscillator at each boundary or exclude the first ~3×24 bars after a seed); emit explicit `split` labels from `market_io.run` rather than leaving the 2016/2017 boundary to the consumer; register the purge width as `max(lookback)` so adding a longer ruler forces it to widen.
+
+## 2. The cost-stressed net is a reprice of the unstressed path, not a stressed policy
+
+`paths.py:74`: `r[9]=cash(ep+stress,val-stress,sd,rate,fee)` reuses the unstressed `val`, the unstressed `release` minute, and the barriers `up`/`down` derived from the unstressed `ep` (`paths.py:64`). One more increment per side moves the liquidation-side price, so under stress the adverse barrier is reached sooner and more often and the favorable one later and less often — `r[9]` cannot represent any of that. It is systematically optimistic, and it gates a formal trading lead ("positive cost-stressed net").
+
+Order of magnitude on EURUSD: `d = 0.20×ADR ≈ 14 pips ≈ 12.7 bps`, so the reprice term is ~0.18 bps while a 1-pip stop shift is ~7% relative on the stop leg — roughly 3pp of hit-identity reallocation across a ~25 bps swing, ~0.9 bps. The omitted effect is several times the one modelled. It also hides the degenerate rows: when `d` falls below the stressed spread, `x[start,0] <= down` fires at the fill minute itself (instant adverse-first), which the reprice path can never show.
+
+**Fix:** re-derive `up`/`down` from `ep+stress` and re-run `first_mask`/`monitored` against stress-shifted liquidation columns into `stress_mask`/`stress_release`/`stress_net`; keep `r[9]` only as a labelled cost-only diagnostic.
+
+## 3. No row records its realized horizon, so "no hit" is not comparable across rows
+
+`paths.py:50`: `end=min(t+60,flat)`, and `min(t+15,flat)`/`min(t+30,flat)` at `:67-68`. The cap is intended, but nothing in `YCOL` records that it bit or how hard. For `fr=5` the last ~12 decision points of every session are truncated, and those rows get a mechanically inflated no-hit bit (`first_mask` returns `mask|4` at `paths.py:16`). Remaining horizon is therefore an unobserved, strongly predictive, time-of-day-correlated confound in #1, #6 and in #4's "common deadline" (`paths.py:70`), and `since_open_complete` is about the prefix, not the remainder. The #6 diffusion baseline is explicitly finite-horizon — it needs the true remaining time, not 60.
+
+Related encoding hazard in the same block: `range25` is `3.0` for "unknown" when `paths.py:54` runs, but stays `NaN` when `:53` short-circuits on missing `adr`. Two unknown codes for one column; `dropna()` and `==3` each silently select a different population.
+
+**Fix:** add `horizon_len = end-start+1` (and `truncated`) to `YCOL`, pass it to the #6 baseline, score full-horizon rows as primary with truncated rows reported separately; use one sentinel for unknown.
+
+## 4. Ruler NaN propagation is silent and every tripwire is NaN-blind
+
+`rulers.py:24` uses `rolling(k)` at default `min_periods=k`, so one unqualified session nulls ADR for the next `k` sessions; `rulers.py:28` sets `complete` via `("ok","all")`, so one non-admitted session nulls a whole week, and `:31`'s `rolling(14)` then nulls `awr14` for 14 further weeks. With US holidays roughly every six weeks, `awr14` can collapse to near-all-NaN. Null `adr` silently voids every label row (`paths.py:53` `continue`) and the ADR-normalized features (`paths.py:135,139`).
+
+None of the guards catch this: `rulers.py:23/25/38` all pass `equal_nan=True` with no non-null count, so NaN-vs-NaN compares clean against the sealed handoff; `market_io.py:42` checks only duplicates and `year<2022`. The attrition is regime-correlated (holidays, half-days, outages), so it is selection, not noise.
+
+Separately, the USTech candidate branch looks inert: `rulers.py:20-21` substitutes `candidate_bid_*_ticks`, then `:22` masks with `.where(width.notna())` while `width` stays `cash_range_h1_m1_qualified` — if the candidate exists because the qualified range is missing, the substituted high/low are immediately nulled; if the qualified range is present, `use` changes nothing. Either way `prior_hi`/`prior_lo` coverage for #20 on the primary index market is not what the branch suggests.
+
+**Fix:** assert per-year non-null counts and coverage fractions for `adr{10,14,20}`, `awr14`, `prior_hi/lo` against registered minima; decide `min_periods` explicitly rather than inheriting it; emit a dropped-row ledger from `market_io.run` into the seal; resolve whether the candidate path should also supply `width`.
+
+---
+
+**Also noted, below the cut.** (a) #20's zone is one-sided in code — `paths.py:144` admits `0<=dist<=.05` and `:143` sets `outside` only on `dist>.05`, whereas the protocol freezes "a zone of 0.05 prior ADR **around**" the level; overshoot arrivals are dropped, which pre-selects non-penetrating approaches and biases away/through/neither. (b) `paths.py:141`'s `run<4` admits a visit on a ZeroLag MACD re-seeded four bars earlier, where `oscillator` sets all four EMAs to price (MACD ≡ 0 at `paths.py:95`), so `flag20` can be pure warm-up transient. (c) `first_mask` tests missingness only on col 0; a bar with a finite opening and NaN extremes makes every comparison at `:17-19` False and is recorded as a *confirmed* no-contact minute — worth either an upstream guarantee that unknown extremes arrive as ±inf, or an explicit per-bar finiteness check. (d) The pooled daily study has no code in these files, and as specified it lacks a size-matched control: a pooled fit sees `N_markets × T` rows against the local fit's `T`, so any interval-score gain is confoundable with sample size — "balance markets and local dates" equalizes weight, not count. Add a local fit at pooled row count (or a pooled fit downsampled to local count) and a market-label-shuffled pooled control, and normalize the 80% interval score per market before "aggregate per date, then by market", otherwise the wide-range market dominates each date's average.

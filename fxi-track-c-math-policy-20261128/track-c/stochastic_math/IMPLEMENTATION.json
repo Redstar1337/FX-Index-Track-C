@@ -1,0 +1,18 @@
+{
+  "files": {
+    "history.py": "19eee3e3123a391764ec372e3c9e7b39b488bc042925b67f7d27d01564b170d4",
+    "estimate.py": "cb09360f6fc7142273a5ca9a0d2ca46a3375d45edbd832a369821fdbc8881a5e",
+    "scoring.py": "07fa66502757c2dd776e08da5aa2ff4907a59c7674f9e8f5f62a26ae31c241f1",
+    "REGISTRATION.json": "e3a9d113bbeeccc8ae242bdf70bd2b2ed3736fef65960a676ab7313b2d60dd07",
+    "INPUT_EURUSD.json": "72fb67a6c5156468601925acf7d8631503eb6bb1a5fbcfe5de424dd846cf2716",
+    "PRIOR_EURUSD.json": "0d1b1fbfcb59d7567eab10b6190b5fbf2b11055ededd5826b221c34848732fed",
+    "INPUT_GBPUSD.json": "dc2267d7a7e7f545ee82085dd280b5aba1b1ab683dced7f14e9320bcf50cf16a",
+    "PRIOR_GBPUSD.json": "d15baec3c6e925c2ec294e5199d2b917b5b134fc0a0a5d1ff5bcf13a9a18fa34",
+    "INPUT_USA500.json": "5cf21158c321144b20ef9cfec2a266388ad648a5f0271fc4eea6bf5ba1b795f3",
+    "PRIOR_USA500.json": "d32ae7eeb2b111eee078e2b1dfce023ec674d643a59409b5d5e7b047f770cf16",
+    "INPUT_USTech.json": "06a6378373d23aec74a8295b6500561f53d20631402dac842f81daf9f3ea49f0",
+    "PRIOR_USTech.json": "ec00497cfd0bbdabd8ebf94346c6bdf1bfe86c4a037df8718d1ea4af19e51438"
+  },
+  "forward_labels_joined": 0,
+  "utc": "2026-11-28T19:14:48.913092+00:00"
+}

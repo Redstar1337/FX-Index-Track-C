@@ -1,0 +1,21 @@
+{
+  "file": "E:\\Python 3.12\\gptpro_targeted_fxi_track_c_20_deep_review_20261129.zip",
+  "zip_sha256": "45c6ae31d02b4510d2237fe67f423db844d85e90554b956dd9aee416a10e6e3d",
+  "manifest_sha256": "ebad45701b6ff8264e07fd33ca8ab8aa7ac5050b12eed19d77999aa23ab24a19",
+  "source_sha256": "75435827524ff91227a0f34a7b68104787eb277c75c33a303ba1273674ade498",
+  "entry_count": 438,
+  "bytes": 9148016,
+  "uncompressed_evidence_bytes": 40414598,
+  "largest_path": 75,
+  "numbered_studies": 20,
+  "protocols": 20,
+  "reports": 20,
+  "supplements": [
+    "physical_capacity_review",
+    "event_calendar_review",
+    "stack_solver_review",
+    "native_timing"
+  ],
+  "source_repo_head": "10e4cf1c032222a519db8f633043fbed235f8baf",
+  "investment_or_market_runs": 0
+}

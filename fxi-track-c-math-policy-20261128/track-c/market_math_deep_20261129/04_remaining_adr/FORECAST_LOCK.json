@@ -1,0 +1,28 @@
+{
+  "files": {
+    "ISSUED_EURUSD_5.json": "425a93d6c92e5127dfc3986b04b691179f7df6ec6be37c822ec31e7788f5c048",
+    "MODEL_EURUSD_5.joblib": "328252a6ea6b843c693479dc1db4a16ace48fa012549f3bb7b34c4d2ed8d01dc",
+    "ISSUED_EURUSD_5.parquet": "685d631a7252471ac9dfefdf798e2aef70832a0f41aed68dda4c43db32f7e3ab",
+    "GATE_EURUSD_5.csv": "25384c5d7785890a6e35112a27f15af82b5ced1aee45c39486d76fe1ec634d19",
+    "ISSUED_EURUSD_15.json": "0207000b66d70097a75ef099437af6eab661f67412b56cae634bb45a243f149b",
+    "MODEL_EURUSD_15.joblib": "bfa456c2297071186a145d67520ac667b2c7f8236428a70b4cbbcf989eb30184",
+    "ISSUED_EURUSD_15.parquet": "d4411b19de5aa60b93eb3b69b49fe1209a3600c578c636892cd75869e9c6ddfd",
+    "GATE_EURUSD_15.csv": "d651a14f3a6484e55e2cd4766d2627f33efeef239b78c4d4b2232c176ac9fab0",
+    "TRANSFER_EURUSD_5.parquet": "bd6a2e38365856d4a8cc2244bb89cc585de15c50f0f6d9ac2ba6353b695e0b0c",
+    "ISSUED_USTech_5.json": "2822050ac154037ffd3859e86b645744cfed53f560cb0117563ac322234e7cbe",
+    "MODEL_USTech_5.joblib": "dc8220a2d76b3f25aeba4424ba288038b4fc4c87a7b63a2b8d38dfb652be3f6f",
+    "ISSUED_USTech_5.parquet": "46f26ad69c7a23ed9e1fa395458122ba725f2700da58a2fc269572c232fac5a4",
+    "GATE_USTech_5.csv": "e9f2c0e82524f0a1f12764519b52e6cac6b90febf8ce90654aaceef5f4df8661",
+    "ISSUED_USTech_15.json": "f5f5eea308657af03c559844d48608e0c8bd6517778ee5e08080da8750badd92",
+    "MODEL_USTech_15.joblib": "078e807238fbeba4a78efca4e0f5079174236c77027e043d2130db8f9b232bbe",
+    "ISSUED_USTech_15.parquet": "279ed1f5a1dfb6d1691315153023e9d3bb0052559ee4ac889b609c75d9c404ec",
+    "GATE_USTech_15.csv": "fbf06c3dbe6e0fb7d5b2a96fe11ad04826fa8cb88ec489ce039b783a05d28aa3",
+    "TRANSFER_USTech_5.parquet": "1722e7a1019ba161d55054916107a43ed29dfc030413bdfb821558cdd4c2adfe",
+    "REGISTRATION.json": "764bf3422c688713111e7cabe94fa03cb2b97e02fe6bc1c14738ba86e6d2bf28",
+    "score_remaining.py": "f338d502a7620e35b314dfbe86f70de11ff6b3dbf760a7af1905506eb2666da9"
+  },
+  "forward_labels_joined": 0,
+  "last_session": "2021-12-20",
+  "reserve": "2022-01-01",
+  "utc": "2026-11-29T10:53:15.228177+00:00"
+}

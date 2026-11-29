@@ -1,0 +1,29 @@
+[
+  {
+    "band": "all_states",
+    "base": "anchor",
+    "gain": -0.010611929021751962,
+    "issued": 1016,
+    "known": 1001,
+    "test": "all_state",
+    "worst": -0.011729100518472462
+  },
+  {
+    "band": "prior_active_c",
+    "base": "ordinary",
+    "gain": 0.0028192244509268804,
+    "issued": 70,
+    "known": 68,
+    "test": "native",
+    "worst": 0.0026888533837831907
+  },
+  {
+    "band": "prior_active_c",
+    "base": "shifted",
+    "gain": -0.0006999885752065132,
+    "issued": 70,
+    "known": 68,
+    "test": "native",
+    "worst": -0.0008452607834722901
+  }
+]

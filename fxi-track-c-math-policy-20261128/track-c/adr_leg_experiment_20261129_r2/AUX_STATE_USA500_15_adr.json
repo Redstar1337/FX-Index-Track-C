@@ -1,0 +1,7 @@
+{
+  "state": "insufficient earlier ADR/OOF dates",
+  "earlier_rows": {
+    "2015": 181
+  },
+  "supported_forward": 650
+}

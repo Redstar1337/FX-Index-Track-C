@@ -1,0 +1,54 @@
+{
+  "raw_price_and_full_engine_replays": [
+    {
+      "active_guide": false,
+      "key": "EURUSD_5_17535_845|primary",
+      "native_bars": 24,
+      "result_sha256": "c8c2cbb5150a146b1ee4238738b6616456ac240e97cf76b0b6ee30e82316064d"
+    },
+    {
+      "active_guide": true,
+      "key": "EURUSD_5_17756_625|primary",
+      "native_bars": 24,
+      "result_sha256": "b9752f7c60d9f0171e614ce87c9bdbc302b9e58564b37e0e9a73abc232667371"
+    },
+    {
+      "active_guide": false,
+      "key": "EURUSD_15_17536_945|primary",
+      "native_bars": 24,
+      "result_sha256": "93643625be2487d7cbcd243181d010c172c2d5b0e0847102eb1b3c510282a00c"
+    },
+    {
+      "active_guide": true,
+      "key": "EURUSD_15_17583_810|primary",
+      "native_bars": 24,
+      "result_sha256": "8f12bd5068cd1543c1a76ee6e0481192170dfb9cfb28d0a508dbd1d697886bfc"
+    },
+    {
+      "active_guide": false,
+      "key": "USTech_5_17555_325|primary",
+      "native_bars": 24,
+      "result_sha256": "7fa6a85b3a6b604a6fcfe70e65f84e9e16cd0ac44f29a708a8d41c2bef3f3003"
+    },
+    {
+      "active_guide": true,
+      "key": "USTech_5_17563_200|primary",
+      "native_bars": 24,
+      "result_sha256": "ac695a6702477f86f6adfa0a2a30b6313f7246333469c4808d6080cae7d72ee3"
+    },
+    {
+      "active_guide": false,
+      "key": "USTech_15_17553_255|primary",
+      "native_bars": 24,
+      "result_sha256": "c7e031e8a36aa79d3be11ffeeff044d31836bbfce7ac996c9310b082f7d26972"
+    },
+    {
+      "active_guide": true,
+      "key": "USTech_15_17856_90|primary",
+      "native_bars": 24,
+      "result_sha256": "f8c041e45c26615a8e4c4eff67306154b3be5aa6cc9a4d271c79ba807954517e"
+    }
+  ],
+  "registered_prefix_jobs": 1148,
+  "sha256_verified_source_files": 53
+}

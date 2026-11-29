@@ -1,0 +1,13 @@
+{
+  "files": {
+    "FIT_USTech.json": "0d9919de887a0ee92e4c729fea2006e1ef3bec97c74d8bad74c12c3918889162",
+    "FIT_USTech.joblib": "bbd63d852c87f1671e7cedf24d8c0da38f959dccd5c849ef4b533fc4b852b920",
+    "CALLS_USTech_5.parquet": "b91c8368fb491e67accae3b5942cf6467bb36b71e6b57417ffe30577524beb62",
+    "PARTICIPATION_USTech_5.csv": "5067167726aaa4b9f94fc5e226410e603255c4a017333c246971ee895b6132ad",
+    "CALLS_USTech_15.parquet": "57af04dcdafd0cd0f76b16c786c2d92db410508048187aba9e44b0dcad037e2d",
+    "PARTICIPATION_USTech_15.csv": "40cdd51dfe225be18f39987c236216f3e562a41a63ab004ea3d249597bd4a04b"
+  },
+  "models_from_frame": 5,
+  "forward_outcomes_joined": 0,
+  "utc": "2026-11-29T07:38:37.817414+00:00"
+}

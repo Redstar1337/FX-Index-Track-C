@@ -1,0 +1,64 @@
+{
+  "cal": {
+    "eligible": 241,
+    "eligible_scored_history": 241,
+    "finite": 241,
+    "last_maturity": 25222860,
+    "qualified_dates": 241
+  },
+  "cal_calibration": {
+    "ewma": {
+      "cal_actual_coverage": 0.8008298755186722,
+      "cal_avg_width": 235.6022660441982
+    },
+    "har": {
+      "cal_actual_coverage": 0.7966804979253111,
+      "cal_avg_width": 231.9276263301634
+    },
+    "har_context": {
+      "cal_actual_coverage": 0.7925311203319502,
+      "cal_avg_width": 231.6366553441974
+    },
+    "stock_leave_one_out": {
+      "cal_actual_coverage": 0.8008298755186722,
+      "cal_avg_width": 126.52234247925671
+    },
+    "stock_local_matched": {
+      "cal_actual_coverage": 0.7966804979253111,
+      "cal_avg_width": 253.5125943419642
+    },
+    "stock_pooled": {
+      "cal_actual_coverage": 0.8008298755186722,
+      "cal_avg_width": 161.0857109330757
+    },
+    "tree": {
+      "cal_actual_coverage": 0.8008298755186722,
+      "cal_avg_width": 229.1939772874262
+    },
+    "tree_context": {
+      "cal_actual_coverage": 0.7966804979253111,
+      "cal_avg_width": 233.375097641183
+    },
+    "tree_path": {
+      "cal_actual_coverage": 0.7966804979253111,
+      "cal_avg_width": 228.8293259912444
+    }
+  },
+  "evaluation_core": 755,
+  "evaluation_eligible": 755,
+  "fit": {
+    "eligible": 998,
+    "eligible_scored_history": 994,
+    "finite": 998,
+    "last_maturity": 24698700,
+    "qualified_dates": 994
+  },
+  "fitted": true,
+  "regime_terciles": [
+    173.49391507896001,
+    206.69168898130874
+  ],
+  "stock_matched_cal_days": 241,
+  "stock_matched_feature_days": 755,
+  "stock_matched_fit_days": 994
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "control": "best_single",
+    "frame": 5,
+    "gain": 0.011510845889108874,
+    "high": 0.0167469157120417,
+    "low": 0.006274776066176,
+    "market": "USTech",
+    "rows": 69148,
+    "scope": "stocked",
+    "test": "additive"
+  },
+  {
+    "control": "additive",
+    "frame": 5,
+    "gain": -0.00011869805839812669,
+    "high": 2.62437663624996e-05,
+    "low": -0.0002636398831587,
+    "market": "USTech",
+    "rows": 69148,
+    "scope": "stocked",
+    "test": "full"
+  },
+  {
+    "control": "best_single",
+    "frame": 15,
+    "gain": 0.011203146912321946,
+    "high": 0.0187132704859535,
+    "low": 0.0036930233386903,
+    "market": "USTech",
+    "rows": 22375,
+    "scope": "stocked",
+    "test": "additive"
+  },
+  {
+    "control": "additive",
+    "frame": 15,
+    "gain": -0.0001100529204697618,
+    "high": 8.5628535319625e-05,
+    "low": -0.0003057343762591,
+    "market": "USTech",
+    "rows": 22375,
+    "scope": "stocked",
+    "test": "full"
+  },
+  {
+    "control": "best_single",
+    "frame": 15,
+    "gain": 0.001037758069596623,
+    "high": 0.0015886073342612,
+    "low": 0.0004869088049319,
+    "market": "EURUSD",
+    "rows": 23058,
+    "scope": "held",
+    "test": "additive"
+  },
+  {
+    "control": "additive",
+    "frame": 15,
+    "gain": 3.139940860035819e-05,
+    "high": 0.0001070297461925,
+    "low": -4.42309289917912e-05,
+    "market": "EURUSD",
+    "rows": 23058,
+    "scope": "held",
+    "test": "full"
+  },
+  {
+    "control": "best_single",
+    "frame": 15,
+    "gain": 0.0035692745522351186,
+    "high": 0.0080273910922286,
+    "low": -0.0008888419877583,
+    "market": "USA500",
+    "rows": 20912,
+    "scope": "held",
+    "test": "additive"
+  },
+  {
+    "control": "additive",
+    "frame": 15,
+    "gain": 7.746192598160904e-05,
+    "high": 0.0003774461087019,
+    "low": -0.0002225222567386,
+    "market": "USA500",
+    "rows": 20912,
+    "scope": "held",
+    "test": "full"
+  }
+]

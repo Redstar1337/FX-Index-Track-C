@@ -1,0 +1,12 @@
+{
+  "files": {
+    "longer.py": "2e8d62da3303e0237ff45e3dcadb449b9f2419239e3318afa422939b021e0167",
+    "FOLLOWUP_DESIGN.md": "bd9fa9d07695388f50840bfb039ef2aae12f7af38d36a858b2bd378a6d91557a",
+    "SWING_CALLS.parquet": "cb899af8b15ff5b47cb955c4baa1eb1375c87774fbae509a6b49ded763a4a8d4",
+    "WEEKLY_CALLS.parquet": "e989655306a54e3a8cd915fe1a3f0e075063c7c3b56ff8b4af230994412f705e",
+    "LONGER_TRAIN.csv": "9473834a9a184121dae42dee6670370763694a6ee2dd1594e76d02dd60aad030",
+    "LONGER_MODELS.joblib": "01deace4df142f07d5d9707fc3acd64e30b76425500f4288d70ef3909eae94c5"
+  },
+  "new_forward_labels_joined": 0,
+  "utc": "2026-11-29T09:54:53.209570+00:00"
+}

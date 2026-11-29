@@ -1,0 +1,34 @@
+[
+  {
+    "attempts": 191,
+    "breakeven_unobserved_bps_per_night": 1.7467975679580376,
+    "market": "EURUSD",
+    "nights": 680.0,
+    "observed_increment_bps": 1187.8223462114656,
+    "resolved": 166
+  },
+  {
+    "attempts": 158,
+    "breakeven_unobserved_bps_per_night": 2.923081069749906,
+    "market": "GBPUSD",
+    "nights": 455.0,
+    "observed_increment_bps": 1330.0018867362073,
+    "resolved": 113
+  },
+  {
+    "attempts": 159,
+    "breakeven_unobserved_bps_per_night": 3.9002720802306916,
+    "market": "USA500",
+    "nights": 632.0,
+    "observed_increment_bps": 2464.971954705797,
+    "resolved": 147
+  },
+  {
+    "attempts": 155,
+    "breakeven_unobserved_bps_per_night": 5.427284941422183,
+    "market": "USTech",
+    "nights": 623.0,
+    "observed_increment_bps": 3381.1985185060203,
+    "resolved": 145
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-29T17:23:29.703107+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "c606fa1b7aec646d8dad6415fdcbdc55087b799ca5c6d2bedd2746893f0dfc36",
+    "METHOD_LOCK.json": "f7b4f9a68ac52428897345757ca072a8dcadcc7a858d49963024062982053f7c",
+    "FORECAST_LOCK.json": "4cd3410e52291e8f94ab1888bdccbcc611c1e4ad4df7cadf443d7274c62806ba",
+    "grade.py": "548ae96cac37127bd019ac6faa98e919759e461918d7edfbd0280bd98606c169"
+  },
+  "forward_outcomes_constructed": 0,
+  "main_metric": "adverse binary Brier, joint vs A B D",
+  "block_draws": 8192,
+  "seed": 291129
+}

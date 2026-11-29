@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-29T17:23:40.759137+00:00",
+  "files": {
+    "labels.py": "534373e58e3b9db86639119fa6eb81ae81deafff679980c79220f85e6defff48",
+    "FORWARD_LABELS.parquet": "dc6336508f526a3d109047242775a3dda0702c1d76d90beb910d1044577548b8",
+    "PREFIX_LOCK.json": "2df2abd090b4c3eb0745d1fd3e566caab24c11c73fbe2dece0bd3af73561f66c",
+    "FORECAST_LOCK.json": "4cd3410e52291e8f94ab1888bdccbcc611c1e4ad4df7cadf443d7274c62806ba"
+  },
+  "dates": [
+    "2018-01-02",
+    "2021-12-20"
+  ],
+  "resolved": 68233,
+  "scheduled": 69225,
+  "raw_date_sources_match": true,
+  "integer_threshold_divisor": 400,
+  "constructed_cases": 8
+}

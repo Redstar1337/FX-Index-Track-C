@@ -1,0 +1,10 @@
+{
+  "files": {
+    "euler_run.py": "a5a62ec7afddef901c31dc1cc043199bf15e693ebbe383a00c25ceabb1f02c9a",
+    "EULER_REGISTRATION.json": "881edac3b77212614872f36b89cb0c953216fd79ea76a1ca8c695cd7da7223ea"
+  },
+  "reason": "The inherited session-bar builder requires an eligible column. The input file already contains only eligible rows. Their exact identity and order are now checked against the sealed parent roster.",
+  "initial_error": "AttributeError: 'DataFrame' object has no attribute 'eligible'",
+  "new_calls_written": 0,
+  "utc": "2026-11-28T19:27:23.732777+00:00"
+}

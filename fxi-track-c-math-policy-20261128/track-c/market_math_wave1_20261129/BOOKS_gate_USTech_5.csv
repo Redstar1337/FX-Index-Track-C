@@ -1,0 +1,5 @@
+market,frame,phase,policy,eligible,own_intents,instructions,priced,unknown,priced_win_rate,known_net_per_day,stress_per_day,mid_per_day,sided_per_day,exact_positive_days,exact_negative_days,cash_days,unknown_days,net_bps_per_priced,active_weeks
+USTech,5,gate,full,238,0,0,0,0,,0,0,0,0,0,0,238,0,,0
+USTech,5,gate,price,238,0,0,0,0,,0,0,0,0,0,0,238,0,,0
+USTech,5,gate,coin,238,0,0,0,0,,0,0,0,0,0,0,238,0,,0
+USTech,5,gate,old_frozen,238,32,27,27,0,0.333333333333333,-1.04268339749319,-1.0909230879315,-0.780146253648743,-0.924927766798253,3,9,226,0,-9.19106105938439,8

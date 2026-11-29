@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "adr_leg_experiment_20261129_r2/CALL_USTech_5.parquet": "9cae9a74e1a7286ca11b13f7c1864b9b31223f19f67fc514e64b12fdf25f744e",
+    "adr_leg_experiment_20261129_r2/DELIVERY.json": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+    "adr_leg_experiment_20261129_r2/ECONOMICS.csv": "cb60196fb45d0a703cba1836a55b86d82f90fbab425f63faa14f41ea923f68d4",
+    "adr_leg_experiment_20261129_r2/FORWARD_SEAL_USTech.json": "bdde1575d81f0e738d2f2a6f0d411cb274ae4c8bd7e669862034a015c3e299f9",
+    "adr_leg_experiment_20261129_r2/PARENTS_USTech_5.parquet": "097dd3d8104e96af5a924861a3ef5a34e3b188bc9200a99c86fde0e373535c1d",
+    "adr_leg_experiment_20261129_r2/PRIOR_SEAL_USTech.json": "a961e8166875326a694922ddd397bb0c376c828772c8b15869dc062d32fc5e17",
+    "adr_leg_experiment_20261129_r2/SESSIONS_USTech.parquet": "98c46edeac820ab7d0a81db7813d99444c556299bf6852f0e9eb7c6a2ffe6b80",
+    "adr_leg_experiment_20261129_r2/ledger.py": "7768e5b58fa9172bca85c435331774262f2622e0180ab16caf523355eaf0a4d6",
+    "adr_leg_experiment_20261129_r2/leg_models.py": "013f693787f98265e6c037d548a8c06a0076f845ed7b4a84de09f44f1b2c0976",
+    "adr_leg_experiment_20261129_r2/leg_paths.py": "594faadebedf73816f6a0e3592d771f0e00dd2981d2b05fdb3690124f0375c69",
+    "adr_leg_experiment_20261129_r2/leg_sources.py": "7f5b4feb26810a9a8d4f0215109917be001e878218ebe8cff5a5179e2cdc1865",
+    "adr_leg_experiment_20261129_r2/leg_watch.py": "50941e1bbb528a376901b609728a2c304c3a128f65f233ae53832295ce9232d4",
+    "market_math_deep_20261129/17_combinations/MODELS.joblib": "31cc4896f47d5f3a8532e66f4f6d1dc29833a452e47c2ee74ccaf5f33f7595c8",
+    "market_math_deep_20261129/17_combinations/PREFIX_USTech.parquet": "4b5c3f019963730909c11dc694a7dcdeadf2e3cdb854c376f92bcc18f074b485",
+    "market_math_deep_20261129/17_combinations/build_combinations.py": "75c444da946a2de7c20db3073ee9db2db0f3fcb44384d56cfa0577ec9128acf0",
+    "market_math_deep_20261129/17_combinations/fit_combinations.py": "7af64467e330043fe2cce3c52f754ded5ff032930bf93004366b75c1af7e3693",
+    "market_math_deep_20261129/project_features.py": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+    "market_math_deep_20261129/stack_solver_review/FORECASTS.parquet": "89348acc990b908fa11c8da4c3b7ef92f1159131a4c6149c69881234230bd7bc",
+    "market_math_deep_20261129/stack_solver_review/FORECAST_LOCK.json": "f48f2ce9bb956ea213d3efb7c551cbb1b33ce08e275707b379bc68ae0e1f2352",
+    "market_math_deep_20261129/stack_solver_review/NUMERICAL_HEADS.joblib": "25b3c4dbc19ff44c93d8db41ceaa37183a7ed956bb91623cc1b8177d5056c406",
+    "post_hold_adviser_review_20261129/BREAK_CLOCK_SUPPORT.json": "b8fd51c472496f6559bc9f5bca14c36311583b79e7ff7a05b94d28ca110faf27",
+    "ustech_5m_move_confirmation_20261129/FROZEN_SETTINGS.json": "433a8e4a4b0366d207e20fdfe2fd3c1140168f2e5a05a3b484a1767f01a01038",
+    "ustech_5m_move_confirmation_20261129/freeze.py": "c92c8bad40519cdcd45ab82a072af201d2c466d30fa62f3bf2f8b1295678c3dc"
+  },
+  "settlement_expected_unread": {
+    "adr_leg_experiment_20261129_r2/FORWARD_USTech_5.parquet": "2ce68b279ccdf222a023cb2582a3d4573a00063267b2c1a1b6bd57b02ebe6889"
+  }
+}

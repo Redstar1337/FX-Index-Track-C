@@ -1,0 +1,10 @@
+{
+  "files": {
+    "DAILY_pilot_LOCK.json": "3c79fdd519c236b51e322814399e27dc31ad72f159c066599fb58dc7a3bb82e4",
+    "equity_controls.py": "ded203f0b1d35127f746fabab2b4504c324202898a848150ded8cd2ed010ee6b",
+    "DAILY_pilot_CONTROL_CALLS.parquet": "9c2a54ceb71a25ae8d9cdcb524a925da47bcaae2df6c96b1a10a7fc8d9a19583",
+    "DAILY_pilot_CONTROL_TRAIN.csv": "e1585c248dc527691b6e511a05d48cbcbe269a5cb444c0d52f56289c352c3e3f"
+  },
+  "new_forward_targets_joined": 0,
+  "utc": "2026-11-29T09:56:10.928017+00:00"
+}

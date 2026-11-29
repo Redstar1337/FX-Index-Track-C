@@ -1,0 +1,13 @@
+{
+  "files": {
+    "DESIGN.json": "b1b54047571ca968d04e6dab54c62da320ba40899e71a7efdc587e2d2dbc8eb3",
+    "SOURCE_TRACES.json": "650960d516a04c6a4d15e02266e386dab0e47a15276ef1f16170e43dd994f48f",
+    "FORECAST_CALLS.parquet": "5ff1068e8488a0cc2e41c2d7e42808c5f7d5f0e8e29efbf2466616d80db00544",
+    "OOF_ENTRY_CALLS.parquet": "1cceffeb06a741a3ed15b3f1b8b47aaaccdb5088157c2323a8f8902b20608ce7",
+    "FORECAST_FIT.json": "838246cbda342b3b809e3b087a6b7f732be1128e38f5c44968eeddb4ac243392",
+    "FORECAST_MODELS.joblib": "3e00cafe185c3fdb5e87363153d91acf19923a024a5d5c0098cdcdd57e0ceaca"
+  },
+  "finished_earlier_only_issuance": true,
+  "forward_target_joins": 0,
+  "utc": "2026-11-29T11:15:54.497735+00:00"
+}

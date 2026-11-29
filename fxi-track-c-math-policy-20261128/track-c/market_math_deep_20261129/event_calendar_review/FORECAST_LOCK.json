@@ -1,0 +1,16 @@
+{
+  "files": {
+    "REGISTRATION.json": "d6388fdbe725afc2f58779433220b29f3af95884985cae73f23c3f623a8f6031",
+    "CALLS.parquet": "4a4dca148aa38b26d46a5f31de376f21321dbedee0217e65a8851d918fb8ddd2",
+    "EARLIER_RATES.csv": "0536b2a80a7a760d4738de60eadb34979c4b446ed937bb17defaad98a11ce815",
+    "THRESHOLDS.csv": "ac6fddeab45f6069e20bb8e0f1b455ef01912b0414dbd1e3d2cf5cdfd0da0483",
+    "CALENDAR_EXCEPTIONS.csv": "6986b591e348b93b588779df3e075fb6ce9726418cde3772e241dca71b0578c0",
+    "ORIGINAL_FORECAST_PARITY.csv": "261103148800616c4c9f2436bf23923e48cc1dc248341e9250d227ec81dc94f3",
+    "NATURAL_FITS.joblib": "87a58d4dacd14a1e7518801a0794367025689cc0ae30098f5505b3d2942af7ca"
+  },
+  "earlier_physical_training_dates": 975,
+  "earlier_pooled_rows": 3485,
+  "forward_calls_rows": 3884,
+  "forward_targets_joined": 0,
+  "utc": "2026-11-29T12:21:17.843561+00:00"
+}

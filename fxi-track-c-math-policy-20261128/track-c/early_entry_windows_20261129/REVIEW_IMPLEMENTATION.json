@@ -1,0 +1,10 @@
+{
+  "run": "20261129-074220-888b749d",
+  "shard": "b",
+  "model": "claude-opus-5",
+  "stage": "IMPLEMENTATION",
+  "raw_sha256": "4503d48917954e9082d4942877c8f3335a83d815f93d0722a4c91047cef17851",
+  "normalized_sha256": "3e46b940f09f8c9f010e99277517e7d4cda1f4e77b2090812e8561a2bebbe1f5",
+  "terminal_reason": "completed",
+  "finished": "2026-11-29T07:56:22.3986226Z"
+}

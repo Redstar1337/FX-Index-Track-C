@@ -1,0 +1,7 @@
+{
+  "file": "PRIOR_EURUSD.parquet",
+  "sha256": "0f93405224e4691c114311f82e070cbb9be92ce455f403afb87231d7de2dfd10",
+  "max_maturity_ms": 1514549820000,
+  "outcomes": 5216,
+  "data_code": "ee82eff532743d31599449a9668e67589dca74813d7cf7f41b7599ab388e80fd"
+}

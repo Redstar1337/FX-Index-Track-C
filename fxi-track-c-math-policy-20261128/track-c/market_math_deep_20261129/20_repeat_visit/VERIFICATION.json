@@ -1,0 +1,12 @@
+{
+  "files": {
+    "verify_repeat.py": "282244073e2296985d09652f85e17aa6c8154b55986bc08a3aa2805c03037e41",
+    "RAW_TRACES.csv": "d563a5e03dcc8cadb50e25a1358a1ec6efcf82e6a58bba908055733ae81da60c",
+    "SCORES.json": "8b8b1c4db84c646aca386720eec94a58da454972a9abdc2f3f369631b958ee20"
+  },
+  "raw_paid_and_prefix_traces": 144,
+  "primary_intervals": 30,
+  "economic_contrasts": 304,
+  "reserve": "2022-01-01",
+  "utc": "2026-11-29T12:03:17.496647+00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "746f7525c9367e0b0555f6f121b9be8bf8a6f6863f2338a05c9b286adbea28ce",
+    "LABELS_EURUSD.parquet": "ffe8d3c988e4ffd9f0acf5379d438a9c193f2aa462e8892c1486f32a995c318d",
+    "LABELS_USTech.parquet": "d640aa9ef5db51c0107aa1a4115c91af621c2e32c538c3c7433bf76ec9f530a1"
+  },
+  "reserve_decoded": false,
+  "utc": "2026-11-29T11:59:43.897821+00:00"
+}

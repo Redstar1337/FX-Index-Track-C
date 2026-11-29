@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-29T17:18:49.824260+00:00",
+  "files": {
+    "PROTOCOL.md": "85f547dd8eddd15a6ad0e7840def1c755b4618919b93e9c5d679a14da20a772b",
+    "common.py": "d2a72bc575174efca938e520a773f6383d1153c4dd9ab5007b8cdeac7991ef4f"
+  },
+  "source17": "a78f230f0280b68b25800a880c6b2e2e01b849860f05f8ca714610da0353f635",
+  "source_rulers": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+  "minimum_cell_count": 100,
+  "selected_pairs": 3,
+  "selected_triples": 2,
+  "market": "USTech",
+  "frame": 5,
+  "primary_event": "25 basis point touch from midpoint entry within 30 minutes",
+  "outcomes_inspected_before_freeze": 0,
+  "latest_source_date": "2021-12-20"
+}

@@ -1,0 +1,28 @@
+{
+  "files": {
+    "FORWARD_LOCK.json": "2b45cfef3e333e2b9e782dba942b8c391577e9df798065600be28b1befd3fa83",
+    "AUX_CALL_SEAL.json": "f3bf99d28e50b49325e468c65d006a0d8fa2e3a67bf3716966094e0bb133fe70",
+    "DELTA_REVIEW.json": "ceca5708d76bd0ae2297860f553b850b85f991cbc98cc174b89230d035781aa2",
+    "OPUS_IMPLEMENTATION_DELTA.txt": "2dd9baf693d9c3489dfdca315f25e42ab05603d82cf6edad35427c0e06bf8df0",
+    "AUXILIARY_REVIEW.json": "5544a83da5e6029983481555d743bc2730da9adfbf83ef3fa1c6d0b1f57c9b98",
+    "OPUS_AUXILIARY.txt": "659a96004323ace56a0fc9f4b4ad0c9d4d78dafd2085eb404df5cdeca972aecd",
+    "MONDAY_REHEARSAL_GATE.csv": "4e644b3a41008671112ebcb799df8e43597468887a845a4c3bac5aaeb65458a0",
+    "PREFORWARD_REVISIONS.md": "aa366c86a143a0faf8371b7a583a49dd81dd4a6af9f8fab76ef2f1bfbfd3d9d5",
+    "RELEASE_CHECKS.json": "5cef9620cc362d881300cc6f38917ef8f172ab1ea4f1ca3c9da60576a2c8226e",
+    "ISSUED_EXAMPLES.csv": "eca0bea6e3df0a9a0855779d838327a82c75262ef07eec216359d31446314526",
+    "PRIOR_ALLBAR_LATENCY.parquet": "a45a501ee0a2fa93b6de26ae3bdf5cde096f7a1cbb3fb99636fc92b9bc901532",
+    "PRIOR_LATENCY_COUNTS.csv": "50143d610574dc59382a1f2a480c037bf84e4f4f2b7eaacbc3bdda15e3f0777e",
+    "latency_census.py": "aa2386ba22eb683a07edc257cfc4673c7514c2e7d2b83490fec1625f3e0be244",
+    "physical_readback.py": "08a5d6ba052aa759ac944da80aad9ac880d006e0a7a7a2569fe8adfa8763cce2",
+    "audit_forward.py": "db9fbfe7569c00ce07db0b619eb968ca15e52eadc9cc73d896c465ee29cde52a",
+    "probability_verify.py": "00c9779b594542db6ac929a0f6121ab803da689df4149139ae4b93afcea09d68",
+    "release_check.py": "c277d3dc645e66e9a42fde6978ce667f0fa771e0113b5e1762b7df5fba46a03f",
+    "leg_checks.py": "f4eba4dd6385e1dabe027da9a8dd8f6a448215929f1802fb46b244ab31e79850",
+    "context_checks.py": "45da4d3e6e68db8a9d14840f78d4b8f3417508a4d40b494901baa2e949445d7e",
+    "issue_examples.py": "37875b8c6e53ae78f6ce9df2a8f2939656da6093b0317d43e40f94daf52600dd",
+    "TRACERS.csv": "aadfc10c8eccd3dfbe8edb14d8cb2ed2607ee1912fccfaf7f827bb7f4e542d02"
+  },
+  "forward_market_outcomes_joined": 0,
+  "implementation_reviews_completed": true,
+  "utc": "2026-11-29T06:09:33.377696+00:00"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "frame": 5,
+    "high": -0.039412739456464,
+    "known": 161579,
+    "low": -0.0629150704361262,
+    "market": "EURUSD",
+    "same_bits_and_clause_log_gain": -0.0511639049462951
+  },
+  {
+    "frame": 15,
+    "high": -0.0395954694296321,
+    "known": 159018,
+    "low": -0.0638872675479993,
+    "market": "EURUSD",
+    "same_bits_and_clause_log_gain": -0.05174136848881578
+  },
+  {
+    "frame": 5,
+    "high": -0.0245775127652856,
+    "known": 39915,
+    "low": -0.052549390381254,
+    "market": "USTech",
+    "same_bits_and_clause_log_gain": -0.038563451573269854
+  },
+  {
+    "frame": 15,
+    "high": -0.021986584089804,
+    "known": 38046,
+    "low": -0.0534853575193059,
+    "market": "USTech",
+    "same_bits_and_clause_log_gain": -0.03773597080455497
+  }
+]

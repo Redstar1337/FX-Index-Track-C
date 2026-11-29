@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-11-29T13:20:36.658734+00:00",
+  "workspace": "fxi-track-c-20-independent-20261129",
+  "new": true,
+  "mode": "gpt-6-astra/pro",
+  "zip_sha256": "45c6ae31d02b4510d2237fe67f423db844d85e90554b956dd9aee416a10e6e3d",
+  "manifest_sha256": "ebad45701b6ff8264e07fd33ca8ab8aa7ac5050b12eed19d77999aa23ab24a19",
+  "common_brief_sha256": "ff46b93d0bf0b099b4b35b30a80ac6f7783472df645692b28c952010f81d8d94",
+  "prompt_sha256": "90348009e08b09ab9a22254dbf3dc39d3ec5fc2d1773cf64749c1998163d3451"
+}

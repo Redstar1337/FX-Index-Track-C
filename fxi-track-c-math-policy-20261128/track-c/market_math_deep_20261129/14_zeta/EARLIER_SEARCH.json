@@ -1,0 +1,501 @@
+{
+  "candidates_per_family": 49,
+  "choices": {
+    "boost": "placebo_21",
+    "linear": "placebo_21"
+  },
+  "earlier_scores": [
+    {
+      "curve": "placebo_00",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37414007384142933
+    },
+    {
+      "curve": "placebo_01",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741756792494854
+    },
+    {
+      "curve": "placebo_02",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37419145500239875
+    },
+    {
+      "curve": "placebo_03",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37412578258859164
+    },
+    {
+      "curve": "placebo_04",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741001650624773
+    },
+    {
+      "curve": "placebo_05",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37414059326759885
+    },
+    {
+      "curve": "placebo_06",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37419335547846255
+    },
+    {
+      "curve": "placebo_07",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741956379301751
+    },
+    {
+      "curve": "placebo_08",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37420311754125574
+    },
+    {
+      "curve": "placebo_09",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741761124516301
+    },
+    {
+      "curve": "placebo_10",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37414755369148545
+    },
+    {
+      "curve": "placebo_11",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741817756939862
+    },
+    {
+      "curve": "placebo_12",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3742976263978771
+    },
+    {
+      "curve": "placebo_13",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37412939351449587
+    },
+    {
+      "curve": "placebo_14",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741514776768225
+    },
+    {
+      "curve": "placebo_15",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.374177682685328
+    },
+    {
+      "curve": "placebo_16",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.374185067894765
+    },
+    {
+      "curve": "placebo_17",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3742017858108487
+    },
+    {
+      "curve": "placebo_18",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741986217873627
+    },
+    {
+      "curve": "placebo_19",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3742001055895615
+    },
+    {
+      "curve": "placebo_20",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741418261898416
+    },
+    {
+      "curve": "placebo_21",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37409213147060566
+    },
+    {
+      "curve": "placebo_22",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37421219261475536
+    },
+    {
+      "curve": "placebo_23",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741584107080623
+    },
+    {
+      "curve": "placebo_24",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37413472817182536
+    },
+    {
+      "curve": "placebo_25",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741245629358371
+    },
+    {
+      "curve": "placebo_26",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741524866129562
+    },
+    {
+      "curve": "placebo_27",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37414645720743905
+    },
+    {
+      "curve": "placebo_28",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3742031710774095
+    },
+    {
+      "curve": "placebo_29",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.374112856166616
+    },
+    {
+      "curve": "placebo_30",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741466060264956
+    },
+    {
+      "curve": "placebo_31",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37415739818941246
+    },
+    {
+      "curve": "placebo_32",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37417534779638395
+    },
+    {
+      "curve": "placebo_33",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37415162576724725
+    },
+    {
+      "curve": "placebo_34",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37415623070464854
+    },
+    {
+      "curve": "placebo_35",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37422911115354957
+    },
+    {
+      "curve": "placebo_36",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741475034622586
+    },
+    {
+      "curve": "placebo_37",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741615551678624
+    },
+    {
+      "curve": "placebo_38",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37418531708661323
+    },
+    {
+      "curve": "placebo_39",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37416328823807277
+    },
+    {
+      "curve": "placebo_40",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741813940594739
+    },
+    {
+      "curve": "placebo_41",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37416345162211234
+    },
+    {
+      "curve": "placebo_42",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37415484690514894
+    },
+    {
+      "curve": "placebo_43",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37412516142009306
+    },
+    {
+      "curve": "placebo_44",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741635125586614
+    },
+    {
+      "curve": "placebo_45",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.374189419725238
+    },
+    {
+      "curve": "placebo_46",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37410991437481733
+    },
+    {
+      "curve": "placebo_47",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.3741740673447569
+    },
+    {
+      "curve": "placebo_48",
+      "learner": "linear",
+      "validation_interval_log_loss": 0.37417949932319255
+    },
+    {
+      "curve": "placebo_00",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766270480177759
+    },
+    {
+      "curve": "placebo_01",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37661525470382906
+    },
+    {
+      "curve": "placebo_02",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37667267438655877
+    },
+    {
+      "curve": "placebo_03",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.376547034692425
+    },
+    {
+      "curve": "placebo_04",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3765895706480524
+    },
+    {
+      "curve": "placebo_05",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37662796675544
+    },
+    {
+      "curve": "placebo_06",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766722462209212
+    },
+    {
+      "curve": "placebo_07",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766762970314505
+    },
+    {
+      "curve": "placebo_08",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37666520947484483
+    },
+    {
+      "curve": "placebo_09",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.376610414799263
+    },
+    {
+      "curve": "placebo_10",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37664778607472066
+    },
+    {
+      "curve": "placebo_11",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.376678100179744
+    },
+    {
+      "curve": "placebo_12",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3767509639487403
+    },
+    {
+      "curve": "placebo_13",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37665282274500783
+    },
+    {
+      "curve": "placebo_14",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766330059082822
+    },
+    {
+      "curve": "placebo_15",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766277789206411
+    },
+    {
+      "curve": "placebo_16",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766627582261165
+    },
+    {
+      "curve": "placebo_17",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.376712322269794
+    },
+    {
+      "curve": "placebo_18",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3767153358535682
+    },
+    {
+      "curve": "placebo_19",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3767107216394808
+    },
+    {
+      "curve": "placebo_20",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3765879959558066
+    },
+    {
+      "curve": "placebo_21",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3764997533251914
+    },
+    {
+      "curve": "placebo_22",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37670582072248004
+    },
+    {
+      "curve": "placebo_23",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766322726942909
+    },
+    {
+      "curve": "placebo_24",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766538417984072
+    },
+    {
+      "curve": "placebo_25",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37657268078130396
+    },
+    {
+      "curve": "placebo_26",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37664159740680603
+    },
+    {
+      "curve": "placebo_27",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37659805256803486
+    },
+    {
+      "curve": "placebo_28",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766931528556418
+    },
+    {
+      "curve": "placebo_29",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37663985779765136
+    },
+    {
+      "curve": "placebo_30",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766580185651809
+    },
+    {
+      "curve": "placebo_31",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.376586975875842
+    },
+    {
+      "curve": "placebo_32",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766117369745176
+    },
+    {
+      "curve": "placebo_33",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766249463116806
+    },
+    {
+      "curve": "placebo_34",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766235238462228
+    },
+    {
+      "curve": "placebo_35",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3767334800894034
+    },
+    {
+      "curve": "placebo_36",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37665327112767105
+    },
+    {
+      "curve": "placebo_37",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37668369699783644
+    },
+    {
+      "curve": "placebo_38",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766476787598759
+    },
+    {
+      "curve": "placebo_39",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766499087378011
+    },
+    {
+      "curve": "placebo_40",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766906268887302
+    },
+    {
+      "curve": "placebo_41",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37664294035593743
+    },
+    {
+      "curve": "placebo_42",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766144509641736
+    },
+    {
+      "curve": "placebo_43",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766209858377996
+    },
+    {
+      "curve": "placebo_44",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37661657157550216
+    },
+    {
+      "curve": "placebo_45",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.3766386897622927
+    },
+    {
+      "curve": "placebo_46",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37655967474560814
+    },
+    {
+      "curve": "placebo_47",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37662434489819835
+    },
+    {
+      "curve": "placebo_48",
+      "learner": "boost",
+      "validation_interval_log_loss": 0.37664135154639594
+    }
+  ],
+  "training_last_maturity": 24174300,
+  "validation_last_maturity": 24698460
+}

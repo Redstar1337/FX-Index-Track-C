@@ -1,0 +1,118 @@
+market,frame,year,status,clocks
+EURUSD,5,2018,60-minute prefix missing,21
+EURUSD,5,2018,both views supported,999
+EURUSD,5,2018,companion frame history missing,12
+EURUSD,5,2018,native history missing,12
+EURUSD,5,2019,60-minute prefix missing,15
+EURUSD,5,2019,both views supported,1009
+EURUSD,5,2019,companion frame history missing,11
+EURUSD,5,2019,native history missing,9
+EURUSD,5,2020,60-minute prefix missing,41
+EURUSD,5,2020,both views supported,974
+EURUSD,5,2020,companion frame history missing,15
+EURUSD,5,2020,native history missing,18
+EURUSD,5,2021,60-minute prefix missing,20
+EURUSD,5,2021,both views supported,976
+EURUSD,5,2021,companion frame history missing,6
+EURUSD,5,2021,native history missing,6
+EURUSD,15,2018,60-minute prefix missing,21
+EURUSD,15,2018,both views supported,999
+EURUSD,15,2018,native history missing,24
+EURUSD,15,2019,60-minute prefix missing,15
+EURUSD,15,2019,both views supported,1009
+EURUSD,15,2019,native history missing,20
+EURUSD,15,2020,60-minute prefix missing,41
+EURUSD,15,2020,both views supported,974
+EURUSD,15,2020,native history missing,33
+EURUSD,15,2021,60-minute prefix missing,20
+EURUSD,15,2021,both views supported,976
+EURUSD,15,2021,native history missing,12
+GBPUSD,5,2018,60-minute prefix missing,80
+GBPUSD,5,2018,both views supported,916
+GBPUSD,5,2018,companion frame history missing,24
+GBPUSD,5,2018,native history missing,24
+GBPUSD,5,2019,60-minute prefix missing,30
+GBPUSD,5,2019,both views supported,983
+GBPUSD,5,2019,companion frame history missing,16
+GBPUSD,5,2019,native history missing,15
+GBPUSD,5,2020,60-minute prefix missing,61
+GBPUSD,5,2020,both views supported,928
+GBPUSD,5,2020,companion frame history missing,29
+GBPUSD,5,2020,native history missing,30
+GBPUSD,5,2021,60-minute prefix missing,28
+GBPUSD,5,2021,both views supported,961
+GBPUSD,5,2021,companion frame history missing,10
+GBPUSD,5,2021,native history missing,9
+GBPUSD,15,2018,60-minute prefix missing,80
+GBPUSD,15,2018,both views supported,916
+GBPUSD,15,2018,native history missing,48
+GBPUSD,15,2019,60-minute prefix missing,30
+GBPUSD,15,2019,both views supported,983
+GBPUSD,15,2019,native history missing,31
+GBPUSD,15,2020,60-minute prefix missing,61
+GBPUSD,15,2020,both views supported,928
+GBPUSD,15,2020,native history missing,59
+GBPUSD,15,2021,60-minute prefix missing,28
+GBPUSD,15,2021,both views supported,961
+GBPUSD,15,2021,native history missing,19
+USA500,5,2018,60-minute prefix missing,291
+USA500,5,2018,both views supported,641
+USA500,5,2018,calendar excluded,68
+USA500,5,2018,companion frame history missing,43
+USA500,5,2018,native history missing,1
+USA500,5,2019,60-minute prefix missing,319
+USA500,5,2019,both views supported,620
+USA500,5,2019,calendar excluded,64
+USA500,5,2019,companion frame history missing,41
+USA500,5,2020,60-minute prefix missing,76
+USA500,5,2020,both views supported,905
+USA500,5,2020,calendar excluded,60
+USA500,5,2020,companion frame history missing,7
+USA500,5,2021,60-minute prefix missing,88
+USA500,5,2021,both views supported,857
+USA500,5,2021,calendar excluded,52
+USA500,5,2021,companion frame history missing,11
+USA500,15,2018,60-minute prefix missing,291
+USA500,15,2018,both views supported,641
+USA500,15,2018,calendar excluded,68
+USA500,15,2018,native history missing,44
+USA500,15,2019,60-minute prefix missing,319
+USA500,15,2019,both views supported,620
+USA500,15,2019,calendar excluded,64
+USA500,15,2019,native history missing,41
+USA500,15,2020,60-minute prefix missing,76
+USA500,15,2020,both views supported,905
+USA500,15,2020,calendar excluded,60
+USA500,15,2020,native history missing,7
+USA500,15,2021,60-minute prefix missing,88
+USA500,15,2021,both views supported,857
+USA500,15,2021,calendar excluded,52
+USA500,15,2021,native history missing,11
+USTech,5,2018,60-minute prefix missing,10
+USTech,5,2018,both views supported,964
+USTech,5,2018,calendar excluded,68
+USTech,5,2018,companion frame history missing,2
+USTech,5,2019,60-minute prefix missing,2
+USTech,5,2019,both views supported,978
+USTech,5,2019,calendar excluded,64
+USTech,5,2020,60-minute prefix missing,4
+USTech,5,2020,both views supported,982
+USTech,5,2020,calendar excluded,60
+USTech,5,2020,companion frame history missing,2
+USTech,5,2021,both views supported,955
+USTech,5,2021,calendar excluded,52
+USTech,5,2021,companion frame history missing,1
+USTech,15,2018,60-minute prefix missing,10
+USTech,15,2018,both views supported,964
+USTech,15,2018,calendar excluded,68
+USTech,15,2018,native history missing,2
+USTech,15,2019,60-minute prefix missing,2
+USTech,15,2019,both views supported,978
+USTech,15,2019,calendar excluded,64
+USTech,15,2020,60-minute prefix missing,4
+USTech,15,2020,both views supported,982
+USTech,15,2020,calendar excluded,60
+USTech,15,2020,native history missing,2
+USTech,15,2021,both views supported,955
+USTech,15,2021,calendar excluded,52
+USTech,15,2021,native history missing,1

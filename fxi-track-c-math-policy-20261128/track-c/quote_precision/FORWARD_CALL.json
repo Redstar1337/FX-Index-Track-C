@@ -1,0 +1,123 @@
+{
+  "first_supported_fibonacci": {
+    "decision": "2018-01-02T09:00:00.000+00:00",
+    "side": 0,
+    "p_up": 0.472531556226871,
+    "move_hat": 0.026029378985943902,
+    "long_hat": -1.1632340512176291,
+    "short_hat": -1.2153155860887774
+  },
+  "first_witnessed_order": {
+    "arm": "fibonacci",
+    "side": -1,
+    "forecast": {
+      "p_up": 0.41004950108898475,
+      "move_hat": -1.2412403660750355,
+      "long_hat": -2.459237238343478,
+      "short_hat": 0.02321599170441746
+    },
+    "path": {
+      "decision": "2018-01-02T10:00:00.000+00:00",
+      "london_hour": 10,
+      "history_start": "2018-01-02T08:55:00.000+00:00",
+      "anchors": {
+        "A": 1.20421,
+        "A_bar_end": "2018-01-02T09:05:00.000+00:00",
+        "B": 1.20655,
+        "B_bar_end": "2018-01-02T09:55:00.000+00:00",
+        "selection_window_closed": "2018-01-02T09:55:00.000+00:00",
+        "last_bid_close": 1.20705,
+        "last_ask_close": 1.20708
+      },
+      "features": {
+        "return_1": 6.464124336268167,
+        "return_3": 9.614827466605476,
+        "return_12": 21.480325570818483,
+        "rv_12": 9.269169882109797,
+        "spread": 0.24853673994337083,
+        "swing_sign": 1,
+        "range_bps": 19.386106623586503,
+        "age_bars": 1,
+        "retracement": -0.21367521367518935,
+        "retracement_change": -0.33333333333333337,
+        "hour_10": 1,
+        "hour_11": 0,
+        "hour_12": 0,
+        "fib_0": 0.4043587750747054,
+        "fib_1": 0.5956412249252945,
+        "fib_2": 0.8317092024250842,
+        "fib_3": 1.8317092024250843,
+        "ordinary_0": 0.3418587750747054,
+        "ordinary_1": 0.6581412249252945,
+        "ordinary_2": 0.8942092024250842,
+        "ordinary_3": 1.8942092024250843
+      },
+      "entry": {
+        "slot": "2018-01-02T10:01:00.000+00:00",
+        "actual": "2018-01-02T10:01:00.507+00:00",
+        "bid": 1.20754,
+        "ask": 1.20757
+      },
+      "held_at": "2018-01-02T10:15:00.000+00:00",
+      "early_exit_quote": {
+        "slot": "2018-01-02T10:16:00.000+00:00",
+        "actual": "2018-01-02T10:16:01.201+00:00",
+        "bid": 1.20668,
+        "ask": 1.2067
+      },
+      "terminal_quote": {
+        "slot": "2018-01-02T10:31:00.000+00:00",
+        "actual": "2018-01-02T10:31:00.474+00:00",
+        "bid": 1.20715,
+        "ask": 1.20717
+      },
+      "entry_labels": {
+        "long_net": -4.477885339981011,
+        "long_gross": -3.478059242942866,
+        "short_net": 2.06423389701361,
+        "short_gross": 3.064080692979365,
+        "move": -3.271072539139004,
+        "up": 0
+      },
+      "held_sides": {
+        "long": {
+          "entry_price": 1.20757,
+          "liquidation_side": "bid",
+          "known_close": 1.20677,
+          "observed_mark_net_bps": -7.624543504725472,
+          "observed_best_gross_bps": 1.7390296214725431,
+          "observed_worst_gross_bps": -7.20455128895181,
+          "held_age_seconds": 839.493,
+          "last_completed_bar": {
+            "open": 1.20681,
+            "high": 1.20693,
+            "low": 1.20673,
+            "close": 1.20677
+          },
+          "exit_now_net_bps": -8.36980464900633,
+          "hold_net_bps": -4.477885339981011,
+          "hold_minus_exit_net_bps": 3.891919309025319
+        },
+        "short": {
+          "entry_price": 1.20754,
+          "liquidation_side": "ask",
+          "known_close": 1.20679,
+          "observed_mark_net_bps": 5.211284926379485,
+          "observed_best_gross_bps": 6.707852327872965,
+          "observed_worst_gross_bps": -2.0703247925513146,
+          "held_age_seconds": 839.493,
+          "last_completed_bar": {
+            "open": 1.20682,
+            "high": 1.20698,
+            "low": 1.20676,
+            "close": 1.20679
+          },
+          "exit_now_net_bps": 5.956639117544361,
+          "hold_net_bps": 2.06423389701361,
+          "hold_minus_exit_net_bps": -3.892405220530751
+        }
+      },
+      "decision_target_mature_by": "2018-01-02T10:32:00.000+00:00"
+    }
+  }
+}

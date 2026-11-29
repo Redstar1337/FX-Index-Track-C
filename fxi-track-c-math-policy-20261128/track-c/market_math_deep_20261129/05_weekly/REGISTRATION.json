@@ -1,0 +1,19 @@
+{
+  "files": {
+    "PROTOCOL.md": "77d3401e09ace3aead3c6143ffa86b3a75c8003a870c6b6cd468ea29aa02ab2b",
+    "weekly_data.py": "4300cb00cfc49f5960b360c1087c70f1d660ba1f47f469ed24455762be58ef97",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\DELIVERY.json": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-feature-handoff-20261129\\DELIVERY.json": "a5a2d7d214a4555708993c0e5d9a8d70f76928d9fed227cb0af34bd3fb882b5b",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_research_agenda_shopster_20261129\\EXPeriments_01_20.csv": "15fc6d2cf2008058ecce6e450f20ed865b99eb88ab86f7e19dbb0a3e9945adad",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\DELIVERY.json": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\NATIVE_SOURCE_AUDIT.json": "22bd16f6ea490a2106bfc219eba9c94e7869e48538d2a157a7c52ddd9b8e436f",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\native_sources.py": "35c74d12c90d581a7f45860a3ec62086f283acc15c682b00937a1cfd70252556",
+    "D:\\US\\coordination\\us-hma-2020-unfunded-20261127-019f6b7b-v1\\STAGED\\READY.json": "6f883f2021dca99bfa8d2d10bc9d276b089f2aeab38b94b327229d8a8565ae08",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\BRIEF.md": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd"
+  },
+  "first_decision": "2013-01-01",
+  "last_decision": "2021-12-20",
+  "reserve": "2022-01-01",
+  "new_labels": 0,
+  "utc": "2026-11-29T11:12:12.071092+00:00"
+}

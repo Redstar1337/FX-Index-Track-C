@@ -1,0 +1,11 @@
+{
+  "files": {
+    "DAILY_pilot_FIT.joblib": "d0f0c9e6f56b5d20d116ef407c1052f4b63a862823aea83a52f207ebfec5afc1",
+    "DAILY_pilot_CALLS.parquet": "274767b1296514971ae4ede859093499a6565e0143fc3c63f4d8ffad51c140a0",
+    "DAILY_pilot_TRAIN.csv": "8441701fb9b9845ac0c549a58b08bbdbc15efa4f9057cb7f97b1b8be634f311a",
+    "DAILY_pilot_SOURCE.json": "b2630ea6c024f1a63b1f871bd15db2fdf79f30670b0629f3a7ea5345280dcfe3",
+    "DAILY_DESIGN.json": "ad734800b8dd210ebe1362a4ae92a7200a012c231f913a34bd55347ba35b4407"
+  },
+  "new_forward_targets_joined": 0,
+  "utc": "2026-11-29T09:46:18.156476+00:00"
+}

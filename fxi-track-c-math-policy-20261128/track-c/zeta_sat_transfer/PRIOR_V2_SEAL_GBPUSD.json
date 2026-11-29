@@ -1,0 +1,7 @@
+{
+  "file": "PRIOR_V2_GBPUSD.parquet",
+  "sha256": "ae184f794e7694fbc6360d919051a350666eeb7f2707ac4d75a099224ecafa9a",
+  "last_maturity_ms": 1514551620000,
+  "max_future_label_clock": 45,
+  "input_code": "08662786619c668e68b8fbd0638f7b70815662c51df7de2f1a38a3edfe20df8a"
+}

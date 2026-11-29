@@ -1,0 +1,19 @@
+{
+  "file": "SUPPLEMENT_USA500_5.npz",
+  "sha256": "c2b766cb3d66b32f54859f0355787039bfb3462d34f414f2cbf506ac6256a04e",
+  "calibration_examples_by_slot": [
+    94,
+    82,
+    87,
+    98
+  ],
+  "full_calibration_share": 0.4791556027790969,
+  "slot_shares": [
+    0.4791556027790969,
+    0.4791556027790969,
+    0.4791556027790969,
+    0.4791556027790969
+  ],
+  "additional_identified_first_crossing_train_rows": 2,
+  "inclusive_training_size": 1717
+}

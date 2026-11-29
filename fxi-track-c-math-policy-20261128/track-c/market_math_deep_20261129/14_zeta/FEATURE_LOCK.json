@@ -1,0 +1,26 @@
+{
+  "files": {
+    "EPISODES_EURUSD_15_physical.parquet": "7ef267a30584715c597e7767ecf583bcc6d7de7d5e53745d8bf8239f97ab5ac2",
+    "EPISODES_EURUSD_15_variance.parquet": "d024d33f0d48552a773ace8f4b0d489ff8e9657932002f9dd82dcca26eea88c9",
+    "EPISODES_EURUSD_1_physical.parquet": "0ad94cf4ac5c7d38463ddcdcb98f1a1a881a624af64272f903a51691d78ce2cd",
+    "EPISODES_EURUSD_5_physical.parquet": "8105bb56897ca6b108badaa5296742a3e48a7aa990ec114b626458bb17fd3107",
+    "EPISODES_EURUSD_5_variance.parquet": "3319ebcea42f86715ed9c11ad5b26f72bfabfda1e7f51b098b8d29b92d953091",
+    "EPISODES_GBPUSD_15_physical.parquet": "0ddaf2c4a6819f68537e744e53188dc406d63baa5dc0cbd3e7fd7d2710044c70",
+    "EPISODES_GBPUSD_1_physical.parquet": "6fef11b360d940070f6ad6062d139f9e812be01e44571e76ce50d09c0f4de7d2",
+    "EPISODES_GBPUSD_5_physical.parquet": "e1cc869fc9ca1babb8cd6f117a6dcd701818c1182c32ee2cf613291865d6f0a4",
+    "EPISODES_USA500_15_physical.parquet": "1f18c64836a0cebf0a53aed864b35b5c799bafb3434e6059ff4e882d96225592",
+    "EPISODES_USA500_1_physical.parquet": "0557e6fbb9bfea6341faadef99d9e793b06fa52086cb7716a0f9146bda0421c2",
+    "EPISODES_USA500_5_physical.parquet": "61670659fbbc03640b843e8cd90a889b0ea43311bd9535b260b6627202b8472d",
+    "EPISODES_USTech_15_physical.parquet": "3547a2b34f4816df20702e7f16db2a75ec77c6665539c72611bfc640d47073a0",
+    "EPISODES_USTech_15_variance.parquet": "e9c8edab9af1b0d412ae57a7a70e2d4c656ad571a1234caffb3181d061fefa05",
+    "EPISODES_USTech_1_physical.parquet": "3f484bc5fa5434a90a11811162ead35a856aca835df10b36e58a64430836a41e",
+    "EPISODES_USTech_5_physical.parquet": "739a341f69b93f2ae15f3ca43ede5da51712e7a010bca326b2a03aa8229d2ed6",
+    "EPISODES_USTech_5_variance.parquet": "c696b4562842240abd1ef97d433582ec48afa5d7cda0c4cde546c184c8033f4c",
+    "SOURCE_EURUSD.json": "4d2d301954c793b6a627b465cc153252dd9f7c95620e46ed8417b41bdb755ec2",
+    "SOURCE_GBPUSD.json": "be089864675279fd952ac792733d110027fb3b3d20f2f40a622d45dab514ddda",
+    "SOURCE_USA500.json": "f8158168848e914c4160d486720b9bb10b90584cf35b89d6c09987b85c1a79c7",
+    "SOURCE_USTech.json": "b121c55bb5ad76522b3a9230387c30da9a4fca83287e4de9b8694e2bfa2df543"
+  },
+  "forward_labels": 0,
+  "utc": "2026-11-29T11:54:05.215310+00:00"
+}

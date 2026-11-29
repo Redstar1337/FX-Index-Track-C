@@ -1,0 +1,11 @@
+{
+  "files": {
+    "MODELS_GBPUSD.joblib": "1ba1ef71fb53f06e07ee8642c6b49f5667048e5f594505418cc3079ff1dbad85",
+    "CALLS_GBPUSD.parquet": "07b00565effb2b850caab395dc9fcd193979b29cd134286cd4b7dee454c7915a",
+    "FIT_GBPUSD.csv": "c65f33b46fb44f9d8bcb88011651d61576b3481afaa7023df9d0c18dfd399c72",
+    "PAIRS_GBPUSD.parquet": "3aca206483502000b233ce86b878a0a10d2cd521df6335af07b7d47fbe3ff3ac"
+  },
+  "new_forward_labels_joined": 0,
+  "models": 88,
+  "utc": "2026-11-29T11:57:52.834489+00:00"
+}

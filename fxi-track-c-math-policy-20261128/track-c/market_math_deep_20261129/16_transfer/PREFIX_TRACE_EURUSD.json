@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "market": "EURUSD",
+      "frame": 1,
+      "t_minute": 25247701,
+      "feature_bar_last_source_minute": 25247700,
+      "mature_minute": 25247731,
+      "higher_source_close_minute": 25247700,
+      "source_close_bid": 1.20096,
+      "native_return_1_bps": 0.08326706290245056,
+      "prefix_perturbation_features": 35
+    },
+    {
+      "market": "EURUSD",
+      "frame": 5,
+      "t_minute": 25248940,
+      "feature_bar_last_source_minute": 25248939,
+      "mature_minute": 25248970,
+      "higher_source_close_minute": 25248930,
+      "source_close_bid": 1.20651,
+      "native_return_1_bps": 0.5802026391029358,
+      "prefix_perturbation_features": 35
+    },
+    {
+      "market": "EURUSD",
+      "frame": 240,
+      "t_minute": 25378620,
+      "feature_bar_last_source_minute": 25378619,
+      "mature_minute": 25378650,
+      "higher_source_close_minute": 25378380,
+      "source_close_bid": 1.23032,
+      "native_return_1_bps": 1.788312554359436,
+      "prefix_perturbation_features": 35
+    }
+  ],
+  "calendar_expected": 2337,
+  "calendar_admitted": 2319
+}

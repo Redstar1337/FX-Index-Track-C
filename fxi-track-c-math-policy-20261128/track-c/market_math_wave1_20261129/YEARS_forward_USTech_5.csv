@@ -1,0 +1,17 @@
+market,frame,phase,policy,year,sessions,known,unknown
+USTech,5,forward,full,2018,244,1.33440245706849,1
+USTech,5,forward,full,2019,245,-1.57310798938369,0
+USTech,5,forward,full,2020,247,5.82171124902086,0
+USTech,5,forward,full,2021,239,0.839854245085635,1
+USTech,5,forward,price,2018,244,-0.867985257425182,0
+USTech,5,forward,price,2019,245,1.5198923405983,0
+USTech,5,forward,price,2020,247,3.81350905548389,0
+USTech,5,forward,price,2021,239,-1.97185343057023,1
+USTech,5,forward,coin,2018,244,-1.5156508502391,1
+USTech,5,forward,coin,2019,245,-2.92261868318387,0
+USTech,5,forward,coin,2020,247,0.298937062724537,0
+USTech,5,forward,coin,2021,239,-1.8928085593183,1
+USTech,5,forward,old_frozen,2018,244,-6.22057681407258,3
+USTech,5,forward,old_frozen,2019,245,-0.634560254024474,0
+USTech,5,forward,old_frozen,2020,247,-1.35166767601777,0
+USTech,5,forward,old_frozen,2021,239,-0.17742351952226,0

@@ -1,0 +1,49 @@
+{
+  "cal": {
+    "eligible": 952,
+    "eligible_scored_history": 302,
+    "finite": 582,
+    "last_maturity": 25222815,
+    "qualified_dates": 102
+  },
+  "cal_calibration": {
+    "ewma": {
+      "cal_actual_coverage": 0.7973856209150326,
+      "cal_avg_width": 8.689910633447873
+    },
+    "har": {
+      "cal_actual_coverage": 0.7998366013071895,
+      "cal_avg_width": 8.007866414515766
+    },
+    "har_context": {
+      "cal_actual_coverage": 0.7900326797385621,
+      "cal_avg_width": 8.057862383464071
+    },
+    "tree": {
+      "cal_actual_coverage": 0.8022875816993464,
+      "cal_avg_width": 8.399785270898489
+    },
+    "tree_context": {
+      "cal_actual_coverage": 0.8063725490196078,
+      "cal_avg_width": 8.170179659177188
+    },
+    "tree_path": {
+      "cal_actual_coverage": 0.8006535947712419,
+      "cal_avg_width": 8.594615488018365
+    }
+  },
+  "evaluation_core": 3023,
+  "evaluation_eligible": 3900,
+  "fit": {
+    "eligible": 3904,
+    "eligible_scored_history": 2077,
+    "finite": 2748,
+    "last_maturity": 24698655,
+    "qualified_dates": 596
+  },
+  "fitted": true,
+  "regime_terciles": [
+    8.720318199737106,
+    13.232865186665668
+  ]
+}

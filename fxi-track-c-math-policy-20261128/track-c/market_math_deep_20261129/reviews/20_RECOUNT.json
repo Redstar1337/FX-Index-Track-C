@@ -1,0 +1,26 @@
+[
+  {
+    "episodes": 497,
+    "flagged": 64,
+    "gain": 0.0020667133755505732,
+    "known": 483,
+    "view": "EURUSD",
+    "worst_gain": 0.0017340118629294028
+  },
+  {
+    "episodes": 469,
+    "flagged": 50,
+    "gain": -0.0025748665198337935,
+    "known": 461,
+    "view": "GBPUSD_bid",
+    "worst_gain": -0.0028955009214900324
+  },
+  {
+    "episodes": 110,
+    "flagged": 10,
+    "gain": 0.003538485461487859,
+    "known": 109,
+    "view": "USTech",
+    "worst_gain": 0.0037132019724698626
+  }
+]

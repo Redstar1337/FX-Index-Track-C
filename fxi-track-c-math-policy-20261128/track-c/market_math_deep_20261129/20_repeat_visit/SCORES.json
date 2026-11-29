@@ -1,0 +1,28 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "5732cbd0dc7675a3650da701fabaa35d2fed4650821156e818c6894981f3f34f",
+    "repeat_finalize_scores.py": "38e6756edb6aa98d5e9d5c04be51640985b72efc3533af1611e1b2a323fccdee",
+    "MARKS_forward_EURUSD.json": "5237fd268da003b458fc19391f488292594e7dca353e4d8cdfb7e0cce8776bf0",
+    "MARKS_forward_GBPUSD.json": "bf006aac084e51ecb88047d34403497e9639cc01da762870a2b6b5aeb16745a5",
+    "MARKS_forward_USA500.json": "2b7e742975d9e67a9b3e4ce05d0f5f0c6b6ea005aa412ece612931db31a5b7c9",
+    "MARKS_forward_USTech.json": "6f4f138d760d2b40f6fe0fa6be6dc489f6a7f2c84ffb4b7abc0050ef8aad82f2",
+    "SUPPORT.csv": "cf73c335f45ae5664424d6edf1134c6b86e4d7883481ae617bfb56c791b26e4b",
+    "SCORECARD.csv": "729e506e8cfd7318ca8b9d7e62d4760a5a3e471170095d9d53a6cefa244184ba",
+    "CALIBRATION.csv": "f9f78b60621f4e09c79017fcdd27d63642c3a37cc1725c186af30930e181bd19",
+    "CONTRASTS.csv": "f84e908587f57c4f044d1b505d90fc2f495386595bb3c70c0a276228e476e17b",
+    "PRIMARY_INTERVALS.csv": "09043e31ddfa7f484282f144735f5ba7ff8942e9165b1aa497ba71d91f2e4864",
+    "ECONOMICS.csv": "00261116a9d741715488aaf4dc065c991689cc505c46026500c9921415bbf43a",
+    "ECONOMIC_INTERVALS.csv": "816c23e09fc7ed97c58f19c75efa99c6e3fa46bcef4c5d27b9437e5ec61cdf1e",
+    "DISPOSITION.csv": "376f02d259085a6d671a177da578aaf301f31a39748304a66724819bb34cf75a",
+    "SCORED_local_EURUSD.parquet": "570f86441e5878c9dee6e462a1385d1bcf31ac8c50705e0ecaba56a7a7eae0a0",
+    "SCORED_local_GBPUSD.parquet": "dc8e9b219abe593e711787e10d8900970438ca468372a57106a241a3e52d5410",
+    "SCORED_local_USA500.parquet": "2d5b04b3ec12f2f83ae32e286bd14ca849adcf7b512eb70da7e77a1f370fb2f1",
+    "SCORED_transfer_USA500.parquet": "a26686704cabfe4b98a8a2617ab8376c5ecbb3b72216437e0dd4484c8e64cd8f",
+    "SCORED_local_USTech.parquet": "ab19fa7d7680c9d3d796d1a0685b6791959b05f41736fade7591fc57aab2b147"
+  },
+  "primary": 30,
+  "flag_retained": 0,
+  "reused_development": true,
+  "packaging_fix": "The frozen scorer used DataFrame.mode instead of the mode column in final disposition.",
+  "utc": "2026-11-29T12:00:49.687542+00:00"
+}

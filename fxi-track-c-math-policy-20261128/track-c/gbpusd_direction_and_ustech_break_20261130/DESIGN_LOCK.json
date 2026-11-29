@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-29T20:28:27.473177+00:00",
+  "protocol_sha256": "3829181eb704ff5c83453695ffaf947138a82c4203c4f1c20f1d02fdf60e6761",
+  "sources": {
+    "post_hold_adviser_review_20261129/DELIVERY.json": "443ef790b6e06d8c70ddf58d266b89ba27eccefb24fe0a50217a9aa8dae3c747",
+    "post_hold_adviser_review_20261129_RESERVE.md": "895c858101a6bca5877261329fde67671e8fb4c4a07b398219ac088f2c06895b",
+    "adr_leg_experiment_20261129_r2/DELIVERY.json": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+    "market_math_deep_20261129/16_transfer/DELIVERY.json": "0ff7315ae63ff4d3da12830623e8cc51ff4bd0663df1add48b66a6317fe3cbea",
+    "ustech_5m_move_confirmation_20261129/FROZEN_SETTINGS.json": "433a8e4a4b0366d207e20fdfe2fd3c1140168f2e5a05a3b484a1767f01a01038",
+    "market_math_deep_20261129/stack_solver_review/DELIVERY.json": "2e5f7b2e8b71c4d94ef7f782e4200ef1bb6aade374fe9110bff2e791ab245c94"
+  },
+  "future_economic_rows_read_by_coordinator": 0,
+  "reserve_from": "2023-01-01",
+  "last_test_date": "2021-12-20",
+  "researchers": [
+    "gbp_economic",
+    "ustech_break"
+  ],
+  "independent_verifiers": [
+    "gbp_verify",
+    "ustech_verify"
+  ],
+  "requested_model": "gpt-6.2-sol",
+  "reasoning": "max"
+}

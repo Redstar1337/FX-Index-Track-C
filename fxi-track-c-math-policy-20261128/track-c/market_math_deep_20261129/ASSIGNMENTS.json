@@ -1,0 +1,151 @@
+{
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "max",
+  "concurrent_experiment_workers": 5,
+  "source_agenda_sha256": "15fc6d2cf2008058ecce6e450f20ed865b99eb88ab86f7e19dbb0a3e9945adad",
+  "brief_sha256": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+  "reserve_start": "2022-01-01",
+  "decision": "Four batches of five with coordinator scientific review between batches",
+  "experiments": [
+    {
+      "batch": 1,
+      "id": 1,
+      "owner": "research_one",
+      "proposal": "Can the clean probability identify the profitable side?",
+      "original_endpoint": "Paired net bps per eligible session under unchanged entries and exits, with equal-width directional loss as a separate diagnostic."
+    },
+    {
+      "batch": 1,
+      "id": 2,
+      "owner": "research_two",
+      "proposal": "Do prior bars predict signed returns or mainly their magnitude?",
+      "original_endpoint": "Signed-return sign log loss against the price and clock model. Report absolute-return error separately."
+    },
+    {
+      "batch": 1,
+      "id": 4,
+      "owner": "research_three",
+      "proposal": "How much range remains after part of ADR14 is used?",
+      "original_endpoint": "Brier loss for a further one-sided 0.25 ADR ordinary passage before the known stop or horizon, on all registered clocks."
+    },
+    {
+      "batch": 1,
+      "id": 7,
+      "owner": "research_four",
+      "proposal": "Does learned event timing change a worthwhile decision?",
+      "original_endpoint": "Integrated event-time Brier score and the matched net value of an expiry decision."
+    },
+    {
+      "batch": 1,
+      "id": 16,
+      "owner": "research_five",
+      "proposal": "Does the framework transfer between chart scales and markets?",
+      "original_endpoint": "Difference in proper forecast loss on common timestamp/horizon pairs, separately by transfer and native fit."
+    },
+    {
+      "batch": 2,
+      "id": 3,
+      "owner": "research_two",
+      "proposal": "What is the best ordinary range and volatility forecast?",
+      "original_endpoint": "Proper interval score of the central 80% range band and its empirical coverage."
+    },
+    {
+      "batch": 2,
+      "id": 5,
+      "owner": "research_three",
+      "proposal": "Does AWR14 add information beyond daily range and weekday?",
+      "original_endpoint": "Pinball loss for remaining weekly range at a predeclared upper quantile, evaluated once per eligible week and weekday checkpoint."
+    },
+    {
+      "batch": 2,
+      "id": 6,
+      "owner": "research_four",
+      "proposal": "Does a credit-style distance-to-barrier model calibrate?",
+      "original_endpoint": "Multiclass Brier loss for upper first, lower first or no hit by H on common risk geometry."
+    },
+    {
+      "batch": 2,
+      "id": 8,
+      "owner": "research_five",
+      "proposal": "Do scheduled releases or the opening gap change the forecast?",
+      "original_endpoint": "Brier loss for a preregistered range expansion after a scheduled event, relative to matched non-event clocks."
+    },
+    {
+      "batch": 2,
+      "id": 18,
+      "owner": "research_one",
+      "proposal": "Can a day forecast support a multi-session swing?",
+      "original_endpoint": "Net value of carrying versus flattening on the same fill, including costs. Score terminal return and gap calibration separately."
+    },
+    {
+      "batch": 3,
+      "id": 9,
+      "owner": "research_one",
+      "proposal": "Do ordinary levels attract reversals or breakouts?",
+      "original_endpoint": "Three-way loss for bounce first, continuation first or no decision by H after a recorded approach."
+    },
+    {
+      "batch": 3,
+      "id": 10,
+      "owner": "research_three",
+      "proposal": "Are exact Fibonacci ratios special?",
+      "original_endpoint": "Paired outcome loss on the common approach roster, with a separate count and economic test of changed instructions."
+    },
+    {
+      "batch": 3,
+      "id": 11,
+      "owner": "research_four",
+      "proposal": "Does the Elliott wave state add value on the same anchors?",
+      "original_endpoint": "Paired first-passage loss using the same anchor roster, with native/shifted changed decisions and dates."
+    },
+    {
+      "batch": 3,
+      "id": 12,
+      "owner": "research_two",
+      "proposal": "Do π or e select a special period or horizon?",
+      "original_endpoint": "Incremental first-passage loss over an ordinary periodic or decay basis on identical inputs."
+    },
+    {
+      "batch": 3,
+      "id": 13,
+      "owner": "research_five",
+      "proposal": "Do prime-numbered event ages carry excess timing information?",
+      "original_endpoint": "First-passage log loss relative to age/modulo controls and the distribution of matched sparse sequences."
+    },
+    {
+      "batch": 4,
+      "id": 14,
+      "owner": "research_two",
+      "proposal": "Is zeta structure useful on the critical line?",
+      "original_endpoint": "Incremental event-time log loss over smooth functions of the same event age and matched spectra."
+    },
+    {
+      "batch": 4,
+      "id": 15,
+      "owner": "research_four",
+      "proposal": "Does a SAT-style combination of conditions add information?",
+      "original_endpoint": "Probability log loss at matched coverage relative to ordinary models with the exact same clause activations."
+    },
+    {
+      "batch": 4,
+      "id": 17,
+      "owner": "research_five",
+      "proposal": "Does a small combination beat its best component?",
+      "original_endpoint": "Net bps per eligible session and the preregistered proper-score endpoint versus the strongest additive control."
+    },
+    {
+      "batch": 4,
+      "id": 19,
+      "owner": "research_one",
+      "proposal": "Does crossing, posting a one-bar passive order, or passing yield the best net value for a frozen side?",
+      "original_endpoint": "Paired normal-cost net basis points per original eligible watch."
+    },
+    {
+      "batch": 4,
+      "id": 20,
+      "owner": "research_three",
+      "proposal": "Does a stronger second momentum push with less price progress predict an away-first move?",
+      "original_endpoint": "Three-outcome probability loss per eligible two-visit episode."
+    }
+  ]
+}

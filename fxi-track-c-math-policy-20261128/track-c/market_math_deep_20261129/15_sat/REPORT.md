@@ -1,0 +1,30 @@
+# 15 · Finite logical search on causal market predicates
+
+The selected market rules carried more information than class frequencies. Ordinary learners using the same bits or the exact same clause activations forecast better in all four cells. The learned relation penalty supplied no reliable improvement over unpenalized search or matched graph scrambles. The smaller active rule list failed the prespecified same-accuracy criterion, and the paired economic comparison did not qualify it. [Protocol](PROTOCOL.md) · [Forecast comparisons](PAIRED_FORECAST.csv) · [Paired economics](PAIRED_ECONOMICS.csv)
+
+## Owner work and market translation
+
+Ahmed's experiment 15 evaluated exact sparse discrete-Taylor energy changes on finite 3-CNF fixtures. Experiment 16 evaluated bounded regional search with an exact residual objective in the region. Experiment 18 inferred pair and triple XOR constraints from low-violation assignments. Held assignments violated some learned constraints, and its six warm-search variants yielded zero improvements in 15 runs each. This study used those ideas to organize the market experiment. It trained probability rules from past price, volatility, spread and cost, range/path and MACD/RADS bits, then scored later paid first passage through a symmetric bracket. The owner archive records the original finite SAT evidence. [Verified original evidence](OWNER_SOURCES.json) · [Source and feature map](../../FEATURE_CONTROL_MAP.md)
+
+## Search and held accuracy
+
+Each market screened 1,470 conjunction/parity rules and froze a six-antecedent bank. The selected two EURUSD rules used variance and cost. The selected three USTech rules used variance, cost and range consumption. The 2015 coefficient populations yielded one triple parity relation in EURUSD with 64.1% agreement and one pair opposition in USTech with 61.7%. The EURUSD soft assignment equaled its ordinary sparse assignment. USTech's soft assignment equaled its unpenalized assignment. In each market the first half of 2016 chose different coefficients while the second half and double-penalty check reproduced the full 2016 choice. [EURUSD rule search](TRAINING_EURUSD.json) · [USTech rule search](TRAINING_USTech.json) · [Annual activation stability](ACTIVATIONS.csv)
+
+| Market and clock | Resolved sides | Soft-rule log loss | Ordinary exact activations | Ordinary bits and exact activations | Soft gain over bits and activations, adverse labels |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| EURUSD 5m off-quarter | 161,579 | 0.6791 | 0.6436 | 0.6279 | −0.05774 [−0.07056, −0.04492] |
+| EURUSD native 15m | 159,018 | 0.6863 | 0.6507 | 0.6345 | −0.05726 [−0.07058, −0.04395] |
+| USTech 5m off-quarter | 39,915 | 1.0043 | 0.9731 | 0.9657 | −0.04228 [−0.05632, −0.02825] |
+| USTech native 15m | 38,046 | 1.0034 | 0.9681 | 0.9657 | −0.04213 [−0.05784, −0.02642] |
+
+Gains are in nats, with positive values favoring the named challenger and simultaneous 95% four-week intervals. The soft model also lost to each bits-only model. On USTech the soft rules attained 46.7% and 45.5% top-class accuracy versus 53.0% and 53.5% for the bits-only tree. In EURUSD the dominant timeout class gave the same top-class accuracy despite worse probability scores. On USTech 15m the timeout calibration error was 10.0 percentage points for soft rules versus 3.3 for the ordinary model with the same clause activations and bits. [Scorecard](FORECAST_SCORES.csv) · [Calibration](CALIBRATION.csv)
+
+The selected bank beat scrambled banks in 12 of 16 adverse-label log-loss pairs. Those banks shared arities, rule types and six slots, and their maximum training activation gap was 2.75 percentage points. Their selected active counts varied. The learned relation penalty won zero of 16 graph-scramble pairs and lost four. The graph permutations preserve parity arity, rank and topology. Their observed frequency matches were approximate. EURUSD's nearest alternatives had 44–54% joint agreement among the low-loss earlier assignments versus 64% for the learned relation. [Bank and relation matching](TRAINING_EURUSD.json) · [Paired scores](PAIRED_FORECAST.csv)
+
+## Solver work and actual policy
+
+The bounded local search recovered the same coefficients and issued identical calls as exhaustive selection. It examined 81 of 729 assignments in EURUSD and 134 of 729 in USTech. Local selection took 14.3 and 29.2 ms. One vectorized exact loss table took 5.2 and 4.4 ms, respectively, and served the unpenalized, sparse, soft and graph-control objectives. This timing excludes the shared initial screen and includes neither forecast edge nor a general search result. The screen itself took 494 and 402 ms. An independent scalar calculation matched the compressed exact objective on all 729 fixture assignments, with max absolute error 1.8×10⁻¹⁵. [Work and timing ledgers](TRAINING_USTech.json) · [Readback](VERIFICATION.json)
+
+Forced policies issued the same numbers of orders as the bits-plus-activations model across all four cells. Soft-rule known contribution ranged from −1.060 to −1.850 bp per eligible clock. The frozen 2017 cutoff reduced those known losses to between −0.208 and −1.627 bp per eligible and had different activity across models. Every matched net interval against bits plus activations included zero. For example, the USTech 5m forced match changed 2,967 of 21,450 choices and lost a known 0.181 bp per eligible [−0.599, +0.237], with 14 divergent payoffs unknown. The EURUSD 5m forced match had 1,894 such unknowns. Stress costs kept the absolute soft-rule levels negative. [Levels and participation](ECONOMICS.csv) · [Paired payoffs and missingness](PAIRED_ECONOMICS.csv)
+
+The fit used 312,953 earlier resolved EURUSD sides and 52,643 USTech sides. The 5m and 15m samples had different physical timestamps. Reused development ended 20 December 2021. Four source witnesses reproduced signed prefix returns, native indicator bits, paid openings and barrier masks. The 2022 reserve stayed closed. [Coverage and missing sources](COVERAGE.csv) · [Forecast lock](FORECAST_LOCK.json) · [Verification](VERIFICATION.json)

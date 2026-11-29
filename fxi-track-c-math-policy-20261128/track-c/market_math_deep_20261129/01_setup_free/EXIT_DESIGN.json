@@ -1,0 +1,10 @@
+{
+  "files": {
+    "ENTRY_LOCK.json": "ad4af97687d8b3bcddf445f37e98aaf4d0bea97fdbee78a6c6f939fa662638d3",
+    "PROTOCOL.md": "ccf1d47551278efdb70b7fda44e7b5e4e9e8b605f8f15c744746ec76506ca461",
+    "FEATURE_SOURCE.md": "a176c4f40c93f58fecfce7e7ef9db134720f0e1861ff30b088035d4328870055",
+    "study_paths.py": "3e7fb70a910e4b9ece150a3a2d870ef01d0f5804ce330a405f0409879d4a09ee"
+  },
+  "forward_payoff_opens": 0,
+  "utc": "2026-11-29T10:50:41.141685+00:00"
+}

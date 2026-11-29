@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "phase": "prior",
+  "market": "EURUSD",
+  "original_break_routes": 37706,
+  "reconstructed_native_sides": 989248,
+  "padded_prefixes": 32,
+  "raw_path_probes": 156,
+  "matched_daily_side_counts": 31104,
+  "independent_arbitrations": 989248,
+  "booked_selections_checked": 45,
+  "source_max": "2021-12-23T10:28:00+00:00"
+}

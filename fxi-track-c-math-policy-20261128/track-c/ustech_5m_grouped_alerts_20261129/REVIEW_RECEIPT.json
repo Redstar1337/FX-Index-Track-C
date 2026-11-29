@@ -1,0 +1,47 @@
+{
+  "utc": "2026-11-29T16:01:03.355107+00:00",
+  "files": {
+    "FABLE_DESIGN_RAW.txt": "eb317d97e73e95c820a9a64059089c25ce1ff5df28677b1eb2c6b3639b914211",
+    "FABLE_RESULTS_RAW.txt": "02c360ba49ea6e075517501d45d8d8edad00c04b8108120cd1d05f391a21be7d",
+    "FABLE_CLARIFICATION_RAW.txt": "194956522987049f0b56f71e22404e92422716e1b8dd69f00fd36831ff860cf4",
+    "FABLE_REVIEW.md": "b18e6ace4822d27f90b790a7254bece4a4e043d4bb00519a96e6cac23cbd386a",
+    "TRACK_C_DECISION.json": "bc8aa1840200cb696925c75baa7d6ae7338517b65ce53585a0625811ba89de78"
+  },
+  "runs": [
+    {
+      "stage": "design",
+      "run_id": "20261129-154709-2e8ef609",
+      "model": "claude-fable-5",
+      "shard": "b",
+      "mode": "consult",
+      "exit_code": 0,
+      "exact_bridge_result_sha256": "eb317d97e73e95c820a9a64059089c25ce1ff5df28677b1eb2c6b3639b914211",
+      "exact_bridge_prompt_sha256": "ea71d2565eae753fb1edce4d2312565a66ca1178741c22d22b60d61646b47c91"
+    },
+    {
+      "stage": "results",
+      "run_id": "20261129-155508-929014fd",
+      "model": "claude-fable-5",
+      "shard": "b",
+      "mode": "read-only agent",
+      "exit_code": 0,
+      "exact_bridge_result_sha256": "02c360ba49ea6e075517501d45d8d8edad00c04b8108120cd1d05f391a21be7d",
+      "exact_bridge_prompt_sha256": "f6d67d4cefeb14b0a3cdb7c04375c182f2c4d9c31cbfe7f879f990b69224cd83"
+    },
+    {
+      "stage": "weighting clarification",
+      "run_id": "20261129-155944-c499f038",
+      "model": "claude-fable-5",
+      "shard": "b",
+      "mode": "consult",
+      "exit_code": 0,
+      "exact_bridge_result_sha256": "194956522987049f0b56f71e22404e92422716e1b8dd69f00fd36831ff860cf4",
+      "exact_bridge_prompt_sha256": "edb0df1047900a0d1483dc171b71049426065a00cde82d5c52b304a33ad7b324"
+    }
+  ],
+  "design_verdict": "APPROVE_UNCHANGED",
+  "result_verdict": "ACCEPT",
+  "clarification_verdict": "unchanged",
+  "primary_decision_owner": "Track C",
+  "registered_missing_bound_span_percentage_points": 0.04073319755600815
+}

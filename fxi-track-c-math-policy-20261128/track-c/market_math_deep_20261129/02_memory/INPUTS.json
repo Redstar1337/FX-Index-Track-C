@@ -1,0 +1,20 @@
+{
+  "H:\\FX-Index-Research-evidence\\fxi-entry-clock-and-proxy-validation-20261127\\track-b\\supplement\\feature-support\\02_FEATURE_AXIS.json": "8e361a3a714b32931bfccaf26d8d27666ca3287de527d4d47b1bfc0e2bd9303a",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-feature-handoff-20261129\\INDICATOR_SOURCES.md": "3175508680b8b5d6ffad0dbf4d8069152198b4ace1db403e1d3f9f7be6ec941b",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\DELIVERY.json": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\SESSIONS_EURUSD.parquet": "954d1678ea423e392693ae9cebcbaefbe94a8a0f544ecb94e3a72acd6278e109",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\SESSIONS_GBPUSD.parquet": "9a77f03e43051afef34fab1ba119ef596715e88f63b77cb44a8c1e27637bd30a",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\SESSIONS_USA500.parquet": "534d537532aac819acb4f7bd8d86921ff3d717e5b1b490e1aa3346f08ab91661",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\SESSIONS_USTech.parquet": "98c46edeac820ab7d0a81db7813d99444c556299bf6852f0e9eb7c6a2ffe6b80",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\adr_leg_experiment_20261129_r2\\leg_sources.py": "7f5b4feb26810a9a8d4f0215109917be001e878218ebe8cff5a5179e2cdc1865",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\BRIEF.md": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_deep_20261129\\SOURCE_MAP.md": "1d7c638657eee22d47d0795e31ccf7f65b07e52031a9c36ded89c22328bf9eca",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_research_agenda_20261129\\FACTS.md": "40d05e082219bdd10576e92cb88d04bdb12034f2f01e6b18f74809cf13a1af8b",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_research_agenda_shopster_20261129\\EXPERIMENTS_01_20.csv": "15fc6d2cf2008058ecce6e450f20ed865b99eb88ab86f7e19dbb0a3e9945adad",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\DELIVERY.json": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\MAGNITUDE_forward.csv": "ad696c86155ada824c8a71d73758bbe10f7576871cd3f588e2936910f7ea30ec",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\RESULTS_REVIEW.md": "4e3e559e3f8862f84f07bbab4840b9081753e798df014f49cf0a3cc07cbf4eb6",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\SOURCES.json": "204bf7247ccd48efe5fd638b3466efe5aae19dfe963943cf2edc1c09ee7b4fff",
+  "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\multi_market_ew\\panel_market.py": "745b5fb1cb01bcf8e8c473a31a8fb339b3510fdf764f41e2936ecf984dc5adcb",
+  "H:\\FX-Index-Research\\fx_index\\fast_trend_sweep.py": "1a2e6f6896f600ae4f0a26484e4cb9c793f53a3468ebc1b4829bb0a266747d06"
+}

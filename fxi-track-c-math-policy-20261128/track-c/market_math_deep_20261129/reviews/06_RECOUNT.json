@@ -1,0 +1,34 @@
+[
+  {
+    "adverse_gain": 0.003495426634135753,
+    "dates": 952,
+    "market": "EURUSD",
+    "paid_sides": 24529,
+    "simultaneous_lower": 0.0013053070881068,
+    "simultaneous_upper": 0.0056855465732505
+  },
+  {
+    "adverse_gain": 0.0028660298118872115,
+    "dates": 935,
+    "market": "GBPUSD",
+    "paid_sides": 28057,
+    "simultaneous_lower": 0.0007803603899239,
+    "simultaneous_upper": 0.0049516991125651
+  },
+  {
+    "adverse_gain": 0.00126634947263587,
+    "dates": 185,
+    "market": "USA500",
+    "paid_sides": 1772,
+    "simultaneous_lower": -0.0034465306982458,
+    "simultaneous_upper": 0.0059792295761102
+  },
+  {
+    "adverse_gain": 0.0027261172586726333,
+    "dates": 927,
+    "market": "USTech",
+    "paid_sides": 7415,
+    "simultaneous_lower": 0.0008549244035374,
+    "simultaneous_upper": 0.00459731052141
+  }
+]

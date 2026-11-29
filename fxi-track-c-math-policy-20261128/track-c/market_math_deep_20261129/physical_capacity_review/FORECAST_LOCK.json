@@ -1,0 +1,23 @@
+{
+  "files": {
+    "PARITY_LOCK.json": "7c6bb1a366f96fcba8797d0c1f485fc8608d39f8e59959d6b8a21e6d7e55b138",
+    "FITS.json": "6fe1320d0146ad82ba8a2c6d7a2a1a83d5720f4aea5bd940606d0af0fc390058",
+    "MODEL_EURUSD_direct.ubj": "a281d2f8c9674c6c94a7f66e8f08f07d68556ad37c3c2fd39167aca69a10e291",
+    "MODEL_EURUSD_residual.ubj": "dc76353d85493c60642ae47cce450e7229c644a4660710d65ef927c0848b332d",
+    "CALLS_EURUSD.parquet": "1bbf24e87b8add2552cb118e7a3d82b201a77139facf651c5d8395fa1e4646e5",
+    "MODEL_GBPUSD_direct.ubj": "6763c2d90eccf93a93f74999cfd9b2bc9697ca6362d30a5cfce9c2a22e797b72",
+    "MODEL_GBPUSD_residual.ubj": "2ebfca8f96311c6f02697f4243d31a617ab27e869ba54a0c72767bfe9a328e68",
+    "CALLS_GBPUSD.parquet": "1251aa2675e736af05e2e7b84f224b350524dbe6e9c0bee19935162df6eb8693",
+    "MODEL_USA500_direct.ubj": "b4c643cb7a52c8bff4a40ac31e4c2af70d1946f72725391148bded2c53ca8aa9",
+    "MODEL_USA500_residual.ubj": "7ea9f4993da02076f411b8532f688d8b35ef3aa1e00e652dce087eb4e1a4bb59",
+    "CALLS_USA500.parquet": "670aa3111e2cfaad10834823e061649655196b4a2330e1b56b6d854d662b183d",
+    "MODEL_USTech_direct.ubj": "d0f6a5fd8f5439a0cbd4527d3981836c837c3ea87adb26552716af01cdf62dbd",
+    "MODEL_USTech_residual.ubj": "a26801ea8f850332667509ca2b239fe5e6d6836d7461447c922e54a46c529e74",
+    "CALLS_USTech.parquet": "00db0c4520ff38a5128f9f1bbfb05d34dcd02951fba61a1070b53f5d9caccfb6"
+  },
+  "forward_labels_joined": 0,
+  "gate_labels_joined": 0,
+  "assessment": "tight_asymmetric_H60",
+  "source_end": "2021-12-20",
+  "utc": "2026-11-29T12:25:04.953604+00:00"
+}

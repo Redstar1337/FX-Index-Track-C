@@ -1,0 +1,22 @@
+{
+  "files": {
+    "supplement.py": "1e91b8b732ce80ee76e5ce42c0211a8ee99366f10e01ebfe884f46c382b3cb4e",
+    "oof.py": "7ae8bfca8959186ebd1fddee57c1e54c0ef414b73ae272f97ec2d1d05c06784d",
+    "clock_alignment.py": "d63412a88779a951faebf51d9b608867f9ad25985666a412ec72b55192607a78",
+    "selection.py": "7fcd411b99860ebc07cb1c383bf6f8202da540bdd54c228c58eb96f4df4d9868",
+    "verify_delay.py": "0a3cd246f619c5b37053b89301ffedcdd07f44f3f5c22d2026083785cdfe645e",
+    "day_pnl.py": "a3f46bab5f2b611109783fdc27c67984463d22d7ff563e5d38d1e9cdc3109edb",
+    "verify_scores.py": "36fec5620d02b5957dd22d0541d69dd33b266fef7a41c6521cab4617616265e5",
+    "REVIEW_IMPLEMENTATION.json": "582851aed685ca577ff77727ed7849bad1f2217f3cf60a95c9b562a04ea14aab",
+    "OPUS_IMPLEMENTATION.txt": "3e46b940f09f8c9f010e99277517e7d4cda1f4e77b2090812e8561a2bebbe1f5",
+    "IMPLEMENTATION_ACTIONS.md": "37e59b83bd9822e87df854cec16182a1bf143a2583ebba2302af5ffef32e53da"
+  },
+  "primary_contrasts": 12,
+  "secondary_timing_contrasts": 12,
+  "adverse_scenarios_bps": [
+    10,
+    50
+  ],
+  "new_forward_payoffs": 0,
+  "utc": "2026-11-29T07:59:15.988097+00:00"
+}

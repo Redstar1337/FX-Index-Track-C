@@ -1,0 +1,21 @@
+{
+  "registered_utc": "2026-11-28T16:34:54.554049+00:00",
+  "files": {
+    "PICKUP.json": "ec26c29b1bb3fdc5bb98f0ea8e1ca4b20ed8d011ff9ba4b7b0acf67eadf39770",
+    "FEATURE_CONTROL_MAP.md": "e7542e9dca7b6d2745983c12f8271062c443a007c60154be53556687e8e7eef6",
+    "PROTOCOL.md": "2e9d6dfc2bf076c9059bf3829ae7e8856960c47cf948318f4e50d34566777bce"
+  },
+  "outcomes_read_at_registration": 0,
+  "arms": [
+    "price",
+    "swing",
+    "ordinary",
+    "fibonacci"
+  ],
+  "forward_years": [
+    2018,
+    2019,
+    2020,
+    2021
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "files": {
+    "MARKS_forward_USA500.parquet": "e9cb1cc52e1cb2683e1101290d24b36ae866d2c3f49827eafeb252457b343c94"
+  },
+  "tape": {
+    "market": "USA500",
+    "archive_sha256": "d39003b7d37670ec3dac0783b735842036af0d6d9b0f8a985814134e91257fd1",
+    "row_groups": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "latest_decoded_normalized_minute": "2021-11-02T17:28:00+00:00",
+    "last_analysis_minute": "2021-12-20T23:59:00+00:00",
+    "source_rows_in_period": 2353878,
+    "raw_tail": {
+      "raw_days": 50,
+      "raw_side_hashes": {
+        "2021-11-01": [
+          "a4a62ef93991c542df05a70c27fe4febd5c8ca25fbaa5712e14f44e030aac4ff",
+          "15b52f43e7e0566fca1a8c6183d45891014347d140c8f944f89b16b32920dd9f"
+        ],
+        "2021-11-02": [
+          "2fe618743c79e33da0e6a7ee8c0765b1e9ba6597904d2c2da9f5b50b40c4d006",
+          "522e0a60c2fa3af890a61f8b4efbf93121872fec449137e9e74aa4cb384de375"
+        ],
+        "2021-11-03": [
+          "e6a927a95cfbc30830427b5587972c8a3ef4066253043ee7dd967d8942111058",
+          "f90db6cf8599a791cc05658ca2e21a4854e457ae3035964ab7e7f18f3f0e666e"
+        ],
+        "2021-11-04": [
+          "17101890df78426cee6221e15a58489f7a4107a9988aea203aaccfde768d5c59",
+          "3309b5c33c386d1dea47c590a53577982c9639ca5052ab25783dd54ec4881d2c"
+        ],
+        "2021-11-05": [
+          "15585c57b81457b1e9b088c97474061172530624a2b5010857ae32deaab77bc3",
+          "041e875a9f22e171a6783fc62ba474bcba953d9134ba008a3780318ed2767b93"
+        ],
+        "2021-11-06": [
+          "6d3b0e691e0c57e46234b4e30ca4f451cdff2d39524d6e38786c1cf55bf2ccf4",
+          "a93dd40efa39d425302f65a857b957adeff616fb72b3863b8d07f3c57ec02112"
+        ],
+        "2021-11-07": [
+          "5e300a3c9433db4bcea9cb152a9835c910b5e5eb4d3cf855d71b48119256b06f",
+          "713f901155ec7df5291865be85dd12c6458474a76991e110514e121bbc467b3b"
+        ],
+        "2021-11-08": [
+          "fd673b6b180c091c602b783552b9f5e98257cb8880d43a0424a931911e7448b1",
+          "22920d82ac6e4bfa0673e7b3abc7e5dc63d658dd03ab217db7bf616bedc180b5"
+        ],
+        "2021-11-09": [
+          "eeeb5162103e39689b582dcd44e4529709968e6d70b74d4506dabde54533dc74",
+          "d36564b78003ac4037a9bf7e88d7db57dd6e825a9ca010cb50e6fb37cf1ff82d"
+        ],
+        "2021-11-10": [
+          "f0ef2e4ddef863100386984f3c75fb03492534400bb262c9356f476752f1db13",
+          "c073d4b1e67c69c782a3cf494b47d4a89e77b32d56ecdbb08c1d194c384b9afb"
+        ],
+        "2021-11-11": [
+          "b502d51ab0272d598de568e75416c74627eef2252c630b44e45494965217d0e3",
+          "4acdba244a05059584d6cc9e6ecfb93843f60067d027ee8833e4928c921ccd2a"
+        ],
+        "2021-11-12": [
+          "9a1925e47f69a510f73eef5bc3166b99047385e2888043ef6c368f532f3502d4",
+          "03040b337a1c1d4b1a4e96731f36b1f4ccc786bde5d3f9dd6d8d23d71d94d8b0"
+        ],
+        "2021-11-13": [
+          "c80bab4e1e0ab1915a5b148641f1de8c8a02a3aa999311440ea2066c28ed9565",
+          "ce4c2cfc90501fddd46d65089c0d9026c502ece874906c5a99719bc451879c1b"
+        ],
+        "2021-11-14": [
+          "ecbcb057dfc4cfb4df8fe1956199fb05621450d54342f023d9e6ffd435c17ff3",
+          "0d582dfceede7c5fc5b973445bcfc89d07f81ab3bd8fef1ac943e730ec26a24a"
+        ],
+        "2021-11-15": [
+          "4492dcf54169f3a05f701fc0497701f487bd21a1b19ada8fcda9847fce1a6cb1",
+          "56f03058ac07fa64fe91f34c71d341586476d5d1995fad1b733951a7521bfe86"
+        ],
+        "2021-11-16": [
+          "15f88756ed1bcfed50815973d669939ab85c3e744d3ed13619fb8477cccd1054",
+          "2e7270050d87e02239475b983743cc2cde026c71a2044b3ae9ba6666d1d8f7a9"
+        ],
+        "2021-11-17": [
+          "cf8215feb36b118487150bda123d27e526af70947bcf59fa007446b28c4838e0",
+          "f6e70c729382c9555a6a3db718a4408c7452c90d385b139b79b5ebcf762e2374"
+        ],
+        "2021-11-18": [
+          "18671e98ed83b19c5297d16fc4de6d5870f398ab437f7cff9957bb7ba1e5bf95",
+          "ddd4053ea0c68e7c1917a20f91d0338c63ad91b680364fcf589699d384859070"
+        ],
+        "2021-11-19": [
+          "0054417a777cc3a4d4c03281c7e92061d3cf72fcd8b51a4ec7be19e761c15aba",
+          "08e47e13206d1974a12703749fe9d16934a41d952c9c1689ee082870e58706ba"
+        ],
+        "2021-11-20": [
+          "5e0586d125f8959fd64f411b6d8b9d72af3a20e1f79544e3dafff9f4630cb25e",
+          "f2f6e5d067f77d27cea255395790668b6919391c97da742bf0a855f287c255af"
+        ],
+        "2021-11-21": [
+          "31e345d9e8ffade7aa43fa1c5bec2f298d1d89c976f4310cf124e81818bf6548",
+          "5b1c98ba7b8c9088eb62904f6b28637bd4209195bd3b5a83462a61a0eb7b40e0"
+        ],
+        "2021-11-22": [
+          "d6e5e99fc1f5118547d2bf4ae93ef147fb8b75c6698beda9e5e745392b79e3f4",
+          "a546232d1e34142de60370b3ce90a11b2d2b4b7fc4e2cd79128c14209d385d27"
+        ],
+        "2021-11-23": [
+          "c37658396f743a6cadc4619e238c29cfbebface0c56e6c08d709f4bc961f4404",
+          "b4576dbad4ca92c500716ee17b6482153565e94571d76661257351c6e70958f5"
+        ],
+        "2021-11-24": [
+          "63c7606b71b714afd69e1e359dab8d19a78e58141d42c4c5013603420fd7769d",
+          "0bf31da7e67fee829a736895aac501920c789144333eec067cc2def1f1e76ab0"
+        ],
+        "2021-11-25": [
+          "b01b346ce4cdebf9edda8b30c54309c4572e5e8434a4eb961ac9f97921835d1d",
+          "0352b02b2714f7cb76eb5ef037b478c90bd5b1b7023fbc0bba5fc793839d3cf5"
+        ],
+        "2021-11-26": [
+          "62f575c14f523b58df36a51495536010f5844a3f74292cdbdcb80ad3baafaaa0",
+          "cb1e5efa6d22278f3fdb74569f73ca85c14b0d63636f697caf711113091e8d89"
+        ],
+        "2021-11-27": [
+          "150f6879edd10b64b8c833a67af9074d49303944e0aaadfac017dd7bf0cad0c3",
+          "4b5fae0c8501744159145df791007697efce9bf970f085b5432035c5b5aa8431"
+        ],
+        "2021-11-28": [
+          "77e7127560102d5b4833e7869b1fa9d62a7cb48bbb4f1918a7b80c2104466054",
+          "b3a34e112cefc7f5e529a7ce8481f1ebff628eb9e604b83848645c97969f934c"
+        ],
+        "2021-11-29": [
+          "bd8385fe137f5e387090c1172c3c5889fadcc4ec71b1ae50fd58f4536482fc9c",
+          "4b55ed147d3a6d35ecd0a873bee4a40f106c176916d8ab9ef3e217c91fd46d8a"
+        ],
+        "2021-11-30": [
+          "9432ecbd391e58d353f57c708224ee24a2078467610dd3fe2fff499c9446984b",
+          "a238e0354616bd79c2b285781e5b956e178a0636e548fd807afc59d3e3728049"
+        ],
+        "2021-12-01": [
+          "d6b1599f646940380e06b51bcc49b72d944bce8188688f8590f319d536b38e35",
+          "50748a1ebb980327e50528f039a1ec3924c9afba5eae864a1b331a2e38ae098c"
+        ],
+        "2021-12-02": [
+          "2e9d35badfe64bc23f74c662316daf32d3b2ee98462d68adccc0b17cbb17a81c",
+          "7d13137fbecc932d611ed618254f5366d3d20bee99a37cc448af867eb0e88f1e"
+        ],
+        "2021-12-03": [
+          "570252ba4e26422f0fc49431881bac07d3824871ba0897035f5f77ebc457ef43",
+          "74c87dc89c6f3d95eee19ee30d1642ad0b5d1aadf7d60a51ca43171bed2b1971"
+        ],
+        "2021-12-04": [
+          "6c3e8fbee8739cc621f6f122ea183d532b75e3f5d92484711eb9302ed847449c",
+          "38fd0163f7a2ac2ef119a642b8b6eeb4acba411830ad98b28914964c6aae1900"
+        ],
+        "2021-12-05": [
+          "6ab4c60ef6e42d6dec22339a432a39536a5870f1a92773228738a8d82bc86f66",
+          "a2b948bbe7b2563d90e9e0cbacd9202672b79c1ee6c312c1015ca3e47bbe69e7"
+        ],
+        "2021-12-06": [
+          "e894be01bf001f3e1dd9f4ef79056ee324d2502f4f7dd8c4c792675f9a53e1b9",
+          "b56bf336a84fa1be9ef13ba312aab0353150a5cc8e2c2a150f80643a3ac88875"
+        ],
+        "2021-12-07": [
+          "a32c6ae5cc051e5615bb323ea46296523555af44efc9874f90ebfe1f62b62faf",
+          "2c8e959d87232054f88810db24104e1143780cb6911b62a9ce140fb9d42ef8d7"
+        ],
+        "2021-12-08": [
+          "7ba4a8964ef5bbb937f20a80fbeedb88214641ecd386a82f97aeb8dbf2244d74",
+          "62d19f3935b0411bb1e2d45e6872da745f3ef51e2e383dfeecfc29ce65417857"
+        ],
+        "2021-12-09": [
+          "a77a70dc9beb614ab9b04c7bdfccf69660a5de9fc53ce80dbd94e4acda4fbb28",
+          "545a4d5531cc98c641e1ae008065fa457ab66dcd1940503a74b564eec8e2eac5"
+        ],
+        "2021-12-10": [
+          "00a8573fa797fa51d712f8649a78977ef3eb798e5b8045c3659ad447ab018917",
+          "94f0ada20b78ac21c7197cdf83ced04b19272086f363d88ba834b19ccee42c30"
+        ],
+        "2021-12-11": [
+          "a4c7f438c1397547b07777f1fdae08a60213b0d97008ff4591d1b15cd8e4b3ed",
+          "6b1ad44b1beef39559a760d83431d05e7b576de67e3696cd44813017cd672314"
+        ],
+        "2021-12-12": [
+          "bda4ab81642d1c01651ee01b35b745380b3716a53746edaef4b545b11c815b7f",
+          "78a529f55bee096f6c10950c714d1e8c9c87b394a7eb915bb7ff7a87707d30ee"
+        ],
+        "2021-12-13": [
+          "3448c7b8d55596c3a9ccc44b6c040341beadb52becac65400a25d2b84b4c9782",
+          "3f6529f73fa3a2dce29eba4370380c25a18a4075a3ef54f9d06726fd8e4d2cee"
+        ],
+        "2021-12-14": [
+          "d71e1c2da3bb8a86b023844aadc7bc391d92ccf1709a08248cc5b6703aa29419",
+          "fdfd8d0239bf21398fed23c7263834fab077dde45b0facd0d96533ac611c37cb"
+        ],
+        "2021-12-15": [
+          "28c437639d80c43d403adffda5f2216d386349c6a3286dbed325f85a1f07a3af",
+          "8285a14c13ffe7ca3e21a51fc5e08a53ca2f24a537cf15e1b952d6409bbbb6d5"
+        ],
+        "2021-12-16": [
+          "5de56ae1f6db253224646c5004cf1bedbbba3c42c4e1730f7b78c95da3a51e22",
+          "33b4c812837b4ffa9bfa119b328660585d6cffb93716db830df0a26d02eab4c6"
+        ],
+        "2021-12-17": [
+          "00a6b1fd45a75bf509d37babd8dddc25a72188947dd3ef56006d7f913ccc1533",
+          "6102bf38363942764f4667187c7f1010a19f089aad3a6fdb362ee8aab4f4adb8"
+        ],
+        "2021-12-18": [
+          "0c500d2ffbb131392a87510b147f07d0c74958ba083cb4ffcded62afcf27edcc",
+          "335a6cea178a6912779b62978bb467719fbb8b763f3df0b9cfc10267a7890e9c"
+        ],
+        "2021-12-19": [
+          "ec9586de6de37482882fc6555ad6a5c05055bf30a2aa1024f1481d90b1ba5135",
+          "dd8be792bc6d4494ae0ed35faf9d0f42c8b8bb2e87df2136d3936f1d22b10009"
+        ],
+        "2021-12-20": [
+          "87494179377da5ac99a98958108030af99cbb509c45954bc6d74b68531c8e05e",
+          "db4c7aa31779b652c5a806ff91e2d10f6a2a8d68d9db0909050c62cba4f260a5"
+        ]
+      },
+      "overlap_minutes": 2321,
+      "last_original": "2021-11-02T17:28:00+00:00",
+      "added_paired_minutes": 44281
+    }
+  },
+  "rows": 124,
+  "window": "forward",
+  "utc": "2026-11-29T11:59:38.368672+00:00"
+}

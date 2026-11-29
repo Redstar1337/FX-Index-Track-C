@@ -1,0 +1,8 @@
+{
+  "files": {
+    "OUTCOMES_forward.parquet": "dd94adf0701c06016131b0127d48552bebee670341e5928aa532d175e90af61a"
+  },
+  "rows": 43704,
+  "observed": 25154,
+  "utc": "2026-11-29T11:15:20.724420+00:00"
+}

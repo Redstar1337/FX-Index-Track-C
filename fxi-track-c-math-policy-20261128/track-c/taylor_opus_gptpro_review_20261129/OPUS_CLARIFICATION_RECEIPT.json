@@ -1,0 +1,12 @@
+{
+  "run_id": "20261129-174746-22bab0de",
+  "scope": "Factual clarification before GPT Pro readback",
+  "model": "claude-opus-5",
+  "effort": "high",
+  "mode": "consult",
+  "exit_code": 0,
+  "prompt_sha256": "65533f3204fc1622e214a63dd163039a3998a9cece6befd072cb375f4df2ca62",
+  "result_sha256": "8cdff7d2c4ace3d3fd239c8aada0efab13ec6c66e9a1d9e7178a00340bde0b6b",
+  "result_bytes": 1340,
+  "original_review_sha256": "9391c5665733f3062f926beaab7dbcc3dfcec57a02e2f8c3687ffe2a80b26df7"
+}

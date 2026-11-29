@@ -1,0 +1,12 @@
+{
+  "files": {
+    "VISITS.parquet": "7f4152e59043eb4a2ec95f527946fcb7a1c30967d0db65a403d4735e58bed9c8",
+    "SUMMARY.csv": "1d56dd19f1fc84ee0669ac66dc7ed909a143c22a4aa8f4e43e72b377289489d4",
+    "ECONOMIC_READBACK.csv": "9f6dcdb39fd5c0c6dd29ae7044d77d8af96517e0eb8d252724632a448fd55fe0",
+    "WITNESSES.csv": "3151dde17c78fa2df1bf3a3d6ac2fbf3e5c77d4d1c278af7ffe1e94cf6804e96",
+    "RESULT.json": "3117ce82f040061bbb05ffebb95dbceba9f0d721e5ebc903abf997c960c9c3a3",
+    "REPORT.md": "6f6fb75ea79c44bc5076a67649db2183437baaea856df6f7c8d15e3f7ddae03b",
+    "extend_fixture.py": "131cdbded2fd7154bd7a8232266c58219e068b94f6d78026d607af8ca2944f49"
+  },
+  "prior_fixture_delivery_sha256": "7dcc3a01c26b95ff828cad4814f894c00f96b86912733ef4381a90132a266912"
+}

@@ -1,0 +1,9 @@
+market,phase,scheduled_clock_rows,range_break_clock_rows,distinct_physical_utc_timestamps,common_utc_timestamps,common_graded_utc_timestamps,shared_ny_dates
+EURUSD,forward,46775,48309,60168,34916,34864,978
+EURUSD,gate,11549,11698,14743,8504,8501,244
+GBPUSD,forward,35650,37998,50018,23630,23603,956
+GBPUSD,gate,9526,9646,12766,6406,6405,223
+USA500,forward,27604,28115,38829,16890,16668,902
+USA500,gate,7259,5732,8367,4624,4503,198
+USTech,forward,28723,31659,44032,16350,16344,887
+USTech,gate,12292,11808,15323,8777,8775,219

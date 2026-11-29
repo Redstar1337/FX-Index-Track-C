@@ -1,0 +1,24 @@
+{
+  "development_issued": 69171,
+  "development_outcome_bodies_opened": 0,
+  "development_sessions": 975,
+  "development_source_clocks": 69225,
+  "frozen_settings_sha256": "433a8e4a4b0366d207e20fdfe2fd3c1140168f2e5a05a3b484a1767f01a01038",
+  "maximum_probability_difference_from_archived": {
+    "additive": 0.0,
+    "price_vol": 0.0
+  },
+  "new_independent_observations": 0,
+  "new_orders": 0,
+  "new_trade_models": 0,
+  "original_binary_brier_gain": 0.007481432396880733,
+  "planning": {
+    "approx_blocks_for_80pct_at_half_effect_against_single": 34,
+    "historical_binary_SE": 0.0009710122625548001,
+    "historical_calendar_blocks": 52,
+    "interpretation": "Stationary precision approximation for rejecting zero at half effect against the price component only. It excludes the point floor, second comparator, future missingness and regime drift.",
+    "normal_bonferroni_critical_for_two_comparisons": 2.2414027276049464
+  },
+  "simple_reference_estimated_on": "earlier 2013\u201316 only",
+  "unissued": 54
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "branch": "session",
+    "control": "ordinary",
+    "gain": -2.3323457681278598e-05,
+    "high": 0.000336053915003,
+    "known": 67777,
+    "low": -0.000382700830365,
+    "test": "period_named"
+  },
+  {
+    "branch": "session",
+    "control": "boost_ordinary",
+    "gain": 0.002320736725719673,
+    "high": 0.00282796522146,
+    "known": 67777,
+    "low": 0.00181350822998,
+    "test": "boost_named"
+  },
+  {
+    "branch": "session_var",
+    "control": "ordinary",
+    "gain": 0.00040777442578163214,
+    "high": 0.000724140376566,
+    "known": 66772,
+    "low": 9.1408474997e-05,
+    "test": "period_named"
+  }
+]

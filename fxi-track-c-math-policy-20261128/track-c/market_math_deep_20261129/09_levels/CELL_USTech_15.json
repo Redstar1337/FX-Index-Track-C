@@ -1,0 +1,9 @@
+{
+  "files": {
+    "SCORED_USTech_15.parquet": "47225e7c7e09fcbca853aa2cb3e16f16307c1d00b6939ca1ad294ff48afc67c3",
+    "BOOK_gate_USTech_15.parquet": "c8f7ac99b12b5b74ff9a1cd972cd06a143688fadc33dc715ad448ae2f132b07c",
+    "BOOK_forward_USTech_15.parquet": "b21636502af1ca1cd2b671b365b1fa1d28a7f8aca8c515adb8cea0682e51bcf4"
+  },
+  "scored_visits": 5799,
+  "utc": "2026-11-29T11:36:30.345247+00:00"
+}

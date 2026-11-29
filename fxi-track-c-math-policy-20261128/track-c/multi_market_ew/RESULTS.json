@@ -1,0 +1,14 @@
+{
+  "calendar_weeks": 208,
+  "scheduled_cell_clocks": 33152,
+  "eligible_cell_clocks": 32176,
+  "market_clock_pairs": 8,
+  "annual_arm_predictions": 224,
+  "arm_forecast_rows": 232064,
+  "primary_tests": 64,
+  "bootstrap_draws": 2000,
+  "max_t_95": 3.489155893592777,
+  "entry_decisions": 16,
+  "gates_passed": 0,
+  "gate_passes": []
+}

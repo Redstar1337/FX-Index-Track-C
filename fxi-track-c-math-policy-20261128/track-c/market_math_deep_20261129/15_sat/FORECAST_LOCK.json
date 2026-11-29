@@ -1,0 +1,10 @@
+{
+  "files": {
+    "FIT_LOCK.json": "5fcc11d51d07e48f6fae0c66995ef4656ec831fc50375bded83e9a14f59c0e8b",
+    "CALLS_EURUSD.parquet": "f741b5ac91f7e58a7950f1e6fd4e94606272e913139e845c5b0fb2be36cc540e",
+    "CALLS_USTech.parquet": "56fa4453577000ad803aa272fbd7f13ae63e81f7433e54767f0cc3cac3493f1c"
+  },
+  "forward_target_rows": 0,
+  "latest_date": "2021-12-20",
+  "utc": "2026-11-29T11:59:42.225883+00:00"
+}

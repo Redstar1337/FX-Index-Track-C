@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-29T16:52:29.636891+00:00",
+  "files": {
+    "AUDIT.md": "7ca6ba608268f76a4634c20496e88e512af81f8ea1db10fa575007807a72cbb4",
+    "audit_core.py": "7876ccb767781ef49ce73c76b2c572dbeeed34517462349b0630b80dd5131b58",
+    "audit_methods.py": "c9c3b9d6a176e689ccac91e900099b9af88c393671ce148d0c53ff1e8df4ae5a",
+    "DEVELOPMENT_SELECTION.json": "a78fba86dba2d4709ca70e85de62885dd37b47b3212314f8ceda72905de1d5c1",
+    "EVAL_INDEPENDENT_READBACK.json": "50f74f10166cfbd0ef65d238c7c81c8f0857a7563813b9946286f08d8aa70c7b",
+    "PATH_READBACK_2018.json": "2bb7603787c82a5bffc9f021c6a874abf415d4e1ad2d5e356b3b634294c7ad61",
+    "PATH_READBACK_2019.json": "96e36e36010780379018f4c52e7ea7c42b678637c9e4ed0fc7cef6fb763e2d9c",
+    "PATH_READBACK_2020.json": "df5b6cae35b50b37dc079b0e62d7a910c2d5309ec6073997f190ae8c1668de00",
+    "PATH_READBACK_2021.json": "82c19e489a63b0565f4ab1f8b7dcc5aed6b9ddf7d355bd63a41b0f3dc2034260",
+    "PRESCORE_FIXTURES.json": "26ac12464bd60e5e70e0d6bdee9458abc31df6e0294c7e0037c7e95113e6ce34",
+    "PRESCORE_REVIEW.md": "9448ed5cfe0ce5f780adcba926848b52ad0049ba72a58510c25603e13e68017c",
+    "REACH_REFIT_READBACK.json": "e303633cdb53e96b25ec4b7e13676c82309a5f8856c660cef77649ff6f1a1036",
+    "REFIT_READBACK.json": "03aba346752a9aa43bc6cad40e8e7fa57668846a1a8b5c6ffc77368522a2efa1",
+    "verify_development.py": "4562605eea38dc0ce1cd15cff56ed43e45452e4ec0676772a27bc87570ed5fd1",
+    "verify_evaluation.py": "86c94c929637c3ccfdc35edf229698c2cdb2237f8811ee403397d48a37eaea46",
+    "verify_paths.py": "9003fa9967729c926ad970729202cee88e4961909723ce0351ef6a7d424da0e7",
+    "verify_reach_fit.py": "e0425043966dd164fb20e9dca37e8eda55ce308945881ce0a7badbb88448f9c2"
+  },
+  "result": "independent verification complete",
+  "audit_scope": "USTech 5m dated 2018-2021 development with frozen selected config 8 in evaluation",
+  "evaluation_paths_reproduced": 69012,
+  "protected_2022_plus_price_bodies_opened": 0
+}

@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-28T16:27:34.888946+00:00",
+  "name": "Track C",
+  "thread": "01a222f1-7ceb-76c0-99be-99f706acd2b5",
+  "turn": "01a222fb-c455-7d51-b3e8-b7e13169bf4e",
+  "status": "inProgress",
+  "transport": "turn/start",
+  "role_sha256": "8882d76642cf036830e742aaddddce42fd8860d43b4b45e2f6c56fb2a681fada",
+  "source_receipt_sha256": "2337277a943dbd8ee8d5870195276b06af82d3dd46525a796f76442aba55524b",
+  "previous_goal": null
+}

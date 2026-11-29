@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-29T13:24:22.0739751Z",
+  "fresh_external_results_opened": 0,
+  "track_c_commentary": "Independent recommendations and optional descriptive readback specification sealed before reading either new response.",
+  "gptpro_workspace": "fxi-track-c-20-independent-20261129",
+  "fable_run": "20261129-132154-208fb180",
+  "files": {
+    "COMMON_BRIEF.md": "ff46b93d0bf0b099b4b35b30a80ac6f7783472df645692b28c952010f81d8d94",
+    "TRACK_C_INDEPENDENT.md": "033704795cdc9357957ee866245495eb884409f3015bfd9b2c831279eb2471ff",
+    "ATTRIBUTION_READBACK_DESIGN.md": "795117a7be54ff50906fb9d9afc657398893498c2c6d128fe893aae2978474cb",
+    "PACKAGE.json": "0ffb37419a3e6cd634c3265016af5981e213c887b33f8cdd667fa684b6971c40",
+    "GPTPRO_REQUEST.md": "90348009e08b09ab9a22254dbf3dc39d3ec5fc2d1773cf64749c1998163d3451",
+    "FABLE_REQUEST.md": "1e41271585c44c43b912d0b0a576aaaf0a14dd43dc05feca0b97ee8876859622"
+  }
+}

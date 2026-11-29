@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-29T15:54:53.869163+00:00",
+  "files": {
+    "TRACK_C_ASSESSMENT.md": "433afdfad93c6ce3eb39a520e4ed3a31b0ecfd725d3f4dc69a30f74853b205bc",
+    "RESULTS_LOCK.json": "04c221d514fe0d0ca8385ca001be5a813e34073ddd3b3dab0e0bf203a3440a84",
+    "VERIFICATION.json": "3f76d5ece8ac2eaf43dbc1b66a948cd0fa8ab1f6de685f08338dac71bf7c9305"
+  },
+  "decision": "park first-alert timing rule",
+  "reviewer_result_obtained": false
+}

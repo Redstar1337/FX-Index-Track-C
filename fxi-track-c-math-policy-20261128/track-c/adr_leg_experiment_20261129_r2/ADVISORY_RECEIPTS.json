@@ -1,0 +1,58 @@
+{
+  "reviews": [
+    {
+      "stage": "design",
+      "shard": "a",
+      "run": "20261129-053015-a257a212",
+      "model": "claude-opus-5",
+      "state": "completed",
+      "file": "OPUS_DESIGN.txt",
+      "sha256": "41b3c38dd62747a0d9009815989206bb5dad4ba8f00f33d3a655f365545b0d87",
+      "raw_sha256": "d249ad6f470c8c7fbddc2a251e3d2dc1674294f07995d609bf38064cbf2a6bff"
+    },
+    {
+      "stage": "implementation",
+      "run": "20261129-054911-085de7c5",
+      "shard": "a",
+      "model": "claude-opus-5",
+      "state": "completed",
+      "file": "OPUS_IMPLEMENTATION.txt",
+      "sha256": "336bc733302694ff8791abcea2e8155e0ad44f19723923de5eb92c9f3601ccd5",
+      "raw_sha256": "e89dc00b9c711abe85c0e2dd43ab6dc00b0afe84e7c9ef52b853eecfa37acb1c",
+      "closed_utc": "2026-11-29T05:59:14.4317043Z"
+    },
+    {
+      "stage": "implementation_delta",
+      "run": "20261129-055543-c761984b",
+      "shard": "b",
+      "model": "claude-opus-5",
+      "state": "completed",
+      "file": "OPUS_IMPLEMENTATION_DELTA.txt",
+      "sha256": "2dd9baf693d9c3489dfdca315f25e42ab05603d82cf6edad35427c0e06bf8df0",
+      "raw_sha256": "19c1111af4c809c45ccc54fd425a2458ebb3187418b0314757a06306ca52247d",
+      "closed_utc": "2026-11-29T06:07:29.7339359Z"
+    },
+    {
+      "stage": "auxiliary",
+      "run": "20261129-060659-7055ad9c",
+      "shard": "a",
+      "model": "claude-opus-5",
+      "state": "completed",
+      "file": "OPUS_AUXILIARY.txt",
+      "sha256": "659a96004323ace56a0fc9f4b4ad0c9d4d78dafd2085eb404df5cdeca972aecd",
+      "raw_sha256": "6eda3ed94d27e4ad2effdd3415209c34376a8a5b61a74e8f0671d281cd00da02",
+      "closed_utc": "2026-11-29T06:07:19.4318337Z"
+    },
+    {
+      "stage": "results",
+      "run": "20261129-061755-7cf51a94",
+      "shard": "a",
+      "model": "claude-opus-5",
+      "state": "completed",
+      "file": "OPUS_RESULTS.txt",
+      "sha256": "16ed60c4907559bceae02c59e1b0a4c2bdcf08e79ea5eff5c2dafd5fb49980b9",
+      "raw_sha256": "ed118cdc6a6f8968ca52e82aaaf1b509fcd92027b0e181fde33083b3939ad444",
+      "closed_utc": "2026-11-29T06:21:13.2523357Z"
+    }
+  ]
+}

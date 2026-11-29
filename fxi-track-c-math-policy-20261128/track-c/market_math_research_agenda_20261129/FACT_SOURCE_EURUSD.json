@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+  "source_file": "H:\\FX-Index-Research\\data\\derived\\shopster\\shopster-paired-m1-development-20261122\\bars-EURUSD.parquet",
+  "range_source": "H:\\FX-Index-Research-evidence\\fxi-two-tracks-20261126\\track-b\\03_range_reconciliation\\EURUSD-RANGES.parquet",
+  "first_retained_minute": "2013-01-01 00:00:00+00:00",
+  "last_retained_minute": "2017-12-29 21:59:00+00:00",
+  "mean_and_extrema_checks": "passed",
+  "code_sha256": "db265a042a8f482149c34d73d5cf0a99fcad86d1252ec3679417bd621dc1c3d5"
+}

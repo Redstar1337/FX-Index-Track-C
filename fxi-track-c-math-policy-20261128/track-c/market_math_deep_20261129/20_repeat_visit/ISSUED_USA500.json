@@ -1,0 +1,11 @@
+{
+  "files": {
+    "MODELS_USA500.joblib": "1bb41952bbccb441faf237605ed946bba163f9accc2a3773dfe2281bf573581c",
+    "CALLS_USA500.parquet": "5a19c28e88ebd85b2acb76fc93f7febd8052125ec202976591e36eca2a40ed87",
+    "FIT_USA500.csv": "089537dfe7ae30384bec10727f0e63708acf5b20e88810acf50929e9a0684d41",
+    "PAIRS_USA500.parquet": "c362116010679ba0f429643f42eabc3acd3909e9c0777ef35f29873eee0dac6d"
+  },
+  "new_forward_labels_joined": 0,
+  "models": 0,
+  "utc": "2026-11-29T11:57:54.202406+00:00"
+}

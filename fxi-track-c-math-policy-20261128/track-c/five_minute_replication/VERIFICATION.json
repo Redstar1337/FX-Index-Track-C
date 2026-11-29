@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "raw_eligible_forward_path_and_cash_records": 23888,
+  "economic_decisions_reconstructed": 265810,
+  "source_and_refit_probability_probe_clocks": 744,
+  "simultaneous_intervals_reproduced": 72,
+  "dispositions_reproduced": 16,
+  "unchanged_retained_half_width_all_forecasts": true,
+  "forecast_seal_precedes_all_new_forward_artifacts": true
+}

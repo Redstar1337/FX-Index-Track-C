@@ -1,0 +1,68 @@
+{
+  "batch": 3,
+  "ids": [
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "files": {
+    "BRIEF.md": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+    "REVIEW_STANDARD.md": "c640a9dacfeeb9f84555bdfbde23c0b141acdd7b72c042a67b51d0b3495da98b",
+    "reviews/BATCH_3.md": "fa3944fbbbd59e8aaf1011b9efd6e1b99152571fdaaa5d999ed939f3ad9164ce",
+    "reviews/09_AUDIT.json": "bab5130e06638b76d468b8c018ea979dc1ec99c18ad3a9f5d02640997c24529e",
+    "09_levels/DELIVERY.json": "f1eb00e7e55c4b158b90505c72ae3ffdacf452f1dc32471da13d0a02c3d8cb6e",
+    "09_levels/REPORT.md": "807edc25f8e8a77001c2c1a8e0a947820191f6d5fc5b75cf8a235d320a8586f9",
+    "reviews/09_RECOUNT.json": "52f4a548a52c71eeb132223287c05fa7f85b60d285d1adb624ddc909f986a0b7",
+    "reviews/10_AUDIT.json": "cbf29817360dde9dbd1c6288b5b4fb0eaa0118272ef4f62c4caae300417d66d5",
+    "10_fibonacci/DELIVERY.json": "9a687dc7d6f091b5041e33647fe6ccfcbfb0d83ea65d0e749292e3a541f3fae9",
+    "10_fibonacci/REPORT.md": "a70f0f9305992c1ed42f4c545aff45a43fcf91fdaffac3336ae19a3f57015065",
+    "reviews/10_RECOUNT.json": "3523317442fae71f1ac2c5f9c4275ad67dd1b29e6b72946a12f8a8854e6f6496",
+    "reviews/11_AUDIT.json": "d0395d88822ab17e86e368ef8062e4b1c2f5d0717abf139ef049d94a3addbdff",
+    "11_native_ew/DELIVERY.json": "4322b20425172fd867393be6a670713971ebc3224a43f4c3e4b95cc53b25ce07",
+    "11_native_ew/REPORT.md": "9f5a46b40e4a6461bd831f7e865b4d12bc2b04cfd9999e3eb2820606ccb371d1",
+    "reviews/11_RECOUNT.json": "fbd7bdd9c851b3414a830530c339f2e8fee885323118c75d1df78ef6b14ee032",
+    "reviews/12_AUDIT.json": "eb282c6e14ec8bf715b976e7714b790e1e157e9b22ff60393c636377eb5a99e3",
+    "12_periods/DELIVERY.json": "af9b3e057f824068cbe9aeaed7c924bf1f26189af74c64aa93568726debb95c1",
+    "12_periods/REPORT.md": "d7091a22addcba2fa48197f7f78de9c74bbb28583860676d109c8cc559b4e059",
+    "reviews/12_RECOUNT.json": "7ea1013fca5103b010a1360921062bdcafdd19e99dbc1f3b5693bf3629a5cdfe",
+    "reviews/13_AUDIT.json": "df77ae59ff402a0c8c3a67fb0f7bed919327cb28e5a8134948c362e4bbdab3c4",
+    "13_primes/DELIVERY.json": "528475206bd684f561324b3b6cb681a35d3183375c4f8b0d636ccffc60522d04",
+    "13_primes/REPORT.md": "6968f14d888c680b83108c5545ae1a5e961d1ae2cc2430db79b9552624d3b220",
+    "reviews/13_RECOUNT.json": "a55559f1f7ed8398a92041feb005626b3822a211a7e5955f0366701e806fd748"
+  },
+  "experiments": {
+    "9": {
+      "directory": "09_levels",
+      "delivery": "f1eb00e7e55c4b158b90505c72ae3ffdacf452f1dc32471da13d0a02c3d8cb6e",
+      "verified_hashes": 118,
+      "distinct_dated_tables": 68
+    },
+    "10": {
+      "directory": "10_fibonacci",
+      "delivery": "9a687dc7d6f091b5041e33647fe6ccfcbfb0d83ea65d0e749292e3a541f3fae9",
+      "verified_hashes": 71,
+      "distinct_dated_tables": 24
+    },
+    "11": {
+      "directory": "11_native_ew",
+      "delivery": "4322b20425172fd867393be6a670713971ebc3224a43f4c3e4b95cc53b25ce07",
+      "verified_hashes": 47,
+      "distinct_dated_tables": 3
+    },
+    "12": {
+      "directory": "12_periods",
+      "delivery": "af9b3e057f824068cbe9aeaed7c924bf1f26189af74c64aa93568726debb95c1",
+      "verified_hashes": 134,
+      "distinct_dated_tables": 4
+    },
+    "13": {
+      "directory": "13_primes",
+      "delivery": "528475206bd684f561324b3b6cb681a35d3183375c4f8b0d636ccffc60522d04",
+      "verified_hashes": 22,
+      "distinct_dated_tables": 14
+    }
+  },
+  "closed_utc": "2026-11-29T11:46:56.508308+00:00"
+}

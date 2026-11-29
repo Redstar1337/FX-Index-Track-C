@@ -1,0 +1,10 @@
+{
+  "files": {
+    "baseline_checks.py": "44c1c7a7f00286c1177e8afc74ec2879edd755ada7cb32557734f4afdcf54f2a",
+    "DIRECT_BASELINES.csv": "76842f11a3b9d8c17ab8005eb496f6b37476384a9f9752c6f10bb806542872e9",
+    "SCORE_LOCK.json": "ac7580536e9172fd4b3ba6329a25d63733e190f49c7cfb0118a7667fdaa21c89"
+  },
+  "diagnostic": "same frozen models, separate simultaneous contrast family",
+  "arm_row_weights": "session equal on identical scored observations",
+  "utc": "2026-11-29T10:58:10.622566+00:00"
+}

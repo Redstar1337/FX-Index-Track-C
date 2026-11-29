@@ -1,0 +1,389 @@
+{
+  "track_c_root": "H:/FX-Index-Research-evidence/fxi-track-c-math-policy-20261128/track-c",
+  "as_run_numeric_lineages": [
+    {
+      "study": "First EURUSD comparison and midpoint precision revision",
+      "features": "Bid returns, realized volatility, spread/time, extrema swing, ordinary and Fibonacci proximity.",
+      "grading": "T+1 and T+31 exact quotes. Models receive future midpoint direction/movement and theoretical sided net. Correction uses integer tick sums for exact direction ties.",
+      "direct_macd_feature": false,
+      "human_recognition_used_as_labels": false,
+      "inherited": "Shopster-named imports deliver the schedule, FX cost function/constant and quote-unit scaling. Menus remain the same between revisions.",
+      "sources": [
+        {
+          "path": "track_c_market.py",
+          "sha256": "7696a268827b2e3ceffbb70fd01e2452a2e272f557b67c6b9638eb25dc32aebc"
+        },
+        {
+          "path": "first_comparison.py",
+          "sha256": "2bf607893ca70b2ed365b53ba7b3cbd6937506980ab4b46593970bfaefd5b7f2"
+        },
+        {
+          "path": "IMPLEMENTATION_SEAL.json",
+          "sha256": "b6ba69aae4fdd53f1af15404ac0ec36a706e280fe681ed2e5e81d914ad7b6bb5"
+        },
+        {
+          "path": "SOURCE_VERIFICATION.json",
+          "sha256": "ebb755e0a013ef03f1908efd8c7b11bf3e827cae16279289850adbd46beebf79"
+        },
+        {
+          "path": "quote_precision/track_c_market.py",
+          "sha256": "aadda957f91a76e89f100c12d6adbde08cccd9214f5cba8887d04529ed6af24c"
+        },
+        {
+          "path": "quote_precision/first_comparison.py",
+          "sha256": "3bbf45ffad0f84605c8828d57d88d4f17f4ff2013b66e44366091239a85e9478"
+        },
+        {
+          "path": "quote_precision/IMPLEMENTATION_SEAL.json",
+          "sha256": "90d98953525c8a1a3b5f2ef23a12c0955cd96865c847d0e52349cbba828c356a"
+        },
+        {
+          "path": "quote_precision/CHANGE.md",
+          "sha256": "bfc65d4c7c02039f352ddc825bb6ff44c26f3126fb082c490f68b8ad071380ac"
+        }
+      ]
+    },
+    {
+      "study": "Multi-market EW Fibonacci",
+      "features": "Price returns, signed swing and retracement, pinned EW three-anchor targets and equally spaced controls.",
+      "grading": "T+1/T+31 exact paired quote midpoint and sided modeled net, no chart interpretation.",
+      "direct_macd_feature": false,
+      "human_recognition_used_as_labels": false,
+      "inherited": "Corrected EURUSD reference, pinned EW geometry and OHLC pivot functions, shared paired-quote tape and fees. Owner authorization belongs to research design.",
+      "sources": [
+        {
+          "path": "multi_market_ew/panel_market.py",
+          "sha256": "745b5fb1cb01bcf8e8c473a31a8fb339b3510fdf764f41e2936ecf984dc5adcb"
+        },
+        {
+          "path": "multi_market_ew/panel_models.py",
+          "sha256": "f1f25c45dfd0e029b559e218e8ac86dc7572c56b8611595ce164918c83b91bc9"
+        },
+        {
+          "path": "multi_market_ew/panel_score.py",
+          "sha256": "b626833410ad94f1676b00154f06e35eea816ad03eff61a87ace7e6d176270c0"
+        },
+        {
+          "path": "multi_market_ew/bind_inputs.py",
+          "sha256": "3ae6078cbd17927a313472838e1003d6e64361adc2ea12ac1c47b35e4c5ff752"
+        },
+        {
+          "path": "multi_market_ew/ew_source/leg_fib.py",
+          "sha256": "dd9dcf34c3070f64524f54a587e335a83784f08b173d8f2cf79368ff5ea3b42c"
+        },
+        {
+          "path": "multi_market_ew/ew_source/pivot_inventory.py",
+          "sha256": "0a039ed522368cfc1bcc63548c3c4710db1eeba163c3c03de0d000dbce5f7188"
+        },
+        {
+          "path": "multi_market_ew/DELIVERY.json",
+          "sha256": "84b41a18f46e287835114b9ebeead56ded0c321f136cf8c8bd224625f6bbac3b"
+        }
+      ]
+    },
+    {
+      "study": "Zeta/SAT transfer",
+      "features": "Causal midpoint changes, activity, price location and multi-horizon scale. Bit/path interactions and sinusoidal filters use mathematical zero frequencies.",
+      "grading": "Future quote-derived variance, range, directional/excursion/crossing labels, three-step path and modeled quote economics.",
+      "direct_macd_feature": false,
+      "human_recognition_used_as_labels": false,
+      "inherited": "Causal market Tape and calendar from EW. experiment.signal() maps forecast probabilities to a numeric score, with no indicator-signal operand.",
+      "sources": [
+        {
+          "path": "zeta_sat_transfer/study_data.py",
+          "sha256": "08662786619c668e68b8fbd0638f7b70815662c51df7de2f1a38a3edfe20df8a"
+        },
+        {
+          "path": "zeta_sat_transfer/learners.py",
+          "sha256": "a7287edad76dd0c9a304d0e66b950674e8cc0f993e65552ab76d6a64638a6525"
+        },
+        {
+          "path": "zeta_sat_transfer/experiment.py",
+          "sha256": "eb4764caf6bc8a5961ac793e370c9419f769c66102104cb91ef52f2c80702c1c"
+        },
+        {
+          "path": "zeta_sat_transfer/PROTOCOL.md",
+          "sha256": "3848004f4d83a61fa6ec0696c75e6d456a2f6a0a8e2f975a679be3156015f20b"
+        },
+        {
+          "path": "zeta_sat_transfer/DELIVERY.json",
+          "sha256": "bdb6af6456c0baceb98544e0c4e51fe55d1ff05d20abd9787e9f7646de4983e8"
+        }
+      ]
+    },
+    {
+      "study": "Asymmetric path bands and subsequent four 5m watches",
+      "features": "Zeta ordinary inputs, signed semivariances/skews, symmetric/pooled bands and signed tilt. Replication also applies earlier fixed heads to new 5m clocks.",
+      "grading": "Sided quote path extrema, direction/dominance, first passage and paid hypothetical trades.",
+      "direct_macd_feature": false,
+      "human_recognition_used_as_labels": false,
+      "inherited": "Zeta BASE, path helpers and the asymmetric heads. HistGradientBoosting is an estimator family.",
+      "sources": [
+        {
+          "path": "asymmetric_range/asym_data.py",
+          "sha256": "ee82eff532743d31599449a9668e67589dca74813d7cf7f41b7599ab388e80fd"
+        },
+        {
+          "path": "asymmetric_range/asym_models.py",
+          "sha256": "27c9159dc06d1693a3c4b308f50e30a58f39eec3c7df371cefc7b1311ebbc552"
+        },
+        {
+          "path": "asymmetric_range/DELIVERY.json",
+          "sha256": "91ed3026934a006f4c93bb77fb9d51ad8c878717c3c62cae960dd3acf8736c19"
+        },
+        {
+          "path": "five_minute_replication/replication_data.py",
+          "sha256": "52ccfbce7809d079e8e39749045666821ce517714db568423962e352e2ed334b"
+        },
+        {
+          "path": "five_minute_replication/replication_models.py",
+          "sha256": "e51e0c4dce9680454a5d6fa83f617c8697e8cc74db42a036791dd85f0f9db29a"
+        },
+        {
+          "path": "five_minute_replication/DELIVERY.json",
+          "sha256": "562ddf36716d3c60080f385bb4c95348be7b09b2a0f608e3a23eefa48c35a2e8"
+        }
+      ]
+    },
+    {
+      "study": "Stochastic/GBM",
+      "features": "Causal return history, signed scale/stochastic baselines, spectral features and Benford digit histograms.",
+      "grading": "Numeric native next-bar direction and magnitude, variance/expansion and costed projections.",
+      "direct_macd_feature": false,
+      "human_recognition_used_as_labels": false,
+      "inherited": "Zeta native history and asymmetric baseline menu. Digit histograms are counts of leading decimal digits of absolute returns by sign.",
+      "sources": [
+        {
+          "path": "stochastic_math/history.py",
+          "sha256": "19eee3e3123a391764ec372e3c9e7b39b488bc042925b67f7d27d01564b170d4"
+        },
+        {
+          "path": "stochastic_math/mechanism.py",
+          "sha256": "e612fb83bc1e739b8eb68bfbcb3adae21ecc61249439760691c5a7a8b6a0bb39"
+        },
+        {
+          "path": "stochastic_math/estimate.py",
+          "sha256": "cb09360f6fc7142273a5ca9a0d2ca46a3375d45edbd832a369821fdbc8881a5e"
+        },
+        {
+          "path": "stochastic_math/PROTOCOL.md",
+          "sha256": "f539eca359006ddbb3c0589a46a1de35367d4d5fcaee13c4d3110d2c5405f00f"
+        },
+        {
+          "path": "stochastic_math/DELIVERY.json",
+          "sha256": "dc397f140b9cfd316502ad8897b5d262531a8771bbcf0cb60e0c326b46e1b2dd"
+        }
+      ]
+    },
+    {
+      "study": "ADR structural leg r1/r2",
+      "features": "Price/time/cost, volatility, signed return, structural overshoot, risk and range/efficiency. Held feature block adds live mark and path state.",
+      "grading": "Paired-minute standing stops, executable signed opening cash and path attainment bounds.",
+      "direct_macd_feature": false,
+      "human_recognition_used_as_labels": false,
+      "inherited": "EW paired reader and lagged ADR calendar. Shopster design proposal contributes the causal hypothesis.",
+      "sources": [
+        {
+          "path": "adr_leg_experiment_20261129/leg_watch.py",
+          "sha256": "45d2b53d6c055491e50dc9e865324297cb78d4439a640e34ff33aff0b815f874"
+        },
+        {
+          "path": "adr_leg_experiment_20261129/leg_models.py",
+          "sha256": "32726f58e567a67872e0f22245d1842f9835ceae93e11a5e62d525638f6b8c39"
+        },
+        {
+          "path": "adr_leg_experiment_20261129/leg_paths.py",
+          "sha256": "b3efac390e7255c30c086e88d3649c05038200b5fcf79eb813ec770b87b5bece"
+        },
+        {
+          "path": "adr_leg_experiment_20261129/MODEL_CODE.json",
+          "sha256": "6e78c485c973c56af63e4c24881535345ceb580c6212385336530aab970c4246"
+        },
+        {
+          "path": "adr_leg_experiment_20261129_r2/leg_watch.py",
+          "sha256": "50941e1bbb528a376901b609728a2c304c3a128f65f233ae53832295ce9232d4"
+        },
+        {
+          "path": "adr_leg_experiment_20261129_r2/leg_models.py",
+          "sha256": "013f693787f98265e6c037d548a8c06a0076f845ed7b4a84de09f44f1b2c0976"
+        },
+        {
+          "path": "adr_leg_experiment_20261129_r2/leg_paths.py",
+          "sha256": "594faadebedf73816f6a0e3592d771f0e00dd2981d2b05fdb3690124f0375c69"
+        },
+        {
+          "path": "adr_leg_experiment_20261129_r2/DELIVERY.json",
+          "sha256": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a"
+        }
+      ]
+    },
+    {
+      "study": "Every-close early-entry windows",
+      "features": "Price/time/spread/volatility/ADR, native bar risk, location, displacement, range, path efficiency and old-break flag.",
+      "grading": "ADR r2 signed entry/stop routes using executable net and conservative clean attainment. Held PnL and excursion are quote-derived.",
+      "direct_macd_feature": false,
+      "human_recognition_used_as_labels": false,
+      "inherited": "Verified ADR r2 route, risk, calendars, clock, tape and physical outcomes.",
+      "sources": [
+        {
+          "path": "early_entry_windows_20261129/common.py",
+          "sha256": "22e006f913f25bd48f4ee1bab5834954cdda063c9049afc5abbdbc3158d2b222"
+        },
+        {
+          "path": "early_entry_windows_20261129/bar_data.py",
+          "sha256": "d5607258b3ce27584918012e6a68c90e830ff3a30c99c95d4c19535df6fbfb07"
+        },
+        {
+          "path": "early_entry_windows_20261129/models.py",
+          "sha256": "28cc1bd7a30a4e00f1b11ff86201f624d6c6b53f615650247e2274c095a7693d"
+        },
+        {
+          "path": "early_entry_windows_20261129/DELIVERY.json",
+          "sha256": "d94d0bb58e3424eeac9f56f698e707784475656d7f020f1d82272aad88bf2d58"
+        }
+      ]
+    }
+  ],
+  "wave_one_visit": {
+    "sources": [
+      {
+        "path": "market_math_wave1_20261129/paths.py",
+        "sha256": "04b3337b4712641b176b7aaa05d40636ddf2c5e48542174b33fdbb11dfb8efe3"
+      },
+      {
+        "path": "market_math_wave1_20261129/market_io.py",
+        "sha256": "9c23258017c5bc8ac99915c0284ff2d7467f265b67a695e18ec385e2ba48c3b5"
+      },
+      {
+        "path": "market_math_wave1_20261129/secondary.py",
+        "sha256": "350e952a516c79d05ad9e73e7a3311354ffff44a7b6770666e873bf50d7689c3"
+      },
+      {
+        "path": "market_math_wave1_20261129/readback.py",
+        "sha256": "0b1d97cda891cc5c88782379fae585de97787c40deaece63dd73bb2ee16ced91"
+      },
+      {
+        "path": "market_math_wave1_20261129/forecast.py",
+        "sha256": "9468a1a08a7dd4afad0bba6c67bbd9a5b6e6f71d5fac9e8a91b447b2d67a2ab1"
+      },
+      {
+        "path": "market_math_wave1_20261129/REPORT.md",
+        "sha256": "c964c93ba719098f49160b2053f4ffdd2cd0eb99df6d7638cc3bf09eeef90807"
+      },
+      {
+        "path": "market_math_wave1_20261129/DELIVERY.json",
+        "sha256": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098"
+      }
+    ],
+    "operands": {
+      "native_input": "completed native Bid close",
+      "calculation": "main=DEMA(close,12)-DEMA(close,24); DEMA=2*EMA(close)-EMA(EMA(close))",
+      "main_used": true,
+      "signal_used": false,
+      "gap_used": false
+    },
+    "seed_and_gaps": "Both EMA stages initialize at first valid close after reset, making its main zero. An invalid native bar outputs missing and resets. Separate per-frame session state is carried only when the prior session close minute equals the next open minute.",
+    "warmup": "Primary visit code allows four intact closes for its three-bar difference. Separate sensitivity warrants 72 intact 5m closes through the first visit and uninterrupted support through the second. The primary pilot does not impose that floor.",
+    "fields": {
+      "macd": "stored side-oriented main divided by lagged ADR14",
+      "m1": "signed three-bar main change divided by lagged ADR14 at first visit",
+      "m2": "same change at second visit, actual latest-oscillator fit input",
+      "flag20": "m2 positive, m2 greater than m1, and second price progress smaller than first",
+      "swap_flag": "flag with first-visit m1 replaced using the earlier-training same-side bank"
+    },
+    "consumer": "5m EURUSD and USTech visit probability arms. Labels are quote-derived equal-risk barrier order, scored relative to the side away from the level. Main scalar is stored, while the explicit visit arm menus consume m2 and the flags. Equal-risk, cash and remaining-ADR forecast menus omit these fields.",
+    "human_recognition_used_as_labels": false,
+    "published_counts": {
+      "EURUSD": {
+        "pairs": 640,
+        "flags": 65,
+        "warm_flags": 35
+      },
+      "USTech": {
+        "pairs": 253,
+        "flags": 18,
+        "warm_flags": 0
+      }
+    },
+    "qualification": "Main semantics are correct for this source. The pilot has its own startup and reset convention, and no exact MT4/TradingView startup or display parity was tested."
+  },
+  "linkage_sources": [
+    {
+      "path": "market_math_research_agenda_20261129/ADVISERS.md",
+      "sha256": "ae9ca226633a07b437bf26500c80dc35efc7cf976be557266b13aaca658815e9"
+    },
+    {
+      "path": "market_math_research_agenda_shopster_20261129/SHOPSTER_ADDITIONS.md",
+      "sha256": "a41f49bfcc0be1a49e4e29211f96bc262c9b0ed5271395623f306c9da7d61261"
+    },
+    {
+      "path": "H:/FX-Index-Research-evidence/fxi-track-c-feature-handoff-20261129/INDICATOR_SOURCES.md",
+      "sha256": "3175508680b8b5d6ffad0dbf4d8069152198b4ace1db403e1d3f9f7be6ec941b"
+    },
+    {
+      "path": "market_math_deep_20261129/01_setup_free/study_models.py",
+      "sha256": "e827bf0124dd4f90b0af9a90c9afb65bd0173a615bb34e2dbcea7c987a04d6aa"
+    },
+    {
+      "path": "market_math_deep_20261129/17_combinations/build_combinations.py",
+      "sha256": "75c444da946a2de7c20db3073ee9db2db0f3fcb44384d56cfa0577ec9128acf0"
+    },
+    {
+      "path": "market_math_deep_20261129/project_features.py",
+      "sha256": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a"
+    },
+    {
+      "path": "ustech_5m_move_confirmation_2022_2023_run_20261129/source.py",
+      "sha256": "690e641b7db493dc8c67bb7bd9a1929bb3cac4b2a724f6e842ec40cce15e5b8f"
+    }
+  ],
+  "optional_indicator_handoff_role": "Advisory pointer distinguishes MACD main, change and gap. The earlier standalone reviewed menus did not consume that handoff. The deep and confirmation model audit separately follows actual Track B momentum inputs.",
+  "external_historical_audit": {
+    "prior_report": {
+      "path": "H:/FX-Index-Research-evidence/fxi-shopster-macd-impact-20261129/REPORT.md",
+      "sha256": "3b11041ca8770b83f2bfc5faa1cd73add1bae08f800290b0a9a292666562dd65"
+    },
+    "prior_renderer_audit": {
+      "path": "H:/FX-Index-Research-evidence/fxi-shopster-macd-impact-20261129/coordinator/LEGACY_CHARTS.json",
+      "sha256": "aa391028a01ef6a418a5ff9e577e7444c8d2f809381b743a425840187ec381ab"
+    },
+    "release_gallery_images": 54,
+    "release_unique_cases": 48,
+    "release_prekey_notes": 6,
+    "independent_recognition_images": {
+      "pilot": 24,
+      "reserve": 24,
+      "main": 64
+    },
+    "renderer_code": [
+      {
+        "commit": "2a6dfda9575c7051220837a8c50ef192732c8a27",
+        "path": "fx_index/shopster_mnq_release_charts.py",
+        "object_sha256": "58846efd00c4523b02e90b9013d3ff446a333c78aca928c73881cff6b64695e2"
+      },
+      {
+        "commit": "cc8c4091b79f4da0c82b87c4c16f8bc5af81704f",
+        "path": "fx_index/shopster_mnq_blind_charts.py",
+        "object_sha256": "1c140899985576acd85264c17f187cfc7404db778b1582931d97a657ab41f957"
+      },
+      {
+        "commit": "52c14652ffc10b959ce60c28e358a5c9c23635f7",
+        "path": "fx_index/shopster_mnq_release.py",
+        "object_sha256": "7f8ecfc9e4cbced4999331c4d427b8a4b088d846e5835e786727eaafa077c04e"
+      },
+      {
+        "commit": "67d2bd3da195f93a66229911997ab6d83ffd2834",
+        "path": "fx_index/shopster_mnq_original_shape.py",
+        "object_sha256": "557cbffc58fa219e2bcb79bfa219b390f36a927a8a3c9516d6bcec818d93e376"
+      },
+      {
+        "commit": "dce4a0ede0d00089eeeb4d9d716ba30cc8a596c3",
+        "path": "fx_index/shopster_sequential_charts.py",
+        "object_sha256": "bf309810d2119113502e305ff7e0c72ea7d04719d7fa94f1b46b9df4dbd79f70"
+      }
+    ],
+    "summary": "Earlier external release and setup galleries plotted gap columns under the histogram label while main and signal appeared as lines. Their judgments follow the display actually used. The prior audit separately identifies two old phone cases and correctly plotted main-column or legitimate line-only panels."
+  },
+  "market_or_outcome_bodies_opened": 0,
+  "fits_or_scores_run": 0
+}

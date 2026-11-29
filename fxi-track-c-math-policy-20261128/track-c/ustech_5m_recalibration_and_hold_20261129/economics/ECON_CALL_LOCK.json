@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-29T18:09:52.966581+00:00",
+  "files": {
+    "economics/ECON_METHOD_LOCK.json": "856c0141230980c368c90f939621d2af70c735316ad846082be8b8bf2c3c96df",
+    "economics/ECON_CALLS.parquet": "37331e6eaddf94e8b65f3bdcc2def4596365fa7532b811f38a60b57cacc57df8",
+    "economics/GATE_ACTIVITY.json": "915b46d5ac32afd83eb9f8e4b88ff02d2bcf1fb8c618d40ac280fedfd7ae1279"
+  },
+  "economic_rows": 43129,
+  "sessions": 731,
+  "new_returns_read": 0,
+  "parent_fit_or_alert_recalculated": false
+}

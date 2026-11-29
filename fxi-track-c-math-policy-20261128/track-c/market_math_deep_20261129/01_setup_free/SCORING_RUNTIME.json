@@ -1,0 +1,14 @@
+{
+  "files": {
+    "grade.py": "01fd7ae551a0ca51fe5b4085f21c78ded26aa31980dabaeafee84532083fb3b7",
+    "EVALUATION_LOCK.json": "afc1e40cd2c498db0740251de1ef7b95b64e1d9ba2e18b76b29905fd5fdf757b"
+  },
+  "repair": {
+    "cause": "The estimator refused prediction for the empty other-year branch of a phase-sliced batch.",
+    "action": "Use an empty prediction vector for a batch with zero rows.",
+    "opened_forward_cell_before_retry": "EURUSD_5",
+    "prior_attempt_published_score_files": 0,
+    "fitted_models_features_thresholds_unchanged": true
+  },
+  "utc": "2026-11-29T10:53:56.160651+00:00"
+}

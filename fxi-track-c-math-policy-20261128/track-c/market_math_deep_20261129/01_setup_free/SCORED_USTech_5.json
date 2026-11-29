@@ -1,0 +1,39 @@
+{
+  "files": {
+    "GATE_OPPORTUNITIES_USTech_5.parquet": "dad6ab959dc5b55b490d7234b8fddc8301f19daaab6ed38c7eae6523cfb51007",
+    "GATE_HELD_CALLS_USTech_5.parquet": "4fedaa62d175a9d6ded379640ef0d3c435b3e148ccc7b51490ab6639acc79e18",
+    "GATE_HELD_POSITIONS_USTech_5.parquet": "a3f75409f2689a0bef200e8c84a6050e8265bc1d3d9a8d645350d91ae36d2067",
+    "FORWARD_OPPORTUNITIES_USTech_5.parquet": "b40e42d46ea1b5131cdb78e60eec72fd978054debc0fee97232f5ebba9f9cbcd",
+    "FORWARD_HELD_CALLS_USTech_5.parquet": "ca5bca16233fdc26207be74a33e1d60bc127b49eaefa0ebf00a0003ca5ff1966",
+    "FORWARD_HELD_POSITIONS_USTech_5.parquet": "1282cf1a6802cb587e9e930ac8680eff7bd9f92a3e4e6a4e8d6c5c061d1c4785"
+  },
+  "quote_trace": {
+    "market": "USTech",
+    "frame": 5,
+    "session": "2018-03-09",
+    "side": -1,
+    "decision_utc": "2018-03-09T14:35:00+00:00",
+    "entry_open_utc": "2018-03-09T14:36:00+00:00",
+    "review_utc": "2018-03-09T14:40:00+00:00",
+    "competing_exit_utc": "2018-03-09T14:41:00+00:00",
+    "entry_archive_bid_ask": [
+      7016.47,
+      7017.53
+    ],
+    "exit_archive_bid_ask": [
+      7008.469,
+      7009.541
+    ],
+    "entry_source_open_ms": null,
+    "exit_source_open_ms": null,
+    "entry_price": 7016.625,
+    "competing_exit_price": 7009.38,
+    "early_net_bps": 9.456113159816708,
+    "fixed_net_bps": -31.446742557853565,
+    "protected_exit_priority": false,
+    "verified_visible_minutes": 4
+  },
+  "independently_priced_positions": 18933,
+  "evaluated_through": "2021-12-20",
+  "utc": "2026-11-29T10:54:22.563447+00:00"
+}

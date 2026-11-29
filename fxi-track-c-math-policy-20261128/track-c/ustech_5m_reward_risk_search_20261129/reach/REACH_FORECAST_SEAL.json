@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-29T16:44:06.410149+00:00",
+  "files": {
+    "reach/reach_model.py": "1918e49ffacf57e6f6d03faa2067273242aa46967f7c25fe66095e4e9ad86141",
+    "reach/REACH_FORECASTS.parquet": "e0ed569ab59eddcc651fd2e6940f51e286b8af131a5b1ef3fb465b0f20626547",
+    "reach/REACH_MODELS.joblib": "8cca836b432ce788c48b4befda3db0a7335ad4ccd6b69b4f93d959a56a9d4588",
+    "reach/TRAIN_SUPPORT.csv": "5277cd147d3630398c2bcef575282ff4008ad869df0db58142acdf034ef67ca5",
+    "inputs/PREFIX.parquet": "be0459cd5caf6b5094ae6fb59582e4a4978a3ab25f23e5ace63b307b4fb4a995",
+    "REACH_CODE_LOCK.json": "59989fdd1a60ac06c4239272355d254143c4528c9fc05c35c47b9cd69ba587af",
+    "learn/2019_SELECTION.json": "14ecf37e9bacb69a7ef32f29655a2ea19a5931deb3f04c20f0ae46e07a976e92",
+    "paths/PATHS_2018.json": "f5bc9d671cba439c9d2fce15b9b853b22e5921b27be74efdfd6861e1726b7432",
+    "paths/PATHS_2019.json": "92bc42e19a118c7a48540e7065ed3aa42505e2f10fb9134003dcb4d900863d0b"
+  },
+  "selected_config_ids": [
+    8
+  ],
+  "rows": 34506,
+  "last_fit": 26295625,
+  "earliest_evaluation": 26299595,
+  "evaluation_labels_opened": 0
+}

@@ -1,0 +1,21 @@
+{
+  "files": {
+    "PROTOCOL.md": "ebf7c0fb30ac3067b96f85ad083b285bf892512d539f30d2ff3a035005a06680",
+    "pre.py": "e0b87c4cbdc480075e030713ada96e7ec8963eb9fb2cff594ea29f6c562f5781",
+    "worker.py": "603ad6545d5cbc17bc02813a1f04994b29a82cf8138d52dc346e6af84dc7959c",
+    "native.py": "66ad68e6297030671365f6168b7f9e689db2531adc8cbf1cdd54367480247e9f",
+    "ROSTER.parquet": "678565ba6fdefac862f7e43cf39abbf210b7fa2cbf9184a97bd1e1771962b030",
+    "PREFIXES.jsonl": "dd64108d93bd30f196de96096c51330307b717a1cc20f35a4ace442b54d08c2d",
+    "TAPE_SOURCE.json": "4166b56911789729ddacc7d138219c84869a5214429cc05e84ead55baf6be902",
+    "../EW_NATIVE_SOURCE.json": "12de0c727fbf4097fff3ffea93c036c041968ae4150558298509f92cbdee63dc",
+    "../EW_SOURCE_USE.md": "6a28281522291d53d3b0b1c0231d853f1b45228282a7c3af9b95af06e43ff83f",
+    "../EW_ENGINE_COST.json": "7c62891371335162e20f4735cee69ea04f869c998771a5cb1ca3c5b4d7086117",
+    "../project_features.py": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+    "../../market_math_wave1_20261129/DELIVERY.json": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098"
+  },
+  "primary_clock_requests": 1296,
+  "prefix_jobs": 1148,
+  "targets_joined": 0,
+  "reserve": "2022-01-01",
+  "utc": "2026-11-29T11:31:12.286247+00:00"
+}

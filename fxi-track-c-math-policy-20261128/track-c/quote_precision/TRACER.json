@@ -1,0 +1,103 @@
+{
+  "decision": "2013-01-02T10:00:00.000+00:00",
+  "london_hour": 10,
+  "history_start": "2013-01-02T08:55:00.000+00:00",
+  "anchors": {
+    "A": 1.32867,
+    "A_bar_end": "2013-01-02T09:15:00.000+00:00",
+    "B": 1.32521,
+    "B_bar_end": "2013-01-02T09:35:00.000+00:00",
+    "selection_window_closed": "2013-01-02T09:55:00.000+00:00",
+    "last_bid_close": 1.32645,
+    "last_ask_close": 1.32652
+  },
+  "features": {
+    "return_1": 1.2816984784188135,
+    "return_3": 3.016022643031027,
+    "return_12": -11.452597299136453,
+    "rv_12": 11.927798222494236,
+    "spread": 0.5277104528133715,
+    "swing_sign": -1,
+    "range_bps": 26.08466206792581,
+    "age_bars": 5,
+    "retracement": 0.35838150289014487,
+    "retracement_change": 0.04913294797687939,
+    "hour_10": 1,
+    "hour_11": 0,
+    "hour_12": 0,
+    "fib_0": 0.9764154916400396,
+    "fib_1": 0.023584508359960288,
+    "fib_2": 0.2596524858597499,
+    "fib_3": 1.25965248585975,
+    "ordinary_0": 0.9139154916400396,
+    "ordinary_1": 0.08608450835996029,
+    "ordinary_2": 0.3221524858597499,
+    "ordinary_3": 1.32215248585975
+  },
+  "entry": {
+    "slot": "2013-01-02T10:01:00.000+00:00",
+    "actual": "2013-01-02T10:01:00.037+00:00",
+    "bid": 1.3261,
+    "ask": 1.32617
+  },
+  "held_at": "2013-01-02T10:15:00.000+00:00",
+  "early_exit_quote": {
+    "slot": "2013-01-02T10:16:00.000+00:00",
+    "actual": "2013-01-02T10:16:00.158+00:00",
+    "bid": 1.32616,
+    "ask": 1.32623
+  },
+  "terminal_quote": {
+    "slot": "2013-01-02T10:31:00.000+00:00",
+    "actual": "2013-01-02T10:31:00.026+00:00",
+    "bid": 1.32385,
+    "ask": 1.32393
+  },
+  "entry_labels": {
+    "long_net": -18.49311174283915,
+    "long_gross": -17.493986442160825,
+    "short_net": 15.364591659754206,
+    "short_gross": 16.36377347108087,
+    "move": -16.928894871185815,
+    "up": 0
+  },
+  "held_sides": {
+    "long": {
+      "entry_price": 1.32617,
+      "liquidation_side": "bid",
+      "known_close": 1.32622,
+      "observed_mark_net_bps": -0.6229932814052235,
+      "observed_best_gross_bps": 2.337558533220818,
+      "observed_worst_gross_bps": -4.675117066439416,
+      "held_age_seconds": 839.963,
+      "last_completed_bar": {
+        "open": 1.32584,
+        "high": 1.32635,
+        "low": 1.32577,
+        "close": 1.32622
+      },
+      "exit_now_net_bps": -1.075401343719625,
+      "hold_net_bps": -18.49311174283915,
+      "hold_minus_exit_net_bps": -17.417710399119525
+    },
+    "short": {
+      "entry_price": 1.3261,
+      "liquidation_side": "ask",
+      "known_close": 1.32628,
+      "observed_mark_net_bps": -2.3574315662457352,
+      "observed_best_gross_bps": 3.6950456225026684,
+      "observed_worst_gross_bps": -3.3934092451537445,
+      "held_age_seconds": 839.963,
+      "last_completed_bar": {
+        "open": 1.32591,
+        "high": 1.3264,
+        "low": 1.32584,
+        "close": 1.32628
+      },
+      "exit_now_net_bps": -1.9803672422891447,
+      "hold_net_bps": 15.364591659754206,
+      "hold_minus_exit_net_bps": 17.344958902043352
+    }
+  },
+  "decision_target_mature_by": "2013-01-02T10:32:00.000+00:00"
+}

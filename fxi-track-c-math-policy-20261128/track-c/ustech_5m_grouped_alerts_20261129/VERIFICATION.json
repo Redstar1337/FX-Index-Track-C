@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-29T15:54:15.141471+00:00",
+  "files": {
+    "verify_groups.py": "d877f89f5c66393c8c3749183f00ba8c4d83511737590154eb27210fa5d0ad26",
+    "DESIGN_LOCK.json": "6885f9c1e64a082c50f48b0f86c43e49a604a4dc8239526d57a45f9bcdbb1227",
+    "NOTIFICATION_LOCK.json": "958ea68c272e3d1c673c837a34388c11727514e65e985d7942a1f390f110fcd3",
+    "RESULTS_LOCK.json": "04c221d514fe0d0ca8385ca001be5a813e34073ddd3b3dab0e0bf203a3440a84"
+  },
+  "result": "PASS",
+  "independent_run_and_clock_reconstruction": {
+    "dates": 494,
+    "clocks": 35074,
+    "primary": 1271,
+    "compared_control_rows": 6288,
+    "grid": 5434,
+    "starts_after_a_gap": 0
+  },
+  "head_contrasts_recomputed": 1271,
+  "intervals_recomputed": 3,
+  "method_periods_checked": 12,
+  "observed_years": [
+    2022,
+    2023
+  ],
+  "raw_totals_replicated_from_parent": true,
+  "later_price_payloads_opened": 0
+}

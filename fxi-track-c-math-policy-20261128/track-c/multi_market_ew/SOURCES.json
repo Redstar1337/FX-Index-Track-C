@@ -1,0 +1,53 @@
+{
+  "framework": "10e4cf1c032222a519db8f633043fbed235f8baf",
+  "calendar_roster_sha256": "521f4f90fc8b2036b5a57113617057bbe732e4cb12bc5cbc2f6446001c64c273",
+  "calendar_location": "H:\\FX-Index-Research-evidence\\fxi-track-b-cash-close-20261128\\track-b\\CALENDAR_ROSTER.csv",
+  "archives": {
+    "EURUSD": {
+      "archive": "H:\\FX-Index-Research\\data\\derived\\shopster\\shopster-paired-m1-development-20261122\\bars-EURUSD.parquet",
+      "sha256": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+      "manifest": "H:\\FX-Index-Research\\data\\derived\\shopster\\shopster-paired-m1-development-20261122\\manifest-EURUSD.json",
+      "manifest_sha256": "72d13ff2a74116c9967767c31fdfc47a41c5aeaeec5e4beeb9c1ad1d823c2157"
+    },
+    "GBPUSD": {
+      "archive": "H:\\FX-Index-Research\\data\\derived\\shopster\\shopster-paired-m1-development-20261122\\bars-GBPUSD.parquet",
+      "sha256": "bc197013084c59034bcba12bedde557e4f38cbf1cb6322415e98ed9d6d652fab",
+      "manifest": "H:\\FX-Index-Research\\data\\derived\\shopster\\shopster-paired-m1-development-20261122\\manifest-GBPUSD.json",
+      "manifest_sha256": "3c91274ae2bcafbd793d2b40af198ea8bd0574e229d6bf00829a1ee6ba03daae"
+    },
+    "USA500": {
+      "archive": "H:\\FX-Index-Research\\data\\derived\\shopster\\cfd-paired-m1-development-20261122\\bars-ES.parquet",
+      "sha256": "d39003b7d37670ec3dac0783b735842036af0d6d9b0f8a985814134e91257fd1",
+      "manifest": "H:\\FX-Index-Research\\data\\derived\\shopster\\cfd-paired-m1-development-20261122\\manifest-ES.json",
+      "manifest_sha256": "3a935e31626f4c74ee8c568759a46832abd777a40d9006d48fa01939f50c665b"
+    },
+    "USTech": {
+      "archive": "H:\\FX-Index-Research\\data\\derived\\shopster\\cfd-paired-m1-development-20261122\\bars-NQ.parquet",
+      "sha256": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+      "manifest": "H:\\FX-Index-Research\\data\\derived\\shopster\\cfd-paired-m1-development-20261122\\manifest-NQ.json",
+      "manifest_sha256": "147d69a566a7132d4a1bf010d2caf5f5f26db4105ff07ebf06d8ec422a825091"
+    }
+  },
+  "usa500_tail_snapshot_sha256": "9436729e9d67b60dc7de2d8a387193935c5849d58c153ebb385cf5e5479b1e35",
+  "prior_delivery": "e96f4f87a744a18b5d46c9a5574cccb8bd60a4394d56db7069365a2996113407",
+  "prior_forecast_seal": "91eaed846eb3ff653e5c15dbf9183c6cf438501e59b9a2e928dc1302481f2ae1",
+  "prior_model_code": "3bbf45ffad0f84605c8828d57d88d4f17f4ff2013b66e44366091239a85e9478",
+  "ew_thread": "01a11b83-3bb7-7f23-8fb1-098ebc400656",
+  "ew_reply_turn": "01a2231a-90a6-75c2-8a71-1dbc0988d4de",
+  "ew_permission": "EW explicitly approved reuse of its Fibonacci arithmetic for Ahmed's historical 5m/15m research.",
+  "ew_repository": "Redstar1337/Ewaves",
+  "ew_commit": "f8013913a5e61c3895dd79706a03f0c01aa1365d",
+  "ew_sources": {
+    "Tradingview/pine_forks/ahmed_methodology_20261025/engine/pivot_inventory.py": {
+      "borrowed_as": "ew_source/pivot_inventory.py",
+      "sha256": "0a039ed522368cfc1bcc63548c3c4710db1eeba163c3c03de0d000dbce5f7188",
+      "git_blob": "5fa66f738bf50913da70076d506696480e9d5369"
+    },
+    "Tradingview/pine_forks/ahmed_methodology_20261025/candle_wave_engine_v2_20261118/leg_fib.py": {
+      "borrowed_as": "ew_source/leg_fib.py",
+      "sha256": "dd9dcf34c3070f64524f54a587e335a83784f08b173d8f2cf79368ff5ea3b42c",
+      "git_blob": "cc0b61569720d4b36243f1a02e5270ca707f55fb"
+    }
+  },
+  "ew_full_count_scope": "Linked engine automatic counts require the pinned siblings, profile and common four-scenario basis. This test uses the two listed primitives with Track C's anchor rule."
+}

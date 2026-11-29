@@ -1,0 +1,11 @@
+{
+  "files": {
+    "PROTOCOL.md": "ccf1d47551278efdb70b7fda44e7b5e4e9e8b605f8f15c744746ec76506ca461",
+    "FEATURE_SOURCE.md": "a176c4f40c93f58fecfce7e7ef9db134720f0e1861ff30b088035d4328870055",
+    "SOURCE_BINDINGS.json": "421712ebeae69dff3a70f51856e744ee7db3c8f5953d4c8571d2532fd64c189b",
+    "study_data.py": "8e788d61d9c1693b5b8dc33fa803cdc122000887e3d58120e818731b4351d497",
+    "study_models.py": "e827bf0124dd4f90b0af9a90c9afb65bd0173a615bb34e2dbcea7c987a04d6aa"
+  },
+  "forward_payoff_opens": 0,
+  "utc": "2026-11-29T10:46:47.634237+00:00"
+}

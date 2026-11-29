@@ -1,0 +1,266 @@
+{
+  "archive_reconciliation": {
+    "aggregate_archive_sha256": "cb60196fb45d0a703cba1836a55b86d82f90fbab425f63faa14f41ea923f68d4",
+    "maximum_original_aggregate_error_bps": 6.217248937900877e-15
+  },
+  "book_state_counts": {
+    "cash": {
+      "gate_pass": 4148
+    },
+    "common_break": {
+      "capacity_blocked": 1359,
+      "exit_unresolved": 11,
+      "nonfill": 33,
+      "outside_common": 629,
+      "priced": 2116
+    },
+    "full_break": {
+      "capacity_blocked": 1766,
+      "exit_unresolved": 11,
+      "nonfill": 39,
+      "priced": 2332
+    },
+    "ordinary": {
+      "capacity_blocked": 381,
+      "exit_unresolved": 5,
+      "gate_pass": 2178,
+      "nonfill": 13,
+      "outside_common": 629,
+      "priced": 942
+    },
+    "score": {
+      "capacity_blocked": 451,
+      "exit_unresolved": 5,
+      "gate_pass": 2048,
+      "nonfill": 14,
+      "outside_common": 629,
+      "priced": 1001
+    }
+  },
+  "calendar_block_inference": {
+    "net": {
+      "anchor": "2018-01-01",
+      "block_calendar_days": 28,
+      "calendar_blocks": 52,
+      "draws": 8192,
+      "max_abs_t_critical": 2.3961442452839203,
+      "occupied_calendar_blocks": 52,
+      "seed": 291129,
+      "simultaneous_quantile": 0.95
+    },
+    "stress": {
+      "anchor": "2018-01-01",
+      "block_calendar_days": 28,
+      "calendar_blocks": 52,
+      "draws": 8192,
+      "max_abs_t_critical": 2.3962585001846954,
+      "occupied_calendar_blocks": 52,
+      "seed": 291129,
+      "simultaneous_quantile": 0.95
+    }
+  },
+  "disposition": "stop_this_specification",
+  "fits_run": 0,
+  "freed_capacity_examples": [
+    {
+      "alternative": "score",
+      "baseline": "full_break",
+      "baseline_blocker_pid": 50580891,
+      "date_id": 17562,
+      "decision": 25290470,
+      "pid": 50580941,
+      "settlement": "priced"
+    },
+    {
+      "alternative": "score",
+      "baseline": "full_break",
+      "baseline_blocker_pid": 50644031,
+      "date_id": 17584,
+      "decision": 25322075,
+      "pid": 50644151,
+      "settlement": "priced"
+    },
+    {
+      "alternative": "score",
+      "baseline": "full_break",
+      "baseline_blocker_pid": 50644031,
+      "date_id": 17584,
+      "decision": 25322135,
+      "pid": 50644270,
+      "settlement": "nonfill"
+    },
+    {
+      "alternative": "score",
+      "baseline": "common_break",
+      "baseline_blocker_pid": 50580891,
+      "date_id": 17562,
+      "decision": 25290470,
+      "pid": 50580941,
+      "settlement": "priced"
+    },
+    {
+      "alternative": "score",
+      "baseline": "common_break",
+      "baseline_blocker_pid": 50644031,
+      "date_id": 17584,
+      "decision": 25322075,
+      "pid": 50644151,
+      "settlement": "priced"
+    },
+    {
+      "alternative": "score",
+      "baseline": "common_break",
+      "baseline_blocker_pid": 50644031,
+      "date_id": 17584,
+      "decision": 25322135,
+      "pid": 50644270,
+      "settlement": "nonfill"
+    },
+    {
+      "alternative": "ordinary",
+      "baseline": "full_break",
+      "baseline_blocker_pid": 50580891,
+      "date_id": 17562,
+      "decision": 25290470,
+      "pid": 50580941,
+      "settlement": "priced"
+    },
+    {
+      "alternative": "ordinary",
+      "baseline": "full_break",
+      "baseline_blocker_pid": 50644031,
+      "date_id": 17584,
+      "decision": 25322075,
+      "pid": 50644151,
+      "settlement": "priced"
+    },
+    {
+      "alternative": "ordinary",
+      "baseline": "full_break",
+      "baseline_blocker_pid": 50644031,
+      "date_id": 17584,
+      "decision": 25322135,
+      "pid": 50644270,
+      "settlement": "nonfill"
+    },
+    {
+      "alternative": "ordinary",
+      "baseline": "common_break",
+      "baseline_blocker_pid": 50580891,
+      "date_id": 17562,
+      "decision": 25290470,
+      "pid": 50580941,
+      "settlement": "priced"
+    },
+    {
+      "alternative": "ordinary",
+      "baseline": "common_break",
+      "baseline_blocker_pid": 50644031,
+      "date_id": 17584,
+      "decision": 25322075,
+      "pid": 50644151,
+      "settlement": "priced"
+    },
+    {
+      "alternative": "ordinary",
+      "baseline": "common_break",
+      "baseline_blocker_pid": 50644031,
+      "date_id": 17584,
+      "decision": 25322135,
+      "pid": 50644270,
+      "settlement": "nonfill"
+    },
+    {
+      "alternative": "score",
+      "baseline": "ordinary",
+      "baseline_blocker_pid": 51689421,
+      "date_id": 17947,
+      "decision": 25844755,
+      "pid": 51689511,
+      "settlement": "priced"
+    },
+    {
+      "alternative": "score",
+      "baseline": "ordinary",
+      "baseline_blocker_pid": 52740890,
+      "date_id": 18312,
+      "decision": 26370455,
+      "pid": 52740910,
+      "settlement": "priced"
+    },
+    {
+      "alternative": "score",
+      "baseline": "ordinary",
+      "baseline_blocker_pid": 52956410,
+      "date_id": 18387,
+      "decision": 26478440,
+      "pid": 52956881,
+      "settlement": "priced"
+    }
+  ],
+  "gate_participation": {
+    "2017_selection": {
+      "both_admit": 34,
+      "common": 366,
+      "ordinary_admits": 38,
+      "score_admits": 38,
+      "watches": 434
+    },
+    "2018": {
+      "both_admit": 366,
+      "common": 882,
+      "ordinary_admits": 376,
+      "score_admits": 403,
+      "watches": 1026
+    },
+    "2018_2021": {
+      "both_admit": 1310,
+      "common": 3519,
+      "ordinary_admits": 1341,
+      "score_admits": 1471,
+      "watches": 4148
+    },
+    "2019": {
+      "both_admit": 201,
+      "common": 843,
+      "ordinary_admits": 209,
+      "score_admits": 224,
+      "watches": 1003
+    },
+    "2020": {
+      "both_admit": 483,
+      "common": 937,
+      "ordinary_admits": 489,
+      "score_admits": 538,
+      "watches": 1104
+    },
+    "2021": {
+      "both_admit": 260,
+      "common": 857,
+      "ordinary_admits": 267,
+      "score_admits": 306,
+      "watches": 1015
+    }
+  },
+  "providers_accessed": 0,
+  "reserve_rows_used": 0,
+  "stress_gate_passed": false,
+  "worker_book_readback": {
+    "book_watch_rows": 20740,
+    "capacity_comparisons": 6,
+    "session_book_rows": 4875,
+    "trade_summary_rows": 60
+  },
+  "worker_contrast_readback": {
+    "pooled_contrasts": 12,
+    "unknown_coefficients": 96,
+    "yearly_contrasts": 48
+  },
+  "worker_decision_lock_sha256": "965e81f8585ef6969e5e2d7be8822af70281a020f7ca32579d3ff37ba3906e7c",
+  "worker_gate_rows_reconciled": {
+    "DEVELOPMENT": 4148,
+    "EARLIER": 434
+  },
+  "worker_method_lock_sha256": "a0ee0d01f5d6547ba1ccf7bf032f360d7ed7aad62da8374c4b55db5c839644ad",
+  "worker_score_lock_sha256": "e2ef462649009902077f53d66c9c6469393a2c1285b4331f35c53d8422fd749a"
+}

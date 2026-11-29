@@ -1,0 +1,9 @@
+{
+  "spread_cut": 0.015252797648175581,
+  "earlier_best": "cross",
+  "earlier_bucket_choices": [
+    null,
+    null
+  ],
+  "mixed_selector_earned": false
+}

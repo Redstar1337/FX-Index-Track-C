@@ -1,0 +1,5 @@
+market,frame,phase,delayed_known_fills,definite_overlap_starts,possible_overlap_starts_including_unknown,unknown_delayed_exposure
+EURUSD,5,forward,88,0,0,3
+EURUSD,15,forward,49,0,0,3
+USTech,5,forward,412,0,0,2
+USTech,15,forward,113,0,0,1

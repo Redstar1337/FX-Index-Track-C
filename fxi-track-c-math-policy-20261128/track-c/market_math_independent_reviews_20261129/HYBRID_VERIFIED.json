@@ -1,0 +1,10 @@
+{
+  "first_readback_sha256": "e17975538929b20882f38a87e2e8affa88e55722f845fd657d598c5b6641a60f",
+  "gptpro_answer_sha256": "ef63aa7deaf9b0443f5e5602c4d38217d54091cd519c71c5161a14820e77c3fd",
+  "design_sha256": "218b2d97ff3d5c223d80578a7192db787f2f0e08dddc7b8fdea48897fe945288",
+  "code_sha256": "af75a5f21a243a5dba07c066df9b74f7ee6bdc980bb090dca48e475241844896",
+  "result_sha256": "e16608749e06abfad6f0d2cf436a06b65295d1fcc8bc3b3c95fe6a7ff2e22a71",
+  "contrasts": 48,
+  "new_fits": 0,
+  "new_labels": 0
+}

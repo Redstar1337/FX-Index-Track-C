@@ -1,0 +1,20 @@
+{
+  "files": {
+    "LABEL_LOCK.json": "f771add4ad636549d182e8b60c2384a8f5429548c7cdc10a46dbb2696b753ddc",
+    "SCORECARD.csv": "cb94d2abd9f44a0ccd39ae4d517f221a13b954a403bee2fc8aefe8ba0cffc56f",
+    "COVERAGE.csv": "b5519f78d0b10b7cbff76fcb6b574ca0e44dd1ac6e88ff58cdbd36dfaacd4525",
+    "CALIBRATION.csv": "80af04032adcd24eab972e342687960bc25ccf5b2bc670c379431616877d2173",
+    "CALIBRATION_SUMMARY.csv": "a3626755808ccb6233451fb439c0d0bbb9c9a86611b8a18d5a2b70a40952b6e8",
+    "PAIRED_TIMING.csv": "4f060f0389c11561795b0929a8c058d4dafdd95f9b1917dc4c49631e6c327a2f",
+    "ECONOMICS.csv": "4fecc1699aff5c073cb6791fff844eceb11749b1e76909dec127274fb43f5e0d",
+    "PAIRED_ECONOMICS.csv": "f3ec8e2e42f40356c76a2c793ed15de47052407c8d60f890c8daea17c5f346bc",
+    "EXPIRY_gate_USTech.parquet": "7f0459c0405048ad55910bd2f9b0c32fcfda2dbd06a7caa4c528c80a1f658969",
+    "EXPIRY_forward_USTech.parquet": "e43f80507c1459fc7be0dc2d8bf66779d7e8f350d094ead20532faf3dc738a51",
+    "EXPIRY_gate_EURUSD.parquet": "6d9816178e685a4676f387cc8c7696d621ff96a3386c0e0061e607ddc9b8d50f",
+    "EXPIRY_forward_EURUSD.parquet": "94bf029e0fa31e984343baceb649a0e68a5364fccf9a18990e91823594c67645"
+  },
+  "forecast_pair_rows": 1008,
+  "economy_pair_rows": 24,
+  "draws": 8192,
+  "utc": "2026-11-29T10:56:16.580181+00:00"
+}

@@ -1,0 +1,17 @@
+**Likely to invalidate interpretation**
+
+1. **Effective market N.** Four pre-2022 FX indices share common USD/EUR factor exposure; block inference treats them as ~4 units when the independent count is nearer 1–2. Cluster by market *and* session, report cross-market residual correlation, and treat native 5m/15m as one nested family rather than two.
+2. **Overlapping-window dependence.** The 32-return drift and 64-bar Benford windows overlap heavily. Mean block length must exceed the longest lookback plus label horizon, and purge/embargo must apply at *every* boundary (cal→rehearsal, rehearsal→forward), not only the tail of core/cal.
+3. **Single-year scale calibration.** Scale fit on 2016 alone is regime-conditional, and 2018–21 is dominated by March 2020. Report per-year and ex-2020 breakdowns or one event decides the verdict.
+4. **Cost dominance.** At 5m with preknown costs, plausible edges sit below half-spread. Pre-compute each arm's breakeven cost; if it falls under realized spread, the economics arm answers nothing about skill.
+5. **Abstention selection.** Arms that abstain on different events aren't comparable at one threshold — report score-versus-coverage curves on common support.
+
+**Improvements before scoring**
+
+- **Negative-control arm:** push label-shuffled and time-reversed data through the identical pipeline to quantify pipeline-induced optimism. Best value per unit effort.
+- **Collatz falsifier:** 12 accelerated steps are a deterministic function of (normalized magnitude, sign), so the arm cannot beat a flexible monotone transform of magnitude. Benchmark against a spline-in-magnitude baseline, not only the stratified scramble, and check trajectory stability under ±1-ulp seed perturbation — otherwise the features hash rounding noise.
+- **Zeta kernel control** should match spectral density and free-parameter count, not just band; draw surrogate ordinates with GUE spacing. Bar-time frequencies also encode activity rate — add a wall-clock variant.
+- **Drop tick size** as a learner feature (it is a near-constant market ID that leaks the matched-group design) or standardize within fold.
+- **Benford near tick granularity** is largely a scale/tick proxy; add vol- and tick-matched resample controls beside the √10 rotation.
+- **Scoring:** add CRPS and PIT coverage, decompose Brier into calibration/refinement, pre-register one primary endpoint, and adjudicate with Hansen SPA or a Model Confidence Set.
+- Freeze arm-config hashes before any forward look.

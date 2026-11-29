@@ -1,0 +1,39 @@
+{
+  "utc": "2026-11-29T16:50:51.594756+00:00",
+  "files": {
+    "economics/ECONOMICS.json": "20335cf140909217bfe1126c1c493411988121a3bd1abcded8d6b69521ec8d6e",
+    "economics/SESSION_BOOKS.parquet": "2aec6323026ac883a29968e1ef4aec3f0e62dfb096bdf36f5b146bf15631612d",
+    "economics/ORDER_BOOKS.parquet": "2b85502fe693cde362cb61c0d03bca4b24e0f7fe3a6b56108641cd7c26507cf7",
+    "EVAL_CALL_LOCK.json": "f0251c95a62081dec4935cc3d39dc03cb1cb1982df3416eb239a539e4fb24ff2",
+    "inputs/INPUTS.json": "6262b783cb8ece8e5e647a3110e8f37998a796e9ae37a18a906c66d843361024",
+    "inputs/PREFIX.parquet": "be0459cd5caf6b5094ae6fb59582e4a4978a3ab25f23e5ace63b307b4fb4a995",
+    "learn/2020_2021_FORECASTS.parquet": "6819f8a19ec5c6cf4fcc408723374c8423450af30da624c4f172bef60487954c",
+    "paths/PATHS_2020.parquet": "98dabaf94ec6abf27451e344bf56ddc1fb91569c681a594213ebada95b4008aa",
+    "paths/PATHS_2020.json": "4181770dae56fed26fef8d38ca16ea6d0f012a6fcecdcadfd13f25da6e3a067f",
+    "paths/PATHS_2021.parquet": "5c38e497e314a61ba8259e253594d83411156d101d73d576a42fce3e986bb5df",
+    "paths/PATHS_2021.json": "80fdcaf477265e116cca6ffa9fbfbb4f3342643620693895e6f11cf895478ff5",
+    "economics/score.py": "be7f4cb6befbb14fa95c56049953d8bacfd2e6e3d336c868360e237f9bf85e40",
+    "economics/evidence.py": "518c63c1498935db34bca05092e7c76f4cf735f989c089e5dfc6d2a00debbeae",
+    "economics/replay.py": "22be486fea1e2782f5e93fe762b9aeccf391b0d40edab84587a8c18c68a8ca83",
+    "economics/ECONOMICS_SERIALIZATION_FAILED.partial": "fdcae6b82938b032699386514080f256def0619a73808e496c6947772d609079",
+    "economics/publish_v2.py": "6c1e644d9f46b7a674e5f5a62484c9c93a381d9c009e97c35cd2147a9b93b44b",
+    "economics/fixture_checks.py": "bdfb2029c252cedd20cdbc51b3f52493f35e292720d75bf2a9298a4ffa33a991"
+  },
+  "serialization_repair": {
+    "repaired_scalar": "numpy.bool_",
+    "original_partial_sha256": "fdcae6b82938b032699386514080f256def0619a73808e496c6947772d609079",
+    "unchanged_output_prefix_bytes": 144245,
+    "original_code_hashes_unchanged": {
+      "economics/replay.py": "22be486fea1e2782f5e93fe762b9aeccf391b0d40edab84587a8c18c68a8ca83",
+      "economics/evidence.py": "518c63c1498935db34bca05092e7c76f4cf735f989c089e5dfc6d2a00debbeae",
+      "economics/score.py": "be7f4cb6befbb14fa95c56049953d8bacfd2e6e3d336c868360e237f9bf85e40",
+      "economics/fixture_checks.py": "bdfb2029c252cedd20cdbc51b3f52493f35e292720d75bf2a9298a4ffa33a991"
+    },
+    "nonconstant_interval_fixture_passed": true
+  },
+  "selected_config_ids": [
+    8
+  ],
+  "session_book_rows": 2916,
+  "order_book_rows": 31677
+}

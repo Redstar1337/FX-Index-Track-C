@@ -1,0 +1,6 @@
+market,frame,phase,method,paired_clocks,paired_decided,discordant,correct,wrong,ties,accuracy
+EURUSD,15,gate,full,23524,23057,4462,2379,2046,37,0.537315105333931
+EURUSD,15,gate,price,23524,23057,4462,2185,1973,304,0.523756163155536
+EURUSD,15,gate,frozen_old_full,23524,23057,4462,2226,2227,9,0.499887942626625
+EURUSD,15,gate,frozen_old_price,23524,23057,4462,2245,2172,45,0.508180188256387
+EURUSD,15,gate,wider_old_stop,23524,23057,4462,2206,2230,26,0.497310623038996

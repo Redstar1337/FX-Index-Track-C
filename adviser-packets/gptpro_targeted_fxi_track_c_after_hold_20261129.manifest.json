@@ -1,0 +1,189 @@
+{
+  "scope": "Next research priority after the completed USTech holding and calibration tests",
+  "members": [
+    {
+      "path": "README_GPTPRO_CONTEXT.md",
+      "source": "post_hold_adviser_review_20261129/README_GPTPRO_CONTEXT.md",
+      "bytes": 853,
+      "sha256": "e060cfa8f2f353215f1013c661f85695da0a93db52aa3f2d945600fef2f2e201"
+    },
+    {
+      "path": "COMMON_BRIEF.md",
+      "source": "post_hold_adviser_review_20261129/COMMON_BRIEF.md",
+      "bytes": 3012,
+      "sha256": "ee4c27e9d34bc222cdfe6d2079173c2501de38822d581e1cc97dd10b33180e62"
+    },
+    {
+      "path": "latest/REPORT.md",
+      "source": "ustech_5m_recalibration_and_hold_20261129/REPORT.md",
+      "bytes": 5652,
+      "sha256": "e4dfe4e2e7cc2359fbe37cc4248729aa98f38d86a3e4fe2b1de0bbf2d4116294"
+    },
+    {
+      "path": "latest/audit/AUDIT.md",
+      "source": "ustech_5m_recalibration_and_hold_20261129/audit/AUDIT.md",
+      "bytes": 3527,
+      "sha256": "ea478109820e15b1d3eb480eb974bd93856aaa21bba1e91320e623661c82b354"
+    },
+    {
+      "path": "latest/PROTOCOL.md",
+      "source": "ustech_5m_recalibration_and_hold_20261129/PROTOCOL.md",
+      "bytes": 7768,
+      "sha256": "aebd37d9a42be46be4534916160376c0a3292bf44c490b71ad94230c3f0527f5"
+    },
+    {
+      "path": "latest/calibration/ADVERSE_INTERVALS.csv",
+      "source": "ustech_5m_recalibration_and_hold_20261129/calibration/ADVERSE_INTERVALS.csv",
+      "bytes": 1134,
+      "sha256": "ff375256b3cc5afab4817462dafd02e358c54bb195d3d5df13a9833d76f2b0de"
+    },
+    {
+      "path": "agenda/RESULTS_20.csv",
+      "source": "market_math_deep_20261129/RESULTS_20.csv",
+      "bytes": 13533,
+      "sha256": "be3d0afbb8f31a1476b4d4cfee2e14b3fdbb51bdcb41d83c24cc72546f0b6202"
+    },
+    {
+      "path": "agenda/REPORT.md",
+      "source": "market_math_deep_20261129/REPORT.md",
+      "bytes": 11229,
+      "sha256": "4c84ec26285ac71c3cc26940ebe16da8dde70864c50e89c485662c5cb482dc73"
+    },
+    {
+      "path": "agenda/SOURCE_MAP.md",
+      "source": "market_math_deep_20261129/SOURCE_MAP.md",
+      "bytes": 2134,
+      "sha256": "1d7c638657eee22d47d0795e31ccf7f65b07e52031a9c36ded89c22328bf9eca"
+    },
+    {
+      "path": "historical/taylor/REPORT.md",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/REPORT.md",
+      "bytes": 7826,
+      "sha256": "71546b5e98722f959ed5717853d56f313990bd21f8ab17b466643c6c58223a80"
+    },
+    {
+      "path": "historical/reward_risk/REPORT.md",
+      "source": "ustech_5m_reward_risk_search_20261129/REPORT.md",
+      "bytes": 7239,
+      "sha256": "8a1006a7abb281855e4e2f0a599ba46bc931af8e9d9fb761e8d0e93e114e5c63"
+    },
+    {
+      "path": "historical/terminal/REPORT.md",
+      "source": "ustech_5m_move_confirmation_2022_2023_run_20261129/REPORT.md",
+      "bytes": 6360,
+      "sha256": "1e637212ad8b322d219eb01818396c4194d2d0eaccdd14caa9bac70b09ea1f87"
+    },
+    {
+      "path": "historical/grouped/REPORT.md",
+      "source": "ustech_5m_grouped_alerts_20261129/REPORT.md",
+      "bytes": 6596,
+      "sha256": "300e95b7d75b368613d26021bec5d345df927be3e436a63a76e5ac88c6948286"
+    },
+    {
+      "path": "historical/adr_leg/REPORT.md",
+      "source": "adr_leg_experiment_20261129_r2/REPORT.md",
+      "bytes": 14686,
+      "sha256": "675198903c1e0a9d334402f28df485f4c6d94c7138dd7b639acfb8e142de67be"
+    },
+    {
+      "path": "historical/replication/REPORT.md",
+      "source": "five_minute_replication/REPORT.md",
+      "bytes": 8463,
+      "sha256": "54c14cac5161cca2b2a551ed086460b44a57751d8c33d63805c0c772c60541bc"
+    },
+    {
+      "path": "historical/calendar/REPORT.md",
+      "source": "market_math_deep_20261129/event_calendar_review/REPORT.md",
+      "bytes": 4064,
+      "sha256": "86e0a10babcfca9176fecc2e610ab12f5fda310d4a306710809b21d7691aabf7"
+    },
+    {
+      "path": "historical/native_timing/REPORT.md",
+      "source": "market_math_deep_20261129/native_timing/REPORT.md",
+      "bytes": 1962,
+      "sha256": "d4e3061440207e7c4520eedbe8a16d140d7adece479b299ea5598a5c5440555d"
+    },
+    {
+      "path": "agenda/01_setup_free/REPORT.md",
+      "source": "market_math_deep_20261129/01_setup_free/REPORT.md",
+      "bytes": 6077,
+      "sha256": "0098ff3cac4ff027fc8a5f7531d11a064bdb5ffe99843c8fcad0f323e6a9dbf3"
+    },
+    {
+      "path": "agenda/02_memory/REPORT.md",
+      "source": "market_math_deep_20261129/02_memory/REPORT.md",
+      "bytes": 5184,
+      "sha256": "dff11a8d908e0ddcba487a4d6521d2f396e9adb446343bb37d345e4f40618297"
+    },
+    {
+      "path": "agenda/03_range/REPORT.md",
+      "source": "market_math_deep_20261129/03_range/REPORT.md",
+      "bytes": 4792,
+      "sha256": "afdd9ca4de725a9c6c7e54a2b30e7899a980f76547e07f827157a8333b234d60"
+    },
+    {
+      "path": "agenda/04_remaining_adr/REPORT.md",
+      "source": "market_math_deep_20261129/04_remaining_adr/REPORT.md",
+      "bytes": 8518,
+      "sha256": "e7409c92b7778ed0a775fb27751ec6ff44b860e41c8f6ef27e2bd0e59c4fe3d8"
+    },
+    {
+      "path": "agenda/07_hazard/REPORT.md",
+      "source": "market_math_deep_20261129/07_hazard/REPORT.md",
+      "bytes": 6987,
+      "sha256": "a460fe3e8b376c01a255106eee4dfed3ddba3e431452a1056600f279be7e02c0"
+    },
+    {
+      "path": "agenda/08_events/REPORT.md",
+      "source": "market_math_deep_20261129/08_events/REPORT.md",
+      "bytes": 6775,
+      "sha256": "f33cf77e10326b922595aa73a311c78e236ef280569d1384618ae25e95b000d5"
+    },
+    {
+      "path": "agenda/16_transfer/REPORT.md",
+      "source": "market_math_deep_20261129/16_transfer/REPORT.md",
+      "bytes": 7464,
+      "sha256": "05efbf327bc386d56713d4d0591fa2b7b1e6706f41933b0ceb7cf7c7a8f5009a"
+    },
+    {
+      "path": "agenda/17_combinations/REPORT.md",
+      "source": "market_math_deep_20261129/17_combinations/REPORT.md",
+      "bytes": 7489,
+      "sha256": "a47faabce564c831a260ce01ba280c87d9fca06e0fd19b2460a43b3286e6c28c"
+    },
+    {
+      "path": "agenda/18_swing/REPORT.md",
+      "source": "market_math_deep_20261129/18_swing/REPORT.md",
+      "bytes": 5494,
+      "sha256": "cd70ff6973bba5fb2e7656d9e0a132922f5adf8182329c4963456ad71e05466d"
+    },
+    {
+      "path": "agenda/19_routing/REPORT.md",
+      "source": "market_math_deep_20261129/19_routing/REPORT.md",
+      "bytes": 5656,
+      "sha256": "c76b838fac4b810a1ab9f73286b815dc032517ce14da59ac07a3e1937cfcc8d8"
+    }
+  ],
+  "source_deliveries": {
+    "ustech_5m_recalibration_and_hold_20261129": "62cca8af7c86741260ece2d40d472da6a2cb3867567e0c0bc8e586da9c1f6d0f",
+    "market_math_deep_20261129": "75435827524ff91227a0f34a7b68104787eb277c75c33a303ba1273674ade498",
+    "ustech_5m_discrete_taylor_nomination_20261129": "1523e43b8e0dbbf880d7c2f0d7a294372dede313113ccc25b45eabde510eabff",
+    "ustech_5m_reward_risk_search_20261129": "ff2afd67f444ee6ae9961ac405e24bcd5ef6b568df31e0601b75305931127ac1",
+    "ustech_5m_move_confirmation_2022_2023_run_20261129": "2f1e6bdf86e62f79933458a904f4637fa1c66a83802f41f68eab77b2a13d2236",
+    "ustech_5m_grouped_alerts_20261129": "32a33ab44f5b4c010bb48b6681b1b12eeb5428f9efe1cb01a02baa1552cd8028",
+    "adr_leg_experiment_20261129_r2": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+    "five_minute_replication": "562ddf36716d3c60080f385bb4c95348be7b09b2a0f608e3a23eefa48c35a2e8",
+    "market_math_deep_20261129/event_calendar_review": "b7886e9ddae09c6c774059903575e058525e4ecf3ac0377fba1991237c5320b7",
+    "market_math_deep_20261129/native_timing": "f27b045a28b326ea96cb7f58368f25a7a0493b9436ddee752600f894892b71eb",
+    "market_math_deep_20261129/01_setup_free": "d89032eeed2d339243fdd1386fa285d762c41872dfb7561558f071abe7b2ccc7",
+    "market_math_deep_20261129/02_memory": "a0f23876a65b1d2867b421d40a3e50db557056aa07e285aeaeed378f5f91093e",
+    "market_math_deep_20261129/03_range": "658c72ee69af5b8627f35bef903e0e041f5a424a69071483676c132efae7e19d",
+    "market_math_deep_20261129/04_remaining_adr": "7ab1910bafe6742a500af4bc9dc54a68a8ce3756cfe6322912ae419a7f042c43",
+    "market_math_deep_20261129/07_hazard": "45d3c13f1a5c320dc56a9d863fc8c1cec3305a216017bebbf87240a0551268f9",
+    "market_math_deep_20261129/08_events": "4ac0a1d7edc09d311b82a446f33267b822fac758cc2f8efd89ff5da8b4b444d6",
+    "market_math_deep_20261129/16_transfer": "0ff7315ae63ff4d3da12830623e8cc51ff4bd0663df1add48b66a6317fe3cbea",
+    "market_math_deep_20261129/17_combinations": "0c2e4cad1dc1324b9aa813dd453e8500b927f799ad27d090c72d2a6d9cc231e6",
+    "market_math_deep_20261129/18_swing": "ce60b68625eb223188f46e2f75fcc0b0e95d9fa5c3dba845e88fdfb58580989a",
+    "market_math_deep_20261129/19_routing": "400a9d4498ebd0f44b5120806a135abb9c46e12db8d7d5b10f5ba3eb70c81edb"
+  }
+}

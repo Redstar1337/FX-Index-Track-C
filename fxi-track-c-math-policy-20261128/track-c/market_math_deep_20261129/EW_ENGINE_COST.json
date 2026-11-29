@@ -1,0 +1,63 @@
+{
+  "method": "synthetic cost fixtures only",
+  "trials": [
+    {
+      "bars": 32,
+      "seed": 147,
+      "elapsed": 1.2432,
+      "source_nodes": 239,
+      "frame_kind": "LARGEST_ELIGIBLE_WICK_MOVE_IN_PREFIX",
+      "decision": "UNIQUE_FAMILY_OUTLINE_NOMINATION"
+    },
+    {
+      "bars": 32,
+      "seed": 652,
+      "elapsed": 1.0252,
+      "source_nodes": 215,
+      "frame_kind": "LARGEST_ELIGIBLE_WICK_MOVE_IN_PREFIX",
+      "decision": "UNIQUE_FAMILY_OUTLINE_NOMINATION"
+    },
+    {
+      "bars": 48,
+      "seed": 147,
+      "elapsed": 2.0714,
+      "source_nodes": 349,
+      "frame_kind": "LARGEST_ELIGIBLE_WICK_MOVE_IN_PREFIX",
+      "decision": "UNIQUE_FAMILY_OUTLINE_NOMINATION"
+    },
+    {
+      "bars": 48,
+      "seed": 652,
+      "elapsed": 2.5285,
+      "source_nodes": 568,
+      "frame_kind": "LARGEST_ELIGIBLE_WICK_MOVE_IN_PREFIX",
+      "decision": "UNIQUE_FAMILY_OUTLINE_NOMINATION"
+    },
+    {
+      "bars": 64,
+      "seed": 147,
+      "elapsed": 4.1734,
+      "source_nodes": 449,
+      "frame_kind": "LARGEST_ELIGIBLE_WICK_MOVE_IN_PREFIX",
+      "decision": "UNIQUE_FAMILY_OUTLINE_NOMINATION"
+    },
+    {
+      "bars": 64,
+      "seed": 652,
+      "elapsed": 5.521,
+      "source_nodes": 917,
+      "frame_kind": "LARGEST_ELIGIBLE_WICK_MOVE_IN_PREFIX",
+      "decision": "UNIQUE_FAMILY_OUTLINE_NOMINATION"
+    },
+    {
+      "bars": 96,
+      "seed": 147,
+      "status": "exceeded 8s synthetic cap"
+    },
+    {
+      "bars": 96,
+      "seed": 652,
+      "status": "exceeded 8s synthetic cap"
+    }
+  ]
+}

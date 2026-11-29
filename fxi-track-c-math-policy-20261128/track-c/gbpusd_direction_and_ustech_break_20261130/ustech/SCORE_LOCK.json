@@ -1,0 +1,16 @@
+{
+  "archived_settlement_sha256": "2ce68b279ccdf222a023cb2582a3d4573a00063267b2c1a1b6bd57b02ebe6889",
+  "created_utc": "2026-11-29T20:32:44.018932+00:00",
+  "disposition": "stop_this_specification",
+  "files": {
+    "BOOK_WATCH_AUDIT.parquet": "a0ecb36ba6ec0548b715f85ce937039e61369f0f544ecc2ffa51c530ed0ec9b9",
+    "CAPACITY.csv": "ef35d4cbb02d493c9335e01581ef189417e32f6dfc0bc526ec976e05d7615b9a",
+    "CONTRASTS.csv": "34623df9c3d22a1f595a7dd60c0528bcbeaa8ca9f4f5708b247cddbe12d4148a",
+    "DAILY_BOOKS.csv": "cf4eff91cb0dd4ba2133cee29ac3c41ee9181bdfcf1f8a350cff73753621af55",
+    "DECISION_LOCK.json": "965e81f8585ef6969e5e2d7be8822af70281a020f7ca32579d3ff37ba3906e7c",
+    "TRADE_SUMMARY.csv": "2673052507cf8100a0d3fb3d8625b492e505c32340e1bd1cfca128cfaacead6d",
+    "UNRESOLVED_COEFFICIENTS.csv": "052108018e87e8ab1304bade626c135f85c92522d70593cf902717e6ebbd04a3",
+    "VERIFICATION.json": "84797f91e55e657d7307066664594f8ad7a11b0d70ddc922e43392e877b642ff",
+    "YEARLY_CONTRASTS.csv": "9520eff8efd69ef8ca026dd86dd183a22bcc7ce024b95d54a2fdea73a3125b3c"
+  }
+}

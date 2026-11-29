@@ -1,0 +1,10 @@
+{
+  "files": {
+    "REGISTRATION.json": "34973565f6331ca97e15b7b9ddf6428f74b567658df4b3c434a5c736641ef4df",
+    "staged.py": "1358b616d30ef813712a327dd8092d560949483442cf2c0bcb1f79a2747d8e24"
+  },
+  "forward_targets_joined": 0,
+  "fit_artifacts_before_fix": 0,
+  "reason": "Pandas rejected adding a UTC integer to an int16 elapsed-minute series.",
+  "utc": "2026-11-29T11:16:29.242452+00:00"
+}

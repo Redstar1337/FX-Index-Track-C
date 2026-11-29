@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-29T17:41:06.967861+00:00",
+  "workspace": "fxi-track-c-taylor-revisit-20261129",
+  "fresh": true,
+  "model": "gpt-6-astra",
+  "intelligence": "pro",
+  "prompt_sha256": "42a5f1052c4e9f838bb85947e37da98cd8b9e287cce93a777182d640be4ef3e7",
+  "common_brief_sha256": "8ad05cdb9f33f9ae3297a7ba7cd3238bda87a3dd4d3dcdd93de6d301615ff487",
+  "zip_sha256": "74c60dde30036dc6902db0fb9c32988ae70d46b947b435362b79ae6c354f55c8",
+  "manifest_sha256": "8b27a4b9a6b650486e7f020aa062c49c57da666cdd837e38b6336dbbdb5f4b5f"
+}

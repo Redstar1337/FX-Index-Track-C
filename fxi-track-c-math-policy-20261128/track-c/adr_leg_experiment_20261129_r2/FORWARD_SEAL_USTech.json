@@ -1,0 +1,16 @@
+{
+  "files": {
+    "FORWARD_USTech_5.parquet": "2ce68b279ccdf222a023cb2582a3d4573a00063267b2c1a1b6bd57b02ebe6889",
+    "FORWARD_USTech_15.parquet": "2a7cf25963f1bdff19543742674b1ee69bc9c8ff9bdbfe268e773eaf00fb418b",
+    "FORWARD_ATLAS_USTech.parquet": "c497b67fb4c80edf41afce0afacd26d497c91cf3ee73e8c4549dc891759df0f5",
+    "FORWARD_LEGS_USTech.parquet": "4edbf847fbc3e6c68cb110b8016535a8da2e956d6d8570da38c50f87e8c03ef3"
+  },
+  "tape": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+  "max_decoded_minute": "2021-12-30T13:13:00+00:00",
+  "source": {
+    "leg_sources.py": "7f5b4feb26810a9a8d4f0215109917be001e878218ebe8cff5a5179e2cdc1865",
+    "leg_paths.py": "594faadebedf73816f6a0e3592d771f0e00dd2981d2b05fdb3690124f0375c69",
+    "leg_watch.py": "50941e1bbb528a376901b609728a2c304c3a128f65f233ae53832295ce9232d4"
+  },
+  "utc": "2026-11-29T06:10:11.313066+00:00"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "booked": 10432,
+    "estimate_on_identified_dates": -0.918554701535176,
+    "frame": 5,
+    "known_paired_bps_all_dates": -0.9681083391996561,
+    "market": "USTech",
+    "scheduled": 975,
+    "unknown_path_differences": 7
+  },
+  {
+    "booked": 8244,
+    "estimate_on_identified_dates": -1.58913632754056,
+    "frame": 15,
+    "known_paired_bps_all_dates": -1.5850484376148224,
+    "market": "USTech",
+    "scheduled": 975,
+    "unknown_path_differences": 4
+  },
+  {
+    "booked": 11339,
+    "estimate_on_identified_dates": 0.414054260442498,
+    "frame": 5,
+    "known_paired_bps_all_dates": 0.3892073391679482,
+    "market": "EURUSD",
+    "scheduled": 1023,
+    "unknown_path_differences": 56
+  },
+  {
+    "booked": 11389,
+    "estimate_on_identified_dates": -0.210431311957839,
+    "frame": 15,
+    "known_paired_bps_all_dates": -0.1508526561319773,
+    "market": "EURUSD",
+    "scheduled": 1023,
+    "unknown_path_differences": 53
+  }
+]

@@ -1,0 +1,20 @@
+# Next decision for Track C
+
+**Confirm one USTech movement alert on untouched dates.** The candidate uses each eligible completed 5m bar to estimate the chance of an absolute 30-minute terminal move of at least 10 bp. The original model’s score improvement came predominantly from identifying these moves in either direction. Its side allocation failed the matched test. [Independent review](../market_math_independent_reviews_20261129/COMPARISON.md)
+
+| Fixed before confirmation | Value |
+| --- | --- |
+| Proposed one-time historical slice | 1 January 2022 through 31 December 2023. Release requires Ahmed’s decision. 2024 onward remains reserved. |
+| Alert clock and target | 09:35–15:25 New York, every 5 minutes on a full admitted cash session. Measure the terminal change between the opening midpoints at T+1 and T+31. |
+| Probability alert | At or above **0.6689034584**. The cutoff came from 7,808 supported forecasts across 110 earlier sessions in July–December 2017. It fired on 10.00% of that equal-date rehearsal sample. Future hit rate and alert frequency remain unknown. |
+| Benchmarks | Original earlier-selected price/volatility head and a simple time-of-day/trailing-volatility frequency table estimated from 59,456 usable 2013–16 labels. Each has a frozen alert threshold. Ties at the simple model’s discrete boundary flagged 16.76% of its rehearsal sample, so alert counts must accompany precision. |
+| Confirmation gate | Ordinary binary Brier gain of at least **0.0037407** versus the price/volatility head, and positive simultaneous lower bounds against both comparators when missing issued labels count against the candidate. Report calibration, false alerts and missed events alongside that score. |
+| Verification performed | Recreated both saved probabilities on all **69,171** issued development calls from 69,225 scheduled clocks across 975 sessions. The maximum absolute difference from the archived values was zero for both heads. No confirmation observations were read. |
+
+A stationary planning approximation based on 52 historical four-week blocks suggests **about 34 blocks** for an 80% chance to reject zero against the price/volatility head if the underlying improvement is only at the proposed floor. Two calendar years contain roughly 26 full blocks. This is a precision estimate for that one comparison, conditional on historical variability. It does not give the chance of clearing the full confirmation gate. A clear result is possible in two years. A wide interval leaves the test inconclusive and does not release another year. [Frozen protocol](PROTOCOL.md) · [Exact settings and input hashes](FROZEN_SETTINGS.json) · [Mechanical and precision checks](VERIFICATION.json)
+
+After a scoped release, check the qualified quote/calendar source and replicate the original as-of native features and missingness on previously studied prefixes. Freeze the 2022–23 eligible clock roster and forecasts, then grade the exact subsequent midpoints once. Coverage and compatibility on those uninspected dates are still unverified. If Ahmed prefers to retain the entire historical reserve, nominate a prospective data source and fixed evaluation span before observing any future labels.
+
+A positive result supports further validation of an activity alert. Testing capture of a quarter of ADR14 with a tight stop needs a separate sided or two-order hypothesis and executable path evidence. [Earlier paid-entry study](../market_math_deep_20261129/04_remaining_adr/REPORT.md)
+
+GPT Pro’s original independent review remains verified. Its optional second submission timed out with `AmbiguousSendError: send was attempted but response completion is uncertain`. The recorded browser owner remains live and recovery-held as of this preparation. No additional prompt was sent. This does not change the pre-existing numerical attribution or the test design. [Original GPT Pro review](../market_math_independent_reviews_20261129/GPTPRO_READABLE.md) · [Supplemental status](../market_math_independent_reviews_20261129/optional_followup/STATUS.md)

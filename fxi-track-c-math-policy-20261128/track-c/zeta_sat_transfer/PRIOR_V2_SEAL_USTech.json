@@ -1,0 +1,7 @@
+{
+  "file": "PRIOR_V2_USTech.parquet",
+  "sha256": "694f6224b4985b012a28a5762550cbb8313ba3cd42cec618d7823b8fdd204953",
+  "last_maturity_ms": 1514580420000,
+  "max_future_label_clock": 45,
+  "input_code": "08662786619c668e68b8fbd0638f7b70815662c51df7de2f1a38a3edfe20df8a"
+}

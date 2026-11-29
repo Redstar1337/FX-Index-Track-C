@@ -1,0 +1,44 @@
+{
+  "files": {
+    "PROTOCOL.md": "571a0a6c9030d465f5e3fb46f3a42ced9a92b37cc19752af74df0c866a3c60bf",
+    "METHODS.md": "05fc2d87fb13b9cbfafbc9268d3a2cb41b517784478b62720e4507a9987e701f",
+    "REGISTRATION.json": "9be181323a22c8098338edfd9954dc864474a8780c85123291d88dc9c0d4aec9",
+    "asym_data.py": "ee82eff532743d31599449a9668e67589dca74813d7cf7f41b7599ab388e80fd",
+    "asym_models.py": "27c9159dc06d1693a3c4b308f50e30a58f39eec3c7df371cefc7b1311ebbc552",
+    "asym_scores.py": "97ce6770a47997fcad4a05d37b9d1b545bb2408b8f537d1422c258cae4ac71fd"
+  },
+  "inputs": {
+    "EURUSD": "2e0a84e8e474706a59b0ea8514c507f005e51981b0b7fe80c0d4634ac1596922",
+    "GBPUSD": "978974ed7f625c39a3c3a6f32fca5123f4a9261a3edf4eb7981d381b9f8f8962",
+    "USA500": "f07a220c802b0a12130c9d8ff73e6910f834e132d63ee6e86a56e07a5a0dfa89",
+    "USTech": "2098e99a787edda89692f5c9d9f645852514cf9912dc6c9513fc624808dc2bdc"
+  },
+  "prior": {
+    "EURUSD": "ca823e2b0635f6d69a8357daf414c86dec6b2bfc4dbd457e6285f9828f4050e4",
+    "GBPUSD": "4a940e58619481a22ba220b79fed5751a54b7edbde76253b0f9f8e9dfe95ba41",
+    "USA500": "20bb5a7d923e3cce5154f235d06b97fd29697f4e7937c0b4a2b806ff8f39cf5d",
+    "USTech": "e77206d08ea3e97d5a5a0829da911c1094ff19520ba5e0c34f3eae79d77a1a03"
+  },
+  "parameters": {
+    "quantile": {
+      "max_iter": 50,
+      "max_leaf_nodes": 7,
+      "min_samples_leaf": 50,
+      "l2_regularization": 2.0,
+      "learning_rate": 0.06,
+      "early_stopping": false,
+      "random_state": 20261128
+    },
+    "classifier": {
+      "max_iter": 40,
+      "max_leaf_nodes": 5,
+      "min_samples_leaf": 60,
+      "l2_regularization": 4.0,
+      "learning_rate": 0.05,
+      "early_stopping": false,
+      "random_state": 20261128
+    },
+    "economic_min_oriented_rows": 120,
+    "seed": 20261128
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "files": {
+    "GATE_OPPORTUNITIES_EURUSD_5.parquet": "5ff163bfc64c2a9fda41ea46dd9287eb9f9912ebe88fc4f6e4c8c6d099dbc3d1",
+    "GATE_HELD_CALLS_EURUSD_5.parquet": "dca1cde2af197fb22933de84898ae7e5d64ecc3814390027daa324861dc46840",
+    "GATE_HELD_POSITIONS_EURUSD_5.parquet": "f3542b800b2e72f229c9a21a1d339bf04f36981d4be966a51130a7d2656160cd",
+    "FORWARD_OPPORTUNITIES_EURUSD_5.parquet": "8b1ddc703e5f1c55168f6c2ec89f4c354355c29ef99bc9cf46289b7e7795a825",
+    "FORWARD_HELD_CALLS_EURUSD_5.parquet": "7c32ec267d252d3de51f16d542271b3a3f1773f4c90fcf99062d00fdd5516f14",
+    "FORWARD_HELD_POSITIONS_EURUSD_5.parquet": "c7062a46255f73fd8ce17021101ac6955aaf695185adeb586f5129ff07e4bbfb"
+  },
+  "quote_trace": {
+    "market": "EURUSD",
+    "frame": 5,
+    "session": "2018-03-01",
+    "side": 1,
+    "decision_utc": "2018-02-28T22:05:00+00:00",
+    "entry_open_utc": "2018-02-28T22:06:00+00:00",
+    "review_utc": "2018-02-28T22:10:00+00:00",
+    "competing_exit_utc": "2018-02-28T22:11:00+00:00",
+    "entry_archive_bid_ask": [
+      1.21966,
+      1.21972
+    ],
+    "exit_archive_bid_ask": [
+      1.21952,
+      1.21962
+    ],
+    "entry_source_open_ms": 1519855560243.0,
+    "exit_source_open_ms": 1519855860520.0,
+    "entry_price": 1.21972,
+    "competing_exit_price": 1.21952,
+    "early_net_bps": -2.6396386055814283,
+    "fixed_net_bps": -2.2297289541851613,
+    "protected_exit_priority": false,
+    "verified_visible_minutes": 4
+  },
+  "independently_priced_positions": 23214,
+  "evaluated_through": "2021-12-20",
+  "utc": "2026-11-29T10:54:11.442165+00:00"
+}

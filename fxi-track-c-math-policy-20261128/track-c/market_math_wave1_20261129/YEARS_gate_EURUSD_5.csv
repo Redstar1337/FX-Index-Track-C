@@ -1,0 +1,5 @@
+market,frame,phase,policy,year,sessions,known,unknown
+EURUSD,5,gate,full,2017,250,0.0107241288619709,0
+EURUSD,5,gate,price,2017,250,0.169476671044534,0
+EURUSD,5,gate,coin,2017,250,-0.293499862091417,0
+EURUSD,5,gate,old_frozen,2017,250,-0.331279136581987,0

@@ -1,0 +1,5 @@
+market,frame,phase,side,issued,both_filled,median_signed_later_price_in_ADR,median_worse_points,both_certified,immediate_only_certified,delayed_only_certified,delayed_definite_latency,delayed_possible_latency
+EURUSD,5,forward,-1,74,51,0.0092275243870072,4.99999999998835e-05,1,2,2,23,0
+EURUSD,5,forward,1,59,37,0.00256574727391033,2.0000000000131e-05,4,4,1,22,0
+EURUSD,15,forward,-1,47,27,0.0126945745806148,6.0000000000171e-05,0,1,1,20,0
+EURUSD,15,forward,1,33,22,0.0431228820768405,0.000215000000000076,2,4,0,11,0

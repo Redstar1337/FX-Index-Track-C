@@ -1,0 +1,10 @@
+{
+  "files": {
+    "DESIGN_LOCK.json": "fc35d59cfd9a66b363b7dc25849060842995c8f480fdc52b8e0b826225d252fa",
+    "PARITY.csv": "e5018c64acdb4203a363881a577e496a3da28eb59d4c45db538bd4b1ecec620c",
+    "PARITY_SOURCE.json": "fce99ecb9b1054ad1746c4fabbf6ea5c4fe46c30cf9f6f238bc98f364018a9da"
+  },
+  "all_geometry_forecasts_matched": true,
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T12:21:53.044653+00:00"
+}

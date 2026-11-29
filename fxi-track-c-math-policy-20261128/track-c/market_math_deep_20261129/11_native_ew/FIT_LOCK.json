@@ -1,0 +1,10 @@
+{
+  "files": {
+    "MODEL_DESIGN.json": "5cb3f86fcf3ae2a932eaff3a6dfbece30a32c87e91cc269585d5f6e71a05452b",
+    "MODELS.joblib": "f43d69be74f60f1348d4583b5104deaad81bd7e7fe84efe1521467c3744d2c35",
+    "TRAINING.json": "d603b2928bff2721c8b044ab5a71234560ffd0c8254f1420d02707c924f0e469",
+    "FIT_LABELS.parquet": "0732979944c3f6cbdbb664248b95fb4d6787fd1167f94913755ded859589cce4"
+  },
+  "new_forward_target_rows": 0,
+  "utc": "2026-11-29T11:36:49.567178+00:00"
+}

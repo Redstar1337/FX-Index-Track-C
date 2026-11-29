@@ -1,0 +1,10 @@
+{
+  "files": {
+    "TRAIN_EURUSD.json": "51584dbf8f6a6a54396527dd00c4d26715fa0251038bbd13eea0b2d0b71e2ddf",
+    "MODELS_EURUSD.joblib": "03bd191b146f8f68fc00538096e5441b6aa68a7a19dd7345746c536d00364593",
+    "CALLS_EURUSD_5.parquet": "5ae2a3ab7cce63d3ac7106b29135bc9e845a7df85122c4b97fa43cb8fe640c4c",
+    "CALLS_EURUSD_15.parquet": "88721881cd8f7a3323b87ceb64e792950ddd36a99989265c6546eb896efe8dc1"
+  },
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T09:39:19.678312+00:00"
+}

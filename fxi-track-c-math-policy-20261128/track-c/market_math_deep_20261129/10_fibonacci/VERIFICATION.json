@@ -1,0 +1,15 @@
+{
+  "files": {
+    "verify_fibonacci.py": "cf7c2c66e97a9ba4ced6f9583bbe0ce1cfe9d8724daf8ae524411f5063033445",
+    "SOURCE_TRACES.csv": "a0dd0ed4e3d461adb1b47d0e157d097d8ab2f673f5459ba979f36722a1ed709c",
+    "SCORES.json": "339d5eb2fcaf7b0c559590f218fb6c087c3a4fbf4865ee8229993ce38b2fb28a"
+  },
+  "verified_sided_source_paths": 384,
+  "verified_primary_intervals": 64,
+  "verified_action_contrasts": 128,
+  "verified_frozen_choices": 1419066,
+  "verified_reach_coefficients": 24,
+  "prefix_checks": "borrowed inventory on literal closed rows and appended-future invariance",
+  "reserve": "2022-01-01",
+  "utc": "2026-11-29T11:39:22.688079+00:00"
+}

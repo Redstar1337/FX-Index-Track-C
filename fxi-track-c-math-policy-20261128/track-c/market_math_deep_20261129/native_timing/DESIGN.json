@@ -1,0 +1,10 @@
+{
+  "utc": "2026-11-29T10:50:44.662729+00:00",
+  "new_native_evaluation_labels": 0,
+  "files": {
+    "PROTOCOL.md": "4a0e370bcbed064c926fe57d827e71412ff4d067c00d0a614efee30ed1fc6be4",
+    "run.py": "e3b9947b63ad0994a1399ea616aeb68167979c1260c3d99c98591b1e3dc995e9"
+  },
+  "source_receipt": "22bd16f6ea490a2106bfc219eba9c94e7869e48538d2a157a7c52ddd9b8e436f",
+  "parent_protocol": "520ff0f2af7a012dda6e872e1ece41a2d7daed4f19409b84037ac8449c88aebb"
+}

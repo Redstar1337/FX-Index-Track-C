@@ -1,0 +1,47 @@
+{
+  "files": {
+    "PROTOCOL.md": "8274194461d91d106498c15f57d7dafb39142251099ebd3430e5846d98a47832",
+    "finite.py": "2d2925d3a9d119a08bbfa2d3a821443070de13e7f38faf409ab10a5dabab6cbe",
+    "study.py": "1b35c63eeb45641cf2d5a172cc67e02b1b45b2bafe3bddfd3a3ac61fa3f2a93d",
+    "score.py": "734cc514dcd8e1b7df53af0ac287ed7942257ee5f9f81023ff9a4fe76a958a0c",
+    "OWNER_SOURCES.json": "9ff9de447a20afbe499f189a0af3967b31bef733a52193e4468839324434a0ad",
+    "../FINAL_BATCH_INPUTS.md": "1f383234c3645c7e602314e01d09484f4fed2e8c0715b80dfbedac93512941cf",
+    "../../FEATURE_CONTROL_MAP.md": "e7542e9dca7b6d2745983c12f8271062c443a007c60154be53556687e8e7eef6",
+    "../../SOURCE_VERIFICATION.json": "ebb755e0a013ef03f1908efd8c7b11bf3e827cae16279289850adbd46beebf79",
+    "../../PICKUP.json": "ec26c29b1bb3fdc5bb98f0ea8e1ca4b20ed8d011ff9ba4b7b0acf67eadf39770",
+    "../07_hazard/DELIVERY.json": "45d3c13f1a5c320dc56a9d863fc8c1cec3305a216017bebbf87240a0551268f9",
+    "../07_hazard/run.py": "d0177d55b8d1fdc7b9875522d6a75f5d43815afa0e292f3ba0a518d9af02a3f7",
+    "../../market_math_wave1_20261129/DELIVERY.json": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098",
+    "../project_features.py": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a"
+  },
+  "predicates": [
+    "return15_aligned",
+    "return60_aligned",
+    "high_relative_variance",
+    "cheap_relative_cost",
+    "range_consumed",
+    "compressed_path",
+    "aligned_range_location",
+    "aligned_macd",
+    "aligned_rads_level",
+    "aligned_rads_gap"
+  ],
+  "raw_fields": [
+    "return15",
+    "return60",
+    "rel_var",
+    "cost_risk",
+    "covered_range",
+    "compression",
+    "location60",
+    "native_macd",
+    "native_rads_level",
+    "native_rads_gap"
+  ],
+  "first_stage_inputs_no_forward_labels": true,
+  "baseline_threads": 1,
+  "grammar": 1470,
+  "grid": 729,
+  "reserve": "2022-01-01",
+  "utc": "2026-11-29T11:58:45.473864+00:00"
+}

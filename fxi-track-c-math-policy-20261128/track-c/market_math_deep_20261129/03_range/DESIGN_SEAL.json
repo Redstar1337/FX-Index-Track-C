@@ -1,0 +1,13 @@
+{
+  "files": {
+    "FEATURES.md": "6f912ea8f7ffe27eddef1f9f4dca2d65a8f41b3b71963e07cd0e0d1515caf66c",
+    "GCC_METADATA.json": "79570648fbc12b4fef48a2420a8b3f86a64d29eb2d153328e56a1cea0c060a0b",
+    "PROTOCOL.md": "b05fecb0a34bd973f6fa020b1acbdbf7f0f5c48973556512cc77b6beb9a9eefb",
+    "SOURCE_PINS.json": "dfa33290836e7376bc4199bccc6e8487523ec3f07ec8c2b5465f238b8a7a07bb",
+    "range_fit.py": "130a9a3c8e0c2b2793ebd3207b9da3837912d0cc9c7da7b39b131573809292f2",
+    "range_inputs.py": "027f46a7ad809e4800303a29749714d7c31353d443a268a0425be1494b636dad"
+  },
+  "forward_labels_joined": 0,
+  "numeric_threads": 1,
+  "utc": "2026-11-29T11:14:02.776505+00:00"
+}

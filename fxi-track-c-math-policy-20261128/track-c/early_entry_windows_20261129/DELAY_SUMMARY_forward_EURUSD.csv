@@ -1,0 +1,3 @@
+market,frame,phase,same_instructions,eligible_sessions,overlap_shadow_starts,original_fills,delayed_fills,delayed_known_nonfill,paired_known,paired_priced_fills,immediate_unknown,delayed_unknown,original_clean_days,delayed_clean_days,immediate_known_net_per_day,delayed_known_net_per_day,paired_known_delta_per_instruction,paired_priced_delta_bps
+EURUSD,5,forward,133,1023,22,120,88,45,130,85,3,3,10,8,-0.323301205018122,-0.152821001405717,1.34154806381147,-0.133771254076455
+EURUSD,15,forward,80,1023,14,75,49,31,77,46,3,3,7,3,-0.322199021039488,-0.185364064100904,1.81795014218405,-1.00624537909497

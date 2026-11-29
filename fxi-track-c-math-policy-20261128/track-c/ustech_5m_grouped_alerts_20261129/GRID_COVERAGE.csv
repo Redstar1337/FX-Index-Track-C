@@ -1,0 +1,4 @@
+period,sessions,grid_starts,covered,graded,events,covered_events,missed_events,covered_nonevents,uncovered_nonevents,covered_unknown,uncovered_unknown,event_coverage
+all,494,5434,1061,5426,3755,753,3002,308,1363,0,8,0.20053262316910786
+2022,248,2728,518,2723,2066,384,1682,134,523,0,5,0.18586640851887706
+2023,246,2706,543,2703,1689,369,1320,174,840,0,3,0.21847246891651864

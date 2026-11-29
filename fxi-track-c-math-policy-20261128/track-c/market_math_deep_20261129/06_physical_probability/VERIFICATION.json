@@ -1,0 +1,159 @@
+{
+  "scenario_comparison": [
+    {
+      "basis": "EURUSD",
+      "days": 952,
+      "same_shape_adverse_gain": -0.00015890326324644605,
+      "paid": 42260,
+      "booster_readback": {
+        "direct_geometry": {
+          "rounds": 40,
+          "feature_count": 18
+        },
+        "residual_geometry": {
+          "rounds": 40,
+          "feature_count": 18
+        },
+        "direct_rich": {
+          "rounds": 40,
+          "feature_count": 31
+        },
+        "residual_rich": {
+          "rounds": 40,
+          "feature_count": 31
+        }
+      }
+    },
+    {
+      "basis": "GBPUSD",
+      "days": 935,
+      "same_shape_adverse_gain": -0.00016518481847883917,
+      "paid": 41312,
+      "booster_readback": {
+        "direct_geometry": {
+          "rounds": 40,
+          "feature_count": 18
+        },
+        "residual_geometry": {
+          "rounds": 40,
+          "feature_count": 18
+        },
+        "direct_rich": {
+          "rounds": 40,
+          "feature_count": 31
+        },
+        "residual_rich": {
+          "rounds": 40,
+          "feature_count": 31
+        }
+      }
+    },
+    {
+      "basis": "USA500",
+      "days": 185,
+      "same_shape_adverse_gain": -0.01027631862987678,
+      "paid": 1944,
+      "booster_readback": {
+        "direct_geometry": {
+          "rounds": 40,
+          "feature_count": 18
+        },
+        "residual_geometry": {
+          "rounds": 40,
+          "feature_count": 18
+        },
+        "direct_rich": {
+          "rounds": 40,
+          "feature_count": 31
+        },
+        "residual_rich": {
+          "rounds": 40,
+          "feature_count": 31
+        }
+      }
+    },
+    {
+      "basis": "USTech",
+      "days": 927,
+      "same_shape_adverse_gain": -0.00023787586033903563,
+      "paid": 9730,
+      "booster_readback": {
+        "direct_geometry": {
+          "rounds": 40,
+          "feature_count": 18
+        },
+        "residual_geometry": {
+          "rounds": 40,
+          "feature_count": 18
+        },
+        "direct_rich": {
+          "rounds": 40,
+          "feature_count": 31
+        },
+        "residual_rich": {
+          "rounds": 40,
+          "feature_count": 31
+        }
+      }
+    }
+  ],
+  "independent_solver_max_abs_error": 0.00048595275380614034,
+  "reserve_decoded": false,
+  "wave_paid_scenarios_reproduced": 155970,
+  "native_equal20_class_readback": [
+    {
+      "left": "USTech",
+      "right": "NQ_padded",
+      "deadline": 15,
+      "shared_eligible": 6162,
+      "shared_issued": 5364,
+      "common_resolved": 5288,
+      "exact_agreement": 5251
+    },
+    {
+      "left": "USTech",
+      "right": "NQ_padded",
+      "deadline": 30,
+      "shared_eligible": 6162,
+      "shared_issued": 5364,
+      "common_resolved": 5244,
+      "exact_agreement": 5184
+    },
+    {
+      "left": "USTech",
+      "right": "NQ_padded",
+      "deadline": 60,
+      "shared_eligible": 6162,
+      "shared_issued": 5364,
+      "common_resolved": 5213,
+      "exact_agreement": 5147
+    },
+    {
+      "left": "NQ_padded",
+      "right": "NQ_trade",
+      "deadline": 15,
+      "shared_eligible": 6162,
+      "shared_issued": 5642,
+      "common_resolved": 5636,
+      "exact_agreement": 5529
+    },
+    {
+      "left": "NQ_padded",
+      "right": "NQ_trade",
+      "deadline": 30,
+      "shared_eligible": 6162,
+      "shared_issued": 5642,
+      "common_resolved": 5636,
+      "exact_agreement": 5505
+    },
+    {
+      "left": "NQ_padded",
+      "right": "NQ_trade",
+      "deadline": 60,
+      "shared_eligible": 6162,
+      "shared_issued": 5642,
+      "common_resolved": 5636,
+      "exact_agreement": 5474
+    }
+  ]
+}

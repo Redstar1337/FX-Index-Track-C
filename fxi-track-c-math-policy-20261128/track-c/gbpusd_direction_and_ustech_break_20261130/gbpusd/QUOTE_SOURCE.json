@@ -1,0 +1,1127 @@
+{
+  "archive": "H:\\FX-Index-Research\\data\\derived\\shopster\\shopster-paired-m1-development-20261122\\bars-GBPUSD.parquet",
+  "publisher_archive_sha256": "bc197013084c59034bcba12bedde557e4f38cbf1cb6322415e98ed9d6d652fab",
+  "whole_archive_hash_read": false,
+  "archive_size": 124498629,
+  "total_row_groups": 392,
+  "selected_fields_and_canonical_dtypes": {
+    "minute_ms": "<i8",
+    "open_ms": "<i8",
+    "same_ms_price_conflict": "?",
+    "bid_open": "<f8",
+    "bid_high": "<f8",
+    "bid_low": "<f8",
+    "bid_close": "<f8",
+    "ask_open": "<f8",
+    "ask_high": "<f8",
+    "ask_low": "<f8",
+    "ask_close": "<f8"
+  },
+  "selected_row_groups": [
+    {
+      "id": 170,
+      "min_ms": 1513959900000,
+      "max_ms": 1515156840000,
+      "rows": 11771,
+      "sha256_fields": "7b76fe29a0c30f58abc6aad263484e59f9e462d3d9e4d4cba4e97dc392bc2507"
+    },
+    {
+      "id": 171,
+      "min_ms": 1515156900000,
+      "max_ms": 1516112040000,
+      "rows": 10159,
+      "sha256_fields": "63a5fdbc4e4c8fd027884478542bea4130a6413aa67a0c4dec72c13fb55fbd47"
+    },
+    {
+      "id": 172,
+      "min_ms": 1516112100000,
+      "max_ms": 1516792500000,
+      "rows": 8460,
+      "sha256_fields": "64c83292d989d43dc2fbf02aaea845467b0e9fb72882632f20b747cf1d2252bd"
+    },
+    {
+      "id": 173,
+      "min_ms": 1516792560000,
+      "max_ms": 1517336700000,
+      "rows": 6190,
+      "sha256_fields": "e60c546c7b35266ffbaf4bb9da684fd5b39e197fd4acf9f13ee0e4be58759756"
+    },
+    {
+      "id": 174,
+      "min_ms": 1517336760000,
+      "max_ms": 1517909460000,
+      "rows": 6666,
+      "sha256_fields": "358082a8aa84f2d22e4bd8c01bda1f96d3df8884dd61f31c055964b1febbdc2a"
+    },
+    {
+      "id": 175,
+      "min_ms": 1517909520000,
+      "max_ms": 1518470160000,
+      "rows": 6465,
+      "sha256_fields": "6f7cc9a3330d9ca2dd177d97c1006451a29215dbd0e45b4cae11dd3664b78d33"
+    },
+    {
+      "id": 176,
+      "min_ms": 1518470220000,
+      "max_ms": 1519122060000,
+      "rows": 7984,
+      "sha256_fields": "23f960f2e4d9af153e444e5dff1404e062265e9244a26b61c0f25122027e40c1"
+    },
+    {
+      "id": 177,
+      "min_ms": 1519122120000,
+      "max_ms": 1519831920000,
+      "rows": 8950,
+      "sha256_fields": "559ce4eb56afd8e7cf4915f246135ff6fb4cb6d44cee349ec4c10b3d1ddebe53"
+    },
+    {
+      "id": 178,
+      "min_ms": 1519831980000,
+      "max_ms": 1520563260000,
+      "rows": 9308,
+      "sha256_fields": "c592da3809b4fafd9f2cd194fea98adb416c21e11eb7e417c6285a1b36147271"
+    },
+    {
+      "id": 179,
+      "min_ms": 1520563320000,
+      "max_ms": 1521655980000,
+      "rows": 11246,
+      "sha256_fields": "0773ce0a38481d8f3314e7e035bc63c37cff321ef8054a1f8740ba05c0a0db1f"
+    },
+    {
+      "id": 180,
+      "min_ms": 1521656040000,
+      "max_ms": 1522687920000,
+      "rows": 11428,
+      "sha256_fields": "585de59f301b098014265faa60c6aa0b490882618ea0f7016ebef5f6dca3a42c"
+    },
+    {
+      "id": 181,
+      "min_ms": 1522687980000,
+      "max_ms": 1524752880000,
+      "rows": 12987,
+      "sha256_fields": "cdbe711502ee540069fae75ec6ffbf83d6ac9e726ad3925b01dc18aa466bc2b1"
+    },
+    {
+      "id": 182,
+      "min_ms": 1524752940000,
+      "max_ms": 1525796700000,
+      "rows": 11634,
+      "sha256_fields": "a64cf82701b0debeed7aa9a061ed92b2ca80b21880444db6ced6a0b40e0ea161"
+    },
+    {
+      "id": 183,
+      "min_ms": 1525796760000,
+      "max_ms": 1526644560000,
+      "rows": 11245,
+      "sha256_fields": "f673cc9939a4c39ac64492cca3f224870a73fe5b2b31c928a6941d06a5472fc2"
+    },
+    {
+      "id": 184,
+      "min_ms": 1526644620000,
+      "max_ms": 1527605580000,
+      "rows": 10251,
+      "sha256_fields": "19f1cb799329a59ac51861b5fef3df4803773a5542fbc18a03b8fcf859635f59"
+    },
+    {
+      "id": 185,
+      "min_ms": 1527605640000,
+      "max_ms": 1528397880000,
+      "rows": 10318,
+      "sha256_fields": "8cab26fa4eff75a2e48d4137e7cacc2d57f6d05d412f930e745a9ae2cbb2bcb9"
+    },
+    {
+      "id": 186,
+      "min_ms": 1528397940000,
+      "max_ms": 1529419200000,
+      "rows": 11255,
+      "sha256_fields": "16f553d0054d3bb1394a6fcf2c40170df9a3f632cf767da069e24702c3773241"
+    },
+    {
+      "id": 187,
+      "min_ms": 1529419260000,
+      "max_ms": 1530179700000,
+      "rows": 9793,
+      "sha256_fields": "2231f9952d8a8527b53acba749a50fbbf9bb67a3883f958fe23ba7aa4e1e3978"
+    },
+    {
+      "id": 188,
+      "min_ms": 1530179760000,
+      "max_ms": 1531114380000,
+      "rows": 9815,
+      "sha256_fields": "7a3e326a27a726c360aa0b70f26abfa83e5f92e971d45f3f6948e36d4061277f"
+    },
+    {
+      "id": 189,
+      "min_ms": 1531114440000,
+      "max_ms": 1531894500000,
+      "rows": 10119,
+      "sha256_fields": "12e428a2b0ace12bdee578252016dc79c28e412238dbb9bc6119f48d84e7298c"
+    },
+    {
+      "id": 190,
+      "min_ms": 1531894560000,
+      "max_ms": 1532687100000,
+      "rows": 10328,
+      "sha256_fields": "11796e6c69d2b847557123b771a0f9d8f4dcbd6b900a00aad087c6c64ddfc8c9"
+    },
+    {
+      "id": 191,
+      "min_ms": 1532687160000,
+      "max_ms": 1534507380000,
+      "rows": 11607,
+      "sha256_fields": "460b56ab16f7bb310cf0f37814e11d0c8a258d28be4a6de771276054df0aef83"
+    },
+    {
+      "id": 192,
+      "min_ms": 1534507440000,
+      "max_ms": 1535635260000,
+      "rows": 11589,
+      "sha256_fields": "bd0ae767701a340465ccad118acd6e128ab564ce0d71d9607697410d0fe619ef"
+    },
+    {
+      "id": 193,
+      "min_ms": 1535635320000,
+      "max_ms": 1535635320000,
+      "rows": 1,
+      "sha256_fields": "146b4c02ab6f4fb13b1c6e83834b4e2599884aff0bfb7d342cec099da753c167"
+    },
+    {
+      "id": 194,
+      "min_ms": 1535635380000,
+      "max_ms": 1536636780000,
+      "rows": 10929,
+      "sha256_fields": "77341ff2a6f3ab8ff6233ff83c4f47c637aafdc86f72387d3fa4ce851358bf10"
+    },
+    {
+      "id": 195,
+      "min_ms": 1536636840000,
+      "max_ms": 1537443780000,
+      "rows": 10567,
+      "sha256_fields": "2ca342f18beb2c6a2dc5fc59b1ef9c44efa330389bc589bed1e16906ecd3bf74"
+    },
+    {
+      "id": 196,
+      "min_ms": 1537443840000,
+      "max_ms": 1538431980000,
+      "rows": 10707,
+      "sha256_fields": "81b81f5b8d2abbb229cadf8369ef81be6f4e6475eb86d1666079d09f0b682819"
+    },
+    {
+      "id": 197,
+      "min_ms": 1538432040000,
+      "max_ms": 1539177180000,
+      "rows": 9536,
+      "sha256_fields": "0b1312899beb7feb5373798996bac75fe2b95ccc941b8964ea052dc9bf83c40f"
+    },
+    {
+      "id": 198,
+      "min_ms": 1539177240000,
+      "max_ms": 1539881340000,
+      "rows": 8856,
+      "sha256_fields": "b45c2be876cc003aad21caf80b47bc8affe564b0194a8784d6a5e73dc1ea7a1b"
+    },
+    {
+      "id": 199,
+      "min_ms": 1539881400000,
+      "max_ms": 1540785840000,
+      "rows": 9305,
+      "sha256_fields": "5cf4191408c4efcabbd9075cb2107f05f826f3c24831dc46cc64198cee2ab62a"
+    },
+    {
+      "id": 200,
+      "min_ms": 1540785900000,
+      "max_ms": 1541535060000,
+      "rows": 9545,
+      "sha256_fields": "cc0d0557621108a9f78bed7dfcd6574978026d21ac9e7a64be41f88b6093c45e"
+    },
+    {
+      "id": 201,
+      "min_ms": 1541535120000,
+      "max_ms": 1542210780000,
+      "rows": 8378,
+      "sha256_fields": "425f2675b4fc5b0a74c6b5a1476877a568381121d622f1bd4edd0381fd31855c"
+    },
+    {
+      "id": 202,
+      "min_ms": 1542210840000,
+      "max_ms": 1542880980000,
+      "rows": 8280,
+      "sha256_fields": "9d263e51b6bd4c72c662c4a454ea81d67466e17652c2502d9a5694a38acda4db"
+    },
+    {
+      "id": 203,
+      "min_ms": 1542881040000,
+      "max_ms": 1543591200000,
+      "rows": 8956,
+      "sha256_fields": "0c20233ce65318f47a0adcb99d1d7afe412b42b4cbf5f1d620d7fbd4d5338401"
+    },
+    {
+      "id": 204,
+      "min_ms": 1543591260000,
+      "max_ms": 1544458380000,
+      "rows": 8693,
+      "sha256_fields": "b52066d76079cd8626ab48ce7c04ccc6ca3deb2d1648eb97a893bbdc8e1fd84e"
+    },
+    {
+      "id": 205,
+      "min_ms": 1544458440000,
+      "max_ms": 1545147660000,
+      "rows": 8601,
+      "sha256_fields": "4e9eed7f22be3623eba33594a7236aece0a734ab2fe743e121503a15a76875cd"
+    },
+    {
+      "id": 206,
+      "min_ms": 1545147720000,
+      "max_ms": 1545659460000,
+      "rows": 5645,
+      "sha256_fields": "5729d646d2010c47c5d688c7d576723369c94cc87914b577e3d543da34ee35e0"
+    },
+    {
+      "id": 207,
+      "min_ms": 1545659520000,
+      "max_ms": 1546422540000,
+      "rows": 7448,
+      "sha256_fields": "6e40bf490757c0c5b4af389ea1d821c8f3deb950a59b566d7ac149acfd272965"
+    },
+    {
+      "id": 208,
+      "min_ms": 1546422600000,
+      "max_ms": 1546962180000,
+      "rows": 6106,
+      "sha256_fields": "496e501721c1696b19928b03ce69986809e76d37961c6efb1f6a5eb708c4dafb"
+    },
+    {
+      "id": 209,
+      "min_ms": 1546962240000,
+      "max_ms": 1547499240000,
+      "rows": 6070,
+      "sha256_fields": "7493bde0a2cfde4e12c516ce039dd2f43eddcdabb42ebc952ae01e4ef2f6a929"
+    },
+    {
+      "id": 210,
+      "min_ms": 1547499300000,
+      "max_ms": 1548065820000,
+      "rows": 6563,
+      "sha256_fields": "efa34eaa32642e4cbccd4886a7e5697bab0066a1432844592cae7fbbbf8bf3dd"
+    },
+    {
+      "id": 211,
+      "min_ms": 1548065880000,
+      "max_ms": 1548065880000,
+      "rows": 1,
+      "sha256_fields": "03e234cf30f5e58333824cbac96e5cc9a779016a310ec763bac4e58da64b6fde"
+    },
+    {
+      "id": 212,
+      "min_ms": 1548065940000,
+      "max_ms": 1548446700000,
+      "rows": 6339,
+      "sha256_fields": "c69ace43343dc255c1834a26cc5a672424ceb268b3e58dde0da1af603a26583c"
+    },
+    {
+      "id": 213,
+      "min_ms": 1548446760000,
+      "max_ms": 1549012500000,
+      "rows": 6547,
+      "sha256_fields": "229acc3b9b5bdc580859e64c44c7f96005d47cb9bb8702559c5751bd1a4dfe83"
+    },
+    {
+      "id": 214,
+      "min_ms": 1549012560000,
+      "max_ms": 1549618620000,
+      "rows": 7217,
+      "sha256_fields": "0ff755e8c84901319f4c1256a6c302778a8d554cd95ce96c97c0db5d70546ff1"
+    },
+    {
+      "id": 215,
+      "min_ms": 1549618680000,
+      "max_ms": 1550230260000,
+      "rows": 7306,
+      "sha256_fields": "ed950f358377c5ebe33601e9bfeb1504880885363079cf5fcf9f0741c1d93d3d"
+    },
+    {
+      "id": 216,
+      "min_ms": 1550230320000,
+      "max_ms": 1550802540000,
+      "rows": 6655,
+      "sha256_fields": "ec18f19ad5e71d729d3e51e24c1e88998a9e09e84dca14bda5f041218fceddd6"
+    },
+    {
+      "id": 217,
+      "min_ms": 1550802600000,
+      "max_ms": 1551338880000,
+      "rows": 6057,
+      "sha256_fields": "12f583079ce8d360a365009b36d75c3e200ac3bd8d3e7c0a62b99bebe35beebd"
+    },
+    {
+      "id": 218,
+      "min_ms": 1551338940000,
+      "max_ms": 1551883860000,
+      "rows": 6202,
+      "sha256_fields": "80c803172a76eed0c2cb943283f4d41e737c26b618fc6d8b1d42b841b11eef67"
+    },
+    {
+      "id": 219,
+      "min_ms": 1551883920000,
+      "max_ms": 1552405560000,
+      "rows": 5875,
+      "sha256_fields": "10abe9a07644aa4e7dc88a198af75e436f6780849a91c8cd11aee84d70cbc47e"
+    },
+    {
+      "id": 220,
+      "min_ms": 1552405620000,
+      "max_ms": 1552925760000,
+      "rows": 5789,
+      "sha256_fields": "13b24d2d2aa47421230e98cb641a1f17d02ada9752a9f1f453bec146eeea9600"
+    },
+    {
+      "id": 221,
+      "min_ms": 1552925820000,
+      "max_ms": 1553275680000,
+      "rows": 5832,
+      "sha256_fields": "fb88afe7a184caac0a1e224835ddc7e3459cfbb63208f6d3c7d6f966b556a26e"
+    },
+    {
+      "id": 222,
+      "min_ms": 1553275740000,
+      "max_ms": 1553800620000,
+      "rows": 5864,
+      "sha256_fields": "6789a05410913ff0dc739426a1069808f1b19faf60d2b3e1cd3afbde11988e77"
+    },
+    {
+      "id": 223,
+      "min_ms": 1553800680000,
+      "max_ms": 1554365220000,
+      "rows": 6529,
+      "sha256_fields": "58026f40dbf9890b2d6b86b9833db181295cb6ba33e4e17fb72539a80ef380bd"
+    },
+    {
+      "id": 224,
+      "min_ms": 1554365280000,
+      "max_ms": 1554985800000,
+      "rows": 7453,
+      "sha256_fields": "fda06f22d90eefd931aa1ae3d412dbd94b8a34991f6bf5e05442efd6cf8d3d6a"
+    },
+    {
+      "id": 225,
+      "min_ms": 1554985860000,
+      "max_ms": 1555666320000,
+      "rows": 8448,
+      "sha256_fields": "fa95d364dc9c8bbf3b7d2131d9573b423623d71607aaa9b960f132158fc8817f"
+    },
+    {
+      "id": 226,
+      "min_ms": 1555666380000,
+      "max_ms": 1556589660000,
+      "rows": 9615,
+      "sha256_fields": "b1e6376ccd14cd69b50078cef0fd6ed65b7008c921d9a6ebfd420fd238465d20"
+    },
+    {
+      "id": 227,
+      "min_ms": 1556589720000,
+      "max_ms": 1557327120000,
+      "rows": 9402,
+      "sha256_fields": "b29f4b6369777fa5fa74a0a1451ac440321dfead4c82f6cdf54e919e60a5c39a"
+    },
+    {
+      "id": 228,
+      "min_ms": 1557327180000,
+      "max_ms": 1558388700000,
+      "rows": 11923,
+      "sha256_fields": "73e397bef405547877a48c3fdb8082ff48e7f755df4170f8a944395c219cada3"
+    },
+    {
+      "id": 229,
+      "min_ms": 1558388760000,
+      "max_ms": 1559225880000,
+      "rows": 10886,
+      "sha256_fields": "ac254771252205e4d2559ab125a2888f20e761f7cfb1c98227457e66e5ae0b1a"
+    },
+    {
+      "id": 230,
+      "min_ms": 1559225940000,
+      "max_ms": 1560181140000,
+      "rows": 10149,
+      "sha256_fields": "2312e77cc7f0541083ff7426397a2bf6c8eb7627128ac58c6fa0d403a67b80b5"
+    },
+    {
+      "id": 231,
+      "min_ms": 1560181200000,
+      "max_ms": 1560949800000,
+      "rows": 9923,
+      "sha256_fields": "67efed6927b1336a2c78904fd19d2b12f1d47c73c334bde1a6cbd7a8877058e7"
+    },
+    {
+      "id": 232,
+      "min_ms": 1560949860000,
+      "max_ms": 1561632840000,
+      "rows": 8499,
+      "sha256_fields": "7dfb7b6e3b3f76db2fe4bb740765de1890cdeb872951aa966947b2852586aa80"
+    },
+    {
+      "id": 233,
+      "min_ms": 1561632900000,
+      "max_ms": 1562654460000,
+      "rows": 11256,
+      "sha256_fields": "5e7c532446803b3a053ced01ada9c188e0b942469b6dafef2a9b9dca6da305cc"
+    },
+    {
+      "id": 234,
+      "min_ms": 1562654520000,
+      "max_ms": 1563453240000,
+      "rows": 10424,
+      "sha256_fields": "d2229e5ab9b91ab6ed746685507d903f6c79c8d473fd140b73ae63010c9f3eb6"
+    },
+    {
+      "id": 235,
+      "min_ms": 1563453300000,
+      "max_ms": 1564525200000,
+      "rows": 12081,
+      "sha256_fields": "0187d1d28f064e57cf722e8509d576e2f8a2e8e5aa7a6e9dcbc896ffe1c867c8"
+    },
+    {
+      "id": 236,
+      "min_ms": 1564525260000,
+      "max_ms": 1565144280000,
+      "rows": 7423,
+      "sha256_fields": "aa4e1ed932a1c3c5db08f3da4b745b9fa8f1f14809b69e6bae943c65ffce0b9a"
+    },
+    {
+      "id": 237,
+      "min_ms": 1565144340000,
+      "max_ms": 1565783340000,
+      "rows": 7762,
+      "sha256_fields": "319ad90a47fe75833a086c769bdc25e5b62a530c9af6a33d6de6e31c46bc1bd8"
+    },
+    {
+      "id": 238,
+      "min_ms": 1565783400000,
+      "max_ms": 1566477600000,
+      "rows": 8679,
+      "sha256_fields": "7c7b30248e5d926aff1502bdbebf37f44afc421bd2d37f230f19ecb45df3e42f"
+    },
+    {
+      "id": 239,
+      "min_ms": 1566477660000,
+      "max_ms": 1567083120000,
+      "rows": 7211,
+      "sha256_fields": "7a2ab4c81899abb34a97c1572749230c5f6dbced2fae2eca40ff506f8652ed97"
+    },
+    {
+      "id": 240,
+      "min_ms": 1567083180000,
+      "max_ms": 1567698600000,
+      "rows": 7359,
+      "sha256_fields": "127524815e50c2f79bc8f50e7ab84bffaf644169142b8714fa7ef1a387a55fb6"
+    },
+    {
+      "id": 241,
+      "min_ms": 1567698660000,
+      "max_ms": 1568399220000,
+      "rows": 8783,
+      "sha256_fields": "f89f0f816ef6b4fd28e85c175a5755c4e11525c616170542ca0731b148fd2a06"
+    },
+    {
+      "id": 242,
+      "min_ms": 1568399280000,
+      "max_ms": 1569467820000,
+      "rows": 9157,
+      "sha256_fields": "c092911d8e50faa53aceee3621b8c17666bc14de0280eb39e2b40ea872ed2a63"
+    },
+    {
+      "id": 243,
+      "min_ms": 1569467880000,
+      "max_ms": 1570170960000,
+      "rows": 8824,
+      "sha256_fields": "33aa6352adf0ef229dff4f0e0a86d5abc37d1c9c81088d6ebaa694424b84a1e2"
+    },
+    {
+      "id": 244,
+      "min_ms": 1570171020000,
+      "max_ms": 1571068740000,
+      "rows": 7751,
+      "sha256_fields": "3c6e3d61d41fb2aa758b9c04fbbb4ad8e8c03d1d8c2deb70388ee7288ea66204"
+    },
+    {
+      "id": 245,
+      "min_ms": 1571068800000,
+      "max_ms": 1571668320000,
+      "rows": 7112,
+      "sha256_fields": "6a6536b0c8d24d53f464426d97935a369d599497c2cf08b82168610af4f13ca7"
+    },
+    {
+      "id": 246,
+      "min_ms": 1571668380000,
+      "max_ms": 1572356280000,
+      "rows": 8582,
+      "sha256_fields": "0ef6d292bed78e4dd67d4893f6c4916083fb65c9300966097f851729dae13786"
+    },
+    {
+      "id": 247,
+      "min_ms": 1572356340000,
+      "max_ms": 1573123440000,
+      "rows": 9843,
+      "sha256_fields": "54254eb870783a3da5b644e17ca915431af8d1c188f642de795441a679f62090"
+    },
+    {
+      "id": 248,
+      "min_ms": 1573123500000,
+      "max_ms": 1574173980000,
+      "rows": 11742,
+      "sha256_fields": "181345220ac4cbbb08bea278f3d59e33cdc482a574b41e0c9afac1efcd12fae0"
+    },
+    {
+      "id": 249,
+      "min_ms": 1574174040000,
+      "max_ms": 1575286320000,
+      "rows": 12775,
+      "sha256_fields": "446eb8e22bc23069d05d68b9331387bb04d3e5f694a896313f1f837495c89a06"
+    },
+    {
+      "id": 250,
+      "min_ms": 1575286380000,
+      "max_ms": 1576157460000,
+      "rows": 11633,
+      "sha256_fields": "ce73cc8c5e054e064c6d153524672f27f8b860a4ac75da4ecf61d84707605406"
+    },
+    {
+      "id": 251,
+      "min_ms": 1576157520000,
+      "max_ms": 1577104560000,
+      "rows": 7144,
+      "sha256_fields": "80e4a370b85a7f7f28196f06095e86d489e8fee54e2a3fefc628d2b38873e7e3"
+    },
+    {
+      "id": 252,
+      "min_ms": 1577104620000,
+      "max_ms": 1578064740000,
+      "rows": 10728,
+      "sha256_fields": "387012df48f1a56bf5884894ba084ec56eb367e79296bcc906ed3d52c191f6c8"
+    },
+    {
+      "id": 253,
+      "min_ms": 1578064800000,
+      "max_ms": 1578954660000,
+      "rows": 9071,
+      "sha256_fields": "054a8a4209080b2ca3de27cb1dc13478e71ccc1bbdde2c1491200ffe5b621df9"
+    },
+    {
+      "id": 254,
+      "min_ms": 1578954720000,
+      "max_ms": 1579786740000,
+      "rows": 10986,
+      "sha256_fields": "63276ce7cf730b4a69047b8ecc9515dded2d421d37383da04932f90768f0246e"
+    },
+    {
+      "id": 255,
+      "min_ms": 1579786800000,
+      "max_ms": 1580803320000,
+      "rows": 11176,
+      "sha256_fields": "1cb52b675f47f67e62d6384eb0e73f4a40df1c51fa95348115273ce753bdcc88"
+    },
+    {
+      "id": 256,
+      "min_ms": 1580803380000,
+      "max_ms": 1581566580000,
+      "rows": 9821,
+      "sha256_fields": "75199c152b125e5a404441926cfe14ebbd55e37c09a3d07aa53128ce3d9e3678"
+    },
+    {
+      "id": 257,
+      "min_ms": 1581566640000,
+      "max_ms": 1582279980000,
+      "rows": 9007,
+      "sha256_fields": "d7df7eb437dfc9664edf792fc528bf3fe27f596f2b6680088f9e97b8e13cff03"
+    },
+    {
+      "id": 258,
+      "min_ms": 1582280040000,
+      "max_ms": 1582909800000,
+      "rows": 7616,
+      "sha256_fields": "6dd2120b60082cb71070027b86936e9e3cf89ee22e0afc7bbef6c55e471ac388"
+    },
+    {
+      "id": 259,
+      "min_ms": 1582909860000,
+      "max_ms": 1583490000000,
+      "rows": 6787,
+      "sha256_fields": "74fc6291a8d44ca143cd9c7e592880411486bad6787659828d8a41e9aa792f28"
+    },
+    {
+      "id": 260,
+      "min_ms": 1583490060000,
+      "max_ms": 1583933400000,
+      "rows": 4565,
+      "sha256_fields": "2e7a4faf3b6ba2447f1868bdc7b528104aef9808b815f4b82a72c04a444d39f3"
+    },
+    {
+      "id": 261,
+      "min_ms": 1583933460000,
+      "max_ms": 1584346320000,
+      "rows": 3992,
+      "sha256_fields": "22176a3439d64dee39f91abaf0c613edf308e7b9d195f763dcb4b9a17c9a8ee4"
+    },
+    {
+      "id": 262,
+      "min_ms": 1584346380000,
+      "max_ms": 1584545400000,
+      "rows": 3316,
+      "sha256_fields": "1a93cb07f028f443c88ff43fe3fe7e72d1a3bbf8cf6d0cabcb52065082bb53ef"
+    },
+    {
+      "id": 263,
+      "min_ms": 1584545460000,
+      "max_ms": 1584731700000,
+      "rows": 3088,
+      "sha256_fields": "20bab59ae31c4bdbf37fb912c3fe724573b6bb9ddd848bb9d3c880539bfb591f"
+    },
+    {
+      "id": 264,
+      "min_ms": 1584731760000,
+      "max_ms": 1585122420000,
+      "rows": 3597,
+      "sha256_fields": "76caceb02ac2b9fbc151b523a05b3199b9d240339cdda1fd78203c073de8980e"
+    },
+    {
+      "id": 265,
+      "min_ms": 1585122480000,
+      "max_ms": 1585324740000,
+      "rows": 3367,
+      "sha256_fields": "f764510ed567d2b9b42f88e11d17723a28241382a66c4173a3aa9591180b36df"
+    },
+    {
+      "id": 266,
+      "min_ms": 1585324800000,
+      "max_ms": 1586264760000,
+      "rows": 5704,
+      "sha256_fields": "2abc8d4ea417cf40e344d1db8f5db9370e4590dcbb67162492f54abf9abe9596"
+    },
+    {
+      "id": 267,
+      "min_ms": 1586264820000,
+      "max_ms": 1587032940000,
+      "rows": 9898,
+      "sha256_fields": "2e212f8207acac0a5015bd76a23b8549889747ba142f687edf40ef403a46eb82"
+    },
+    {
+      "id": 268,
+      "min_ms": 1587033000000,
+      "max_ms": 1587751380000,
+      "rows": 9084,
+      "sha256_fields": "597d20184b0bc2da9e0a82d295f5dd4d6ee31b6d7020ea1e9ed8bd37906b13be"
+    },
+    {
+      "id": 269,
+      "min_ms": 1587751440000,
+      "max_ms": 1588754160000,
+      "rows": 10943,
+      "sha256_fields": "9eb3e93dbc16c3204038e19d255e481baf6c2df360c339ed06b2e1447481fdd3"
+    },
+    {
+      "id": 270,
+      "min_ms": 1588754220000,
+      "max_ms": 1589503920000,
+      "rows": 9559,
+      "sha256_fields": "c85fd639c4eca64d68da59224da26b9fd5c3b0d0b6b34ff7250463d259cf3274"
+    },
+    {
+      "id": 271,
+      "min_ms": 1589503980000,
+      "max_ms": 1590434400000,
+      "rows": 9742,
+      "sha256_fields": "5c31919a2223b193c0490723d3657e76f4fd4612cbe510ef3564d9e0be06b53b"
+    },
+    {
+      "id": 272,
+      "min_ms": 1590434460000,
+      "max_ms": 1591064460000,
+      "rows": 7618,
+      "sha256_fields": "8297f55bb0e1227d6cb07d8b443079acee8bbcc705aa99287d7a4b34ce70ddae"
+    },
+    {
+      "id": 273,
+      "min_ms": 1591064520000,
+      "max_ms": 1591690380000,
+      "rows": 7544,
+      "sha256_fields": "c7536d46d0e52e41da356159bff92cfca7f532cf5742ce0ad2e13fd124fa7245"
+    },
+    {
+      "id": 274,
+      "min_ms": 1591690440000,
+      "max_ms": 1592202720000,
+      "rows": 5659,
+      "sha256_fields": "b4b349e5471264dc83d3397108025ac247e17a8cc0c498a89bafed1e197f1512"
+    },
+    {
+      "id": 275,
+      "min_ms": 1592202780000,
+      "max_ms": 1592579700000,
+      "rows": 6279,
+      "sha256_fields": "b793de553f22a223750010b13b532127b8ed75de8bffcf88ef6d8bd5f64f50d2"
+    },
+    {
+      "id": 276,
+      "min_ms": 1592579760000,
+      "max_ms": 1593441720000,
+      "rows": 8596,
+      "sha256_fields": "8250f958e59a602143f8bc3b63b7604aeb8b917727b142fa8fc66dd4066ae244"
+    },
+    {
+      "id": 277,
+      "min_ms": 1593441780000,
+      "max_ms": 1594275900000,
+      "rows": 11009,
+      "sha256_fields": "c1593d85328235acaf6c880bb2583a3c62ae3d5c28a06b12d3887cd355cb13c7"
+    },
+    {
+      "id": 278,
+      "min_ms": 1594275960000,
+      "max_ms": 1595430180000,
+      "rows": 10569,
+      "sha256_fields": "2d07e255b6c1b1309e3652ff692b2aec262923b9b98ae1fbd6a254c50773a09e"
+    },
+    {
+      "id": 279,
+      "min_ms": 1595430240000,
+      "max_ms": 1596165120000,
+      "rows": 9360,
+      "sha256_fields": "368ca2456c937b4afa0caa945561f936c13a4a9e3c7f5717b35a3764f9ddbbcc"
+    },
+    {
+      "id": 280,
+      "min_ms": 1596165180000,
+      "max_ms": 1597320240000,
+      "rows": 9161,
+      "sha256_fields": "38af2c0b0c9bd1af54fdbb75065fdbb29deccc066baee0ede74f18927dfb3c6d"
+    },
+    {
+      "id": 281,
+      "min_ms": 1597320300000,
+      "max_ms": 1598263260000,
+      "rows": 9936,
+      "sha256_fields": "651ddbffe498e4cdbfc458ad5a59b81f19b4f5e9046a3fdb0af3af3b3fecdfbf"
+    },
+    {
+      "id": 282,
+      "min_ms": 1598263320000,
+      "max_ms": 1599159840000,
+      "rows": 8980,
+      "sha256_fields": "39bb958c2d26037c45582a83c4fc7d4fbdd812133e0649cb349bc0cb7d7ebaf1"
+    },
+    {
+      "id": 283,
+      "min_ms": 1599159900000,
+      "max_ms": 1599833520000,
+      "rows": 8328,
+      "sha256_fields": "730c19f5dfdc2e2e20b9c744633cccd0ca7c5086001624c4b8f1060f49492dc6"
+    },
+    {
+      "id": 284,
+      "min_ms": 1599833580000,
+      "max_ms": 1600695960000,
+      "rows": 8586,
+      "sha256_fields": "908c99f2e9c2a635ab76214a38890a464bd12d7196cd19e7209e3d12a948d255"
+    },
+    {
+      "id": 285,
+      "min_ms": 1600696020000,
+      "max_ms": 1601378280000,
+      "rows": 8475,
+      "sha256_fields": "46efef296d882d94a13072da904f68f8918495d0487cc600836f94d6c8d6ff13"
+    },
+    {
+      "id": 286,
+      "min_ms": 1601378340000,
+      "max_ms": 1602027180000,
+      "rows": 7897,
+      "sha256_fields": "f899519b32172c88ecec97a15e24ebeed6191a6bc3d1d18add777667a38b734b"
+    },
+    {
+      "id": 287,
+      "min_ms": 1602027240000,
+      "max_ms": 1602810360000,
+      "rows": 10144,
+      "sha256_fields": "3f2fe3611e9ea1eb217436296cdff784c823a3c2c2f20399d880ac5a7ea9b888"
+    },
+    {
+      "id": 288,
+      "min_ms": 1602810420000,
+      "max_ms": 1603461360000,
+      "rows": 7956,
+      "sha256_fields": "1da366a13e8d9ebe25c005a2f18d6adc6973bfc38c670c8384ef6e9e4e8079cb"
+    },
+    {
+      "id": 289,
+      "min_ms": 1603461420000,
+      "max_ms": 1604426880000,
+      "rows": 7562,
+      "sha256_fields": "8fa31f33ce0b42f64a4b9a24127b7be7198d6d8a5b0ecfedc946100bb85a12ea"
+    },
+    {
+      "id": 290,
+      "min_ms": 1604426940000,
+      "max_ms": 1604900880000,
+      "rows": 5019,
+      "sha256_fields": "35e72fd27432f5935fcc70f7c607a467d757bf41a1f7df1f781e1026e3041604"
+    },
+    {
+      "id": 291,
+      "min_ms": 1604900940000,
+      "max_ms": 1605575100000,
+      "rows": 6915,
+      "sha256_fields": "97a20a69361cb7fd52b7e59da06bca878d989888a413f16c1a4a3146660dc1f9"
+    },
+    {
+      "id": 292,
+      "min_ms": 1605575160000,
+      "max_ms": 1606384560000,
+      "rows": 10599,
+      "sha256_fields": "d03d14c1441f9bc59b2b768b7b8b1bbaa2b91297bfd452434747e4d7ea43fe9c"
+    },
+    {
+      "id": 293,
+      "min_ms": 1606384620000,
+      "max_ms": 1607295900000,
+      "rows": 9424,
+      "sha256_fields": "3b9c2f12c542df7ec3f2694621686ea6b1459b69ffb6bc0b7c53100ba7035ab2"
+    },
+    {
+      "id": 294,
+      "min_ms": 1607295960000,
+      "max_ms": 1608013200000,
+      "rows": 9059,
+      "sha256_fields": "bb71c5c132170dd25e07df84456b52fb6a9bf96a9898888fb36eef2bb4afa8b5"
+    },
+    {
+      "id": 295,
+      "min_ms": 1608013260000,
+      "max_ms": 1608674220000,
+      "rows": 8130,
+      "sha256_fields": "2fff0936235ba3c21e8385d31e7e5747e29d2724384d0d36babe024d93070111"
+    },
+    {
+      "id": 296,
+      "min_ms": 1608674280000,
+      "max_ms": 1609718940000,
+      "rows": 9199,
+      "sha256_fields": "cac5ecca94c8a335ac3e58c63c352a96a9692daaaef862605e242e2b077b74e7"
+    },
+    {
+      "id": 297,
+      "min_ms": 1609719000000,
+      "max_ms": 1610123160000,
+      "rows": 6723,
+      "sha256_fields": "62dc18584465c94e5c633c6da85859018e03b980401c0f4a6ac7fe810141721a"
+    },
+    {
+      "id": 298,
+      "min_ms": 1610123220000,
+      "max_ms": 1611016800000,
+      "rows": 9111,
+      "sha256_fields": "6c7deb242eb8a25bc0a520ef56c528e4af4514f5769650cc6fdaf4138a992b80"
+    },
+    {
+      "id": 299,
+      "min_ms": 1611016860000,
+      "max_ms": 1611802800000,
+      "rows": 10209,
+      "sha256_fields": "fbcac10311fbcd6f7b3e7128a460d4175df2d415bb72a3626b14670a6d38c33c"
+    },
+    {
+      "id": 300,
+      "min_ms": 1611802860000,
+      "max_ms": 1612529880000,
+      "rows": 9225,
+      "sha256_fields": "7a4ef337e039a28d9090607b25902db792f21cf8a19faba07876d95eb74c7ed1"
+    },
+    {
+      "id": 301,
+      "min_ms": 1612529940000,
+      "max_ms": 1613659320000,
+      "rows": 13023,
+      "sha256_fields": "e32fba4aa99dff369630056d5401d9424987a2db392654e44a4810e01bf6b12e"
+    },
+    {
+      "id": 302,
+      "min_ms": 1613659380000,
+      "max_ms": 1614621240000,
+      "rows": 10123,
+      "sha256_fields": "18a95ffb1924092b8d3d3e9d05b9e6046a6b16d53ac7c3f2b59be30391e134de"
+    },
+    {
+      "id": 303,
+      "min_ms": 1614621300000,
+      "max_ms": 1615305120000,
+      "rows": 8503,
+      "sha256_fields": "def7031fcfa23800b74c6af8207a1bca7b6e7a6cd9f6ca919ae5e16e8f3a724a"
+    },
+    {
+      "id": 304,
+      "min_ms": 1615305180000,
+      "max_ms": 1616131020000,
+      "rows": 10921,
+      "sha256_fields": "52aadab743dbf0eec0912e99da96e2c270bde8586af6dc250dff919c15fa8ba1"
+    },
+    {
+      "id": 305,
+      "min_ms": 1616131080000,
+      "max_ms": 1617288900000,
+      "rows": 13475,
+      "sha256_fields": "e1e95552b951bef1d1aec8cd2d7246250c94058ee952b8502a8dad8c2dfd9f48"
+    },
+    {
+      "id": 306,
+      "min_ms": 1617288960000,
+      "max_ms": 1618559580000,
+      "rows": 15267,
+      "sha256_fields": "5139835f56c6bf0de8d73bf0f2acc23409d3fb2a7b1eabc32d58bd6b7d8ead36"
+    },
+    {
+      "id": 307,
+      "min_ms": 1618559640000,
+      "max_ms": 1619815800000,
+      "rows": 15068,
+      "sha256_fields": "0d2e19515db405a08e63d4d23e76ceecbce11333a550faf1aef875cc16201cd8"
+    },
+    {
+      "id": 308,
+      "min_ms": 1619815860000,
+      "max_ms": 1620964200000,
+      "rows": 13222,
+      "sha256_fields": "f8b59351da404e1654667d442f495a5424d93aa74398a9fd9705ba1d8150c767"
+    },
+    {
+      "id": 309,
+      "min_ms": 1620964260000,
+      "max_ms": 1622120820000,
+      "rows": 13394,
+      "sha256_fields": "c12e1c1e47d2aa7a7c4a098fc9da13e6a101f8b0b4dbc4a389fcf2dee7015345"
+    },
+    {
+      "id": 310,
+      "min_ms": 1622120880000,
+      "max_ms": 1623420360000,
+      "rows": 13001,
+      "sha256_fields": "ec2eaa10c0de444fe187f627557f9fb5191a1cac2adf10080279ce7dea525e4a"
+    },
+    {
+      "id": 311,
+      "min_ms": 1623420420000,
+      "max_ms": 1624429080000,
+      "rows": 10986,
+      "sha256_fields": "a44f540057a3d8a19798e9001065619e7a9a5bb8992c90ddc0f1436e3a9cf23e"
+    },
+    {
+      "id": 312,
+      "min_ms": 1624429140000,
+      "max_ms": 1625565120000,
+      "rows": 13015,
+      "sha256_fields": "853714b963208c0f087838fee5fa73e53ae3d40278c9c6a83c4f985709064e55"
+    },
+    {
+      "id": 313,
+      "min_ms": 1625565180000,
+      "max_ms": 1626252600000,
+      "rows": 8488,
+      "sha256_fields": "11526a682bb666486fdb1eccdb5f5a51e29f2a0c3071ae2b5f4bfa13cad4a8c8"
+    },
+    {
+      "id": 314,
+      "min_ms": 1626252660000,
+      "max_ms": 1627001640000,
+      "rows": 9525,
+      "sha256_fields": "06afedb3f472e0cb75429f0c0324233caf6f5e6af171109dddc93874c8d11be9"
+    },
+    {
+      "id": 315,
+      "min_ms": 1627001700000,
+      "max_ms": 1628254740000,
+      "rows": 14954,
+      "sha256_fields": "0532942085025db2fabfeadbd5b8b7e32851fd24ad779c8311cb46bd450d0327"
+    },
+    {
+      "id": 316,
+      "min_ms": 1628254800000,
+      "max_ms": 1630001640000,
+      "rows": 20228,
+      "sha256_fields": "f25af2aed00aab34793e550326e67e6423555d690008171d1f85c2ce0c9ffb74"
+    },
+    {
+      "id": 317,
+      "min_ms": 1630001700000,
+      "max_ms": 1631540760000,
+      "rows": 16808,
+      "sha256_fields": "c225a0a14df5c31ec065d30bcd5f2e41e8699b93933f87420f6e4ae54ca7b107"
+    },
+    {
+      "id": 318,
+      "min_ms": 1631540820000,
+      "max_ms": 1632754980000,
+      "rows": 14375,
+      "sha256_fields": "45080d15cef0f860fb6a8ef23bb6e96453e203cbca8391c2255db182f114db6e"
+    },
+    {
+      "id": 319,
+      "min_ms": 1632755040000,
+      "max_ms": 1633612920000,
+      "rows": 11351,
+      "sha256_fields": "7bae93aea50fc4ac320e092df20bc1a97f63bf567ffea9c1d0c44180d1383f55"
+    },
+    {
+      "id": 320,
+      "min_ms": 1633612980000,
+      "max_ms": 1634891340000,
+      "rows": 15442,
+      "sha256_fields": "1bfc7c4cb3957f630ef2dfaec83bbd6ae9f37b8827645bc0aaacd1afecaf56ee"
+    },
+    {
+      "id": 321,
+      "min_ms": 1634891400000,
+      "max_ms": 1636375200000,
+      "rows": 11772,
+      "sha256_fields": "470d514abb71625ce4226c7c8a38fe2f9d98d034b6c0964fb94728710d815ffc"
+    },
+    {
+      "id": 322,
+      "min_ms": 1636375260000,
+      "max_ms": 1637314380000,
+      "rows": 12725,
+      "sha256_fields": "054ef7284df9843443f7e5ad0f83e3f4badbe495a1ecc23b204f47afc04961e2"
+    },
+    {
+      "id": 323,
+      "min_ms": 1637314440000,
+      "max_ms": 1638251940000,
+      "rows": 9782,
+      "sha256_fields": "8a4b9fbe66130941c86f2bb83144c12f3783f06d9c06cc4d1d1e91a6184935f6"
+    },
+    {
+      "id": 324,
+      "min_ms": 1638252000000,
+      "max_ms": 1638971700000,
+      "rows": 9037,
+      "sha256_fields": "b401106a9dc46a85409726cf429f14612cd341bc1ab51082de04cbd08c220d46"
+    },
+    {
+      "id": 325,
+      "min_ms": 1638971760000,
+      "max_ms": 1640004540000,
+      "rows": 11403,
+      "sha256_fields": "c792737460312b17d5f28820544dc452a6887f6395c434278b2399630fd7880b"
+    }
+  ],
+  "overlapping_row_groups_omitted_for_2022_containment": [
+    {
+      "id": 326,
+      "min_ms": 1640004600000,
+      "max_ms": 1641195420000,
+      "rows": 13965
+    }
+  ],
+  "maximum_quote_minute_decoded": "2021-12-20T12:49:00+00:00",
+  "minimum_quote_minute_decoded": "2017-12-22T16:25:00+00:00",
+  "rows_decoded_per_pass": 1427013,
+  "restricted_decode_passes": 2,
+  "reserve_rows_decoded": 0
+}

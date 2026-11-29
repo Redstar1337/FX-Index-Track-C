@@ -1,0 +1,45 @@
+{
+  "cal_days": 238,
+  "cal_risk_rows": 12037,
+  "cap_at_4096_rows": 2,
+  "clock": "variance",
+  "fit_days": 889,
+  "fit_origin_rows": 6337,
+  "fit_risk_rows": 40655,
+  "frame": 15,
+  "issued": 7797,
+  "market": "USTech",
+  "max_cal_maturity": 25222860,
+  "max_fit_maturity": 24698700,
+  "sample_age0": 0.1662090887785593,
+  "sample_barrier_bps": 10.596270380805656,
+  "sample_decision": 25248480,
+  "sample_forecasts": {
+    "boost.ordinary": {
+      "hit15": 0.2065564883396423,
+      "hit30": 0.4273017259733838,
+      "hit60": 0.7016365662569901,
+      "no_hit60": 0.2983634337430099
+    },
+    "boost.zeta": {
+      "hit15": 0.2080417274522752,
+      "hit30": 0.425418606927195,
+      "hit60": 0.7015398764610942,
+      "no_hit60": 0.29846012353890583
+    },
+    "linear.ordinary": {
+      "hit15": 0.18921884936212294,
+      "hit30": 0.40733584168111703,
+      "hit60": 0.6900934390785166,
+      "no_hit60": 0.3099065609214834
+    },
+    "linear.zeta": {
+      "hit15": 0.1893084985375163,
+      "hit30": 0.40629835369527134,
+      "hit60": 0.6908441532518208,
+      "no_hit60": 0.3091558467481792
+    }
+  },
+  "sample_midpoint": 6492.5,
+  "scheduled": 10725
+}

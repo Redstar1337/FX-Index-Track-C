@@ -1,0 +1,7 @@
+market,frame,phase,tag,clean_days,confirmed_same_leg_days,same_leg_positive_days,same_leg_within_positive_days,positive_unique_legs
+USTech,5,gate,20,1,1,1,0,1
+USTech,5,gate,25,0,0,0,0,0
+USTech,5,gate,30,0,0,0,0,0
+USTech,15,gate,20,0,0,0,0,0
+USTech,15,gate,25,1,0,0,0,0
+USTech,15,gate,30,1,0,0,0,0

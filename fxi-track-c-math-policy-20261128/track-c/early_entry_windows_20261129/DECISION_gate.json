@@ -1,0 +1,11 @@
+{
+  "phase": "gate",
+  "passed": {
+    "EURUSD_5": false,
+    "EURUSD_15": false,
+    "USTech_5": false,
+    "USTech_15": false
+  },
+  "critical": 2.1931437457945395,
+  "comparisons": 8
+}

@@ -1,0 +1,16 @@
+{
+  "files": {
+    "PROTOCOL.md": "4f7bce6d631044dd199f30c8c97e533cbc9fbbf9ee4e31128b3a4baab86c3772",
+    "common.py": "1af515c95e5928b27d180d379ed783b7b7459aa829fcdc2bb31b14f512e15476",
+    "paths.py": "04b3337b4712641b176b7aaa05d40636ddf2c5e48542174b33fdbb11dfb8efe3",
+    "rulers.py": "9847fb847583df0a96bb7473593e03e494b370ef3c7930be35b486ceca5fdd93",
+    "market_io.py": "9c23258017c5bc8ac99915c0284ff2d7467f265b67a695e18ec385e2ba48c3b5",
+    "register.py": "e4166487af2b3000cc111d013b39e9b15d232a6d6188e1b8e13e253c2ba56cfc"
+  },
+  "early_entry": "d94d0bb58e3424eeac9f56f698e707784475656d7f020f1d82272aad88bf2d58",
+  "old_path": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a",
+  "agenda": "63db8f234e4f3a4514985192361ee887a1c0ffe8bd00956a0f029c9bc74a73e8",
+  "forward_labels_joined": 0,
+  "mask_fixture_checks": 6,
+  "utc": "2026-11-29T09:34:07.360359+00:00"
+}

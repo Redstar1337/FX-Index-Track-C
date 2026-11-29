@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "source_model_unchanged_across_cells": true,
+  "weekly_intervals_reproduced": 532,
+  "shared_weeks": 208,
+  "supported_cell_clocks": 29296,
+  "source_label_rows_checked": 16088,
+  "spectral_prefixes": 356,
+  "predicted_actions_checked": 732400
+}

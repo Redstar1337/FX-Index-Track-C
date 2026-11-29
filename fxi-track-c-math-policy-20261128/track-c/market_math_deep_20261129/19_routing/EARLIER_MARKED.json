@@ -1,0 +1,8 @@
+{
+  "files": {
+    "EARLIER_OUTCOMES.parquet": "350dd52f9f4bac3b40c0816a9a04cc04fc572ce6dc9148982fcd4da8a3d47c91",
+    "EARLIER_TICK_HOURS.json": "e3d3ea270eaf39ba1be7b4e1cf0c37eec31027490f2a15dca879dfdcc7c15b5d"
+  },
+  "observations": 7552,
+  "utc": "2026-11-29T11:55:29.067702+00:00"
+}

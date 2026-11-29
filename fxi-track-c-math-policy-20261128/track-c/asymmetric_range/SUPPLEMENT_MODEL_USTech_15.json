@@ -1,0 +1,19 @@
+{
+  "file": "SUPPLEMENT_USTech_15.npz",
+  "sha256": "c90c38e38509c660c9988c38f8a1688ea8d0275b1d9c6601f4940a9daa544361",
+  "calibration_examples_by_slot": [
+    237,
+    236,
+    236,
+    236
+  ],
+  "full_calibration_share": 0.4771864548941033,
+  "slot_shares": [
+    0.46124241010604117,
+    0.5145854797924344,
+    0.4144896511405389,
+    0.5060731805393092
+  ],
+  "additional_identified_first_crossing_train_rows": 1,
+  "inclusive_training_size": 1931
+}

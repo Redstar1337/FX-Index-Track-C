@@ -1,0 +1,113 @@
+{
+  "files": {
+    "REGISTRATION.json": "6cd7992a0db86557d5a135defeaa50466fbeb11bce5d5ab38c159f9fe77bded1",
+    "PREFIX_USTech.parquet": "4b5c3f019963730909c11dc694a7dcdeadf2e3cdb854c376f92bcc18f074b485",
+    "EARLIER_USTech.parquet": "631b1c0480819d7461bad9022a244853715ca75ce3031ea0b3875059222586cb",
+    "CALENDAR_USTech.csv": "9ef78b9943477aeedd54f6a781977e24726f52fc5483e172675637a8512fcfcf"
+  },
+  "safe_tape": {
+    "market": "USTech",
+    "archive_sha256": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+    "row_groups": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "latest_decoded_normalized_minute": "2021-12-30T13:13:00+00:00",
+    "last_analysis_minute": "2021-12-20T23:59:00+00:00",
+    "source_rows_in_period": 2499034,
+    "raw_tail": null
+  },
+  "indicator_source_seals": {
+    "5": "cac0fb2f0f3728e9789d5fac5f5e41f85b39e774c5c306b338eb0fa71f1cfa9d",
+    "15": "a6628ca5dbfea59423f0844d59af4cadd921bc98153a08befd29045daa81ddfa"
+  },
+  "forward_values_joined": 0,
+  "ordinary_feature_families": {
+    "price_vol": [
+      "is_index",
+      "quote_body",
+      "rounded_cost_bps",
+      "return1",
+      "return5",
+      "return15",
+      "return30",
+      "volatility5",
+      "volatility30",
+      "past_range30",
+      "spread_bps",
+      "return_1_bps",
+      "return_3_bps",
+      "return_5_bps",
+      "tr20_bps",
+      "tr5_tr20",
+      "close_from_open_tr20",
+      "range12_tr20",
+      "prior_range_bps",
+      "current_range_bps"
+    ],
+    "momentum_path": [
+      "is_index",
+      "quote_body",
+      "rounded_cost_bps",
+      "macd",
+      "macd_change",
+      "rads_level",
+      "rads_gap",
+      "ema174_distance",
+      "path_efficiency30",
+      "path_from_open",
+      "return5",
+      "return15",
+      "volatility30"
+    ],
+    "geometry_time": [
+      "is_index",
+      "quote_body",
+      "rounded_cost_bps",
+      "trend",
+      "remaining_range",
+      "approach",
+      "volatility_scale",
+      "remaining_bps",
+      "distance_up",
+      "distance_down",
+      "prior_position",
+      "elapsed_sin",
+      "elapsed_cos",
+      "past_range30",
+      "diffusion_tail",
+      "weekday"
+    ]
+  },
+  "interaction_main_effects": [
+    "trend",
+    "remaining_range",
+    "approach",
+    "volatility_scale"
+  ],
+  "utc": "2026-11-29T11:54:57.217884+00:00"
+}

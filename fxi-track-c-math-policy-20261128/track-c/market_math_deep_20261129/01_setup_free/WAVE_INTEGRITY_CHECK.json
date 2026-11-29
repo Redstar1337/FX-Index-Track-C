@@ -1,0 +1,11 @@
+{
+  "files_checked": {
+    "ATTRIBUTION_forward.csv": "5983d4ed98f58c9e8052856c88fb9006c9cc99ad961e5943c6cf031f1f200ffc",
+    "FIRST_INSTRUCTIONS.csv": "77254d3c130ce28157152afe6cb4195fb465a1897395e73d880ae874970af04f",
+    "BOOK_YEAR_SUBTOTALS.csv": "54b623a954731c504d9e62a1341a650c0e70aa205096fb12b51a95c50ec12df7",
+    "WARM_VISITS_forward.csv": "8d478d6c56082ccbe05a5826e27821f81aeee3366e9f25c0137b641c87626b07",
+    "ROUTE_forward_INTERVALS.csv": "ea15d9cd56e87d0371a09831561b5114fc9f7ac9ab14fe51fc7d6649acd68790"
+  },
+  "matched_earlier_delivery": true,
+  "reason": "Initial verifier command resolved an identically named historical module. These were its only possible output paths."
+}

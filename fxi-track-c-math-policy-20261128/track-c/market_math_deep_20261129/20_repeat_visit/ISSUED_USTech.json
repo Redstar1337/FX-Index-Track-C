@@ -1,0 +1,11 @@
+{
+  "files": {
+    "MODELS_USTech.joblib": "7c58e81f79e601b10d6e5f4f649a18ea51ffe5a65e55ae439a7b28c5f2ab53c3",
+    "CALLS_USTech.parquet": "01f91660df53eefa0033c14a35139dfce9f7310726845b2a9157f343ebe1d9cc",
+    "FIT_USTech.csv": "4017d04f8b15ef1eb9ae537f273e2b79b382e7ec9a7ab717cf777db51f54c0a3",
+    "PAIRS_USTech.parquet": "065f9c904539823d3c52c7a381c2f81df0334f8f9d8339962335dde2837938ac"
+  },
+  "new_forward_labels_joined": 0,
+  "models": 44,
+  "utc": "2026-11-29T11:57:56.347610+00:00"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "dates": 885,
+    "equal_day_gain": 0.0007982557705052018,
+    "high": 0.0028148598509374,
+    "interval_gain": -0.00026464996632529094,
+    "known_intervals": 31650,
+    "low": -0.001218348309927,
+    "origin": "opening_range_break"
+  },
+  {
+    "dates": 971,
+    "equal_day_gain": 0.002136165883816509,
+    "high": 0.0043748856235082,
+    "interval_gain": 2.0580527334071608e-05,
+    "known_intervals": 28712,
+    "low": -0.0001025538558752,
+    "origin": "scheduled_0935"
+  }
+]

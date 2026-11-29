@@ -1,0 +1,10 @@
+{
+  "exploratory": true,
+  "contrasts": 64,
+  "cell_form_claims": 16,
+  "provisional_replications": 0,
+  "critical": 3.1817770714609614,
+  "resolution_probe_clocks": 320,
+  "median_absolute_up_probability_grid_change": 0.059149781416967986,
+  "p95_absolute_up_probability_grid_change": 0.23428996909803518
+}

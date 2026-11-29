@@ -1,0 +1,7 @@
+{
+  "file": "PRIOR_V2_EURUSD.parquet",
+  "sha256": "d40f815166ca7a6f31eaf4667f9978608369ce0a9a801d521935e88cb8a6ef7e",
+  "last_maturity_ms": 1514551620000,
+  "max_future_label_clock": 45,
+  "input_code": "08662786619c668e68b8fbd0638f7b70815662c51df7de2f1a38a3edfe20df8a"
+}

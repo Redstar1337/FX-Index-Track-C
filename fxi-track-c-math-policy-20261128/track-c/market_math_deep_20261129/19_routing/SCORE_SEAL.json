@@ -1,0 +1,16 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "048c6e66a3431f8376b41e47006324d8f13e02f29ea5abf7cfac0239e3d4e3e5",
+    "LATER_MARKED.json": "4c63cbf43e8185a1b179400c0f3f336079c6688237d08be9d8ef28701956381f",
+    "ROUTE_BOOKS.csv": "174f41e2b549a3242993cd2dc9d1bdfc5ee94d356d273be03a62a400f05468c9",
+    "CONTRASTS.csv": "b86bd65a71791c69dc5ebad963ee4e82a88bf7f9d8b615ec170c6d38f5693df3",
+    "SUPPORT_AND_ATTRIBUTION.csv": "4dd07ba382d8a4834712227b6130f976a3c93ff28967ff43cc1bae4d0d345c58",
+    "FORECAST_METRICS.csv": "4bffc56547a83f5cbf8b4236da363dc0bdcaaa666f64be4a49c03f41bf54e69b",
+    "WATCH_MARKS.parquet": "ef7eefa4c66c1d17354a495f4e4e9526f62b7900b4c0bd7fc37ffa2bff1841a3",
+    "BOOK_READBACK.parquet": "718fef5a1c8e2ba98a48f958b09774cf55eb307d77c388650aac541fcaf95f46",
+    "route_score.py": "18f00f762f8fe30ba8b427e413950bd4a4c02465d12a32acc8e09917368edee1"
+  },
+  "reserve_outcome_reads": 0,
+  "watches": 10692,
+  "utc": "2026-11-29T11:59:14.450640+00:00"
+}

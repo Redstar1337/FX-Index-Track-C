@@ -1,0 +1,12 @@
+{
+  "files": {
+    "DAILY_CALLS_EURUSD.parquet": "3ad946c74fd84f544b114dbf8dd47dfbb72743a9daf17f07a544bc9d2c2854ba",
+    "DAILY_CALLS_GBPUSD.parquet": "dcb9bdd054bbca108b0036f3446ef7794f449be212fbe0d93fb7750687ae9810",
+    "DAILY_CALLS_USA500.parquet": "142059cc8013abc0c48de6c0428522b442d46a46c6a50f22f50538dff24cb3e7",
+    "DAILY_CALLS_USTech.parquet": "d7032c22688e16f0b8d1158f7592b7bdeb358bac72528b35b066b0f22b7e5203",
+    "DAILY_TRAINING.json": "91cd2f0307d7d0a9e7100948cbce336512b1deb3c0bde7c226292f31703c34e6",
+    "daily.py": "16ae4017cf4769dbed447a681fa6a0b35f2dd1f4f20ac4974313729b40a7450c"
+  },
+  "forward_targets_joined": 0,
+  "utc": "2026-11-29T11:21:51.156966+00:00"
+}

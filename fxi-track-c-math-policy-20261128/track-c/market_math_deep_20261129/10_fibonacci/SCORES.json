@@ -1,0 +1,27 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "70e4a50dae8cbf735a9d78406e60ed9704b096346296409e2153487a5c8a9562",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\FORWARD_EURUSD_5.parquet": "784d767adc976b4af41fe7ce4c60efbacde62a35e1ade3f3bbffa419ac0d81d2",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\FORWARD_EURUSD_15.parquet": "710c1e3e224347b6c320199a832de75a023f02fa90a46927813ab403f21716be",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\FORWARD_USTech_5.parquet": "3698b2a593060f43ea152264a0dff5805d2ccabbd76427ac9b60271c7cbfce01",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\market_math_wave1_20261129\\FORWARD_USTech_15.parquet": "fb83829deb9096d350fe7ba52d8c901828f85fa1885cdec760d4ca4bbb4ff13a",
+    "SCORECARD.csv": "d3ca4eb071bf7c68ddb1093795e2d14c9be76e22d26948c149cc7f54aaeaedb2",
+    "CALIBRATION.csv": "96a25c80b086c3d6b7445932dc1f41c38e312f91c940a846ab7bf57539d4d833",
+    "CONTRASTS.csv": "2c5e8336ef59515eea33788d9565f80181319d754bd80c786cf4c49e586a25b6",
+    "PRIMARY_INTERVALS.csv": "e009b807ea9bc76c505be98e15dde6db496a52d1b14de10457163abaac532ab5",
+    "ACTIONS.csv": "217905663cc36113ced25ade6f7f664b7b409ed118b24695b53120917bf1c88a",
+    "ECONOMIC_INTERVALS.csv": "c2f0cb63bef8799898694631524b02ccaa25f8f28db97ff7e4060762fe5d68b0",
+    "SUPPORT.csv": "eedfc924d9a6863fc3635acf184854eed03b660532d6347518c18db89a4bf188",
+    "FEATURE_SUPPORT.csv": "02267e9e6963d208c9ef4b88dacb0f8415d468a15a7e1a2e1e6c1a43eb57f6a0",
+    "GRID_VISITS.csv": "da5eb16f847534bcdb0240ec24a85a3bdebaaa6bdea6275f0f3f0abf424ae19c",
+    "DISPOSITION.csv": "899ae269726580c111eb3db19a711ead31fbd03affd891d68cfbd14692a7fcb2",
+    "SCORED_ACTIONS_EURUSD_5.parquet": "26d29cece188017e63daff23bfb06275dd41606e8af17c11227cb4734d47e43d",
+    "SCORED_ACTIONS_EURUSD_15.parquet": "fcd63fdf9df441b0efce001683361147da42bd1d663aaa21ad083b86b321c0ff",
+    "SCORED_ACTIONS_USTech_5.parquet": "0b6bab99f0c44b116a0e8d9820f0dcce3d7b0a3e0858cf7b5938bcd56633628a",
+    "SCORED_ACTIONS_USTech_15.parquet": "13aa8eb9dccd74e87c635f322768c4b02e61a7f2d3b7b64d2a9ec0bc70c59a8f"
+  },
+  "primary": 64,
+  "exact_retained": 0,
+  "reused_development": true,
+  "utc": "2026-11-29T11:36:35.385398+00:00"
+}

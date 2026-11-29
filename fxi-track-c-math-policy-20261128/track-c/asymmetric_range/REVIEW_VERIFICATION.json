@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "favorable_adjusted_individual_contrasts": 4,
+  "favorable_adjusted_vs_equal_allocation": 0,
+  "favorable_adjusted_vs_direct": 0,
+  "economic_positive_points_vs_cash": 3,
+  "positive_pointwise_lower_bounds_vs_cash": 0,
+  "terminal_best_cell_counts": {
+    "price": 6,
+    "symmetric": 2
+  },
+  "natural_two_sided_cells": 7,
+  "forward_longs": 422,
+  "forward_shorts": 364,
+  "priced_longs": 421,
+  "priced_shorts": 364,
+  "split_pooled_action_changes": 750,
+  "direct_reversals_among_those_changes": 7,
+  "supplement_sealed_before_all_forward_files": true
+}

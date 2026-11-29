@@ -1,0 +1,31 @@
+{
+  "registered_utc": "2026-11-28T17:43:44.440307+00:00",
+  "protocol_sha256": "3848004f4d83a61fa6ec0696c75e6d456a2f6a0a8e2f975a679be3156015f20b",
+  "prior_delivery_sha256": "84b41a18f46e287835114b9ebeead56ded0c321f136cf8c8bd224625f6bbac3b",
+  "source_files": {
+    "panel_market.py": "745b5fb1cb01bcf8e8c473a31a8fb339b3510fdf764f41e2936ecf984dc5adcb",
+    "bind_inputs.py": "3ae6078cbd17927a313472838e1003d6e64361adc2ea12ac1c47b35e4c5ff752",
+    "SOURCES.json": "204bf7247ccd48efe5fd638b3466efe5aae19dfe963943cf2edc1c09ee7b4fff"
+  },
+  "brainstorm_sha256": "e527bf705f8ffd87cf5fdcef33a5c5b40bd2358c083b9265fbc8322030f9d8b3",
+  "opus_design": {
+    "id": "20261128-173749-3f263ca6",
+    "model": "claude-opus-5",
+    "result_raw_sha256": "26a11553690ed7d819d5fc2076f3658a18eb67308308d7a227c005c7169f95cd",
+    "response_sha256": "45d9f2670280e741f8e207569214ad6dda9cc7c98a46162342362c0395210e61"
+  },
+  "future_outcomes_joined": 0,
+  "candidate_fit_market": "EURUSD",
+  "candidate_fit_frame": 5,
+  "core": [
+    2013,
+    2016
+  ],
+  "calibration": 2017,
+  "forward": [
+    2018,
+    2019,
+    2020,
+    2021
+  ]
+}

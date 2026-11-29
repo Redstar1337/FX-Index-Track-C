@@ -1,0 +1,13 @@
+Read-only; nothing executed, no results touched.
+
+**Verified clean.** Year-split chronology is the real protection: core→y−2, cal→y−1, heads on 2015–16, rehearsal 2017, forward from `stages[2018]` (≤2017). The 10-session purge (`asym_models.py:22-28`) is correct but nowhere load-bearing — every train/eval boundary is already a calendar-year boundary; `:197` and `:224` pin it. Paired economic head is sound: `(raw0−raw1)/2` (`:157`) cancels the symmetric component and keeps the side indicator's antisymmetric part, so drift is learnable; `min_samples_leaf=120` on 2× oriented rows = 60 clocks/leaf, matching DECOPT, so duplication inflates no capacity; `gross_train_clocks` counts clocks. Index costs (`:139-141`) look wrong against §25's $4.97/$2.72, but 0.75pt×`point`+1.22 equals both exactly and the denominator reproduces `study_data.py:234`. Add a comment/assert — it reads as a bug.
+
+**Retained vs purged.** `first_stage:46` loads the sealed parent `v.base` for 2018 instead of refitting: per §7, and leakage-free — parent `last_cal_maturity` is 2017‑12‑29 (EURUSD 15) despite no parent purge. The purged counterpart is `matched_width` (`:80`) from `pq`. Both are half-widths in b units, so both families total 2w per clock and §15's equal-width claim holds. **Gap:** the menus only ever see `width`, replica-vintage in 2015–17 and sealed-vintage forward (same window; different purge and `mean_factor`). Repair: emit a 2018 replica width as a reported sensitivity column; leave the sealed budget alone.
+
+**Bug — `head_fit:103`.** `usable &= train.complete` is redundant for `dominance` (label already −1 unless complete, `asym_data.py:141`) but wrong for `first`: `first_known` (`:135`) validly admits k>0 crossings on gapped paths. Training then conditions on post-T quote availability while scoring won't. Fix: apply to `dominance` only.
+
+**Estimand mismatch.** `band_factors` (`learners.py:79`) and `pool_scale` (`:57`) both target 80% whole-path containment; the primary score is 0.90 marginal pinball. Every arm is scored well inside the loss-minimising width, and allocation rankings need not transfer to a calibrated budget. Paired equal width keeps the contrast valid — but report `raw_up`/`raw_down` (§15) as the score-matched band, and claim allocation, not calibration.
+
+**Support.** `first_stage:62` builds slot shares from a 0.90 quantile of ≥10 rows — a noise control, too easy to beat. Floor at ~100 complete rows/slot, else fall back to the pooled share, recorded.
+
+**Nit.** `tilt` (`:78`) feeds the *clipped* share to Split; §15 clips allocation only. `raw_share` is already carried.

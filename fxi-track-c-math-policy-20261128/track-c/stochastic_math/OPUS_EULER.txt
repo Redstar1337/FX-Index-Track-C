@@ -1,0 +1,5 @@
+**Defensible:** Only a frozen negative. Pre-specified fits, uniform 8/8 losses to equal-frequency, local, and neutral-tie baselines with multiplicity-adjusted adverse intervals, plus point-estimate losses for the price+Euler posterior moments — this supports "no extension claim qualifies" and nothing weaker. Not evidence the construct is impossible; evidence it fails here.
+
+**Expected qualification:** The 256 midpoints are the prior, not a nuisance detail. The 256→512 shift (median 5.91 pp, 95th 23.43) makes predictions grid-dependent, so the result is conditional on this finite discretization — and that instability reinforces the null rather than excusing it.
+
+**Strongest objection:** Non-convergence under refinement means the estimand is ill-posed, so the comparison is against an arbitrary artifact. Rebuttal: the baselines are grid-free, so the bar is well-defined. Secondary: eight correlated frames aren't eight replications.

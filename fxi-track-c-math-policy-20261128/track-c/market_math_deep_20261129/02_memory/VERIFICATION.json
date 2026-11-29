@@ -1,0 +1,64 @@
+{
+  "clock_fallback_rows": 58290,
+  "complete_three_tuples": 1543119,
+  "cross_clock_identity_rows": 336660,
+  "cross_exclusion_daily_calls": 58,
+  "daily_elapsed_minutes_min_max": {
+    "EURUSD": [
+      1440,
+      7200
+    ],
+    "GBPUSD": [
+      1440,
+      7200
+    ],
+    "USA500": [
+      1440,
+      8640
+    ],
+    "USTech": [
+      1440,
+      8640
+    ]
+  },
+  "forecast_cells": [
+    "EURUSD_1m_1",
+    "EURUSD_1m_60",
+    "EURUSD_15m_15",
+    "EURUSD_15m_60",
+    "EURUSD_60m_60",
+    "EURUSD_1D_1session",
+    "GBPUSD_1m_1",
+    "GBPUSD_1m_60",
+    "GBPUSD_15m_15",
+    "GBPUSD_15m_60",
+    "GBPUSD_60m_60",
+    "GBPUSD_1D_1session",
+    "USA500_1m_1",
+    "USA500_1m_60",
+    "USA500_15m_15",
+    "USA500_15m_60",
+    "USA500_60m_60",
+    "USA500_1D_1session",
+    "USTech_1m_1",
+    "USTech_1m_60",
+    "USTech_15m_15",
+    "USTech_15m_59",
+    "USTech_15m_60",
+    "USTech_60m_60",
+    "USTech_1D_1session"
+  ],
+  "forecast_rows": 1623337,
+  "hash_receipts_verified": 4,
+  "known_targets": 1580639,
+  "latest_decoded_minute_by_source": {
+    "EURUSD": "2021-12-23T10:28:00+00:00",
+    "GBPUSD": "2021-12-20T12:49:00+00:00",
+    "USA500": "2021-11-02T17:28:00+00:00",
+    "USTech": "2021-12-30T13:13:00+00:00"
+  },
+  "prefix_tracers": 16,
+  "size_gain_point_estimates_recomputed": 50,
+  "status": "PASS",
+  "utc": "2026-11-29T11:00:36.622738+00:00"
+}

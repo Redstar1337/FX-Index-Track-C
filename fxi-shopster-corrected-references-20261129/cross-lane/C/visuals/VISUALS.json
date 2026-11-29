@@ -1,0 +1,452 @@
+{
+  "track_c_root": "H:/FX-Index-Research-evidence/fxi-track-c-math-policy-20261128/track-c",
+  "preexisting_published_figures": 12,
+  "new_development_figures": 1,
+  "macd_display_panels": 0,
+  "human_recognition_panels": 0,
+  "direct_visual_checks": 3,
+  "market_bodies_opened": 0,
+  "outcome_bodies_opened": 0,
+  "holdout_rows_opened": 0,
+  "archives": [
+    {
+      "path": "market_math_independent_reviews_20261129/unsent_supplement_preflight/gptpro_targeted_fxi_track_c_20_direction_attribution_20261129.zip",
+      "members": 14,
+      "visual_members": 0,
+      "access": "central directory only"
+    }
+  ],
+  "charts": [
+    {
+      "artifact": {
+        "path": "adr_leg_experiment_20261129_r2/LEG_OPPORTUNITY_AND_CAPTURE.png",
+        "sha256": "1605fee0aa6011cd92238f2c972baa917b21ce5c993be5d062c3ba9bfa2ad0ea"
+      },
+      "producer": {
+        "path": "adr_leg_experiment_20261129_r2/plot_result.py",
+        "sha256": "19d0d6eabcc631723ab4c7429185440f18fedd45d275340344cf79b177c23c39"
+      },
+      "type": "summary",
+      "displayed": "Quarter-ADR physical opportunity and structural-policy cash intervals.",
+      "publication_receipt": {
+        "path": "adr_leg_experiment_20261129_r2/DELIVERY.json",
+        "sha256": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": false,
+      "inputs": [
+        {
+          "path": "adr_leg_experiment_20261129_r2/ATLAS_CENSOR_BOUNDS.csv",
+          "published_sha256": "2d97158cc934b09612e1b4d6c371a4e1c698faaf6a5c690d49cff88089548b4d"
+        },
+        {
+          "path": "adr_leg_experiment_20261129_r2/DAILY_OPPORTUNITIES.csv",
+          "published_sha256": "5a655ff30e6b08e90df781fe53b15adfd6d527cfc6069c8b3d6f168e04e0be50"
+        },
+        {
+          "path": "adr_leg_experiment_20261129_r2/GBP_BID_ONLY_MATCHES.csv",
+          "published_sha256": "343fed4999a48a12ba34b23f3820d08e409bd205f87daebc7ef8772da3241d01"
+        },
+        {
+          "path": "adr_leg_experiment_20261129_r2/PRIMARY_CONTRASTS.csv",
+          "published_sha256": "7ae535546f9618fdf3e801792f0c71b33c31a15889bca94fd81d7d1d7f657b4f"
+        }
+      ]
+    },
+    {
+      "artifact": {
+        "path": "asymmetric_range/ASYMMETRIC_FORECAST.png",
+        "sha256": "170247e3524c2a286ee83cb32819c5d5d223f9a2ab4bc1d7371f3b8375a3b235"
+      },
+      "producer": {
+        "path": "asymmetric_range/plot_asym.py",
+        "sha256": "763fd9434f431ea2c78852e30a76d26afc342ae99cbcdaae269693f7b13db5c4"
+      },
+      "type": "price_tracer",
+      "displayed": "GBPUSD midpoint, split and symmetric bands, and direction loss intervals.",
+      "publication_receipt": {
+        "path": "asymmetric_range/DELIVERY.json",
+        "sha256": "91ed3026934a006f4c93bb77fb9d51ad8c878717c3c62cae960dd3acf8736c19"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": true,
+      "inputs": [
+        {
+          "path": "asymmetric_range/EXAMPLES.json",
+          "published_sha256": "89462368d64b2331c86cd53eb899f02d13553f848d681a8b30b26fd90704728e"
+        },
+        {
+          "path": "asymmetric_range/CONTRASTS.csv",
+          "published_sha256": "aa0de25997acff3af67c5de86de63804198908efb9a6e341895ba375437e0a6f"
+        }
+      ],
+      "additional_input": "Paired GBPUSD M1 Bid/Ask close midpoint via the pinned multi_market_ew Tape.",
+      "trace_identity": "GBPUSD 15m decision 2018-01-03 11:00 UTC"
+    },
+    {
+      "artifact": {
+        "path": "early_entry_windows_20261129/TIMING_AND_OUTCOMES.png",
+        "sha256": "fb25d23259e8f01472723f02f9ee8952af025ef1fcf09cc9583d56b12a88d17f"
+      },
+      "producer": {
+        "path": "early_entry_windows_20261129/chart.py",
+        "sha256": "d5edc69930e3519006be556b33ef03b24c5e4a47623917586c88e8db0625d01e"
+      },
+      "type": "summary",
+      "displayed": "Bar lengths are timing proportions. Other panel shows early-entry cash intervals.",
+      "publication_receipt": {
+        "path": "early_entry_windows_20261129/DELIVERY.json",
+        "sha256": "d94d0bb58e3424eeac9f56f698e707784475656d7f020f1d82272aad88bf2d58"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": false,
+      "inputs": [
+        {
+          "path": "early_entry_windows_20261129/PHYSICAL_TIMING_EURUSD.csv",
+          "published_sha256": "c90ef91efd7bb256f7367c086f59620dd2038af6f7430e8b2928c261e0a2487f"
+        },
+        {
+          "path": "early_entry_windows_20261129/PHYSICAL_TIMING_USTech.csv",
+          "published_sha256": "07723331c75a23098a25e2f156fb62be384abbe7f387abb5056428e161812a4e"
+        },
+        {
+          "path": "early_entry_windows_20261129/CONTRASTS_forward.csv",
+          "published_sha256": "c778fb37b5f7efa684df175e92ee060a71a090326bef4b07495487667261b598"
+        }
+      ]
+    },
+    {
+      "artifact": {
+        "path": "five_minute_replication/FOUR_WATCHES.png",
+        "sha256": "0577d4a2e9dbe3e1f67b0a22786266717bcb127107c2d0ec754e84b71bb0cafc"
+      },
+      "producer": {
+        "path": "five_minute_replication/plot_watches.py",
+        "sha256": "6e5fc17cd3a9e8348ada11885a93cda10773eb6de14e1876dc396c2309d43f85"
+      },
+      "type": "summary",
+      "displayed": "Four frozen forecast replication comparisons and their uncertainty.",
+      "publication_receipt": {
+        "path": "five_minute_replication/DELIVERY.json",
+        "sha256": "562ddf36716d3c60080f385bb4c95348be7b09b2a0f608e3a23eefa48c35a2e8"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": false,
+      "inputs": [
+        {
+          "path": "five_minute_replication/CONTRASTS.csv",
+          "published_sha256": "132570066a094284e23f978e0fc219c1f0148307668f663083c5d7a7008d1bb3"
+        }
+      ]
+    },
+    {
+      "artifact": {
+        "path": "market_math_deep_20261129/REVIEW_FINDINGS.png",
+        "sha256": "6f75b4d84c5db39e0b0b1097b8065a8d4a1041cc956823ac4d0524b177d84d39"
+      },
+      "producer": {
+        "path": "market_math_deep_20261129/plot_review_findings.py",
+        "sha256": "26fc65afaa6e1ea330b8d87eb1735fc2cc9f0eee455de61138700f2c8da0f1a5"
+      },
+      "type": "summary",
+      "displayed": "Fed-calendar and Brownian barrier forecast comparisons.",
+      "publication_receipt": {
+        "path": "market_math_deep_20261129/DELIVERY.json",
+        "sha256": "75435827524ff91227a0f34a7b68104787eb277c75c33a303ba1273674ade498"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": false,
+      "inputs": [
+        {
+          "path": "market_math_deep_20261129/event_calendar_review/PAIRED_BRIER.csv",
+          "published_sha256": "02204bb09bdbef3377fcc3890bc96a985ea26b2ff9071945d67b11b21031fe4f"
+        },
+        {
+          "path": "market_math_deep_20261129/physical_capacity_review/PRIMARY_ADVERSE.csv",
+          "published_sha256": "79736f6d92062e5ca47a4c0d8e44b0dd9e8b54a7b4d685d8dc714e0386fc3712"
+        }
+      ]
+    },
+    {
+      "artifact": {
+        "path": "market_math_deep_20261129/TIMING_AND_EXITS.png",
+        "sha256": "f4c0a92981f5d6c1f04f9906e51b397957a8f0a30ebe405cc7882b8205115787"
+      },
+      "producer": {
+        "path": "market_math_deep_20261129/make_figure.py",
+        "sha256": "9e320a21753c35f6719c3c4282cc4cbc5997707b270bebf2bf06f1ada10bf9a8"
+      },
+      "type": "summary",
+      "displayed": "First-passage contrasts by clock and learned-vs-fixed exit intervals.",
+      "publication_receipt": {
+        "path": "market_math_deep_20261129/DELIVERY.json",
+        "sha256": "75435827524ff91227a0f34a7b68104787eb277c75c33a303ba1273674ade498"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": false,
+      "inputs": [
+        {
+          "path": "market_math_deep_20261129/07_hazard/PAIRED_TIMING.csv",
+          "published_sha256": null
+        },
+        {
+          "path": "market_math_deep_20261129/native_timing/NATIVE_TIMING_SCORES.csv",
+          "published_sha256": "aad8cfb5bf657fa8f85e3a651182cb721a9c20d67273710155150c3ca7a20069"
+        },
+        {
+          "path": "market_math_deep_20261129/01_setup_free/MATCHED_CONTRASTS.csv",
+          "published_sha256": null
+        }
+      ],
+      "inherited_numeric_model": "Deep #01 full held-versus-fixed contrast uses the augmented entry and held feature blocks. Direct figure operands are score intervals."
+    },
+    {
+      "artifact": {
+        "path": "market_math_independent_reviews_20261129/ATTRIBUTION.png",
+        "sha256": "44a650ac7d56865222d47cbe18d49aeb700779804a6e0c85830c587926e71fa1"
+      },
+      "producer": {
+        "path": "market_math_independent_reviews_20261129/plot_attribution.py",
+        "sha256": "b5ad11d90f5e929267d6a5991417244476620cfffd62a4c48952456f5fb274de"
+      },
+      "type": "summary",
+      "displayed": "Change in frozen #17 additive Brier loss from move occurrence and conditional up/down allocation.",
+      "publication_receipt": {
+        "path": "market_math_independent_reviews_20261129/DELIVERY.json",
+        "sha256": "63d65dd48bf4af6cff71f6bc2bd9a57dee96bf5cdda2dd8f48e7a07e255a3847"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": false,
+      "inputs": [
+        {
+          "path": "market_math_independent_reviews_20261129/ATTRIBUTION_INTERVALS.csv",
+          "published_sha256": "a2bfdb7bd918b029fff38fb0d2b24770bccb105005f289dea4a54247cbd4a645"
+        }
+      ],
+      "inherited_numeric_model": "Deep #17 momentum_path uses archive.MOMENTUM including main macd and macd_change. Confirmation reconstructs the selected fields from Track B native.raw_blocks."
+    },
+    {
+      "artifact": {
+        "path": "market_math_research_agenda_20261129/MARKET_FACTS.png",
+        "sha256": "1686f5bc55c7d7d98265b1e91824dd7b43a2a6064408113c5d1acb42e17a874c"
+      },
+      "producer": {
+        "path": "market_math_research_agenda_20261129/plot_facts.py",
+        "sha256": "5e8cfd0baf830ab3dc5c1c14116389869d9465e03623be176d823d22871ac7c8"
+      },
+      "type": "summary",
+      "displayed": "Return autocorrelation and daily/weekly range exceedance.",
+      "publication_receipt": {
+        "path": "market_math_research_agenda_20261129/DELIVERY.json",
+        "sha256": "eef16f2f299a1695aab648bb65b97fec0c91f0d1d55f08e8dbbcb1eb2770f2cd"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": false,
+      "inputs": [
+        {
+          "path": "market_math_research_agenda_20261129/ACF_EURUSD.csv",
+          "published_sha256": "aeed5538143d66aa3b6722146fb9f37c6b7ccd5d0be183e25428daabf153d97c"
+        },
+        {
+          "path": "market_math_research_agenda_20261129/ACF_GBPUSD.csv",
+          "published_sha256": "bcd57f9434b0488ac36d305d43d8b57584e166052a5c402dcea121c2d8b04b58"
+        },
+        {
+          "path": "market_math_research_agenda_20261129/ACF_USA500.csv",
+          "published_sha256": "71b504c2be63acf9bab34aec150725883cd7e5b529dfcbee161ef789aff99064"
+        },
+        {
+          "path": "market_math_research_agenda_20261129/ACF_USTech.csv",
+          "published_sha256": "f1637b4fbc9b80a97b06166f4a620fd9074fafdf807ba82a495d8b665226982b"
+        },
+        {
+          "path": "market_math_research_agenda_20261129/RANGES_EURUSD.csv",
+          "published_sha256": "7349e47a9f03e7e0cb4aa8b6bbf469d1cde887d24f66c8b03e4604fea8a91114"
+        },
+        {
+          "path": "market_math_research_agenda_20261129/RANGES_GBPUSD.csv",
+          "published_sha256": "ce1f6b793912e5313c59a6d4833b80995f5666802c3accb45caa1c5a22d4a33a"
+        },
+        {
+          "path": "market_math_research_agenda_20261129/RANGES_USA500.csv",
+          "published_sha256": "dd2e46feab126740a47710a9537d5fcaa4be396c8f57f68cd850a231ce535f64"
+        },
+        {
+          "path": "market_math_research_agenda_20261129/RANGES_USTech.csv",
+          "published_sha256": "c35a2ec7424d47a1ba42c9e4462b69b33cd5fb08989071fa76771d5dbe0183f6"
+        }
+      ]
+    },
+    {
+      "artifact": {
+        "path": "market_math_wave1_20261129/WAVE_ONE.png",
+        "sha256": "167f06051d19d85532d19802f74bdf7d32a6c67b7d35cc2995b14d7788bc896d"
+      },
+      "producer": {
+        "path": "market_math_wave1_20261129/figure.py",
+        "sha256": "17b28f9eb6fa6512b2b925e8b87af82ffddffe857da9165a16c8c795b84d4091"
+      },
+      "type": "summary",
+      "displayed": "Remaining-ADR forecasts and one-position net-bps intervals. Visit experiment is absent from plot inputs.",
+      "publication_receipt": {
+        "path": "market_math_wave1_20261129/DELIVERY.json",
+        "sha256": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": false,
+      "inputs": [
+        {
+          "path": "market_math_wave1_20261129/RANGE_STATES_forward_USTech_5.csv",
+          "published_sha256": "2d3cbf41bbafcdaf520c9b17e659e7dca4ade16725ac42c4131fcad98ea8336f"
+        },
+        {
+          "path": "market_math_wave1_20261129/ECONOMICS_forward.csv",
+          "published_sha256": "cf71711bb622b2c33a240b3aa1a90682792201e551ab6f264159f5ac5412ad35"
+        }
+      ]
+    },
+    {
+      "artifact": {
+        "path": "stochastic_math/GBM_COMPARISON.png",
+        "sha256": "8a7c0c350932e31d2c32b8c1de63e696d132f7b850569c5ce6629df39fa4ee48"
+      },
+      "producer": {
+        "path": "stochastic_math/plot_results.py",
+        "sha256": "93965ead909c56870b70ab95f8eafb1aae66cabc45697265d7411487669c74a3"
+      },
+      "type": "summary",
+      "displayed": "GBM Brier contrast intervals and USA500 neutral-comparator scores.",
+      "publication_receipt": {
+        "path": "stochastic_math/DELIVERY.json",
+        "sha256": "dc397f140b9cfd316502ad8897b5d262531a8771bbcf0cb60e0c326b46e1b2dd"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": false,
+      "inputs": [
+        {
+          "path": "stochastic_math/CONTRASTS.csv",
+          "published_sha256": "d294d7a3b2aa8a440a57ebeb3b341d1e745a3b8f332c44fc09dd476bc6ac40ee"
+        },
+        {
+          "path": "stochastic_math/NEUTRAL_BENCHMARKS.csv",
+          "published_sha256": "221d0e94b0c566e6cbc551425f1a2c8786a3390c43b0831f2c8ef83123214b06"
+        }
+      ]
+    },
+    {
+      "artifact": {
+        "path": "ustech_5m_move_confirmation_2022_2023_run_20261129/CALIBRATION.png",
+        "sha256": "be68116da2fe7ea3731b838f23782660eda37f7f78b2e7c7d1f658184ac8eaa2"
+      },
+      "producer": {
+        "path": "ustech_5m_move_confirmation_2022_2023_run_20261129/plot.py",
+        "sha256": "91542b765eaf97949551da38a3abc3bacaccd4c26da852faeee1b081ad1983c7"
+      },
+      "type": "published_confirmation_summary",
+      "displayed": "Calibration probability and realized alert proportions.",
+      "publication_receipt": {
+        "path": "ustech_5m_move_confirmation_2022_2023_run_20261129/DELIVERY.json",
+        "sha256": "2f1e6bdf86e62f79933458a904f4637fa1c66a83802f41f68eab77b2a13d2236"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": false,
+      "inputs": [
+        {
+          "path": "ustech_5m_move_confirmation_2022_2023_run_20261129/RELIABILITY.csv",
+          "published_sha256": "812b9649d0d76c4bee6258b7bbca0f806c4e8b2a167f09743c0225a4d5ff01fc"
+        },
+        {
+          "path": "ustech_5m_move_confirmation_2022_2023_run_20261129/ALERTS.csv",
+          "published_sha256": "6c3a5913b8d6d0ff80af6429821929dbecd348e5b6a086a9977d5cde0183e795"
+        }
+      ],
+      "inherited_numeric_model": "Deep #17 momentum_path uses archive.MOMENTUM including main macd and macd_change. Confirmation reconstructs the selected fields from Track B native.raw_blocks.",
+      "audit_access": "Opaque PNG bytes for checksum, publication manifest metadata and plot/source code. No rendering or holdout input reads."
+    },
+    {
+      "artifact": {
+        "path": "ustech_5m_reward_risk_search_20261129/REWARD_RISK_2019.png",
+        "sha256": "b75fe0a6117d5cfe406fdb7e63bbb9992bc8495f419b45de348c0b73b3314b6d"
+      },
+      "producer": {
+        "path": "ustech_5m_reward_risk_search_20261129/plot_search.py",
+        "sha256": "df847bbe65f46cffbb0aefbd140a041cb7a8c6ce149c0d69d1c549b8b7bc4862"
+      },
+      "type": "current_summary",
+      "displayed": "2019 net hit rates and payoff ratios across 56 geometries, with algebraic break-even curve.",
+      "publication_receipt": null,
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": true,
+      "inputs": [
+        {
+          "path": "ustech_5m_reward_risk_search_20261129/learn/2019_SELECTION.json",
+          "published_sha256": null
+        }
+      ]
+    },
+    {
+      "artifact": {
+        "path": "zeta_sat_transfer/GBPUSD_FORECAST.png",
+        "sha256": "ace3dc67d5f08e3eb15b9e02278e53d1b3e1d5054a8d9ca27ca6f3ed41554e4c"
+      },
+      "producer": {
+        "path": "zeta_sat_transfer/chart_example.py",
+        "sha256": "2587a3064aa52c052f2788b078c8a25c514e684547659ee7f029888e77ab3d24"
+      },
+      "type": "price_tracer",
+      "displayed": "GBPUSD midpoint and nominal path bands, zeta versus local cumulative crossing forecasts.",
+      "publication_receipt": {
+        "path": "zeta_sat_transfer/DELIVERY.json",
+        "sha256": "bdb6af6456c0baceb98544e0c4e51fe55d1ff05d20abd9787e9f7646de4983e8"
+      },
+      "direct_macd_operand": false,
+      "histogram_label": false,
+      "human_recognition_panel": false,
+      "rendered_pixels_inspected": true,
+      "inputs": [
+        {
+          "path": "zeta_sat_transfer/FORECAST_EXAMPLES.json",
+          "published_sha256": "ee710d946e6cd2a79adec404ab6d7b915755f2637e59153ed083c1afd16b7123"
+        },
+        {
+          "path": "zeta_sat_transfer/PRED_GBPUSD_15.npz",
+          "published_sha256": "7f27455d93ac9739b6d2efe24229063791102440801705080f14edb515737d4d"
+        },
+        {
+          "path": "zeta_sat_transfer/FORWARD_SEAL_GBPUSD.json",
+          "published_sha256": "8d2804c1710d80bcf7ce4bb8f487c72eb9d2b7612626c203a3ee75777e718bbd"
+        },
+        {
+          "path": "zeta_sat_transfer/FORWARD_GBPUSD.parquet",
+          "published_sha256": "e8296846d3f960bb75efe8549a1cf67dfb2647b36fc9e0339152c9fe666ca0ec"
+        }
+      ],
+      "additional_input": "Paired GBPUSD M1 Bid/Ask close midpoint via the pinned multi_market_ew Tape.",
+      "trace_identity": "GBPUSD 15m decision 2018-01-03 11:00 UTC"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+market,schedule,period,eligible,shared_discovery_timestamps,overlapping_discovery_15m_envelopes,overlapping_old_45m_envelopes,overlaps_other_new_schedule,min_spacing_within_schedule_minutes
+USA500,separate,all,8828,0,0,0,0,45
+USA500,nearby,all,8828,0,0,8828,0,45
+USA500,separate,forward,3900,0,0,0,0,45
+USA500,nearby,forward,3900,0,0,3900,0,45

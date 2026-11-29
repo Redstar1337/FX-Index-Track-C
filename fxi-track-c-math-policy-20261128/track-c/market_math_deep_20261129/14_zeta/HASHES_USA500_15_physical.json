@@ -1,0 +1,344 @@
+{
+  "branches": {
+    "boost.earlier_selected": {
+      "marginal": "138d0262c26eeb77f95671edf37bd03842ba5b0abe0eb30072db650d988962f3"
+    },
+    "boost.harmonic": {
+      "marginal": "af6d182cda8257fdd92c8fbae63160d922aca869aa6a7253ab2801964f0eced2"
+    },
+    "boost.near_parameter": {
+      "marginal": "9b5beca2d632881ae1561d7b7ec117c730a4591b3ba5131e4531f37dc00c2156"
+    },
+    "boost.ordinary": {
+      "marginal": "522eb6362d7ae66f3088f55a1ada387c96bc09e290989945eb5ef0997124dc22"
+    },
+    "boost.origin_shift": {
+      "marginal": "5971645084237026adf6a354f73b527d9763bc40bedc28e78af1779975f2d183"
+    },
+    "boost.placebo_00": {
+      "marginal": "2047b2d0f58efc3638bdf146671af60f82cdbf2d53789f34242c8dac1c100a32"
+    },
+    "boost.placebo_01": {
+      "marginal": "75bfc013131cfdb7c9600e8cb33ec98bb54f0ed0084e3393b4053ae88b88eda0"
+    },
+    "boost.placebo_02": {
+      "marginal": "22802c2524c1326e61dde45b51026d85bc5b371b735fe366e8bf3266fda7a08b"
+    },
+    "boost.placebo_03": {
+      "marginal": "c596d75f035d110ce1c2bb6faf2a717aca5845e1b6dd585d27eb911e9fa59c2c"
+    },
+    "boost.placebo_04": {
+      "marginal": "0330df3371dc9f7e2d745e7a995700a4a8f44ed4a459cf5db1c35cd72f1917af"
+    },
+    "boost.placebo_05": {
+      "marginal": "c69c0883d6b9cafe5adaf9418ecbefedfcd1955524253355291d547499f11f70"
+    },
+    "boost.placebo_06": {
+      "marginal": "fa935826e208f60a6b268246c06cb63e9fb31bbd9bd571a95fd82bed7f22ffe9"
+    },
+    "boost.placebo_07": {
+      "marginal": "d11d5c9bb746237f4ec52b50135a8256c375ae679a41f094435708d3ab6ff102"
+    },
+    "boost.placebo_08": {
+      "marginal": "cdbd68e68d444709f3e3f24248dbddc71bfd968eb3efd7fef793992e0272cd6a"
+    },
+    "boost.placebo_09": {
+      "marginal": "1e2af14749732e02589a851f9efb44ed354c92aebe38f69142a4060d74bf1b40"
+    },
+    "boost.placebo_10": {
+      "marginal": "c562f83d5c0c32ad72876bb351e9a0b51f29a6cdd2530ffb2fab834b743a1b6b"
+    },
+    "boost.placebo_11": {
+      "marginal": "bf6a7ebb96dd74b519ce64563b92ca869a2c0f17e8c3a241028ee0efa716750b"
+    },
+    "boost.placebo_12": {
+      "marginal": "4ee11c40acd2379088f680f0332c636750d2688325edf5aa8df79c63aeee20e9"
+    },
+    "boost.placebo_13": {
+      "marginal": "4afc7f8649f24d4570b3d7acd51f8554937d00de075b58b9a557b99b16122daa"
+    },
+    "boost.placebo_14": {
+      "marginal": "c6d919e0726857e5b0c230bc362e1dbfaadb9816d536c9c2fb09754189aea9b6"
+    },
+    "boost.placebo_15": {
+      "marginal": "1a2946abba7861309afdb3533e6271dd5cb3439e0370cb2296e8efe7ea24be75"
+    },
+    "boost.placebo_16": {
+      "marginal": "d1c54fbd4e909a518f22ea001720b6121b5091bcc08d4a335aaea4e504d76228"
+    },
+    "boost.placebo_17": {
+      "marginal": "4d90cc606f74369944369d9f69620feeaa9973cf85f61d8da86d05cacca56648"
+    },
+    "boost.placebo_18": {
+      "marginal": "373d3f5b8a719b359afd2e1fe3138a00b9d5d5401bad8843567216fceff48140"
+    },
+    "boost.placebo_19": {
+      "marginal": "0c1a53a26cc1922cadf63fd3b89b7839c50956bce199bb6042295511e0c560fa"
+    },
+    "boost.placebo_20": {
+      "marginal": "c1362d3b1defe1ee56c80054dbe3fa7ee1c5e28fc36086e2e254196622bf65f1"
+    },
+    "boost.placebo_21": {
+      "marginal": "138d0262c26eeb77f95671edf37bd03842ba5b0abe0eb30072db650d988962f3"
+    },
+    "boost.placebo_22": {
+      "marginal": "a60d94fa3fa52d0c3d894093b6d8527a1753442ca620c47d36fc35aca1bfce96"
+    },
+    "boost.placebo_23": {
+      "marginal": "c16f11a170c5125918ce1f84659e9d43170e78ab97f71f5e348e8e0d4935bfd6"
+    },
+    "boost.placebo_24": {
+      "marginal": "fc09664a7663591c47cfbb3f0c03e989cdc36d4fcf31343c5cc6129d524b5160"
+    },
+    "boost.placebo_25": {
+      "marginal": "fed0acdb6ded77f4c6e8027aff2e0ddf3aa88bccef824b39038f2c09cd45c14b"
+    },
+    "boost.placebo_26": {
+      "marginal": "3edbf345e2abb8107c8a7527c5f84221a35b3f78ab92d06014057ea464af8047"
+    },
+    "boost.placebo_27": {
+      "marginal": "f6afa3407b91bd489e17f3eece83cc33e83193fb86e77aa91b98c1e62a33dd80"
+    },
+    "boost.placebo_28": {
+      "marginal": "606988f92a98b1b82d97d9e53ca89e5c36d68657e38d95ca7980b9b71bf38225"
+    },
+    "boost.placebo_29": {
+      "marginal": "9df54c0599d218472a9ba04f346a154f92816390409d1d4d586e990b3d5280ff"
+    },
+    "boost.placebo_30": {
+      "marginal": "42a4152a78cf827d9311f0c44d54d26e906e092ca5660899c1f9598c3cec3ef9"
+    },
+    "boost.placebo_31": {
+      "marginal": "8aa55d1b0400271c3cd1899058edba4bc1fba2bda059a1f250397ca138e7617b"
+    },
+    "boost.placebo_32": {
+      "marginal": "9c96b4b32f2cdccfed8d99309ad0fe5273485b4b2bfa40c2a4b745af639cf2e9"
+    },
+    "boost.placebo_33": {
+      "marginal": "af809ba6f1cbb5bdc5d215e04a6a3ddd3d4cd99db40db2bea58be16578b4e060"
+    },
+    "boost.placebo_34": {
+      "marginal": "b50a2385af666466e68b180b8c2b4ac9d07f03746788da70d193a02c825250f2"
+    },
+    "boost.placebo_35": {
+      "marginal": "c99b73ff6a190ebc0e94aade92ce322f5ce9afc0d31f847b50916411315c3eac"
+    },
+    "boost.placebo_36": {
+      "marginal": "6682d365faf0e4a9bd0efc133e0d9bc1e545c9c8ab9d2fbcfaa83ac8b3d3e98a"
+    },
+    "boost.placebo_37": {
+      "marginal": "c6dc41fc94b748c16d451aaf5d6e30ad89897e1adb47cc02bed9fb7e46b3fd3c"
+    },
+    "boost.placebo_38": {
+      "marginal": "ba5ca0761afac2c8bade0879f254da95c82f55eee7fd5dde04f54eb3db26ad26"
+    },
+    "boost.placebo_39": {
+      "marginal": "0f7f38c86cf889956cd7c2f044956d97b83168423db092be4893613672c2819a"
+    },
+    "boost.placebo_40": {
+      "marginal": "aa5de6cc20221839fcf4352401b64c0489918d938be039f01dc5bb41a9ab0f9a"
+    },
+    "boost.placebo_41": {
+      "marginal": "deec6e49d6d911abaa750b0495a268abffc2823f929db0a2965d0727f9226008"
+    },
+    "boost.placebo_42": {
+      "marginal": "41ca4985ced4aeea00593e09f922183f51711e70f2d486224dbb32c4d723d3a0"
+    },
+    "boost.placebo_43": {
+      "marginal": "1d6f58e8984f328ba11701e23adab040d7b087b7b0098a9cfc861716bc69d46e"
+    },
+    "boost.placebo_44": {
+      "marginal": "92ee72609ba765f8ab789e5e192208ecc3a89d9f38d78723ca23de64174b05aa"
+    },
+    "boost.placebo_45": {
+      "marginal": "4f82fe094a9970d4730fe5d8c3c1f3e824e0402c702068dc11017270333def1b"
+    },
+    "boost.placebo_46": {
+      "marginal": "a22b4e5227a35e3fd82f22e0f5ae1b0ee020a7929205bc4dfc243d4f5ecf68e0"
+    },
+    "boost.placebo_47": {
+      "marginal": "ddbee01077e23d805c30430cf3bc91d76d3317768a07145dff6d627e8d88950a"
+    },
+    "boost.placebo_48": {
+      "marginal": "4da5551f807ee1024837f343f09956cfdaeaa66fa92bd809abf8d08a6a4ae8ef"
+    },
+    "boost.zeta": {
+      "marginal": "26dc84869e66560b092a6dd18eb2e500b47f685b50f485856cc395689d2485e7"
+    },
+    "linear.earlier_selected": {
+      "marginal": "be6cda4204de27077e11963cad4509d85723b99fe35b2cd10b088c8ff31f3999"
+    },
+    "linear.harmonic": {
+      "marginal": "767081db53a71e76c1b72c48a2dd42a5f654907a96dadf94817b9a7e1d1175e0"
+    },
+    "linear.near_parameter": {
+      "marginal": "ce6209eb0b4586cf01a65d29ccb3e881c2499984d6e4d13bbf374bf9da47b596"
+    },
+    "linear.ordinary": {
+      "marginal": "1b8807a0ef4c60184aa4993f39595a53188d569b7804a4a17006cdb70f7051ac"
+    },
+    "linear.origin_shift": {
+      "marginal": "d403887ef66e2eee66e2457518b842f375cd5838f964af05e114a8aad5f99226"
+    },
+    "linear.placebo_00": {
+      "marginal": "6d1527002a94a9b4f3d96246f668a0ae15ec9be89bfde0aadb7cf5d7a399ef5e"
+    },
+    "linear.placebo_01": {
+      "marginal": "c0f9e3a4121b1f4804872b4b1fae6a65b435a7454af5b45def6296890bbed7c9"
+    },
+    "linear.placebo_02": {
+      "marginal": "091a9255e1d5295275e9e16613e44ffc8dc3d032a5e959cd2bbb76d198293657"
+    },
+    "linear.placebo_03": {
+      "marginal": "d9af524f54838bfac555279b4074bc1098f3f90665130dc59fa71ccbb735f3af"
+    },
+    "linear.placebo_04": {
+      "marginal": "9fcddd666ff76bd28408d9dcfef2844974254bafa7be9ce6768f118068f93a06"
+    },
+    "linear.placebo_05": {
+      "marginal": "d7aa154c16fdb1eccd93e1179dc78af6b37d1c68372c7442d6c14a25aaa9ddc7"
+    },
+    "linear.placebo_06": {
+      "marginal": "dbeb6600bfba6b73fad96f2205388d1c2307eef5045f8f5b461e97fa9e9098a2"
+    },
+    "linear.placebo_07": {
+      "marginal": "a051a0691f363b1df847298ef16a0371c426a28cf17ab8dba4782af343f3a02a"
+    },
+    "linear.placebo_08": {
+      "marginal": "2fe7b1107ba11e2425dd61d2b1fd285c0ee056b512cf8525580b149b6211e3c2"
+    },
+    "linear.placebo_09": {
+      "marginal": "2ec4d88a1fb284c01ac40ecc1811804895902eb4d49223590424b2441adff3de"
+    },
+    "linear.placebo_10": {
+      "marginal": "c4bffc81c5a25eb4474753cadedad611b12e471e9785a72dc7e6debde4c5f64c"
+    },
+    "linear.placebo_11": {
+      "marginal": "c841b28db8c4c0f8427041b27db9d48c2abc7f6aabff4bd92c508005366c1dbf"
+    },
+    "linear.placebo_12": {
+      "marginal": "5f34fd8d0346c896f961c84b5ac54adccded755e0cc56909770c69c4ca0063dd"
+    },
+    "linear.placebo_13": {
+      "marginal": "45bc53a88a3ca7b520378cfbf931d1b1ea70481a4abd14c8f27a8d812dd5c895"
+    },
+    "linear.placebo_14": {
+      "marginal": "c8dd71b441fb8885a9e9bd7dd6faa8b2818d18f55c04eef58a34c39956287c3b"
+    },
+    "linear.placebo_15": {
+      "marginal": "c083a9bab4666e6f4134b8bb2cd3c814261358cf61c2336528c914a29218e07d"
+    },
+    "linear.placebo_16": {
+      "marginal": "72eea6adb1cc9d9dc1c50ad8e5ecc711cb9d777fe2fe3738e8a8582953d72628"
+    },
+    "linear.placebo_17": {
+      "marginal": "29e4b55768d6960f12857d20ce73b3dedcbd3374a2a8f7df646309465404eb94"
+    },
+    "linear.placebo_18": {
+      "marginal": "e0b2553c3c134badc27c1a5270d7fc950a60bd48085fa59f472e1af4bffad4eb"
+    },
+    "linear.placebo_19": {
+      "marginal": "2361b4aac1e6b3eb9f0d1285300744e8f13a36eda417ed2117b23f7050342621"
+    },
+    "linear.placebo_20": {
+      "marginal": "73b8a0e17fbe6cc9b8372607e54ce951ef5edc21da3ee7873a77d65467a313a4"
+    },
+    "linear.placebo_21": {
+      "marginal": "be6cda4204de27077e11963cad4509d85723b99fe35b2cd10b088c8ff31f3999"
+    },
+    "linear.placebo_22": {
+      "marginal": "07d5c9097cff83d9a35cd6e1cb3b9a84be79e32bffc2e8630f9b611e5fedfcb0"
+    },
+    "linear.placebo_23": {
+      "marginal": "3672bc52aa70ba770dd5dd08bfcacadd69d3c826d52c47ccb268b424c9c0edf5"
+    },
+    "linear.placebo_24": {
+      "marginal": "7c679636fcfa53576f37fee903010ce535315688d771648843ae18385f16ee64"
+    },
+    "linear.placebo_25": {
+      "marginal": "6e140c0ac3c8600202c8703b220827bd6448413b72fd80831c680af053d24c91"
+    },
+    "linear.placebo_26": {
+      "marginal": "e7c90ae6f3a6b4bed2a14e10a0b5199810b7a9a577b4cd11661fea28b8ee90f3"
+    },
+    "linear.placebo_27": {
+      "marginal": "df49859fa8f932aa80bb21b4a65cc5b71f7310fb2b38a1c67477ddae821bb252"
+    },
+    "linear.placebo_28": {
+      "marginal": "93f854eb337dc99d7242a19d5daffde042bc340e90ee0882b1786e5be436ff01"
+    },
+    "linear.placebo_29": {
+      "marginal": "1ce154f44438b509e65a636479309fc4cc997813034038aa089ae68316ec7f37"
+    },
+    "linear.placebo_30": {
+      "marginal": "2cecac04437cfcd4ae1c3a5af84e7b278c61ecae8995279f949ae66dfedddde2"
+    },
+    "linear.placebo_31": {
+      "marginal": "1284f44a4ce7336b4af36aefd81048e025e64831845edc32c1c8c6930298b235"
+    },
+    "linear.placebo_32": {
+      "marginal": "4135c639e20bfd922949d9204ab9119f7b94048fb6dad9a5df40f0b315003732"
+    },
+    "linear.placebo_33": {
+      "marginal": "0f74c3caf2d1692ca5a16d8c6e27c4bf8ffdaff0df4ce9739ab0221c185dba6e"
+    },
+    "linear.placebo_34": {
+      "marginal": "b800c28616a3ab8ed44f68515eba2f89b18b4a5b8d5a67b1e00c331926dac724"
+    },
+    "linear.placebo_35": {
+      "marginal": "7a2d0b0ab1b4b069f3c5d21a6e2ed0e03cd87b002cccad712a766a6d8d3d3773"
+    },
+    "linear.placebo_36": {
+      "marginal": "1a51e557d23cb08999b97b8da3238bc3bb94f5d78c841eee98c730666ad10c47"
+    },
+    "linear.placebo_37": {
+      "marginal": "79c0947b4799c5fba2182f133e931c1d57d9d7487961b00cba2b2f5f7fb905d1"
+    },
+    "linear.placebo_38": {
+      "marginal": "987634fbc974b2f0fa103b36bb720ff9610c05096355c60d37cfb231aefc7e63"
+    },
+    "linear.placebo_39": {
+      "marginal": "05c94316c6d7fec2efe786569b5e86e1e46ff46856ac12effb70a934f98839a1"
+    },
+    "linear.placebo_40": {
+      "marginal": "6471546bc619a85b0e437623ad68144498f83242f49fc6dc73f259e9cbdd0993"
+    },
+    "linear.placebo_41": {
+      "marginal": "e004a1f3fb10b13ed949f1d6ff7e2a2b4897e7875dcce725cdde3dfa4d202576"
+    },
+    "linear.placebo_42": {
+      "marginal": "2b57622d91015ed6042a3eb666f5e0c45c7c836b171e4516603d12c2cc8d5b04"
+    },
+    "linear.placebo_43": {
+      "marginal": "f7de8eee209e104611b51d741f25dd0963d5a74e7182f9eed2541185a3768259"
+    },
+    "linear.placebo_44": {
+      "marginal": "4858656e9358097ef456136eb99262ae5cdc66b922b6537fd58d38c81da47c5c"
+    },
+    "linear.placebo_45": {
+      "marginal": "91b65f1831f8c216af6610ca82e93054ca709681819589ef3873dcc58f6aa62d"
+    },
+    "linear.placebo_46": {
+      "marginal": "420216a63f5bb0970b70b4d500835902abd00ea0d5d8e3e80bda693b091689ad"
+    },
+    "linear.placebo_47": {
+      "marginal": "b02ab3c89c57a449dac017ef4368dd325473674bbf807fc287d9436a0c3117a5"
+    },
+    "linear.placebo_48": {
+      "marginal": "82e51f2c75cecf8e322a954356db463bb7d9758e14862e8ea7a833a96b5cf562"
+    },
+    "linear.zeta": {
+      "marginal": "5f4fd661bdd3da498b50227d785561eb5add908887cbba13cd51d55395cb7403"
+    },
+    "transfer.earlier_selected": {
+      "marginal": "3abd31f36df57915121ef2f85c12a3ae10b1b733ee6eef5e6dff03d232caabdc"
+    },
+    "transfer.ordinary": {
+      "marginal": "d2ff0c9e9ea7abd3df10afff4e4e357ea922be82bd21da56f2c4c2c13d3980b3"
+    },
+    "transfer.zeta": {
+      "marginal": "f016431e5b29c1095cc347c7cff063171494079d3e0b93d93c09a73a4c8167b9"
+    }
+  },
+  "probability_rows": 6374
+}

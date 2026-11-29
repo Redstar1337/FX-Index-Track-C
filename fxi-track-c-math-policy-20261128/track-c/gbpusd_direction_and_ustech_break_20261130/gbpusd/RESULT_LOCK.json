@@ -1,0 +1,37 @@
+{
+  "utc": "2026-11-29T20:34:11.325962+00:00",
+  "files": {
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\CLOCK_MARKS.parquet": "9bf864ddb8dafe43de1df3e90ac2cd56e77f9f97d3e1819b80198cf0a0fd2682",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\BOOK_LEDGER.parquet": "5ca851b1ce7e6db710bb37e1c03dad3e4e3c496c60622de0922c63429308c210",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\ATTEMPTS.parquet": "fb2eed26a401a8093f6073196c33b266562ceeb72c88b1eb9c615a82fa24e58c",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\DAILY_BOOKS.csv": "383a21e50741b6477ec6c66f57975ffc91493009e719e0d7978dc47efe032aea",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\SAME_CLOCK.parquet": "7bd277d6f5b0f5ed89e5f5a191655b37fba8a04c6c8a80a30c8b3ca9ab1c6021",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\DAILY_CONTRASTS.csv": "26fd096d96c4883fd965c707901c844d916c929ffb7418da9ed935d95bbc0f30",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\UNIDENTIFIED.csv": "4dff2ce14ecfdd481fcbb6947d598ba7081f1169f42c78a86416bfd9b1676759",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\CONTRASTS.csv": "9c828c4246961bfab50f08cba37198f90d7f80c4617fa1dc810242c4aa5254d0",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\BOOK_SUMMARY.csv": "f295aa7bc7e801bca5fc4f04526d0203dfadf420d4b0bc04a8ff174d6632e4f2",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\SAME_CLOCK_SUMMARY.csv": "db3ce232a802285589ce20535470d90de6f2f83cc50dc86589b108f4e02dd962",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\CALL_LOCK.json": "db84300ef13752b507bc4ba7b36faefb439556d67a3c9ecdfcef9756a492e44b",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\DESIGN_LOCK.json": "9a3cab29769fe5043ed6b77d1e69dd0c7935c44ee3e9040dce877706a539e1a7",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\QUOTE_SOURCE.json": "ae311abcee247e259d7df1cbbc437a03d3b9db2c67cf55bd045796daedfc154c",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\REPORT.md": "69e11beaab0fcff43b52e3f915ec0b8ca252c0012c9a23cee1d82403c725f09c"
+  },
+  "disposition": "STOP",
+  "inference": {
+    "method": "28 calendar-day Rademacher max-absolute studentized family",
+    "repetitions": 8192,
+    "seed": 291129,
+    "anchor": "2018-01-01",
+    "padded_through": "2021-12-31",
+    "block_columns": 53,
+    "critical_value": 2.296380595908541
+  },
+  "pre_outcome_call_lock_sha256": "db84300ef13752b507bc4ba7b36faefb439556d67a3c9ecdfcef9756a492e44b",
+  "scheduled_sessions": 1023,
+  "original_development_clocks": 480810,
+  "gated_union_clocks": 108086,
+  "quote_endpoint_support": 107998,
+  "score_from": "2018-01-01",
+  "score_through": "2021-12-20",
+  "post_2021_price_rows_decoded": 0
+}

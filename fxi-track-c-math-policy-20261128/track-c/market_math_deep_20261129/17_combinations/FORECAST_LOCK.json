@@ -1,0 +1,25 @@
+{
+  "files": {
+    "FIT_REGISTRATION.json": "c644dcdf74f0594b9dd452f44982851d1d0ef28e0205489fb514e805a0f66672",
+    "MODELS.joblib": "31cc4896f47d5f3a8532e66f4f6d1dc29833a452e47c2ee74ccaf5f33f7595c8",
+    "FIRST_STAGE_CUTOFFS.csv": "00ee47d8cc94b46a8cc91330f14fc4e97c4357f842bc2bf1b360619ae4a7c17b",
+    "REHEARSAL.json": "648a3ef74b00fe175c1a9b8f6378313fad4b6e0e2bb309268cdf9bcd05212637",
+    "SOURCE_EURUSD.json": "82aaa3f0b4927481d12d25e5a2486ab713476f957715b9a14d56f8d034f91073",
+    "SOURCE_GBPUSD.json": "177191cafe5838e43c4b6858368764ac286b2fe70dc7f21d8db63c13cd06d2ef",
+    "SOURCE_USA500.json": "7b3b8db21d296f27effb6d323b5adc445aa74206df2ac486aa8dd4ee6eb32768",
+    "SOURCE_USTech.json": "a78f230f0280b68b25800a880c6b2e2e01b849860f05f8ca714610da0353f635",
+    "OOF_stocked.parquet": "e3a069ad736c641d299db754694e14080f09fd1eff9811efdc4c6fc78d0afca2",
+    "OOF_held.parquet": "e184317c84c60a334c47499ee0408ba21d9ae4c9eb83a9f620b056cfd6a1c1f7",
+    "CALLS_EURUSD_stocked.parquet": "23c3244d3e53fa4318a76a406d8c9366a10a8dcbefe03c494ec88854e121dbe5",
+    "CALLS_GBPUSD_stocked.parquet": "494ff0232940163465ca5acdca8e3e2518197339f468f4e3b443f296f4586b32",
+    "CALLS_USA500_stocked.parquet": "54c9092e3ecbba81029a7530b087e3b6ac01744dbc7c85af0a42b1dd50861170",
+    "CALLS_USTech_stocked.parquet": "6e2b6d580895fcfc992bb75341c659fca0863833c759ac107fb88d36fe2586d7",
+    "CALLS_EURUSD_held.parquet": "7684b6107c8c2d1b6c35eabb248dfe5ec3fbbb7fde5c35bedc067396ab728ff9",
+    "CALLS_GBPUSD_held.parquet": "3827100f3be91bf12c8d2733686a505da7a6c4c6bf312bc67d0c4f706da4af17",
+    "CALLS_USA500_held.parquet": "0d44b308787308a6320f9eaf516aac4317c6f51b640256601accc9b55e52f9e5",
+    "CALLS_USTech_held.parquet": "0d229bd03848314188b8eb2e4029021c11ceaf552ce294e0146e47ea695f7d7f"
+  },
+  "new_forward_outcome_joins": 0,
+  "independent_2017_temperature_and_selection": true,
+  "utc": "2026-11-29T11:58:50.463059+00:00"
+}

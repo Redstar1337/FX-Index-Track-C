@@ -1,0 +1,17 @@
+market,frame,case,pid,actually_issued,status,route,entry,initial_stop,net_bps,net_r,ordinary025_definite,clean025_definite
+EURUSD,5,first_qualified,50552551,False,1,break,1.22451,1.22571,-10.8003282945839,-1.10209249999999,False,False
+EURUSD,5,first_qualified_structural_instruction,50559970,True,1,fade,1.23514,1.2355,-1.48579918066107,-0.509769444444724,False,False
+EURUSD,15,first_qualified,50552551,False,1,break,1.22451,1.22602,-12.4337163436809,-1.0082920529801,True,False
+EURUSD,15,first_qualified_structural_instruction,50556391,True,1,fade,1.22473,1.22381,-7.69501849387247,-1.02438260869542,False,False
+GBPUSD,5,first_qualified,50552781,False,1,break,1.38716,1.38822,-13.0395880792415,-1.70641462264147,False,False
+GBPUSD,5,first_qualified_structural_instruction,50565310,True,0,retest,,,0,,False,False
+GBPUSD,15,first_qualified,50552791,False,1,break,1.38716,1.38831,-13.0395880792415,-1.57286913043455,False,False
+GBPUSD,15,first_qualified_structural_instruction,50562211,True,1,break,1.42489,1.42777,-18.0548007214587,-0.893267534722201,False,False
+USA500,5,first_qualified,50785060,False,1,break,2671.475,2667.9755,-15.8863549162916,-1.21274467781115,False,False
+USA500,5,first_qualified_structural_instruction,50785141,True,0,retest,,,0,,False,False
+USA500,15,first_qualified,50785080,False,1,break,2671.7245,2667.9755,-16.8187251342715,-1.19858628967729,False,False
+USA500,15,first_qualified_structural_instruction,50787900,True,1,fade,2662.2745,2665.4255,-14.0669190949309,-1.18851158362406,False,False
+USTech,5,first_qualified,50496950,True,0,retest,,,0,,False,False
+USTech,5,first_qualified_structural_instruction,50496950,True,0,retest,,,0,,False,False
+USTech,15,first_qualified,50496960,True,0,retest,,,0,,False,False
+USTech,15,first_qualified_structural_instruction,50496960,True,0,retest,,,0,,False,False

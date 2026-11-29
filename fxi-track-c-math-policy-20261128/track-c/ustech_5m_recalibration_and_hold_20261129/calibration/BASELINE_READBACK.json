@@ -1,0 +1,15 @@
+{
+  "annual_original_level_rows": 12,
+  "day_gain_rows": 12528,
+  "absolute_tolerance": 5e-14,
+  "max_level_abs_differences": {
+    "brier_resolved": 8.326672684688674e-17,
+    "logloss_resolved": 1.1102230246251565e-16,
+    "eligible_clocks": 0.0,
+    "resolved_clocks": 0.0,
+    "ambiguous_clocks": 0.0,
+    "eligible_dates": 0.0,
+    "resolved_dates": 0.0
+  },
+  "max_original_day_gain_abs_difference": 0.0
+}

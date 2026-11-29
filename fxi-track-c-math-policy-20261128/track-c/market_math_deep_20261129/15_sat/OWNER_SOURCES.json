@@ -1,0 +1,31 @@
+{
+  "report_file": {
+    "path": "C:/Users/Ahmed/Downloads/RESEARCH_REPORT.pdf",
+    "verified_bytes": 96442,
+    "sha256": "2ad594b635f285ed231aeaee779487f7b652f3be1c13c5262d4e498872a987b2"
+  },
+  "complete_archive": {
+    "path": "C:/Users/Ahmed/Downloads/SAT_Research_Complete_Archive_2026-11-28.zip",
+    "verified_bytes": 20813115,
+    "sha256": "552821cec611dda5a2340cd6c39988c5c9b760891e1a34efe38931fc78ec7370"
+  },
+  "verified_selected_members": {
+    "RESEARCH_REPORT.md": {
+      "sha256": "3ad8a660e6ab38e795464be59d2e5a3d8d1979712d7e4303630860ec31893a83",
+      "bytes": 30919
+    },
+    "ORIGINAL_READMES/15_01_README.md": {
+      "sha256": "440daea5f63c7cf62225bc695db7a285076e9bada99456ef7901b1d8c3988f98",
+      "bytes": 6281
+    },
+    "ORIGINAL_READMES/16_01_README.md": {
+      "sha256": "410ef3260fe0ae2daed26f524fda8e1f849a3c05f656b4354a6e4f02b2dac56f",
+      "bytes": 6348
+    },
+    "ORIGINAL_READMES/18_01_README.md": {
+      "sha256": "f8689cc298a72026b0f851b60597ac6406df128599fb845c6ac7f369df75cfeb",
+      "bytes": 5210
+    }
+  },
+  "prior_verified_zips": 18
+}

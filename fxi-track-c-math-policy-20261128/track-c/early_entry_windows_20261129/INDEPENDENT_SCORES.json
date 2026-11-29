@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "two_new_books_orders": 1340,
+  "original_daily_books": 4,
+  "economic_intervals": 12,
+  "probability_intervals": 8,
+  "missing_label_sided_rows": 26377,
+  "critical_economic": 2.5227623304150715,
+  "critical_probability": 2.456966968686785
+}

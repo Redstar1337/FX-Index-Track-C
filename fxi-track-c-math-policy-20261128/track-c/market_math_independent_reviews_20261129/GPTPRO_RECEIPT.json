@@ -1,0 +1,28 @@
+{
+  "model": "gpt-6-astra",
+  "intelligence": "pro",
+  "workspace": "fxi-track-c-20-independent-20261129",
+  "conversation_url": "https://chatgpt.com/c/6b0c26c0-a944-83ed-85df-bc194d12a8e6",
+  "completed_utc": "2026-11-29T13:31:30.574Z",
+  "sent_utc": "2026-11-29T13:21:26.890Z",
+  "status": "completed",
+  "proof_before_send": "[bridge] proved selected immediately before send: gpt-6-astra -> 6 Pro / GPT-6 / Pro",
+  "two_attachments_verified": true,
+  "zip_sha256": "45c6ae31d02b4510d2237fe67f423db844d85e90554b956dd9aee416a10e6e3d",
+  "sidecar_sha256": "ebad45701b6ff8264e07fd33ca8ab8aa7ac5050b12eed19d77999aa23ab24a19",
+  "common_brief_sha256": "ff46b93d0bf0b099b4b35b30a80ac6f7783472df645692b28c952010f81d8d94",
+  "submission_fingerprint": "bc5109ec3f4260797236de687c13db5ab0ccb2d7ee637925c951ab86c458ed72",
+  "answer_file": "GPTPRO_INDEPENDENT.aria.txt",
+  "answer_bytes": 15925,
+  "answer_sha256": "ef63aa7deaf9b0443f5e5602c4d38217d54091cd519c71c5161a14820e77c3fd",
+  "capture_format": "assistant_accessibility_tree",
+  "capture_binding": {
+    "answer_sha256": "ef63aa7deaf9b0443f5e5602c4d38217d54091cd519c71c5161a14820e77c3fd",
+    "capture_format": "assistant_accessibility_tree",
+    "conversation_url": "https://chatgpt.com/c/6b0c26c0-a944-83ed-85df-bc194d12a8e6",
+    "main_aria_sha256": "c7266e77126b998196f73e5878ead7a0e7cfed35b7940dcea0e0972ba7bd22cb",
+    "new_role_count": 2,
+    "prior_role_count": 0
+  },
+  "completion_evidence_sha256": "c7266e77126b998196f73e5878ead7a0e7cfed35b7940dcea0e0972ba7bd22cb"
+}

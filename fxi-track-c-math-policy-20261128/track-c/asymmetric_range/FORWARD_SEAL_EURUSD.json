@@ -1,0 +1,7 @@
+{
+  "file": "FORWARD_EURUSD.parquet",
+  "sha256": "b6f9f2c292385b829954d0d8ae73072f7d69a8348b7ce6be98860ba29dd6b912",
+  "max_maturity_ms": 1640002620000,
+  "outcomes": 4144,
+  "data_code": "ee82eff532743d31599449a9668e67589dca74813d7cf7f41b7599ab388e80fd"
+}

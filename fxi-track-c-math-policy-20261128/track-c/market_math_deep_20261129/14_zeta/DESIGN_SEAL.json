@@ -1,0 +1,11 @@
+{
+  "files": {
+    "ANALYTIC_VERIFICATION.json": "8f6084b4b232258abe809afdb9d27651e20580f2454282380078f2b45f40d966",
+    "CURVES.npz": "471b6a614f038b63b92f942ba075c2eba5c53719a6ce022281996ef239ee92be",
+    "PROTOCOL.md": "268c2c42c1ff89a2be21309ef53686b4c403faf3e1a306e7bb316de2b7f34d30",
+    "SOURCE_PINS.json": "6bf45e374be7a71ad43eef348f2ed3fcf4c39bb4dbaa2f478a9920e3abd98c06",
+    "zeta_inputs.py": "86a21ba43d9719e073476c7d9b9e8c28bcb7d97c702d144cd12133adba809c28"
+  },
+  "forward_labels": 0,
+  "utc": "2026-11-29T11:53:55.274828+00:00"
+}

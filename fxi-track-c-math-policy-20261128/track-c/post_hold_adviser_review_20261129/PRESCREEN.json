@@ -1,0 +1,11 @@
+{
+  "utc": "2026-11-29T18:41:58.970944+00:00",
+  "files": {
+    "COMMON_BRIEF.md": "ee4c27e9d34bc222cdfe6d2079173c2501de38822d581e1cc97dd10b33180e62",
+    "PACKAGE.json": "f83574cd7ac4616b441d2b424599827edbcb010907fde6606459aa79fcec04b1",
+    "TRACK_C_BEFORE.md": "758c07b260d983867e0e4ffbda787aabe2b53f37a1688e81b0cb595b718f81ab",
+    "capture.py": "1cfd7c8a14ebf2fe3c302154a6e8c7e19ed8dbd6878dda72249e394e0bb94a8c"
+  },
+  "review_bodies_received": 0,
+  "new_market_runs": 0
+}

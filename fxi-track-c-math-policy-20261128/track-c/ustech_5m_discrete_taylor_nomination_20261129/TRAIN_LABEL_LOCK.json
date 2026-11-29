@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-29T17:22:21.260651+00:00",
+  "files": {
+    "labels.py": "534373e58e3b9db86639119fa6eb81ae81deafff679980c79220f85e6defff48",
+    "TRAIN_LABELS.parquet": "d5dcfd6e47b9a8044a680915815e0fd03411d599c8338aa6c1754ba4f5040156",
+    "PREFIX_LOCK.json": "2df2abd090b4c3eb0745d1fd3e566caab24c11c73fbe2dece0bd3af73561f66c",
+    "METHOD_LOCK.json": "f7b4f9a68ac52428897345757ca072a8dcadcc7a858d49963024062982053f7c"
+  },
+  "dates": [
+    "2013-01-02",
+    "2016-12-30"
+  ],
+  "resolved": 57874,
+  "scheduled": 69935,
+  "raw_date_sources_match": true,
+  "integer_threshold_divisor": 400,
+  "constructed_cases": 8
+}

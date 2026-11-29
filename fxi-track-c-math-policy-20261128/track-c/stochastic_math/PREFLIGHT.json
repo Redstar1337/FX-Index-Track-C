@@ -1,0 +1,56 @@
+{
+  "utc": "2026-11-28T19:15:33.263954+00:00",
+  "cells": {
+    "EURUSD_5": {
+      "forecastable": 3958,
+      "first_decision_ms": 1514977200000,
+      "pre_2018_rehearsal": 997,
+      "spacing95": 3919
+    },
+    "EURUSD_15": {
+      "forecastable": 3958,
+      "first_decision_ms": 1514977200000,
+      "pre_2018_rehearsal": 997,
+      "spacing95": 3938
+    },
+    "GBPUSD_5": {
+      "forecastable": 3788,
+      "first_decision_ms": 1514977200000,
+      "pre_2018_rehearsal": 904,
+      "spacing95": 3765
+    },
+    "GBPUSD_15": {
+      "forecastable": 3788,
+      "first_decision_ms": 1514977200000,
+      "pre_2018_rehearsal": 904,
+      "spacing95": 3771
+    },
+    "USA500_5": {
+      "forecastable": 3014,
+      "first_decision_ms": 1516124700000,
+      "pre_2018_rehearsal": 315,
+      "spacing95": 2943
+    },
+    "USA500_15": {
+      "forecastable": 3014,
+      "first_decision_ms": 1516124700000,
+      "pre_2018_rehearsal": 315,
+      "spacing95": 2795
+    },
+    "USTech_5": {
+      "forecastable": 3879,
+      "first_decision_ms": 1514915100000,
+      "pre_2018_rehearsal": 945,
+      "spacing95": 3840
+    },
+    "USTech_15": {
+      "forecastable": 3879,
+      "first_decision_ms": 1514915100000,
+      "pre_2018_rehearsal": 945,
+      "spacing95": 3809
+    }
+  },
+  "example_market": "GBPUSD",
+  "example_decision_ms": 1514977200000,
+  "forecast_sha256": "1d430679255278a2ff593f6063c46afc66fb885921291ff6ec85acc8ab15ee28"
+}

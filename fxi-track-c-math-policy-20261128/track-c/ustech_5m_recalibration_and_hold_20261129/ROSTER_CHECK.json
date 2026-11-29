@@ -1,0 +1,68 @@
+{
+  "utc": "2026-11-29T18:02:34.997996+00:00",
+  "design_lock_sha256": "b045ed027dbb68a876d3070effba44172a458c7f71d5c431545eb0b4d7a56bed",
+  "source_sha256": {
+    "PREFIX.parquet": "fec21ef367466ba03ecac20c6b20ce5ff192c52babf0fd1cbe2d00b33915b409",
+    "FORECASTS.parquet": "9ee9c0affe7fea0b4ea7b7c36bee8c6cbd01c8c603ea8c67c73786864cb1207b"
+  },
+  "script_sha256": "d47a28c371210b7ffd703bc0bca57c8f93896359eba34efac132d98156fb9e30",
+  "years": [
+    {
+      "year": 2018,
+      "role": "first earlier reference",
+      "scheduled_dates": 244,
+      "all_scheduled_clocks": 17324,
+      "all_issued_move_forecasts": 15754,
+      "dates_with_an_issued_forecast": 228,
+      "scheduled_both_horizons": 14396,
+      "common_eligible_nonzero_side": 13117,
+      "common_without_finite_volatility": 1320,
+      "original_taylor_common_flags": 6102,
+      "long_flags": 2752,
+      "short_flags": 3350
+    },
+    {
+      "year": 2019,
+      "role": "development evaluation",
+      "scheduled_dates": 245,
+      "all_scheduled_clocks": 17395,
+      "all_issued_move_forecasts": 16262,
+      "dates_with_an_issued_forecast": 230,
+      "scheduled_both_horizons": 14455,
+      "common_eligible_nonzero_side": 13514,
+      "common_without_finite_volatility": 1361,
+      "original_taylor_common_flags": 3569,
+      "long_flags": 1694,
+      "short_flags": 1875
+    },
+    {
+      "year": 2020,
+      "role": "development evaluation",
+      "scheduled_dates": 247,
+      "all_scheduled_clocks": 17537,
+      "all_issued_move_forecasts": 16002,
+      "dates_with_an_issued_forecast": 227,
+      "scheduled_both_horizons": 14573,
+      "common_eligible_nonzero_side": 13314,
+      "common_without_finite_volatility": 1361,
+      "original_taylor_common_flags": 6840,
+      "long_flags": 3128,
+      "short_flags": 3712
+    },
+    {
+      "year": 2021,
+      "role": "development evaluation",
+      "scheduled_dates": 239,
+      "all_scheduled_clocks": 16969,
+      "all_issued_move_forecasts": 16860,
+      "dates_with_an_issued_forecast": 239,
+      "scheduled_both_horizons": 14101,
+      "common_eligible_nonzero_side": 14016,
+      "common_without_finite_volatility": 1434,
+      "original_taylor_common_flags": 5016,
+      "long_flags": 2294,
+      "short_flags": 2722
+    }
+  ],
+  "outcome_columns_read": []
+}

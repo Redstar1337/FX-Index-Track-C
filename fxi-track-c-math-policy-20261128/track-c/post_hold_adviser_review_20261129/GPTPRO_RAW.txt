@@ -1,0 +1,74 @@
+    - heading "ChatGPT said:" [level=4]
+    - heading "Recommendation" [level=2]
+    - paragraph:
+      - strong: First, give the existing GBPUSD 3-minute directional forecast one bounded economic test. Stop extending the USTech Taylor/HMA route.
+      - text: This tests whether an already observed directional signal survives execution costs, without inventing another feature set or searching more holding periods.
+    - paragraph: Both attachments are readable, their supplied hashes match, and all 27 listed member hashes check out.
+    - heading "Why this changes my priorities" [level=3]
+    - paragraph:
+      - text: "The recalibration proposal did not earn advancement: its additive adverse Brier gain was"
+      - strong: +0.001855 [−0.000963, +0.004673]
+      - text: ", concentrated in 2020. The longer hold also failed. I checked its book improvement:"
+      - strong: 3.020 bp/session of cost savings minus 0.192 bp of lost gross movement equals +2.828 bp/session
+      - text: . Holding longer reduced turnover; it did not demonstrate better capture of sustained direction. (latest/REPORT.md, latest/audit/AUDIT.md, latest/calibration/ADVERSE_INTERVALS.csv.)
+    - paragraph:
+      - text: A distinct lead remains in
+      - strong: GBPUSD direction
+      - text: ", rather than either-direction movement. The pool trained without 3-minute inputs improved GBPUSD 3-minute Brier by"
+      - strong: 0.000602 against price-only
+      - text: ", with a simultaneous lower limit of"
+      - strong: "+0.000153"
+      - text: ", and also beat the seasonal prior. Annual gains were positive. Its economic value is explicitly untested. However, equal-sized training pools produced no reliable directional gains, so this does"
+      - strong: not
+      - text: establish a special advantage from transferring across timeframes. (agenda/16_transfer/REPORT.md.)
+    - paragraph: The closest failed predecessors are setup-free side selection and the stacked payoff models; they justify demanding an immediate cost test, rather than assuming a probability gain will pay. (agenda/01_setup_free/REPORT.md, agenda/17_combinations/REPORT.md.)
+    - 'heading "First experiment: can the frozen GBPUSD forecast pay?" [level=2]'
+    - list:
+      - listitem:
+        - paragraph:
+          - strong: "Information and clocks:"
+          - text: "Recover the frozen held-3-minute model and its original scheduled GBPUSD calls. Use only completed inputs available at each decision: price returns, range, spread and supported native momentum fields. Verify the archived probability means “up,” and verify its feature cutoff before pricing any trade."
+      - listitem:
+        - paragraph:
+          - strong: "One policy:"
+          - text: Choose long above 0.5 and short below 0.5; ties pass. Restrict participation to the highest-confidence decile using
+          - strong: one cutoff fixed from 2017 forecasts
+          - text: ", without trying alternative cutoffs. Enter at the next minute’s opening and exit exactly 30 minutes later, within the admitted session. This creates an executable markout; it must not silently inherit a differently timed midpoint label."
+      - listitem:
+        - paragraph:
+          - strong: "Target and period:"
+          - text: Primary outcome is
+          - strong: signed net return per scheduled session
+          - text: ", supported by return per trade, average winner/loser, adverse excursion and drawdown. Evaluate"
+          - strong: 2018 through 20 December 2021
+          - text: ", preserving its development status. This is an economic rejection test; a positive result alone would not establish detection of clean, sustained legs."
+      - listitem:
+        - paragraph:
+          - strong: "Strong controls:"
+          - text: Use the frozen ordinary price and seasonal forecasts, with the same earlier participation budget, execution rules and position capacity. Include cash. Compare same-clock signed markouts as well as the resulting books, so participation changes cannot masquerade as improved direction.
+      - listitem:
+        - paragraph:
+          - strong: "Execution and support:"
+          - text: Cross actual historical Bid/Ask, apply the inherited FX fee assumption and one fixed additional-cost stress. Permit one position at a time; retain blocked calls, zero-trade sessions and unavailable quotes. Do not treat the reported
+          - strong: 458,014 graded observations across 1,000 sessions
+          - text: as independent trades. Use paired calendar-block inference and disclose unresolved payoff sensitivity. (agenda/16_transfer/REPORT.md.)
+    - paragraph:
+      - strong: Advance only if
+      - text: stressed net expectancy exceeds cash and paired value exceeds the ordinary controls, with positive simultaneous lower bounds and no conclusion depending on unidentified payoffs.
+      - strong: Stop this frozen policy
+      - text: if costs consume the edge or ordinary controls explain it. No threshold, horizon or feature sweep follows a failure.
+    - paragraph: The earliest cheap kill is recovery and reconciliation of the saved calls, probability meaning, clocks and paired quotes. Those artifacts are reported to exist but are absent from this aggregate packet. This test needs new payoff calculations from existing sources, not a new predictive-model fit.
+    - heading "One runner-up" [level=2]
+    - paragraph:
+      - strong: "Audit historical availability of one genuine surprise input: US payroll first print minus consensus recorded before release, for EURUSD."
+      - text: This could test signed information remaining after the observable initial price response.
+    - paragraph:
+      - text: Scheduled FOMC expansion already succeeded, while simple continuation lost
+      - strong: 0.72 bp/event
+      - text: . Surprise values were outside that study, and the source map documents only sparse payroll witnesses. Stop before fitting unless first prints, prior consensus, receipt timing and adequate event support can be verified. (agenda/08_events/REPORT.md, historical/calendar/REPORT.md, agenda/SOURCE_MAP.md.)
+    - paragraph:
+      - text: The 25 bp touch, confirmed 10 bp terminal move and paid target-before-stop results remain separate. Keep
+      - strong: 2024 onward untouched
+      - text: . Cash-opening and Nasdaq-versus-S&P decomposition proposals overlap
+      - strong: Track B
+      - text: and should be coordinated there.

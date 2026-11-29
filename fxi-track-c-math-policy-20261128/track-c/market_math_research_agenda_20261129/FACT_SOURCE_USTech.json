@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+  "source_file": "H:\\FX-Index-Research\\data\\derived\\shopster\\cfd-paired-m1-development-20261122\\bars-NQ.parquet",
+  "range_source": "H:\\FX-Index-Research-evidence\\fxi-entry-clock-and-proxy-validation-20261127\\track-b\\supplement\\cash-range\\USTech\\CASH_RANGES.parquet",
+  "first_retained_minute": "2013-01-01 05:44:00+00:00",
+  "last_retained_minute": "2017-12-29 20:59:00+00:00",
+  "mean_and_extrema_checks": "passed",
+  "code_sha256": "db265a042a8f482149c34d73d5cf0a99fcad86d1252ec3679417bd621dc1c3d5"
+}

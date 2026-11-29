@@ -1,0 +1,65 @@
+{
+  "groups": {
+    "A": [],
+    "B": [
+      "AD",
+      "BC",
+      "BE",
+      "ADF",
+      "ACE"
+    ],
+    "C": [
+      "BE",
+      "AD",
+      "AE",
+      "ADE",
+      "CDF"
+    ],
+    "D": [
+      "AE",
+      "CF",
+      "EF",
+      "ADE",
+      "ADF"
+    ]
+  },
+  "eligibility": {
+    "pairs": 15,
+    "triples": 18
+  },
+  "fit_timing": {
+    "common_cell_stats_and_Taylor_seconds": 0.24560500000370666,
+    "incremental_joint_L1_seconds": 0.09736610000254586,
+    "final_rankings_and_random_draw_seconds": 0.0023842999944463372
+  },
+  "thresholds": {
+    "A": [
+      0.4812033575419817,
+      15339244361640675494
+    ],
+    "B": [
+      0.47938084303181666,
+      17657818667809911097
+    ],
+    "C": [
+      0.4780848642238024,
+      17994751161431448311
+    ],
+    "D": [
+      0.48045861190343886,
+      3639161465668125305
+    ]
+  },
+  "selection_session_weighted_flag_fraction": {
+    "A": 0.10005230013298344,
+    "B": 0.10004202497517892,
+    "C": 0.10001830032717965,
+    "D": 0.10002533666378136
+  },
+  "OOF_rows": 39514,
+  "OOF_sessions": 604,
+  "fit_resolved": 43172,
+  "fit_sessions": 671,
+  "sklearn": "1.8.0",
+  "lasso_eligible_zero_ties": []
+}

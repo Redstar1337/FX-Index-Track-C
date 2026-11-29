@@ -1,0 +1,12 @@
+{
+  "files": {
+    "FIT_LOCK.json": "eccf35597a700fdf0e448f777abc3fadbc08091998af993480641dd4d1c8c430",
+    "DUPLICATE_CLOCKS.csv": "33a74754ed6d8b228f31663f91a9004ec9f3bf3dbb76cc01d1bcd42ee0e6c191",
+    "CALLS_USTech.parquet": "9f2219c0f0f14d3f33a57b164faad85d70fbe14a0b367f324be8a1dd8ed74135",
+    "CALLS_EURUSD.parquet": "0ad089783bd7fb84780c00ba7e47947a82228769f3785cb7779420cb5863f7f0",
+    "ISSUE_REPAIR.json": "abe6d455a9cb631eca88e28578abfd174692d11e0d872723ea620a428c56df9a"
+  },
+  "forward_labels_joined": 0,
+  "maturity_year_max": 2021,
+  "utc": "2026-11-29T10:54:51.048306+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "existing_files": {
+    "INDEPENDENCE.json": "6c15903608decd8a5602a09523317809d24b0ac132f2dec61146e47a42855691",
+    "ATTRIBUTION_READBACK_DESIGN.md": "795117a7be54ff50906fb9d9afc657398893498c2c6d128fe893aae2978474cb",
+    "ATTRIBUTION_CONTROL_ADDENDUM.md": "eee5b879b15ed100e6521cbac2fd17b7f3ba869e81abc2d553f83dd02c8e38eb",
+    "FORECASTS.parquet": "89348acc990b908fa11c8da4c3b7ef92f1159131a4c6149c69881234230bd7bc",
+    "LABEL_BINDING.json": "47101e59cb55d5f5aeddc74df5703bdfa07fe43a3488ba77c0ade1ab0adcb263",
+    "PAIRED.csv": "a49f6d1dbf7c04173789276f7dba94ca7c5b56f82d3f39c069fd2ee0a479ec51",
+    "common.py": "1af515c95e5928b27d180d379ed783b7b7459aa829fcdc2bb31b14f512e15476",
+    "FORWARD_EURUSD.parquet": "d7d0078130c979cfea2f88e24f536b8644ebb39c78cc309107e16bd4ac28a71c",
+    "FORWARD_USTech.parquet": "ec028847210e092b29e13493f6624f20a0b41f9b7727c799acb69cf5bd167364"
+  },
+  "script_sha256": "8971ba44991c8d8c9f1d01f2c454bf1b35db4b3aa5c5d205af2445fec86146d7",
+  "intervals_sha256": "a2bfdb7bd918b029fff38fb0d2b24770bccb105005f289dea4a54247cbd4a645",
+  "levels_sha256": "7ac5d055f00d2047c1b3c51ac2cc372266936a211b638188293d5f31d5d2c8c3",
+  "family_comparisons": 80,
+  "forecast_views": 137604,
+  "fits": 0,
+  "orders": 0,
+  "new_labels": 0,
+  "possible_claim": "Post-study explanation of the existing scores only."
+}

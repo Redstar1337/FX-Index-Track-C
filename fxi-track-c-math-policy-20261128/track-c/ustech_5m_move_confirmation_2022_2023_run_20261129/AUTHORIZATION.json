@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-29T15:32:13.456174+00:00",
+  "files": {},
+  "owner": "Ahmed",
+  "reply": "Yes",
+  "answered_question": "Do you authorize opening 2022–23 for this one forecast-only test?",
+  "preregistration": "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\ustech_5m_move_confirmation_20261129\\PROTOCOL.md",
+  "design_sha256": "ea6f99b595f2f69a19912e57b0ea8ed834c51f8954c00ff54c66d8ddc06a39d3",
+  "predecessor_delivery_sha256": "06236f5bb8ddc5ebef6dfa2215c246f448b691c2532cba46cf51b10226cc3732",
+  "frozen_settings_sha256": "433a8e4a4b0366d207e20fdfe2fd3c1140168f2e5a05a3b484a1767f01a01038",
+  "scope": "USTech index CFD, 5m closes, 30m terminal absolute move at least 10 bp",
+  "first_date": "2022-01-01",
+  "last_date": "2023-12-31",
+  "unopened_from": "2024-01-01",
+  "other_markets_or_horizons": 0
+}

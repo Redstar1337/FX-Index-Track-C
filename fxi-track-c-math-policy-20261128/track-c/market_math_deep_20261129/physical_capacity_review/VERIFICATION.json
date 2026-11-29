@@ -1,0 +1,77 @@
+{
+  "independently_rebuilt": [
+    {
+      "market": "EURUSD",
+      "checked_paid_sides": 24529,
+      "baseline_and_budget_readback": [
+        {
+          "rounds": 40,
+          "gain": 0.003495426830678681
+        },
+        {
+          "rounds": 160,
+          "gain": -0.0004729504381324722
+        },
+        {
+          "rounds": 320,
+          "gain": -0.0010795560227692227
+        }
+      ]
+    },
+    {
+      "market": "GBPUSD",
+      "checked_paid_sides": 28057,
+      "baseline_and_budget_readback": [
+        {
+          "rounds": 40,
+          "gain": 0.002866029751244571
+        },
+        {
+          "rounds": 160,
+          "gain": -0.00027519034182253986
+        },
+        {
+          "rounds": 320,
+          "gain": -0.0007660871599446075
+        }
+      ]
+    },
+    {
+      "market": "USA500",
+      "checked_paid_sides": 1772,
+      "baseline_and_budget_readback": [
+        {
+          "rounds": 40,
+          "gain": 0.0012663494389322089
+        },
+        {
+          "rounds": 160,
+          "gain": -0.005232380905531082
+        },
+        {
+          "rounds": 320,
+          "gain": -0.009010901282200811
+        }
+      ]
+    },
+    {
+      "market": "USTech",
+      "checked_paid_sides": 7415,
+      "baseline_and_budget_readback": [
+        {
+          "rounds": 40,
+          "gain": 0.002726117462473744
+        },
+        {
+          "rounds": 160,
+          "gain": -0.001435210624594334
+        },
+        {
+          "rounds": 320,
+          "gain": -0.0012006047661233202
+        }
+      ]
+    }
+  ],
+  "forward_reserve_decoded": false
+}

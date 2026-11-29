@@ -1,0 +1,19 @@
+{
+  "file": "SUPPLEMENT_GBPUSD_5.npz",
+  "sha256": "795024a2cdb2533fc8677ec90d280e39e35905121838ecea87b518d37a330230",
+  "calibration_examples_by_slot": [
+    228,
+    228,
+    228,
+    233
+  ],
+  "full_calibration_share": 0.47723402781093394,
+  "slot_shares": [
+    0.49534803694862495,
+    0.48937706381665685,
+    0.47740668913298967,
+    0.478057478958696
+  ],
+  "additional_identified_first_crossing_train_rows": 0,
+  "inclusive_training_size": 1946
+}

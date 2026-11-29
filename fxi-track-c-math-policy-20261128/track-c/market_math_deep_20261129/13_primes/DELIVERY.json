@@ -1,0 +1,32 @@
+{
+  "files": {
+    "PROTOCOL.md": "0e99eabe1421923f9cf23d8feed1f583dc90cdd3b728134f5b6dc0df090e7398",
+    "PROTOCOL_INITIAL.md": "bd3948059b89b8e86fd00c98e320616ed9925bc5bc22bd562d5d27e86efe403f",
+    "build_primes.py": "20226702ed8f5d78c49dd3c491e15e4878f437f389cccd9d85c0914a5ee37529",
+    "fit_primes.py": "325b962d22e96f0af37fe6c022bdc505487158a4e4fea0557bb1c2e048ef9aae",
+    "score_primes.py": "5729cad4368a0e41eedd3c605784a9f15886edb703c529630e8d3eb23f77c274",
+    "verify_primes.py": "3924b73c36e540ab49c582ece02a17297ba742f44070e0316514d540ae9fe687",
+    "REGISTRATION.json": "2bee2713ddc3c0cea2a40ea6b02fcaeae1ac8e482166f6714e90b5efe395e9d8",
+    "FIT_REGISTRATION.json": "b7095dc0e5b70f0a845cc09c8d1a7b1c7b93edf32ee5295e68cd364a1ec7fe2e",
+    "FORECAST_LOCK.json": "cb34ff3fe51641047660f305ae08f7bc8431832701c66dc9e8bec4e695c9ad41",
+    "SCORE_LOCK.json": "7aad5484a7f3df13767db990c7291630cbca0de6dcfab2fc3d0e2cfc8f55f5d9",
+    "SEQUENCES.json": "011d819e866bc7806fdef83fe84773e27a1df20f79f9f6fcc5e632e539f24d0e",
+    "FIT_SUPPORT.csv": "b10b42ef6733ad6b1eea37e2fc8c14de714b60859b8a6b49bc3cfc9b76706eb0",
+    "SCORES.csv": "70ee219ebdb323eda9c71d9abdd8f911dfa929587201d7d00387d470c4a07ff9",
+    "PAIRED_LOG_LOSS.csv": "9a2b0bf1cef74d701257536f572636aa93f73c8a1e45a660f2c41a8ac33115ee",
+    "PLACEBO_SCORES.csv": "a8f5ce05a8a8f327aba1a4a733fc09dfeb9da05f8c57c59f0340378cfb38aab4",
+    "RANKS.csv": "28c02c6430ddb137f9f96183643445de7f47e67ea97fd29ecf0c9f3860b2bcc9",
+    "AGE_SUPPORT.csv": "db8edfc885d9c4ea54787807b7bac856309892eb7dc71712c758546bf0ec4fd7",
+    "ORIGIN_COVERAGE.csv": "0d5e6444bf04b5a8fb5549599c8897ae6af8c915e523b9d529daf95f508ba291",
+    "CROSS_ORIGIN_TIME.csv": "e506e48fb87ab956755162fb7665f75c4f0ce7aafb1824e0ee8ef756bf193049",
+    "RAW_TRACES.json": "a65a66b576b3400e3821f087608922e0bc19e9bc9612626a1fe82c7a7e1deac7",
+    "VERIFICATION.json": "364b3226db7963f500a513b3fa91a918ca8d6f408947a1265acaaf3e1cba7e8d",
+    "REPORT.md": "6968f14d888c680b83108c5545ae1a5e961d1ae2cc2430db79b9552624d3b220"
+  },
+  "experiment_id": 13,
+  "fitted_matched_placebos": 49,
+  "causal_origin_count": 2,
+  "tested_markets": 4,
+  "reserve_used": false,
+  "utc": "2026-11-29T11:39:40.112396+00:00"
+}

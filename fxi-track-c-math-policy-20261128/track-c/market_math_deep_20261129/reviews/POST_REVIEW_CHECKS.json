@@ -1,0 +1,37 @@
+{
+  "6": {
+    "original": "06_physical_probability",
+    "original_delivery_sha256": "9df4bb2a44ae0b9184dfcc4aa8b006df2063fd3cbdf9da53377685d81ac527b9",
+    "directory": "physical_capacity_review",
+    "delivery_sha256": "919dd2f485365cfceca58f37505fff4eb854a00d4a2bc6c590e9a18f1da63f09",
+    "direct_local_hashes": 35,
+    "report_sha256": "553a829505989388e654973a5f6a9921709ee3abe5512a81c9289d1e4194d8ac",
+    "design_sha256": "ae9d8787ac8527c7b5b9387e982cab0e0e3e1a116e3545f5deefbc7c38f084a4",
+    "parquet_with_interpreted_dates": 4,
+    "parquet_without_interpreted_dates": []
+  },
+  "8": {
+    "original": "08_events",
+    "original_delivery_sha256": "4ac0a1d7edc09d311b82a446f33267b822fac758cc2f8efd89ff5da8b4b444d6",
+    "directory": "event_calendar_review",
+    "delivery_sha256": "b7886e9ddae09c6c774059903575e058525e4ecf3ac0377fba1991237c5320b7",
+    "direct_local_hashes": 13,
+    "report_sha256": "86e0a10babcfca9176fecc2e610ab12f5fda310d4a306710809b21d7691aabf7",
+    "design_sha256": "157efe83867aef9f89d5c0a10092efae6a1ac6f4832d1e97dde3420dbb516979",
+    "parquet_with_interpreted_dates": 2,
+    "parquet_without_interpreted_dates": []
+  },
+  "17": {
+    "original": "17_combinations",
+    "original_delivery_sha256": "0c2e4cad1dc1324b9aa813dd453e8500b927f799ad27d090c72d2a6d9cc231e6",
+    "directory": "stack_solver_review",
+    "delivery_sha256": "2e5f7b2e8b71c4d94ef7f782e4200ef1bb6aade374fe9110bff2e791ab245c94",
+    "direct_local_hashes": 17,
+    "report_sha256": "58ffd96a202d26f6fdf453d36dded47ffd13cfc0a8fbf64dd356fe2438e6397b",
+    "design_sha256": "122b973e096ac4c3b8b13577dabfb4ac98e1942aa8da612e036c158537a92e15",
+    "parquet_with_interpreted_dates": 1,
+    "parquet_without_interpreted_dates": [
+      "TRAINING_KEYS.parquet"
+    ]
+  }
+}

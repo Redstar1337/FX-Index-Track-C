@@ -1,0 +1,7 @@
+# Track C decision before the results review
+
+I would park the rule that sends only the first alert in each high-probability run as a timing signal. It passed the provisional workload screen and the rule fired on 491 of 494 full sessions. It cut notifications from 23,863 to 1,271, or from 48.31 to 2.57 per session. Every selected forecast had an observed outcome. Of them, 872 ended at least 0.10% from the starting midpoint in 30 minutes. There were 399 false alerts.
+
+On the registered date- and time-matched comparison, the adverse estimate was −2.43 percentage points after adjusting for the simple time/volatility forecast. Its 95% four-week block interval ran from −4.79 to −0.06 points. The resolved and favorable upper limits were also just below zero. Matched comparison clocks were 7.4 minutes later on average. The result concerns the first alert in a run under this local comparison, and the endpoints give the test limited ability to distinguish nearby timings. It does not establish systematically bad timing at all USTech alerts.
+
+The additive probability forecast passed its earlier 2022–23 test. Its grouped first alerts earned no progression under today's rule. The simpler grouped reference and a cooldown-only reference remain descriptive. The fixed-grid 20.1% measures how often an earlier notification was active when a reference event window began. No independent test of trading profitability is present. [Primary timing estimates](TIMING_INTERVALS.csv) · [Independent readback](VERIFICATION.json)

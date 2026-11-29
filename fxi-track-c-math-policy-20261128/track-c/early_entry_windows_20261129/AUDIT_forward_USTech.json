@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "phase": "forward",
+  "market": "USTech",
+  "original_break_routes": 7565,
+  "reconstructed_native_sides": 198900,
+  "padded_prefixes": 32,
+  "raw_path_probes": 156,
+  "matched_daily_side_counts": 23400,
+  "independent_arbitrations": 198900,
+  "booked_selections_checked": 925,
+  "source_max": "2021-12-30T13:13:00+00:00"
+}

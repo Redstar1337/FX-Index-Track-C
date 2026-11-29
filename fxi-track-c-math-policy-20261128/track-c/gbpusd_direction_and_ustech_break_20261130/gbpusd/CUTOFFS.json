@@ -1,0 +1,92 @@
+{
+  "phase": "purged 2017",
+  "rule": "inclusive confidence, unsigned SplitMix64, and timestamp boundary",
+  "cutoffs": {
+    "hold_clock": {
+      "target": 10918,
+      "eligible": 109180,
+      "nonneutral": 109180,
+      "selected": 10918,
+      "cutoff": {
+        "confidence": 0.04659029841423035,
+        "hash": 9617319062746899281,
+        "t": 25110312,
+        "probability": 0.45340970158576965
+      },
+      "threshold_confidence_ties_in_eligible_2017": 1
+    },
+    "price": {
+      "target": 10918,
+      "eligible": 109180,
+      "nonneutral": 109180,
+      "selected": 10918,
+      "cutoff": {
+        "confidence": 0.06733718514442444,
+        "hash": 9380941491026782808,
+        "t": 25078095,
+        "probability": 0.43266281485557556
+      },
+      "threshold_confidence_ties_in_eligible_2017": 1
+    },
+    "seasonal": {
+      "target": 10918,
+      "eligible": 109180,
+      "nonneutral": 109180,
+      "selected": 10918,
+      "cutoff": {
+        "confidence": 0.02336263656616211,
+        "hash": 15392475744570887268,
+        "t": 25189161,
+        "probability": 0.4766373634338379
+      },
+      "threshold_confidence_ties_in_eligible_2017": 9320
+    }
+  },
+  "by_year": {
+    "2017": {
+      "scheduled": 117500,
+      "represented_sessions": 250,
+      "common_forecast": 109413,
+      "in_session_common": 109180,
+      "selected_hold_clock": 10918,
+      "selected_price": 10918,
+      "selected_seasonal": 10918
+    },
+    "2018": {
+      "scheduled": 120790,
+      "represented_sessions": 257,
+      "common_forecast": 112334,
+      "in_session_common": 112097,
+      "selected_hold_clock": 10203,
+      "selected_price": 11077,
+      "selected_seasonal": 11146
+    },
+    "2019": {
+      "scheduled": 120790,
+      "represented_sessions": 257,
+      "common_forecast": 118155,
+      "in_session_common": 117904,
+      "selected_hold_clock": 10431,
+      "selected_price": 11575,
+      "selected_seasonal": 11753
+    },
+    "2020": {
+      "scheduled": 121260,
+      "represented_sessions": 258,
+      "common_forecast": 114810,
+      "in_session_common": 114565,
+      "selected_hold_clock": 10736,
+      "selected_price": 14443,
+      "selected_seasonal": 11466
+    },
+    "2021": {
+      "scheduled": 117970,
+      "represented_sessions": 251,
+      "common_forecast": 113502,
+      "in_session_common": 113271,
+      "selected_hold_clock": 8413,
+      "selected_price": 8914,
+      "selected_seasonal": 11432
+    }
+  }
+}

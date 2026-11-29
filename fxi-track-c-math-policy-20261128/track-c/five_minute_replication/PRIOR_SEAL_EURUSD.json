@@ -1,0 +1,25 @@
+{
+  "files": {
+    "PRIOR_EURUSD_separate.parquet": "a5255b3c1ef54d14b44e666288ca2045d0983865c755682dec45d705e3b7df3d",
+    "PRIOR_EURUSD_nearby.parquet": "85a12bfbb2c7c28ece63fdd81fbef6399f1ce0b952fdf64e761a536c973f9d79",
+    "INPUT_EURUSD_separate.parquet": "7b2564c89d50b693cce06e09d336d04b3adca752a3b21718bc28d66383e4b444",
+    "INPUT_EURUSD_nearby.parquet": "ecf9650d0bf81703a3bc91b5f26d1b79c130fc888317dc6e5c35b4b537ccda04",
+    "COMPAT_EURUSD.json": "eb8957e90d28ff6985f3183ec14015fd9b370b8494c94ef8b5962c267b633eca",
+    "CALENDAR_EURUSD.csv": "7624a0e52f125843631088a5d7c54629f14cb21a6a6c3154a346854aa0494609"
+  },
+  "market": "EURUSD",
+  "data_code": "52ccfbce7809d079e8e39749045666821ce517714db568423962e352e2ed334b",
+  "rosters": {
+    "separate": {
+      "eligible": 5216,
+      "joint_2018_21": 3983
+    },
+    "nearby": {
+      "eligible": 5216,
+      "joint_2018_21": 3957
+    }
+  },
+  "latest_decoded_normalized_minute": "2021-12-23T10:28:00+00:00",
+  "archive": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+  "utc": "2026-11-28T19:38:05.300270+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "utc": "2026-11-29T20:33:41.196953+00:00",
+  "files": {
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\DESIGN_LOCK.json": "9a3cab29769fe5043ed6b77d1e69dd0c7935c44ee3e9040dce877706a539e1a7",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\PRE_OUTCOME_CALLS.parquet": "d32af41200ed2fa2f404bbc1e350330877e79fc71f0ade483c976fc95cdd5edf",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\CALENDAR.csv": "9242e7621c20d8758cef2db8d04ed288593edccdf4970f00fcd0d4dd7040f686",
+    "H:\\FX-Index-Research-evidence\\fxi-track-c-math-policy-20261128\\track-c\\gbpusd_direction_and_ustech_break_20261130\\gbpusd\\CUTOFFS.json": "4bae1506ca56696bf1bb15a13847db4bdb0ee0d4898a4053bcba2f4fd200a791"
+  },
+  "development_price_rows_opened": 0,
+  "new_outcomes_scored": 0,
+  "development_sessions": 1023,
+  "development_clocks": 480810,
+  "rehearsal_gating_clocks": 109180
+}

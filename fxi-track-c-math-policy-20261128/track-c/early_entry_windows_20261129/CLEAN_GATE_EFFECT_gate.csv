@@ -1,0 +1,5 @@
+market,frame,phase,full_independent,value_independent,same_independent_action,full_booked,value_booked,booked_shared,value_only_booked,full_only_booked,full_minus_value_only_per_session
+EURUSD,5,gate,141,164,141,26,26,23,3,3,-0.0177679566187353
+EURUSD,15,gate,48,52,48,19,22,19,3,0,0.0770943796945374
+USTech,5,gate,32,32,32,19,19,19,0,0,0
+USTech,15,gate,10,10,10,9,9,9,0,0,0

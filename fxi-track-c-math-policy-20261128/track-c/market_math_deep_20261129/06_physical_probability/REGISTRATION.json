@@ -1,0 +1,135 @@
+{
+  "files": {
+    "PROTOCOL.md": "9b14a7e185ebbb032beb0829e91e5fcb94ed48a851390590b1df21ae78d647cd",
+    "experiment.py": "e0eb3bf7ea08f499d949a3651a58565d4eee40fab29cf70df633ba6664e18078",
+    "market.py": "357b2691a63f73145a094b9f752f99eaa93be975c18c2eb1987e6b172778e265",
+    "physics.py": "67737b7fa9836c568f7d1397b769448b393c84874de1d069ae01a2b90ffc3496",
+    "score.py": "cba8de454221ad396f830ea485d5a62512d3bef559ed1fea72fb9f1d14c517c1",
+    "daily.py": "16ae4017cf4769dbed447a681fa6a0b35f2dd1f4f20ac4974313729b40a7450c",
+    "SOLVER_AUDIT.json": "b542a735c9494520d534be5009ceb30d243eb8238fdd195361a30e7f2cf4e9cb",
+    "../project_features.py": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+    "../native_sources.py": "35c74d12c90d581a7f45860a3ec62086f283acc15c682b00937a1cfd70252556",
+    "../BRIEF.md": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+    "../SOURCE_MAP.md": "1d7c638657eee22d47d0795e31ccf7f65b07e52031a9c36ded89c22328bf9eca",
+    "../../market_math_wave1_20261129/DELIVERY.json": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098"
+  },
+  "solver_verified": true,
+  "new_forward_targets_joined": 0,
+  "reserve_start": "2022-01-01",
+  "geometry": [
+    "side",
+    "t",
+    "left",
+    "progress",
+    "geometry",
+    "deadline",
+    "above",
+    "below",
+    "offset",
+    "all_cost",
+    "normalized_position",
+    "z_fav",
+    "z_bad",
+    "recent_variance",
+    "long_variance",
+    "flat_variance",
+    "clock_variance",
+    "shrunken_move"
+  ],
+  "rich": [
+    "side",
+    "t",
+    "left",
+    "progress",
+    "geometry",
+    "deadline",
+    "above",
+    "below",
+    "offset",
+    "all_cost",
+    "normalized_position",
+    "z_fav",
+    "z_bad",
+    "recent_variance",
+    "long_variance",
+    "flat_variance",
+    "clock_variance",
+    "shrunken_move",
+    "return15",
+    "return60",
+    "eff15",
+    "eff60",
+    "native_body",
+    "location",
+    "range_used",
+    "coverage",
+    "archive_macd",
+    "archive_macd_change",
+    "archive_rads_level",
+    "archive_rads_gap",
+    "archive_ema174_distance"
+  ],
+  "rounds": 40,
+  "tree": {
+    "objective": "multi:softprob",
+    "num_class": 3,
+    "tree_method": "hist",
+    "max_depth": 3,
+    "max_bin": 64,
+    "eta": 0.08,
+    "min_child_weight": 20,
+    "lambda": 4.0,
+    "nthread": 1,
+    "seed": 291129
+  },
+  "geometry_labels": [
+    "equal10",
+    "equal20",
+    "equal30",
+    "tight"
+  ],
+  "deadlines": [
+    15,
+    30,
+    60
+  ],
+  "comparisons": [
+    [
+      "direct_geometry",
+      "diff_flat"
+    ],
+    [
+      "direct_rich",
+      "direct_geometry"
+    ],
+    [
+      "diff_drift",
+      "diff_flat"
+    ],
+    [
+      "diff_time",
+      "diff_flat"
+    ],
+    [
+      "diff_mixture",
+      "diff_time"
+    ],
+    [
+      "diff_mixture",
+      "empirical"
+    ],
+    [
+      "residual_geometry",
+      "direct_geometry"
+    ],
+    [
+      "residual_rich",
+      "direct_rich"
+    ]
+  ],
+  "feature_archive_pin": "4178b9c2408a1f4bc276e5e28b00578a62640bac6b62e8cb8e598f80f51464de",
+  "threads": 1,
+  "numpy": "2.2.6",
+  "xgboost": "3.2.0",
+  "utc": "2026-11-29T11:15:49.520654+00:00"
+}

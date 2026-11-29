@@ -1,0 +1,320 @@
+{
+  "files": {
+    "PROTOCOL.md": "72fb92bf84bd85aea46f89247898866109e8054c06f34a37a82adb02ec0aa1f7",
+    "build_transfer.py": "cde8295a344eb9c70a1c054a0dd6add30b0c3d324e74312817742dab34e2e4f4"
+  },
+  "external_sources": {
+    "../BRIEF.md": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+    "../../market_math_wave1_20261129/DELIVERY.json": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098",
+    "../../market_math_wave1_20261129/rulers.py": "9847fb847583df0a96bb7473593e03e494b370ef3c7930be35b486ceca5fdd93",
+    "../../multi_market_ew/panel_market.py": "745b5fb1cb01bcf8e8c473a31a8fb339b3510fdf764f41e2936ecf984dc5adcb",
+    "../../multi_market_ew/bind_inputs.py": "3ae6078cbd17927a313472838e1003d6e64361adc2ea12ac1c47b35e4c5ff752",
+    "../../multi_market_ew/SOURCES.json": "204bf7247ccd48efe5fd638b3466efe5aae19dfe963943cf2edc1c09ee7b4fff",
+    "../../adr_leg_experiment_20261129_r2/DELIVERY.json": "8379540887602ae781b5cf6f91b8cde38d3843dc6ab1551f441d28035cb0f40a"
+  },
+  "feature_reconciliation_sha256": "1bc73308b113c7fdfa963b74238cf43e59af67a8c8e4e79d7bba5021296db5e4",
+  "feature_definition_sha256": "1675a0c14b132c4e5104fc6746b250780a7f8b27fe0289f55d62ce378fa94742",
+  "reused_common_definitions": {
+    "close_from_open_tr20": {
+      "available_at": "signal bar close",
+      "formula": "completed Bid body divided by TR20",
+      "group": "price",
+      "lookback": "current and prior 20 bars",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "TR20"
+    },
+    "contiguous_signal_bars": {
+      "available_at": "signal bar close",
+      "formula": "observed complete bars since latest wall-clock discontinuity",
+      "group": "price",
+      "lookback": "as of decision",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "UTC availability only",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "bar"
+    },
+    "ema174_distance": {
+      "available_at": "signal bar close",
+      "formula": "(close minus first-value-seeded EMA174) / TR20",
+      "group": "shopster_momentum",
+      "lookback": "174 contiguous bars",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "ratio"
+    },
+    "macd": {
+      "available_at": "signal bar close",
+      "formula": "first-value-seeded DEMA12\u2212DEMA24 divided by TR20",
+      "group": "shopster_momentum",
+      "lookback": "contiguous segment plus strict 21 bars",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "ratio"
+    },
+    "macd_change": {
+      "available_at": "signal bar close",
+      "formula": "difference in DEMA12\u2212DEMA24 divided by TR20",
+      "group": "shopster_momentum",
+      "lookback": "adjacent pair plus TR20",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "ratio"
+    },
+    "minutes_since_open": {
+      "available_at": "session open or current close",
+      "formula": "decision UTC minute minus known scheduled open",
+      "group": "day_range",
+      "lookback": "current session",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "declared analysis calendar with exact completed Bid",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "minute"
+    },
+    "minutes_until_close": {
+      "available_at": "session open or current close",
+      "formula": "known scheduled end minus decision UTC minute",
+      "group": "day_range",
+      "lookback": "current session",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "declared analysis calendar with exact completed Bid",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "minute"
+    },
+    "move_from_session_open": {
+      "available_at": "session open or current close",
+      "formula": "current close minus exact start-slot open / TR20",
+      "group": "day_range",
+      "lookback": "current session",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "declared analysis calendar with exact completed Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "TR20"
+    },
+    "opening_gap": {
+      "available_at": "session open or current close",
+      "formula": "opening Bid minus preceding supported session close / TR20",
+      "group": "day_range",
+      "lookback": "previous session",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "declared analysis calendar with exact completed Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "TR20"
+    },
+    "prior_clock_gap_minutes": {
+      "available_at": "signal bar close",
+      "formula": "elapsed minutes since previous complete bar less nominal bar length",
+      "group": "price",
+      "lookback": "one predecessor",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "UTC availability only",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "minute"
+    },
+    "prior_session_position_unclipped": {
+      "available_at": "session open or current close",
+      "formula": "(close\u2212prior low)/(prior high\u2212prior low); short 1\u2212q",
+      "group": "day_range",
+      "lookback": "previous completed supported session",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "declared analysis calendar with exact completed Bid",
+      "side": "directional pair",
+      "support": "finite operands and positive scale when divided",
+      "units": "ratio"
+    },
+    "rads_gap": {
+      "available_at": "signal bar close",
+      "formula": "(native masked K\u2212D)/100",
+      "group": "shopster_momentum",
+      "lookback": "26 contiguous bars with positive input ranges",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "ratio"
+    },
+    "rads_level": {
+      "available_at": "signal bar close",
+      "formula": "(native masked K\u221250)/100",
+      "group": "shopster_momentum",
+      "lookback": "23 contiguous bars with positive input ranges",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "ratio"
+    },
+    "range12_tr20": {
+      "available_at": "signal bar close",
+      "formula": "rolling high minus low divided by TR20",
+      "group": "price",
+      "lookback": "12 contiguous bars plus TR20",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "TR20"
+    },
+    "range24_tr20": {
+      "available_at": "signal bar close",
+      "formula": "rolling high minus low divided by TR20",
+      "group": "price",
+      "lookback": "24 contiguous bars plus TR20",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "TR20"
+    },
+    "range3_tr20": {
+      "available_at": "signal bar close",
+      "formula": "rolling high minus low divided by TR20",
+      "group": "price",
+      "lookback": "3 contiguous bars plus TR20",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "TR20"
+    },
+    "range_sofar_bps": {
+      "available_at": "session open or current close",
+      "formula": "witnessed session high minus low through T over current price",
+      "group": "day_range",
+      "lookback": "complete scheduled prefix",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "declared analysis calendar with exact completed Bid",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "bp"
+    },
+    "return_12_bps": {
+      "available_at": "signal bar close",
+      "formula": "10,000 \u00d7 log(close/lagged close)",
+      "group": "price",
+      "lookback": "12 contiguous bars",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "bp"
+    },
+    "return_1_bps": {
+      "available_at": "signal bar close",
+      "formula": "10,000 \u00d7 log(close/lagged close)",
+      "group": "price",
+      "lookback": "1 contiguous bars",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "bp"
+    },
+    "return_24_bps": {
+      "available_at": "signal bar close",
+      "formula": "10,000 \u00d7 log(close/lagged close)",
+      "group": "price",
+      "lookback": "24 contiguous bars",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "bp"
+    },
+    "return_3_bps": {
+      "available_at": "signal bar close",
+      "formula": "10,000 \u00d7 log(close/lagged close)",
+      "group": "price",
+      "lookback": "3 contiguous bars",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "bp"
+    },
+    "return_5_bps": {
+      "available_at": "signal bar close",
+      "formula": "10,000 \u00d7 log(close/lagged close)",
+      "group": "price",
+      "lookback": "5 contiguous bars",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "multiply by position sign",
+      "support": "finite operands and positive scale when divided",
+      "units": "bp"
+    },
+    "source_spread_bps": {
+      "available_at": "signal bar close",
+      "formula": "completed source Ask close minus Bid close / Bid close \u00d7 10,000",
+      "group": "price",
+      "lookback": "last minute",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "paired source minute closes; trade-bar sources withhold cross-side spread",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "bp"
+    },
+    "tr20_bps": {
+      "available_at": "signal bar close",
+      "formula": "rolling mean of 20 true ranges / close \u00d7 10,000",
+      "group": "price",
+      "lookback": "21 contiguous bars",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "bp"
+    },
+    "tr5_tr20": {
+      "available_at": "signal bar close",
+      "formula": "mean(TR last 5) / mean(TR last 20)",
+      "group": "price",
+      "lookback": "21 contiguous bars",
+      "missing": "NaN plus finite-value support mask; observed zero is retained",
+      "price_basis": "completed signal Bid",
+      "side": "unsigned",
+      "support": "finite operands and positive scale when divided",
+      "units": "ratio"
+    }
+  },
+  "archived_features_omitted": [
+    "ny_local_minute",
+    "range12_adverse_edge",
+    "range12_favorable_edge",
+    "range24_adverse_edge",
+    "range24_favorable_edge",
+    "range3_adverse_edge",
+    "range3_favorable_edge",
+    "roundtrip_cost_est_bps",
+    "session_london_only",
+    "session_new_york_only",
+    "session_other",
+    "session_overlap"
+  ],
+  "additional_native_features": [
+    "bar_range_bps",
+    "body_bps",
+    "clock_cos",
+    "clock_sin",
+    "closevol5_bps",
+    "span_expected"
+  ],
+  "start": "2013-01-01",
+  "last_analysis_date": "2021-12-20",
+  "reserved_from": "2022-01-01",
+  "utc": "2026-11-29T10:46:37.231764+00:00"
+}

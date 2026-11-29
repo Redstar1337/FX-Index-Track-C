@@ -1,0 +1,13 @@
+market,frame,phase,tag,eligible,scaled,broad_certified_days,broad_certified_sided_clocks,raw_clean_signal_days,booked_clean_days,eventual_positive_clean_days,same_leg_clean_days,same_leg_positive_days,same_leg_positive_within_days,positive_unique_legs,booked_signal_days,days_with_any_definitely_failed_signal,active_days_without_any_booked_clean,signal_days_with_no_broad_certification,proved_quiet_signal_days,missed_broad_days_without_raw_clean
+EURUSD,5,forward,20,1023,957,896,8070,18,13,5,13,5,0,5,45,43,32,0,0,878
+EURUSD,5,forward,25,1023,957,790,5054,16,10,4,10,4,0,4,45,44,35,0,0,774
+EURUSD,5,forward,30,1023,957,649,3302,12,8,4,8,4,0,4,45,44,37,0,0,637
+EURUSD,15,forward,20,1023,957,843,3284,12,6,2,6,2,0,2,40,37,34,0,0,831
+EURUSD,15,forward,25,1023,957,695,2078,12,7,3,7,3,0,3,40,36,33,1,0,683
+EURUSD,15,forward,30,1023,957,541,1362,9,6,3,6,3,0,3,40,37,34,2,0,532
+USTech,5,forward,20,975,927,854,6889,74,60,38,58,36,0,36,299,268,239,14,14,780
+USTech,5,forward,25,975,927,777,4819,53,44,32,41,29,0,29,299,273,255,32,31,724
+USTech,5,forward,30,975,927,677,3525,39,33,28,31,26,0,26,299,281,266,53,52,638
+USTech,15,forward,20,975,927,791,2726,27,22,15,20,13,0,13,166,152,144,16,15,764
+USTech,15,forward,25,975,927,675,1891,19,15,10,13,9,0,9,166,158,151,28,27,656
+USTech,15,forward,30,975,927,569,1403,16,13,8,10,6,0,6,166,159,153,43,42,553

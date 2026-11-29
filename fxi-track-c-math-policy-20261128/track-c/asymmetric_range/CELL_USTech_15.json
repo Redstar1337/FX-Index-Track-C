@@ -1,0 +1,172 @@
+{
+  "stages": {
+    "2015": {
+      "year": 2015,
+      "train_complete": 506,
+      "cal_complete": 757,
+      "train_last_label_ms": 1386874020000,
+      "cal_last_label_ms": 1418415420000,
+      "original_source": "earlier-only replica"
+    },
+    "2016": {
+      "year": 2016,
+      "train_complete": 1283,
+      "cal_complete": 937,
+      "train_last_label_ms": 1418415420000,
+      "cal_last_label_ms": 1450124220000,
+      "original_source": "earlier-only replica"
+    },
+    "2017": {
+      "year": 2017,
+      "train_complete": 2254,
+      "cal_complete": 953,
+      "train_last_label_ms": 1450124220000,
+      "cal_last_label_ms": 1481833020000,
+      "original_source": "earlier-only replica"
+    },
+    "2018": {
+      "year": 2018,
+      "train_complete": 3247,
+      "cal_complete": 945,
+      "train_last_label_ms": 1481833020000,
+      "cal_last_label_ms": 1513282620000,
+      "original_source": "retained sealed model"
+    }
+  },
+  "meta_train_rows": 1935,
+  "meta_last_label_ms": 1481833020000,
+  "first_rehearsal_ms": 1483465500000,
+  "first_forward_ms": 1514915100000,
+  "models": {
+    "price": {
+      "counts": {
+        "dominance": [
+          955,
+          0,
+          975
+        ],
+        "terminal": [
+          947,
+          0,
+          984
+        ],
+        "first": [
+          435,
+          1035,
+          460
+        ],
+        "profitable": [
+          695,
+          511,
+          724
+        ]
+      },
+      "gross_train_clocks": 1930
+    },
+    "symmetric": {
+      "counts": {
+        "dominance": [
+          955,
+          0,
+          975
+        ],
+        "terminal": [
+          947,
+          0,
+          984
+        ],
+        "first": [
+          435,
+          1035,
+          460
+        ],
+        "profitable": [
+          695,
+          511,
+          724
+        ]
+      },
+      "gross_train_clocks": 1930
+    },
+    "direct": {
+      "counts": {
+        "dominance": [
+          955,
+          0,
+          975
+        ],
+        "terminal": [
+          947,
+          0,
+          984
+        ],
+        "first": [
+          435,
+          1035,
+          460
+        ],
+        "profitable": [
+          695,
+          511,
+          724
+        ]
+      },
+      "gross_train_clocks": 1930
+    },
+    "pooled": {
+      "counts": {
+        "dominance": [
+          955,
+          0,
+          975
+        ],
+        "terminal": [
+          947,
+          0,
+          984
+        ],
+        "first": [
+          435,
+          1035,
+          460
+        ],
+        "profitable": [
+          695,
+          511,
+          724
+        ]
+      },
+      "gross_train_clocks": 1930
+    },
+    "split": {
+      "counts": {
+        "dominance": [
+          955,
+          0,
+          975
+        ],
+        "terminal": [
+          947,
+          0,
+          984
+        ],
+        "first": [
+          435,
+          1035,
+          460
+        ],
+        "profitable": [
+          695,
+          511,
+          724
+        ]
+      },
+      "gross_train_clocks": 1930
+    }
+  },
+  "files": {
+    "FITS_USTech_15.joblib": "ad5babff946810fbca3c6ef422e22f719ed05f3ab24dd2990e457d177dbd6414",
+    "REHEARSAL_USTech_15.npz": "fec0b546ef9d0e929799e694a1199628cc1b2a033a2b7f12bd19a2cef5ca20fb",
+    "PRED_USTech_15.npz": "c1f71a600fc03ea3b87d0aff96ff577321b2ddf91b61acab11630e233a4bd4d1"
+  }
+}

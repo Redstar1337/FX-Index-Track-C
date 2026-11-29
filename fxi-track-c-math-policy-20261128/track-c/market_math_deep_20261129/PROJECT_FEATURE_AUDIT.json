@@ -1,0 +1,379 @@
+{
+  "archive": "4178b9c2408a1f4bc276e5e28b00578a62640bac6b62e8cb8e598f80f51464de",
+  "files_sha256": {
+    "project_features.py": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+    "audit_inputs.py": "825260b7319c00592b7b3419384afdedb70875ea718752d6b6da7f22021aaf5c",
+    "BRIEF.md": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+    "SOURCE_MAP.md": "1d7c638657eee22d47d0795e31ccf7f65b07e52031a9c36ded89c22328bf9eca",
+    "REVIEW_STANDARD.md": "c640a9dacfeeb9f84555bdfbde23c0b141acdd7b72c042a67b51d0b3495da98b"
+  },
+  "checked_cells": {
+    "EURUSD_1": {
+      "rows": 3324889,
+      "fields": 37,
+      "source_seal": "66693368b508f835faeaca536bb9d6d87eb0fc9bb79e4287f6c9a3e02afaeafa",
+      "raw_return_checks": 8,
+      "max_abs_error": 1.772248099385365e-07,
+      "first_minute": 22616641,
+      "last_minute": 27349800
+    },
+    "EURUSD_3": {
+      "rows": 1103398,
+      "fields": 37,
+      "source_seal": "8da8f4d802746e860dd25edfc5fc0d2806f65f48fa6b92472ba5e4c3076e21ff",
+      "raw_return_checks": 8,
+      "max_abs_error": 4.838722134081763e-08,
+      "first_minute": 22617963,
+      "last_minute": 27349800
+    },
+    "EURUSD_5": {
+      "rows": 659548,
+      "fields": 48,
+      "source_seal": "169a52d0bab58608570364497c113ecc97d858de8eb4e726b209d4477e61c531",
+      "raw_return_checks": 8,
+      "max_abs_error": 1.5270178987947247e-07,
+      "first_minute": 22617970,
+      "last_minute": 27349800
+    },
+    "EURUSD_15": {
+      "rows": 216470,
+      "fields": 48,
+      "source_seal": "279d46c4051d31e11b6f3380b16af2a446b57e196daa23e64d0d7f850db4ad5b",
+      "raw_return_checks": 8,
+      "max_abs_error": 7.829965875671974e-08,
+      "first_minute": 22617990,
+      "last_minute": 27349800
+    },
+    "EURUSD_30": {
+      "rows": 106274,
+      "fields": 37,
+      "source_seal": "cbe88356854f97e1a65c1480cad194bba414725045e2fb31b4b5c9d321f84d53",
+      "raw_return_checks": 8,
+      "max_abs_error": 4.688895405280391e-07,
+      "first_minute": 22618020,
+      "last_minute": 27349800
+    },
+    "GBPUSD_1": {
+      "rows": 3238837,
+      "fields": 37,
+      "source_seal": "733b227f3cb5227a43f755ac59bea47c100c073735bb17f3b1a2d7e4f670e1b6",
+      "raw_return_checks": 8,
+      "max_abs_error": 1.1211088191132035e-07,
+      "first_minute": 22619521,
+      "last_minute": 27349800
+    },
+    "GBPUSD_3": {
+      "rows": 1076962,
+      "fields": 37,
+      "source_seal": "461d5df2a3f1b393ca43670404c1715aeaed0b1def548f81ab30709f7c2baac7",
+      "raw_return_checks": 8,
+      "max_abs_error": 1.0651429338537355e-07,
+      "first_minute": 22619523,
+      "last_minute": 27349800
+    },
+    "GBPUSD_5": {
+      "rows": 644850,
+      "fields": 48,
+      "source_seal": "b97e5c95da73098f334a8b3691366683d17f916927809b2c16a4d4b1ee273c7c",
+      "raw_return_checks": 8,
+      "max_abs_error": 7.903272836173869e-08,
+      "first_minute": 22619525,
+      "last_minute": 27349800
+    },
+    "GBPUSD_15": {
+      "rows": 213081,
+      "fields": 48,
+      "source_seal": "a22a2b892c53b1bc5e04ca01ecbdfca4c053c82bdff10707a20bf640da4d72fa",
+      "raw_return_checks": 8,
+      "max_abs_error": 4.588294135743354e-07,
+      "first_minute": 22619535,
+      "last_minute": 27349800
+    },
+    "GBPUSD_30": {
+      "rows": 105395,
+      "fields": 37,
+      "source_seal": "9e00ea41d08dd76090c1b3ec65a120d2491ec35be8856f581f806aea7c22dc35",
+      "raw_return_checks": 8,
+      "max_abs_error": 6.093544193674916e-07,
+      "first_minute": 22619550,
+      "last_minute": 27349800
+    },
+    "USA500_1": {
+      "rows": 2364299,
+      "fields": 37,
+      "source_seal": "cf0b820379962434345348f2b03618c1a8f3052edf6323a54aa5b8b1752c2bbb",
+      "raw_return_checks": 8,
+      "max_abs_error": 3.690285055313325e-08,
+      "first_minute": 22616985,
+      "last_minute": 27349755
+    },
+    "USA500_3": {
+      "rows": 729605,
+      "fields": 37,
+      "source_seal": "a1877a4602f97d723111be18a530aefebb752217d4c7b11844905cfa6cfb1519",
+      "raw_return_checks": 8,
+      "max_abs_error": 4.3027757890001794e-07,
+      "first_minute": 22618974,
+      "last_minute": 27349755
+    },
+    "USA500_5": {
+      "rows": 415723,
+      "fields": 48,
+      "source_seal": "add674b750793022469920e86cb0f0883d263ec2d571cf7aab312064ca99b1d7",
+      "raw_return_checks": 8,
+      "max_abs_error": 3.206579144432453e-07,
+      "first_minute": 22618975,
+      "last_minute": 27349755
+    },
+    "USA500_15": {
+      "rows": 119647,
+      "fields": 48,
+      "source_seal": "d69a549198b18d213ab9dabb6496ec176446554866825749174ccca00664c57e",
+      "raw_return_checks": 8,
+      "max_abs_error": 4.0164378667384426e-07,
+      "first_minute": 22618995,
+      "last_minute": 27349755
+    },
+    "USA500_30": {
+      "rows": 52930,
+      "fields": 37,
+      "source_seal": "0efcde5f068567248ded9ba2278122891ff0c1c7153ba1743525eb0a8064f588",
+      "raw_return_checks": 8,
+      "max_abs_error": 3.989465469089737e-07,
+      "first_minute": 22619010,
+      "last_minute": 27349740
+    },
+    "USTech_1": {
+      "rows": 2509653,
+      "fields": 37,
+      "source_seal": "7a14296f40fc859d12551f4f40680211e181bfdf0e03aa6c131a737706bf5be2",
+      "raw_return_checks": 8,
+      "max_abs_error": 9.890316210459105e-08,
+      "first_minute": 22616985,
+      "last_minute": 27349755
+    },
+    "USTech_3": {
+      "rows": 823711,
+      "fields": 37,
+      "source_seal": "e58f5183656206be111d194583abb92932057303d0725532e42eeb05325c336f",
+      "raw_return_checks": 8,
+      "max_abs_error": 2.0378448795099757e-07,
+      "first_minute": 22618953,
+      "last_minute": 27349755
+    },
+    "USTech_5": {
+      "rows": 489370,
+      "fields": 48,
+      "source_seal": "cac0fb2f0f3728e9789d5fac5f5e41f85b39e774c5c306b338eb0fa71f1cfa9d",
+      "raw_return_checks": 8,
+      "max_abs_error": 2.905890177373749e-07,
+      "first_minute": 22618955,
+      "last_minute": 27349755
+    },
+    "USTech_15": {
+      "rows": 157883,
+      "fields": 48,
+      "source_seal": "a6628ca5dbfea59423f0844d59af4cadd921bc98153a08befd29045daa81ddfa",
+      "raw_return_checks": 8,
+      "max_abs_error": 7.531374279778902e-07,
+      "first_minute": 22618965,
+      "last_minute": 27349755
+    },
+    "USTech_30": {
+      "rows": 76126,
+      "fields": 37,
+      "source_seal": "676071ad32184eeca339455f20aeecb0f6b76227dee4cec1ee29aa9d8086cf6d",
+      "raw_return_checks": 8,
+      "max_abs_error": 1.7613985221487383e-06,
+      "first_minute": 22618980,
+      "last_minute": 27349740
+    }
+  },
+  "raw_examples": [
+    {
+      "market": "EURUSD",
+      "frame": 1,
+      "minute": 22636640,
+      "bid_previous": 1.33787,
+      "bid_latest": 1.33786,
+      "raw_return_bps": -0.07474595717771083,
+      "stored_return_bps": -0.07474596053361893
+    },
+    {
+      "market": "EURUSD",
+      "frame": 3,
+      "minute": 22636641,
+      "bid_previous": 1.3378,
+      "bid_latest": 1.33783,
+      "raw_return_bps": 0.22424625229364079,
+      "stored_return_bps": 0.22424624860286713
+    },
+    {
+      "market": "EURUSD",
+      "frame": 5,
+      "minute": 22636640,
+      "bid_previous": 1.33774,
+      "bid_latest": 1.33786,
+      "raw_return_bps": 0.89699506712909,
+      "stored_return_bps": 0.8969950675964355
+    },
+    {
+      "market": "EURUSD",
+      "frame": 15,
+      "minute": 22636650,
+      "bid_previous": 1.33774,
+      "bid_latest": 1.33855,
+      "raw_return_bps": 6.053155859286506,
+      "stored_return_bps": 6.053155899047852
+    },
+    {
+      "market": "EURUSD",
+      "frame": 30,
+      "minute": 22636650,
+      "bid_previous": 1.33841,
+      "bid_latest": 1.33855,
+      "raw_return_bps": 1.0459625853764436,
+      "stored_return_bps": 1.0459625720977783
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 1,
+      "minute": 22636640,
+      "bid_previous": 1.6077,
+      "bid_latest": 1.60773,
+      "raw_return_bps": 0.18660023698956313,
+      "stored_return_bps": 0.1866002380847931
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 3,
+      "minute": 22636641,
+      "bid_previous": 1.60777,
+      "bid_latest": 1.60774,
+      "raw_return_bps": -0.18659559448328178,
+      "stored_return_bps": -0.1865955889225006
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 5,
+      "minute": 22636640,
+      "bid_previous": 1.60775,
+      "bid_latest": 1.60773,
+      "raw_return_bps": -0.1243982235948471,
+      "stored_return_bps": -0.12439822405576706
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 15,
+      "minute": 22636650,
+      "bid_previous": 1.60775,
+      "bid_latest": 1.60796,
+      "raw_return_bps": 1.3060879264527823,
+      "stored_return_bps": 1.3060879707336426
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 30,
+      "minute": 22636650,
+      "bid_previous": 1.60845,
+      "bid_latest": 1.60796,
+      "raw_return_bps": -3.046875266465431,
+      "stored_return_bps": -3.046875238418579
+    },
+    {
+      "market": "USA500",
+      "frame": 1,
+      "minute": 22636640,
+      "bid_previous": 1469.3,
+      "bid_latest": 1470.79,
+      "raw_return_bps": 10.135745011620099,
+      "stored_return_bps": 10.13574504852295
+    },
+    {
+      "market": "USA500",
+      "frame": 3,
+      "minute": 22636641,
+      "bid_previous": 1469.39,
+      "bid_latest": 1470.82,
+      "raw_return_bps": 9.727197123697989,
+      "stored_return_bps": 9.72719669342041
+    },
+    {
+      "market": "USA500",
+      "frame": 5,
+      "minute": 22636640,
+      "bid_previous": 1468.89,
+      "bid_latest": 1470.79,
+      "raw_return_bps": 12.92657884238643,
+      "stored_return_bps": 12.926578521728516
+    },
+    {
+      "market": "USA500",
+      "frame": 15,
+      "minute": 22637730,
+      "bid_previous": 1464.61,
+      "bid_latest": 1466.45,
+      "raw_return_bps": 12.55518646294368,
+      "stored_return_bps": 12.55518627166748
+    },
+    {
+      "market": "USA500",
+      "frame": 30,
+      "minute": 22637820,
+      "bid_previous": 1467.42,
+      "bid_latest": 1467.98,
+      "raw_return_bps": 3.8154936757756035,
+      "stored_return_bps": 3.815493583679199
+    },
+    {
+      "market": "USTech",
+      "frame": 1,
+      "minute": 22637672,
+      "bid_previous": 2721.61,
+      "bid_latest": 2720.17,
+      "raw_return_bps": -5.292386070775277,
+      "stored_return_bps": -5.292386054992676
+    },
+    {
+      "market": "USTech",
+      "frame": 3,
+      "minute": 22637676,
+      "bid_previous": 2720.02,
+      "bid_latest": 2717.88,
+      "raw_return_bps": -7.870685781177066,
+      "stored_return_bps": -7.870685577392578
+    },
+    {
+      "market": "USTech",
+      "frame": 5,
+      "minute": 22637680,
+      "bid_previous": 2719.08,
+      "bid_latest": 2720.53,
+      "raw_return_bps": 5.331264683843592,
+      "stored_return_bps": 5.331264495849609
+    },
+    {
+      "market": "USTech",
+      "frame": 15,
+      "minute": 22637700,
+      "bid_previous": 2715.48,
+      "bid_latest": 2715.61,
+      "raw_return_bps": 0.4787252651862951,
+      "stored_return_bps": 0.47872525453567505
+    },
+    {
+      "market": "USTech",
+      "frame": 30,
+      "minute": 22637730,
+      "bid_previous": 2715.61,
+      "bid_latest": 2713.78,
+      "raw_return_bps": -6.741089033204187,
+      "stored_return_bps": -6.7410888671875
+    }
+  ],
+  "last_eligible_development": "2021-12-20",
+  "decision_books_columns_read": [
+    "decision_minute"
+  ],
+  "payoff_fields_loaded": 0
+}

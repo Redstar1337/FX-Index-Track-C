@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-29T18:10:26.273609+00:00",
+  "files": {
+    "economics/ECON_METHOD_LOCK.json": "856c0141230980c368c90f939621d2af70c735316ad846082be8b8bf2c3c96df",
+    "economics/ECON_CALL_LOCK.json": "e4849251f336d02ac4a626593eafecb3c7d44cd3d487b04e80d814b8ba949d8e",
+    "economics/ECON_CALLS.parquet": "37331e6eaddf94e8b65f3bdcc2def4596365fa7532b811f38a60b57cacc57df8",
+    "economics/GATE_ACTIVITY.json": "915b46d5ac32afd83eb9f8e4b88ff02d2bcf1fb8c618d40ac280fedfd7ae1279",
+    "economics/ECON_MARKS.parquet": "80034ee1a1a4807b2e754b4adaf9625c83838606173926e6f7487dbaea08fa0e",
+    "economics/BOOK_ORDERS.parquet": "b9d2169b06256ad15d622be072f74d1b10627c2d8686ffe990193f2a6953dc7a",
+    "economics/BOOK_SESSIONS.parquet": "e86bcdf5f0cfe6ce9c40a24d1b59292f54030815e8d7e5be211b5f25530fa840",
+    "economics/MATCHED_SESSIONS.parquet": "7dfc03ce5eb8f7260a536943885636699a10605d9180a546e4375e2b018d5a49",
+    "economics/ECONOMICS.json": "379a7a3a2a8cb978001b713d83e5188703723173f10e43e2cf8ea671ea1fd2dc",
+    "economics/SOURCE_READBACK.json": "d363c5dda132ecbdff6f70ad8260b935e2e8d160128a6f082e3bfc1a51026b7a"
+  },
+  "mark_rows": 31870,
+  "order_rows": 8150,
+  "session_rows": 3655,
+  "matched_session_rows": 1462,
+  "primary_comparisons": 4,
+  "reserve_price_bodies_opened": 0
+}

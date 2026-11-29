@@ -1,0 +1,14 @@
+{
+  "files": {
+    "FEATURES_EURUSD.parquet": "7ba5e445d2090d66dc8bcf1cb1090eb5bd781cf9f8704895fd6b3efce81ded81",
+    "FEATURES_GBPUSD.parquet": "c105a893cf8bf86b593912819b13fd759f616ef4d6f171fed88883fadbdfc76c",
+    "FEATURES_USA500.parquet": "3dc4255c128f5eac21d52779493fe64d97498fcfb76ceacdf90f08850132a651",
+    "FEATURES_USTech.parquet": "6698018d36a041a4ded3cf5e9449b3fa2f1c123f3fabdc2e4c1c98e4605792a0",
+    "SOURCE_EURUSD.json": "d7ad6ec990fc8d85960d8d25d66dd524bdc466c7d78adc38da0cc2095e858b39",
+    "SOURCE_GBPUSD.json": "a7604e037630d2a8ace85238bf7ec9b19a8fd1cd764dad647736ed9df34da046",
+    "SOURCE_USA500.json": "3ca1c3839799ca9baf23b9507382b14e9eaf0d2287eb6d99dd07c9123e05dd2f",
+    "SOURCE_USTech.json": "65c066e26d75277d0b150643065c0a94ad4c3310d46e323fba4a5914be9ef23f"
+  },
+  "forward_outcomes_opened": 0,
+  "utc": "2026-11-29T11:32:11.326165+00:00"
+}

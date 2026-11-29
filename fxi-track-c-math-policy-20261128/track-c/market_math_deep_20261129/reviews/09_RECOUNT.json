@@ -1,0 +1,20 @@
+[
+  {
+    "base": "continuous",
+    "gain": 0.0,
+    "issued": 7666,
+    "known": 7523,
+    "population": "all_visits",
+    "test": "named",
+    "worst": 0.0
+  },
+  {
+    "base": "shifted",
+    "gain": 0.009303969508023298,
+    "issued": 2677,
+    "known": 2633,
+    "population": "both_touched_same_rearm",
+    "test": "matched",
+    "worst": 0.006858729560059691
+  }
+]

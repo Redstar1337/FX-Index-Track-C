@@ -1,0 +1,15 @@
+{
+  "files": {
+    "audit_optimizer.py": "bf7f947b9b38c1188c00ba1dcd50a32695c89d779d5f33a79136d6bd9eda9e21",
+    "SOLVER_SENSITIVITY.csv": "8735e277a9f73fc750fb81a6499621b045500b2d590676c8b583ca3b256ccd57",
+    "FORECAST_LOCK.json": "d0a29ab9fef7465e0535cc7c45f76aca35102bba2511c48dfe7c266712e38330"
+  },
+  "score_outputs_changed": false,
+  "OOF_objective_only": true,
+  "development_features_read": 0,
+  "rehearsal_outcomes_read": 0,
+  "max_probability_shift": 0.004970115266782704,
+  "capped_heads": 9,
+  "max_objective_reduction": 8.452556238269793e-07,
+  "utc": "2026-11-29T12:03:35.198784+00:00"
+}

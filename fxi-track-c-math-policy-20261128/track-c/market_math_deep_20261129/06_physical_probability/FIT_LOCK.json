@@ -1,0 +1,14 @@
+{
+  "files": {
+    "REGISTRATION.json": "34973565f6331ca97e15b7b9ddf6428f74b567658df4b3c434a5c736641ef4df",
+    "TRAINING.json": "10a59041eef4bd0bc9dd7f3bbbaf4b7ddc4975b89e51757a39e65e3971a402a5",
+    "FIT_EURUSD.joblib": "3e42749093e4b0bc023bd34a67c812f21e537edcfdd070be88824132308eb2ab",
+    "FIT_GBPUSD.joblib": "95acc110261fefb24a25aa904c9f3eea69a6ca7cc41d7b0e74fa9b081b831436",
+    "FIT_USA500.joblib": "5d07299674a8b0e5e30656c476821532c18e34273be005a0d4619a9078a8ea7c",
+    "FIT_USTech.joblib": "94a38668cb2114b5d62da444e52a1d42d0ff0e6d5c5c18da80ab4cb11253f9b5",
+    "PRE_FIT_FIX_V2.json": "e048b0abba6badeb3d53a783a76bab9b35dece9d9ee36eca3e69bd5f59c51c1a"
+  },
+  "forward_targets_joined": 0,
+  "latest_source_label_before": "2016-12-19",
+  "utc": "2026-11-29T11:19:24.461615+00:00"
+}

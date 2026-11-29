@@ -1,0 +1,11 @@
+{
+  "files": {
+    "FORWARD_EURUSD_5.parquet": "d1855ded748a71ba1f079e92cf7fc8cbdddb7f569c9ea7c7d128ad531dcfc12e",
+    "FORWARD_EURUSD_15.parquet": "02c773b583a99b99dab5dbe7ec4333694d5e6674f203223970ba6bdfa7d193ff"
+  },
+  "max_decoded_minute": "2021-12-23T10:28:00+00:00",
+  "tape_sha256": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+  "phase": "forward",
+  "code": "d5607258b3ce27584918012e6a68c90e830ff3a30c99c95d4c19535df6fbfb07",
+  "utc": "2026-11-29T08:00:40.787618+00:00"
+}

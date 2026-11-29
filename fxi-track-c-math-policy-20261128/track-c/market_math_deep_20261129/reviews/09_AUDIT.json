@@ -1,0 +1,662 @@
+{
+  "date_checks": [
+    {
+      "file": "ALL_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 241870
+    },
+    {
+      "file": "ALL_GBPUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 241870
+    },
+    {
+      "file": "ALL_USA500_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 60650
+    },
+    {
+      "file": "ALL_USTech_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 60650
+    },
+    {
+      "file": "BOOK_forward_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 97185
+    },
+    {
+      "file": "BOOK_forward_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 293601
+    },
+    {
+      "file": "BOOK_forward_GBPUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 97185
+    },
+    {
+      "file": "BOOK_forward_GBPUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 293601
+    },
+    {
+      "file": "BOOK_forward_USA500_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 24375
+    },
+    {
+      "file": "BOOK_forward_USA500_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 75075
+    },
+    {
+      "file": "BOOK_forward_USTech_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 24375
+    },
+    {
+      "file": "BOOK_forward_USTech_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 75075
+    },
+    {
+      "file": "BOOK_gate_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2017-12-15",
+        "year": "2017"
+      },
+      "rows": 23750
+    },
+    {
+      "file": "BOOK_gate_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2017-12-15",
+        "year": "2017"
+      },
+      "rows": 71750
+    },
+    {
+      "file": "BOOK_gate_GBPUSD_15.parquet",
+      "last": {
+        "date_id": "2017-12-15",
+        "year": "2017"
+      },
+      "rows": 23750
+    },
+    {
+      "file": "BOOK_gate_GBPUSD_5.parquet",
+      "last": {
+        "date_id": "2017-12-15",
+        "year": "2017"
+      },
+      "rows": 71750
+    },
+    {
+      "file": "BOOK_gate_USA500_15.parquet",
+      "last": {
+        "date_id": "2017-12-15",
+        "year": "2017"
+      },
+      "rows": 5950
+    },
+    {
+      "file": "BOOK_gate_USA500_5.parquet",
+      "last": {
+        "date_id": "2017-12-15",
+        "year": "2017"
+      },
+      "rows": 18326
+    },
+    {
+      "file": "BOOK_gate_USTech_15.parquet",
+      "last": {
+        "date_id": "2017-12-15",
+        "year": "2017"
+      },
+      "rows": 5950
+    },
+    {
+      "file": "BOOK_gate_USTech_5.parquet",
+      "last": {
+        "date_id": "2017-12-15",
+        "year": "2017"
+      },
+      "rows": 18326
+    },
+    {
+      "file": "CALLS_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 9039
+    },
+    {
+      "file": "CALLS_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 10051
+    },
+    {
+      "file": "CALLS_GBPUSD_15.parquet",
+      "last": {
+        "date_id": "2018-02-20",
+        "year": "2018"
+      },
+      "rows": 81
+    },
+    {
+      "file": "CALLS_GBPUSD_5.parquet",
+      "last": {
+        "date_id": "2018-02-20",
+        "year": "2018"
+      },
+      "rows": 91
+    },
+    {
+      "file": "CALLS_USA500_15.parquet",
+      "last": {
+        "date_id": "2021-12-14",
+        "year": "2021"
+      },
+      "rows": 701
+    },
+    {
+      "file": "CALLS_USA500_5.parquet",
+      "last": {
+        "date_id": "2021-12-14",
+        "year": "2021"
+      },
+      "rows": 898
+    },
+    {
+      "file": "CALLS_USTech_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 5799
+    },
+    {
+      "file": "CALLS_USTech_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 8748
+    },
+    {
+      "file": "CLOCKS_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 220193
+    },
+    {
+      "file": "CLOCKS_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 665217
+    },
+    {
+      "file": "CLOCKS_GBPUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 220193
+    },
+    {
+      "file": "CLOCKS_GBPUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 665217
+    },
+    {
+      "file": "CLOCKS_USA500_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 55175
+    },
+    {
+      "file": "CLOCKS_USA500_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 169939
+    },
+    {
+      "file": "CLOCKS_USTech_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 55175
+    },
+    {
+      "file": "CLOCKS_USTech_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 169939
+    },
+    {
+      "file": "EARLIER_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2016-12-16"
+      },
+      "rows": 194906
+    },
+    {
+      "file": "EARLIER_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2016-12-16"
+      },
+      "rows": 588826
+    },
+    {
+      "file": "EARLIER_GBPUSD_15.parquet",
+      "last": {
+        "date_id": "2016-12-16"
+      },
+      "rows": 194906
+    },
+    {
+      "file": "EARLIER_GBPUSD_5.parquet",
+      "last": {
+        "date_id": "2016-12-16"
+      },
+      "rows": 588826
+    },
+    {
+      "file": "EARLIER_USA500_15.parquet",
+      "last": {
+        "date_id": "2016-12-16"
+      },
+      "rows": 48800
+    },
+    {
+      "file": "EARLIER_USA500_5.parquet",
+      "last": {
+        "date_id": "2016-12-16"
+      },
+      "rows": 150304
+    },
+    {
+      "file": "EARLIER_USTech_15.parquet",
+      "last": {
+        "date_id": "2016-12-16"
+      },
+      "rows": 48800
+    },
+    {
+      "file": "EARLIER_USTech_5.parquet",
+      "last": {
+        "date_id": "2016-12-16"
+      },
+      "rows": 150304
+    },
+    {
+      "file": "OUTCOMES_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 243580
+    },
+    {
+      "file": "OUTCOMES_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 735868
+    },
+    {
+      "file": "OUTCOMES_GBPUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 243580
+    },
+    {
+      "file": "OUTCOMES_GBPUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 735868
+    },
+    {
+      "file": "OUTCOMES_USA500_15.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 61100
+    },
+    {
+      "file": "OUTCOMES_USA500_5.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 188188
+    },
+    {
+      "file": "OUTCOMES_USTech_15.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 61100
+    },
+    {
+      "file": "OUTCOMES_USTech_5.parquet",
+      "last": {
+        "date_id": "2021-12-20"
+      },
+      "rows": 188188
+    },
+    {
+      "file": "SCORED_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 9039
+    },
+    {
+      "file": "SCORED_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 10051
+    },
+    {
+      "file": "SCORED_GBPUSD_15.parquet",
+      "last": {
+        "date_id": "2018-02-20",
+        "year": "2018"
+      },
+      "rows": 81
+    },
+    {
+      "file": "SCORED_GBPUSD_5.parquet",
+      "last": {
+        "date_id": "2018-02-20",
+        "year": "2018"
+      },
+      "rows": 91
+    },
+    {
+      "file": "SCORED_USA500_15.parquet",
+      "last": {
+        "date_id": "2021-12-14",
+        "year": "2021"
+      },
+      "rows": 701
+    },
+    {
+      "file": "SCORED_USA500_5.parquet",
+      "last": {
+        "date_id": "2021-12-14",
+        "year": "2021"
+      },
+      "rows": 898
+    },
+    {
+      "file": "SCORED_USTech_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 5799
+    },
+    {
+      "file": "SCORED_USTech_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 8748
+    },
+    {
+      "file": "WATCHES_EURUSD_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 1161665
+    },
+    {
+      "file": "WATCHES_EURUSD_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 3586746
+    },
+    {
+      "file": "WATCHES_GBPUSD_15.parquet",
+      "last": {
+        "date_id": "2018-02-20",
+        "year": "2018"
+      },
+      "rows": 5639
+    },
+    {
+      "file": "WATCHES_GBPUSD_5.parquet",
+      "last": {
+        "date_id": "2018-02-20",
+        "year": "2018"
+      },
+      "rows": 17229
+    },
+    {
+      "file": "WATCHES_USA500_15.parquet",
+      "last": {
+        "date_id": "2021-12-14",
+        "year": "2021"
+      },
+      "rows": 35763
+    },
+    {
+      "file": "WATCHES_USA500_5.parquet",
+      "last": {
+        "date_id": "2021-12-14",
+        "year": "2021"
+      },
+      "rows": 112647
+    },
+    {
+      "file": "WATCHES_USTech_15.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 261283
+    },
+    {
+      "file": "WATCHES_USTech_5.parquet",
+      "last": {
+        "date_id": "2021-12-20",
+        "year": "2021"
+      },
+      "rows": 829141
+    }
+  ],
+  "delivery_sha256": "f1eb00e7e55c4b158b90505c72ae3ffdacf452f1dc32471da13d0a02c3d8cb6e",
+  "directory": "09_levels",
+  "id": 9,
+  "local_artifacts": {
+    "ALL_EURUSD_15.parquet": "42becf6049cbd6298f2725764d2fa2512fd3aadf17151773bdaffa83ae81ab3e",
+    "ALL_GBPUSD_15.parquet": "dfc3a84b82369eaea06faa50a6a6e4eda6f5fd3c948d2ed71b6f6c40be32c51b",
+    "ALL_USA500_15.parquet": "d71ca845337bfb157f59319d80dcca15eee09e32458d3bd253db0a590c515d0f",
+    "ALL_USTech_15.parquet": "ca2f32910ebddc2f81da46c47725e5c01eb7a2dd5be5bfc1d1d6efa589b4dff5",
+    "BOOK_SCORES.csv": "24fb4213920fecfadd96301ee5751ef2dff2ad8da0aa727cb762856b65e4ead5",
+    "BOOK_forward_EURUSD_15.parquet": "43e4be59994cbbbaa8e9143be9c7dc5af83030db8d1a7c99f8c27abb19c03685",
+    "BOOK_forward_EURUSD_5.parquet": "8187e5e93d0a4ed7508e1415db5354737b7e2b77c11fd9076151926fd1351031",
+    "BOOK_forward_GBPUSD_15.parquet": "09208d721e47923e91e4508047c53aaabae173e24250f5028bc4672039d139fd",
+    "BOOK_forward_GBPUSD_5.parquet": "c682d842f1d07f55d0cab7c79ff920e6084b4801148d1a6c48ebc1f27722cb97",
+    "BOOK_forward_USA500_15.parquet": "a65222f06f9b7e9a548562498b77108a81cd871f21bbd04cc04dc7a7e328beb7",
+    "BOOK_forward_USA500_5.parquet": "b3d37afa0f3a6934050e1ad72de9e580bfe285fa732836c85abd92cc5e8d7149",
+    "BOOK_forward_USTech_15.parquet": "b21636502af1ca1cd2b671b365b1fa1d28a7f8aca8c515adb8cea0682e51bcf4",
+    "BOOK_forward_USTech_5.parquet": "1508bbd2b4770a5afc9b712d26ca42e65a48a62db806e7bbff26f1b7e1a987eb",
+    "BOOK_gate_EURUSD_15.parquet": "ed892d8156f88bead5e08413aad0a365a79f73af09b0c24d3d3e9c217641c63f",
+    "BOOK_gate_EURUSD_5.parquet": "52b9edf48659cb45371034c09466839b02c4594a5fa8c0599714d2c7c6a2dd51",
+    "BOOK_gate_GBPUSD_15.parquet": "2e9a28578b7a06611cec01b3fd409b37f9d9a608f185c91c65ff896a748af3c2",
+    "BOOK_gate_GBPUSD_5.parquet": "69daab593c956892aef4af05064efbb19383a8b3090d404d2200e7444af46d67",
+    "BOOK_gate_USA500_15.parquet": "a3ae6e309bda6a7a3ec86d632dce276dab4ba1380f5e39385a99e2ddbf7182b0",
+    "BOOK_gate_USA500_5.parquet": "384dc1b58bc927e44bfee222d97119c1cceaf4c36a7fbb61012919607d5327a5",
+    "BOOK_gate_USTech_15.parquet": "c8f7ac99b12b5b74ff9a1cd972cd06a143688fadc33dc715ad448ae2f132b07c",
+    "BOOK_gate_USTech_5.parquet": "1e27041d57893236c94f4f0a230276e6dd9390deb7790fa3c29c1461614c1670",
+    "CALLS_EURUSD_15.parquet": "e3871a7bfd29db8cff209bc8e8c4c0207f39761d320acba31215f042548c3074",
+    "CALLS_EURUSD_5.parquet": "ca373296c50b236615d7b18e66908821143b792cb75c60865178e116a77a4937",
+    "CALLS_GBPUSD_15.parquet": "7f72708be3bf6fd41a67e879f034987d76eb71ac01ebeebcd51fd1a6c706b537",
+    "CALLS_GBPUSD_5.parquet": "05554cf9e53e7a8790c16a1a5ee9832499be7d073f0c2fe223ecc53cd42aadeb",
+    "CALLS_USA500_15.parquet": "27ffb53e0c65511088cb1ba17bc47f1ad7ec0867845002300c1ed96af0b81567",
+    "CALLS_USA500_5.parquet": "ed044692a7bffbc632c62a52d4d366f13f32cea23514c37fc7ee8e3111b7eb67",
+    "CALLS_USTech_15.parquet": "2ccf67889185d0273fe1ec356e76ec04373c447e0047b54d2c0f590b9f687ebc",
+    "CALLS_USTech_5.parquet": "ed5d19e7b84a161d9491d012ec3f9d3bc72dd5a5d1dc3973f3accc2a4d834b3a",
+    "CELL_EURUSD_15.json": "ff5910cdcdbaf8790ff480e41c2791ecb2d947931e9bdbe969503ca5a2127266",
+    "CELL_EURUSD_5.json": "67acbd15dfcabe65c703c216b685a202e6e974191563d694a83a0796290e0601",
+    "CELL_GBPUSD_15.json": "31079ef76eab9f843370bdd3e2ef54a2d3395f0140c78325f9b892ab5d792c1c",
+    "CELL_GBPUSD_5.json": "22f1f1d105cacc4569cb0a9f4f1cdb5eaa741032a0eed6b4594219647d21abf1",
+    "CELL_USA500_15.json": "15a4cd9b27e543939692bba2ab9a678dfb0056ab4e916a2d529906a602946189",
+    "CELL_USA500_5.json": "3784652a28a52c72c7e6d189d49911396c8a27889bc7e535bd37cd0d2ee5be00",
+    "CELL_USTech_15.json": "56ddf2d494a694445b8ac90f9741a2e706db28f7006dabf88707a89137a813ea",
+    "CELL_USTech_5.json": "df071512a18c4bb2fcef52eab618b4382c48275c4c5ab058956c7eb38f83b532",
+    "CLOCKS_EURUSD_15.parquet": "d6c2678b6b7105a9b008025f94532557ff803d8c637c5349b30aa997b887d394",
+    "CLOCKS_EURUSD_5.parquet": "853d96cf032f721cb6c5a75137d4bce1310d1e6e5ac93bcf67e5891e96a8641e",
+    "CLOCKS_GBPUSD_15.parquet": "d79476aff1968b7f17a447f4d0bddb520128e85f0c8ab999d6f5ccb28f5c1d56",
+    "CLOCKS_GBPUSD_5.parquet": "b28713742841a14797c7e67b3daffe0932095c4878cb9a21c1ce11aa408401df",
+    "CLOCKS_USA500_15.parquet": "5a3bea0e171db2a9656bba1cbb490dad3ce881627f0ca958e9766559e60f9fc5",
+    "CLOCKS_USA500_5.parquet": "c6458552ae15881a660943bf9d0add28f20686aa6641c48bf2717940d5a61c1c",
+    "CLOCKS_USTech_15.parquet": "23fb2dbb757a646ccc6b39bdd6d0680d10572e3065225920162a18e8fa0a3511",
+    "CLOCKS_USTech_5.parquet": "b6dfcce6f6806f7aca3292f550c1536d6b3669486492269f0e071665980b6b6d",
+    "CLOCK_SUPPORT.csv": "b9e861000573a8530616237765e24c655cb87b417f26264001849a01521da658",
+    "CONFIRMED_LEVEL_TIMES.csv": "04a09f35e57b91e37ade0e83aed3ed559966c20423ec408cc789c7c3b432ae2b",
+    "DELIVERY.json": "f1eb00e7e55c4b158b90505c72ae3ffdacf452f1dc32471da13d0a02c3d8cb6e",
+    "DESIGN.json": "a51233ecdfe252de653698d2d9dc097d687635e6077b9262843fff618f208de0",
+    "EARLIER_EURUSD_15.parquet": "5388c88cd5f00a611ee05f77a2bf02d4aafd3611cd4955697cfbc8ba2e581b4c",
+    "EARLIER_EURUSD_5.parquet": "7333e28a14983c2a77088822c090a465a4e55c1eef5f20e10fdac94f196b10cb",
+    "EARLIER_GBPUSD_15.parquet": "297f8d00da16f51dbef8ae08bc4f710c9f561f8c2018e7226823b52b2499dc86",
+    "EARLIER_GBPUSD_5.parquet": "8ef0a609c9023b42e36a4b5ed72a51bcb42b3ae6d49c0d0d11d8b6533cdd6e48",
+    "EARLIER_USA500_15.parquet": "fad18c128a745ea0df41d3433c13354a023576e5bbe6d8abcaed2c8906fe7bdd",
+    "EARLIER_USA500_5.parquet": "80c57d2a0eebac7b7fba2e152d95dc3437ccb6196932191affc4539e3fef8e5e",
+    "EARLIER_USTech_15.parquet": "be594cfc2abfac5cc73cb4ca3d85626855c9857f02ad9354333130a7d7cf7241",
+    "EARLIER_USTech_5.parquet": "ce06234a5c4d6f7f9f37f5097ba4bd35b6e48ed3e21588738f03d6928b393851",
+    "FORECAST_LOCK.json": "60a8feb162e51d16e57c2caba0733d5eebd2b1569e0af3c16964fec603ff29e6",
+    "FORECAST_SCORES.csv": "0f8f01bb61c4cdc8dda2cb28db1f1cf1523bafa5becc5b16299e36d30832845f",
+    "ISSUED_EURUSD_15.json": "5116d5c852b6fcec37eeed7c46ea5a4d2596d46322b57102736596b8daafa43e",
+    "ISSUED_EURUSD_5.json": "19017d921d22c5cb0263969b461404662d888a955e0db5214ce4a987121b58da",
+    "ISSUED_GBPUSD_15.json": "70559d6d6eb87711e4d50bc923857b56fb7da20f6d674f3106638e1ee41cc179",
+    "ISSUED_GBPUSD_5.json": "d0b32bcbf97b643c49081e733991b8f3e12ef99db36671942cbedca16d47b48d",
+    "ISSUED_USA500_15.json": "fee493dbefa6b255f50673ede083e31b40ca123ab2578bf8f9bf8c6ad6005ed7",
+    "ISSUED_USA500_5.json": "70981b06be64b1dd1de1270af197672fc1ebf4011d102c3b4398c0c91709acae",
+    "ISSUED_USTech_15.json": "f434e7133fbef05b84d705b925fed7b69fc20c396f9c3b4b8e9e653395d8c400",
+    "ISSUED_USTech_5.json": "801c4db63bd4353de2be618f79341b7d45d44b0ae1ec934312075b926dd9e428",
+    "MARKED_EURUSD.json": "874bacdcb4fb2fdd4b4c8f6e2a5d6c93563a3e0a84aba61e45ec10da39863aee",
+    "MARKED_GBPUSD.json": "dead7074f428d2ab470e2c1dc13186844471f1a8aa71d0e623c0d87b8271b40e",
+    "MARKED_USA500.json": "c18b804045d0d4b24d717f6b30bbcf5facb015213a35c1cf6f48adb0303f6d34",
+    "MARKED_USTech.json": "672b2c69d228679fc73f0c3f57ce25db442fffafd7b47da7b96d8335b032f542",
+    "MATCHED_CONTRASTS.csv": "20fb9be6ddf4eb4cb9fec0efae35d2c9ad5844938628de9b80c31e5baca81647",
+    "MODELS_EURUSD_15.joblib": "e060630a9bf61fb89c08ab5a431ad9d0206bb9a2016bcf37933e007b41d6703b",
+    "MODELS_EURUSD_5.joblib": "d8b4df9009199a1cf7a1878c580ff8990e9f716a2b1e8328fe01e217f956d65b",
+    "MODELS_GBPUSD_15.joblib": "02fb5d105702d8a3fa7401bb06d373b14a280461582bba7256ebff2288470d82",
+    "MODELS_GBPUSD_5.joblib": "9ddd5694cfca660f952b4dc0da27ef83c636633b5d92dd94e44fc3a5631570dc",
+    "MODELS_USA500_15.joblib": "877525821ac9853c09d894d7477df2ea1d0fb8a3d0e584eff09f816c99ad18c7",
+    "MODELS_USA500_5.joblib": "803c7e640ef475be5226dda8c6f7618552dab6a1f822aad83cdcf556ec73c847",
+    "MODELS_USTech_15.joblib": "677de837c796411ebdc37b3f966f1089ddd9768d38ed682b4879e99c1a3b0bb8",
+    "MODELS_USTech_5.joblib": "ae58ae92bdaf8edcc0ec216fee53bcf0dc84c6f459e680ef0224bdf3811f38de",
+    "OUTCOMES_EURUSD_15.parquet": "54d4ef94d60c897a140d01bba846a375ad7ae4ec75fe447990c8dabc9007f886",
+    "OUTCOMES_EURUSD_5.parquet": "4d780c1880981e8010903c4e1667e5125c2d16f838948eb56fe0b961f25cffa7",
+    "OUTCOMES_GBPUSD_15.parquet": "46542a658dd974de93a6d202bacc59e96a02b51f348e35e62fe41b8406b73580",
+    "OUTCOMES_GBPUSD_5.parquet": "088b49060a6796e77b29cea36a28ea1f88c1640fe6e9c6cff3f656a57d6493e2",
+    "OUTCOMES_USA500_15.parquet": "0a878c45b95db313c8f58bdc3b370458841cce86c1b8c84c9daf5ef90bc0c474",
+    "OUTCOMES_USA500_5.parquet": "5af0ddcc5cbc420e8e85428507442396a1714ce5a776493d3a9d858fc7972ddf",
+    "OUTCOMES_USTech_15.parquet": "339e086020fda8337fc310dbb95359d6632ca5bf01ecab6ff11a8821f97acaab",
+    "OUTCOMES_USTech_5.parquet": "82ea24c8f8e92bbc04b1c79bb359406d520d510873f33a25f756510eda17358d",
+    "PREFIX_EURUSD.json": "691d9e92195f7d3ecbc7cd3dd2c5f5e3c4756e472d351c3430f573dd1f0bb402",
+    "PREFIX_GBPUSD.json": "3cdac45306da69e3ed2081210175d8a4d7c6cba5c6efb728be4b2d5b5e6306f0",
+    "PREFIX_USA500.json": "2b1e5168b1be3dad22bd70fe30f6190cea480c9a53f536682c188ac479182e87",
+    "PREFIX_USTech.json": "d14d46c589a92331c716d709ad7145e18ac7d85f775b9ee42d06fd835b60edbf",
+    "PROTOCOL.md": "8703a70e9e22ac22c5ea373b0bf120455d01bb19820509ac7665af1c83b11384",
+    "REPORT.md": "807edc25f8e8a77001c2c1a8e0a947820191f6d5fc5b75cf8a235d320a8586f9",
+    "SCORED_EURUSD_15.parquet": "6e10b62a01f24b138506fd95f84ed9d9c8650b156a6f111ccebdbc5c46b55129",
+    "SCORED_EURUSD_5.parquet": "6e5f480320628bfb9d00dfdf918d41ec4d7ebef5bea58ca1244d986ee9152b02",
+    "SCORED_GBPUSD_15.parquet": "18f41aeef6c114cb55fb300b966419f167c73ff812cacbe94cbac6b492afcb11",
+    "SCORED_GBPUSD_5.parquet": "982c152a3164def5c5a15454739463bcf83569b5bae3cc7ba54174acc14a2f4e",
+    "SCORED_USA500_15.parquet": "50a46c26f1c0681d9ddf4f4e3d24521453c4b77e84dcc51d4c40381471f2cac9",
+    "SCORED_USA500_5.parquet": "f2386887fa60d8277aa5c3f80412da23678b3f3af4997bad4a96d723e500e13f",
+    "SCORED_USTech_15.parquet": "47225e7c7e09fcbca853aa2cb3e16f16307c1d00b6939ca1ad294ff48afc67c3",
+    "SCORED_USTech_5.parquet": "ed8552308d22f8b0835d968163484fdc1b572222c6ba34f8b0b7ca0b99d93c7f",
+    "SCORE_LOCK.json": "9e65e07594c0c1b89800e59777752de6fdf9023689d0b74416212fd9a39b87c7",
+    "SOURCE_BINDINGS.json": "45882a5e2fc2f23b64551d5b12cdac5c24c0340fb6299a4c0f60b1c94296855b",
+    "VERIFICATION.json": "336be6d08a64f4a3815cd12c6311fb9e329891038583ba7baffce0151a0eb9b0",
+    "WATCHES_EURUSD_15.parquet": "866d06ff51fc06bc22993ee0559f68ed89d1545dda6a5484258ef93e3a7331ab",
+    "WATCHES_EURUSD_5.parquet": "728dc4d446dee7c2f84b00a6bd411e9f6054c2b8638abfee3df773b532354721",
+    "WATCHES_GBPUSD_15.parquet": "dc65d47111016e440dc18be9cbda0ed6f7a25346a25cddf2df629bc2bbaec1b1",
+    "WATCHES_GBPUSD_5.parquet": "7a2bc2a7a9bc6f1342b0fefb0bad0aab8d773ce7a42e77bd5566f306afbf8a19",
+    "WATCHES_USA500_15.parquet": "c94f39eb138f1dce28958c723a789660f779766748cfb2ba247d75268be9c816",
+    "WATCHES_USA500_5.parquet": "3a64b97594996e54949bc07af96beeba7f8a72bae4aa810bf5cd9f9a652dc92d",
+    "WATCHES_USTech_15.parquet": "78b15a34daa4604878cd644bce060eef3731dbefe66c292555d8e570d335ae45",
+    "WATCHES_USTech_5.parquet": "97d5e10193db617a2d9117b0e6a302b252be1880c40241a17a78a2fca47fa30a",
+    "WATCH_COVERAGE.csv": "5de353b00b369a980ec8a3cb58868c3b449568aade51c3d03d9c82c4d656f0b9",
+    "level_data.py": "8c55dfc8685be070fce01c5bda986d96c2a1737e5b551cc56d9296992a200cba",
+    "level_models.py": "10daee0a5d7e318d84569577b83143f6ccb2b6de2f20b0474e42f15b8c1813a0",
+    "level_readback.py": "e1474b9c04e0891e0f0eae46d042813397edbb16e76f17b971b425f7a7d1e58c",
+    "level_score.py": "9e290adef375ac6c85deb6012e5fb9feaa899efc80f4e67e9105d44442fc0ac0",
+    "levels.py": "a6496f2d76d42c078a51d3d844ddda82b7c3b005ff38e998cf48d394b329f5bc"
+  },
+  "observed_bytes": 412586991,
+  "observed_files": 119,
+  "parquet_with_date_stats": 68,
+  "parquet_with_uninterpreted_date_axis": [],
+  "scope": "Hash-verified local artifacts and parquet footer clock checks. Scientific decisions are in the adjacent review.",
+  "verified_declared_local_files": 118
+}

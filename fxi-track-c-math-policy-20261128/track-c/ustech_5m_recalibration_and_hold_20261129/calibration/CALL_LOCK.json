@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-29T18:05:48.287681+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "8cd47b829c1b1f5d96197c61e0071e108ed457a4fa6b55fa939dae60c6293d2b",
+    "FITS.json": "702449628160a4966bc92b27f8cdeb94a87eecb785f1994f6edb4d69a749828c",
+    "CALLS.parquet": "cd09d36fb3f7b5be319012ef83b3d3a1389343cf26afed08eb71b060e79dd3a4"
+  },
+  "scheduled_rows": 51901,
+  "eligible_rows": 49124,
+  "forecast_years": [
+    2019,
+    2020,
+    2021
+  ],
+  "base_refits": 0
+}

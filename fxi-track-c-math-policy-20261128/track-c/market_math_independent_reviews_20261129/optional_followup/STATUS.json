@@ -1,0 +1,14 @@
+{
+  "updated_utc": "2026-11-29T15:07:46.666179+00:00",
+  "supplement_status": "unverified",
+  "original_review_completed": true,
+  "workspace": "fxi-track-c-20-independent-20261129",
+  "conversation": "https://chatgpt.com/c/6b0c26c0-a944-83ed-85df-bc194d12a8e6",
+  "send_attempted_utc": "2026-11-29T13:37:43.764Z",
+  "record_status": "ambiguous_send",
+  "capture_phase": "WAITING_FOR_ASSISTANT_CONTENT",
+  "heartbeat_utc": "2026-11-29T15:07:41.845Z",
+  "supplement_answer_bytes": null,
+  "supplement_answer_sha256": null,
+  "model_sends_by_monitor": 0
+}

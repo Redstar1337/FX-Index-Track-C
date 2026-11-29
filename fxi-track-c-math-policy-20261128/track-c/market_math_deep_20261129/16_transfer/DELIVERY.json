@@ -1,0 +1,41 @@
+{
+  "files": {
+    "PROTOCOL.md": "72fb92bf84bd85aea46f89247898866109e8054c06f34a37a82adb02ec0aa1f7",
+    "build_transfer.py": "2a079391a006c5d0caf8740b108b05e4ca39df46500ef9d6fa686c11b8c6ab03",
+    "fit_transfer.py": "6639142336507d7e1ef79df9b0863ad94c6b1c28a57d9ba58633fb77071984f0",
+    "score_transfer.py": "7364b032bcfb68eb8bb1821812841c79aad781ec907588e035bc2b23be6a6a41",
+    "verify_transfer.py": "f5defced2dbf0b63dcd90170b76f415648172b473f171dcf1112f8c4c2ad38d6",
+    "baseline_checks.py": "44c1c7a7f00286c1177e8afc74ec2879edd755ada7cb32557734f4afdcf54f2a",
+    "BASELINE_CHECK.json": "497f3e8ef3802254b3f8c270cd2e46168653dff86e0b1775667c4ea7127f276f",
+    "DIRECT_BASELINES.csv": "76842f11a3b9d8c17ab8005eb496f6b37476384a9f9752c6f10bb806542872e9",
+    "REGISTRATION.json": "7620550342958551998e21dd8a95e236f4a1837d8f2d17c1ef737568b46a5b85",
+    "FIT_REGISTRATION.json": "c21e1a619072cd483e7c8a593406727eab34306268cbf01b2507e77c0c674058",
+    "SCORE_REGISTRATION.json": "53ff313e31ffac1340da235b1c94426ae25ae472ccb6becd61d3ad72424d3fc6",
+    "FORECAST_LOCK.json": "4722041c40bf3104eb9d1b40792eab08805c9ee23a2c9f9adabf239168bf6dd1",
+    "SCORE_LOCK.json": "ac7580536e9172fd4b3ba6329a25d63733e190f49c7cfb0118a7667fdaa21c89",
+    "REHEARSAL_SELECTION.csv": "09804f5f06ade358e51ea200214617c695a90da05beabef03fc5f4d2c2b20b86",
+    "TRAINING.csv": "27e170ccdd6d539f33f830c010388b72bde30df3b8a435008210dc48e35a740e",
+    "SELECTION.json": "dccf6189ece8f3da3071f9603e4aeecc99460d8cc3cce28f07dcdef53a4907a7",
+    "MODELS.joblib": "dd6bbc121c076fdb7e66f406f7207f3a3a2282bb9357c70c1dbfcd094997da27",
+    "COVERAGE.csv": "39eb96b10d5048894cea8985982db2c0fdfeae1d3de7685451da81bcb377cf29",
+    "SCORES.csv": "0c8799ae7e109dcc99f37d8c2e18e11139e6e9eebbdc92753156f2ca3af8006b",
+    "PAIRED_BRIER.csv": "e0f772a48b866ca74e515298b03f4a1f55e51713cf13654fff3c341db94e37aa",
+    "PAIRED_LOG_LOSS_AND_IDENTITY.csv": "6339fdd3fd9e86732a2da990515ca357e82d94094e7a24d2363a65bdd395d084",
+    "TARGET_IDENTITY.csv": "dcf7bd40ec95f527ee675595d70e46080372b832357b943bf93497157cf7d40a",
+    "DAILY_LINKS.csv": "a09ee871220cbda0986b4e2ecd5b1a535ef3eba0ec4eb4fba8f0e046f015990a",
+    "DAY_SCORES.parquet": "f52a09b6bd7072d1a8e4daf39b8f138cc6c05cc8a79005fdf43ff3f077d16194",
+    "SYNCHRONOUS_COVERAGE.csv": "c6edd04588458e81bdac46f64f9b10647d350d6beea9c780bb01dc630d0a9351",
+    "TRACES.json": "d70366d36a51555ec1f2c56745b9de5dd7bcae26b5f0e55db9b1ceb4aa1b1e29",
+    "VERIFICATION.json": "39c02f72ed6a77ac01268d1e85ba2a472e126a969d2add68814a1023f34ac175",
+    "REPORT.md": "05efbf327bc386d56713d4d0591fa2b7b1e6706f41933b0ceb7cf7c7a8f5009a"
+  },
+  "experiment_id": 16,
+  "evaluated_market_clock_cells": 40,
+  "reserve_used": false,
+  "evidence_state": "completed_reused_development",
+  "first_preparation_attempt": {
+    "receipt_sha256": "b39b609935276a09c407e49b1074ff4003639ca5cb7b93d21213a30072169e81",
+    "reason": "Pandas rejected the datetime unit min before any panel files existed"
+  },
+  "utc": "2026-11-29T11:00:21.359888+00:00"
+}

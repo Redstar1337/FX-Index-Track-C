@@ -1,0 +1,1205 @@
+{
+  "verified_early_predictions_from_saved_OOF_models": 216,
+  "reconstructed_quote_and_full_stack_tracers": 39,
+  "verified_book_session_arm_rows": 112546,
+  "forward_book_attempts_independently_reconciled": 54197,
+  "probability_score_readbacks": 26,
+  "stationarity_audit_of_frozen_meta_logistics": [
+    {
+      "scope": "stocked",
+      "arm": "additive",
+      "solver": "lbfgs",
+      "iterations": 180,
+      "iteration_limit": 180,
+      "maximum_coefficient_gradient": 0.00011326913252239418,
+      "maximum_intercept_gradient": 5.9629865861742387e-05,
+      "features": 24
+    },
+    {
+      "scope": "stocked",
+      "arm": "full",
+      "solver": "lbfgs",
+      "iterations": 180,
+      "iteration_limit": 180,
+      "maximum_coefficient_gradient": 2.5727441735343653e-05,
+      "maximum_intercept_gradient": 1.2559257835021743e-05,
+      "features": 26
+    },
+    {
+      "scope": "stocked",
+      "arm": "minus_trend",
+      "solver": "lbfgs",
+      "iterations": 95,
+      "iteration_limit": 180,
+      "maximum_coefficient_gradient": 1.8323914721438704e-05,
+      "maximum_intercept_gradient": 1.6551507510984177e-05,
+      "features": 25
+    },
+    {
+      "scope": "stocked",
+      "arm": "minus_approach",
+      "solver": "lbfgs",
+      "iterations": 180,
+      "iteration_limit": 180,
+      "maximum_coefficient_gradient": 4.181145701284703e-05,
+      "maximum_intercept_gradient": 1.8852413620525168e-05,
+      "features": 25
+    },
+    {
+      "scope": "stocked",
+      "arm": "nonlinear",
+      "solver": "lbfgs",
+      "iterations": 180,
+      "iteration_limit": 180,
+      "maximum_coefficient_gradient": 5.0980243838452356e-05,
+      "maximum_intercept_gradient": 3.370155851651342e-05,
+      "features": 26
+    },
+    {
+      "scope": "held",
+      "arm": "additive",
+      "solver": "lbfgs",
+      "iterations": 180,
+      "iteration_limit": 180,
+      "maximum_coefficient_gradient": 7.026560360165002e-05,
+      "maximum_intercept_gradient": 1.6999346707351655e-05,
+      "features": 24
+    },
+    {
+      "scope": "held",
+      "arm": "full",
+      "solver": "lbfgs",
+      "iterations": 180,
+      "iteration_limit": 180,
+      "maximum_coefficient_gradient": 5.348288376688438e-05,
+      "maximum_intercept_gradient": 2.1566526511205053e-05,
+      "features": 26
+    },
+    {
+      "scope": "held",
+      "arm": "minus_trend",
+      "solver": "lbfgs",
+      "iterations": 180,
+      "iteration_limit": 180,
+      "maximum_coefficient_gradient": 5.405506844035786e-05,
+      "maximum_intercept_gradient": 2.9877804227484435e-05,
+      "features": 25
+    },
+    {
+      "scope": "held",
+      "arm": "minus_approach",
+      "solver": "lbfgs",
+      "iterations": 180,
+      "iteration_limit": 180,
+      "maximum_coefficient_gradient": 4.355264794871539e-05,
+      "maximum_intercept_gradient": 2.7590513315663618e-05,
+      "features": 25
+    },
+    {
+      "scope": "held",
+      "arm": "nonlinear",
+      "solver": "lbfgs",
+      "iterations": 180,
+      "iteration_limit": 180,
+      "maximum_coefficient_gradient": 6.46003200014959e-05,
+      "maximum_intercept_gradient": 2.8757061864687302e-05,
+      "features": 26
+    }
+  ],
+  "development_estimates_or_execution_state_in_fit_heads": false,
+  "reserve_rows": 0,
+  "traces": [
+    {
+      "market": "EURUSD",
+      "t": 25248395,
+      "fill": 25248396,
+      "exit": 25248426,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "1.20473",
+      "entry_ask": "1.20475",
+      "mark_bid": "1.20376",
+      "mark_ask": "1.20377",
+      "label": 1,
+      "long_net_bps": -9.217061631043785,
+      "short_net_bps": 6.968988902077644,
+      "long_stressed_bps": -9.38299329327003,
+      "short_stressed_bps": 6.803033069924962,
+      "scope": "stocked",
+      "probabilities": [
+        0.11441527990849787,
+        0.7506411005471101,
+        0.13494361954439196
+      ],
+      "expected_net_bp": [
+        -1.0070379770594708,
+        -1.4769047734050398
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "EURUSD",
+      "t": 25248400,
+      "fill": 25248401,
+      "exit": 25248431,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "1.20441",
+      "entry_ask": "1.20444",
+      "mark_bid": "1.20406",
+      "mark_ask": "1.20409",
+      "label": 1,
+      "long_net_bps": -4.154835442197204,
+      "short_net_bps": 1.6570353949236556,
+      "long_stressed_bps": -4.3208518410892935,
+      "short_stressed_bps": 1.4909913649950182,
+      "scope": "stocked",
+      "probabilities": [
+        0.0990785345210333,
+        0.7857928924097142,
+        0.11512857306925257
+      ],
+      "expected_net_bp": [
+        -0.9658213889225213,
+        -1.3610307474102092
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "EURUSD",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "1.20468",
+      "entry_ask": "1.2047",
+      "mark_bid": "1.20362",
+      "mark_ask": "1.20364",
+      "label": 1,
+      "long_net_bps": -9.96443927948867,
+      "short_net_bps": 7.633429624464588,
+      "long_stressed_bps": -10.130371624706362,
+      "short_stressed_bps": 7.467472419832817,
+      "scope": "stocked",
+      "probabilities": [
+        0.09267255009651526,
+        0.8011713352472879,
+        0.10615611465619691
+      ],
+      "expected_net_bp": [
+        -0.9299754373371232,
+        -1.3977957582745117
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "EURUSD",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.20468",
+      "entry_ask": "1.2047",
+      "mark_bid": "1.20362",
+      "mark_ask": "1.20364",
+      "label": 1,
+      "long_net_bps": -9.96443927948867,
+      "short_net_bps": 7.633429624464588,
+      "long_stressed_bps": -10.130371624706362,
+      "short_stressed_bps": 7.467472419832817,
+      "scope": "stocked",
+      "probabilities": [
+        0.14680624676399376,
+        0.6843207795556382,
+        0.16887297368036802
+      ],
+      "expected_net_bp": [
+        -1.1333651792688797,
+        -1.1895071003059747
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "EURUSD",
+      "t": 25248420,
+      "fill": 25248421,
+      "exit": 25248451,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.20382",
+      "entry_ask": "1.20385",
+      "mark_bid": "1.20285",
+      "mark_ask": "1.20288",
+      "label": 1,
+      "long_net_bps": -9.306267392116958,
+      "short_net_bps": 6.808866774102441,
+      "long_stressed_bps": -9.472322363065473,
+      "short_stressed_bps": 6.642784160291076,
+      "scope": "stocked",
+      "probabilities": [
+        0.19377086267857346,
+        0.6509028443652479,
+        0.15532629295617856
+      ],
+      "expected_net_bp": [
+        -3.5117387090689913,
+        1.4007880069587317
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "EURUSD",
+      "t": 25248435,
+      "fill": 25248436,
+      "exit": 25248466,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.20362",
+      "entry_ask": "1.20364",
+      "mark_bid": "1.20337",
+      "mark_ask": "1.2034",
+      "label": 1,
+      "long_net_bps": -3.243083480110332,
+      "short_net_bps": 0.8279108024127216,
+      "long_stressed_bps": -3.4092177958708927,
+      "short_stressed_bps": 0.6617508993777054,
+      "scope": "stocked",
+      "probabilities": [
+        0.09237526014480459,
+        0.8084685077162623,
+        0.09915623213893313
+      ],
+      "expected_net_bp": [
+        -0.7076839389217011,
+        -1.6173491661165726
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "EURUSD",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.20468",
+      "entry_ask": "1.2047",
+      "mark_bid": "1.20362",
+      "mark_ask": "1.20364",
+      "label": 1,
+      "long_net_bps": -9.96443927948867,
+      "short_net_bps": 7.633429624464588,
+      "long_stressed_bps": -10.130371624706362,
+      "short_stressed_bps": 7.467472419832817,
+      "scope": "held",
+      "probabilities": [
+        0.17938371817825927,
+        0.616461701891253,
+        0.20415457993048766
+      ],
+      "expected_net_bp": [
+        -0.8400370522686694,
+        -1.5552923864721484
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "EURUSD",
+      "t": 25248420,
+      "fill": 25248421,
+      "exit": 25248451,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.20382",
+      "entry_ask": "1.20385",
+      "mark_bid": "1.20285",
+      "mark_ask": "1.20288",
+      "label": 1,
+      "long_net_bps": -9.306267392116958,
+      "short_net_bps": 6.808866774102441,
+      "long_stressed_bps": -9.472322363065473,
+      "short_stressed_bps": 6.642784160291076,
+      "scope": "held",
+      "probabilities": [
+        0.2142305416323241,
+        0.6331197138425873,
+        0.15264974452508875
+      ],
+      "expected_net_bp": [
+        -3.4884037038490745,
+        1.3506473653265916
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "EURUSD",
+      "t": 25248435,
+      "fill": 25248436,
+      "exit": 25248466,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.20362",
+      "entry_ask": "1.20364",
+      "mark_bid": "1.20337",
+      "mark_ask": "1.2034",
+      "label": 1,
+      "long_net_bps": -3.243083480110332,
+      "short_net_bps": 0.8279108024127216,
+      "long_stressed_bps": -3.4092177958708927,
+      "short_stressed_bps": 0.6617508993777054,
+      "scope": "held",
+      "probabilities": [
+        0.11955106421267339,
+        0.7665949562720614,
+        0.11385397951526507
+      ],
+      "expected_net_bp": [
+        -0.9471874059979533,
+        -1.4290095440174146
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "GBPUSD",
+      "t": 25248395,
+      "fill": 25248396,
+      "exit": 25248426,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "1.35504",
+      "entry_ask": "1.3551",
+      "mark_bid": "1.35451",
+      "mark_ask": "1.35459",
+      "label": 1,
+      "long_net_bps": -5.353704523651391,
+      "short_net_bps": 2.3211012221041445,
+      "long_stressed_bps": -5.501254510703928,
+      "short_stressed_bps": 2.1735201434654585,
+      "scope": "stocked",
+      "probabilities": [
+        0.09062883501335804,
+        0.8040657417150252,
+        0.10530542327161668
+      ],
+      "expected_net_bp": [
+        -1.1252967945897503,
+        -1.7371238953170551
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "GBPUSD",
+      "t": 25248400,
+      "fill": 25248401,
+      "exit": 25248431,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "1.35504",
+      "entry_ask": "1.35509",
+      "mark_bid": "1.35437",
+      "mark_ask": "1.35447",
+      "label": 1,
+      "long_net_bps": -6.313034558590204,
+      "short_net_bps": 3.2067282146652496,
+      "long_stressed_bps": -6.460578555088185,
+      "short_stressed_bps": 3.0591536718744234,
+      "scope": "stocked",
+      "probabilities": [
+        0.06762914475116168,
+        0.8542344472612975,
+        0.07813640798754076
+      ],
+      "expected_net_bp": [
+        -1.1783671061236949,
+        -1.9727241366739887
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "GBPUSD",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "1.35513",
+      "entry_ask": "1.3552",
+      "mark_bid": "1.35479",
+      "mark_ask": "1.35484",
+      "label": 1,
+      "long_net_bps": -4.025232438016529,
+      "short_net_bps": 1.1401230878218327,
+      "long_stressed_bps": -4.172781340161303,
+      "short_stressed_bps": 0.9925430958143928,
+      "scope": "stocked",
+      "probabilities": [
+        0.05318787248394358,
+        0.8859084820778916,
+        0.060903645438164844
+      ],
+      "expected_net_bp": [
+        -1.1265732466846134,
+        -2.0272027221137403
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "GBPUSD",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.35513",
+      "entry_ask": "1.3552",
+      "mark_bid": "1.35479",
+      "mark_ask": "1.35484",
+      "label": 1,
+      "long_net_bps": -4.025232438016529,
+      "short_net_bps": 1.1401230878218327,
+      "long_stressed_bps": -4.172781340161303,
+      "short_stressed_bps": 0.9925430958143928,
+      "scope": "stocked",
+      "probabilities": [
+        0.11016986947316465,
+        0.7615142253541559,
+        0.12831590517267946
+      ],
+      "expected_net_bp": [
+        -1.3939955873533225,
+        -1.753708567716994
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "GBPUSD",
+      "t": 25248420,
+      "fill": 25248421,
+      "exit": 25248451,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.35466",
+      "entry_ask": "1.35473",
+      "mark_bid": "1.35475",
+      "mark_ask": "1.35481",
+      "label": 1,
+      "long_net_bps": -0.8523764883039425,
+      "short_net_bps": -2.107344278269086,
+      "long_stressed_bps": -1.0,
+      "short_stressed_bps": -2.254999446351456,
+      "scope": "stocked",
+      "probabilities": [
+        0.17667137498742452,
+        0.680386850993854,
+        0.14294177401872146
+      ],
+      "expected_net_bp": [
+        -3.806564569264754,
+        0.871141995361433
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "GBPUSD",
+      "t": 25248435,
+      "fill": 25248436,
+      "exit": 25248466,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.35479",
+      "entry_ask": "1.35484",
+      "mark_bid": "1.35626",
+      "mark_ask": "1.35631",
+      "label": 2,
+      "long_net_bps": 9.480418351982522,
+      "short_net_bps": -12.22001195757276,
+      "long_stressed_bps": 9.332730560578662,
+      "short_stressed_bps": -12.367727601529399,
+      "scope": "stocked",
+      "probabilities": [
+        0.07554500481420484,
+        0.8448759555047953,
+        0.07957903968099993
+      ],
+      "expected_net_bp": [
+        -1.267482829543768,
+        -1.8860857135640337
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "GBPUSD",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.35513",
+      "entry_ask": "1.3552",
+      "mark_bid": "1.35479",
+      "mark_ask": "1.35484",
+      "label": 1,
+      "long_net_bps": -4.025232438016529,
+      "short_net_bps": 1.1401230878218327,
+      "long_stressed_bps": -4.172781340161303,
+      "short_stressed_bps": 0.9925430958143928,
+      "scope": "held",
+      "probabilities": [
+        0.14416654301301937,
+        0.6745151196504685,
+        0.1813183373365121
+      ],
+      "expected_net_bp": [
+        -0.9272460367799631,
+        -2.1702689341872774
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "GBPUSD",
+      "t": 25248420,
+      "fill": 25248421,
+      "exit": 25248451,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.35466",
+      "entry_ask": "1.35473",
+      "mark_bid": "1.35475",
+      "mark_ask": "1.35481",
+      "label": 1,
+      "long_net_bps": -0.8523764883039425,
+      "short_net_bps": -2.107344278269086,
+      "long_stressed_bps": -1.0,
+      "short_stressed_bps": -2.254999446351456,
+      "scope": "held",
+      "probabilities": [
+        0.18316689686214263,
+        0.6783859643504937,
+        0.13844713878736375
+      ],
+      "expected_net_bp": [
+        -3.5271385342598376,
+        0.6677846536522347
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "GBPUSD",
+      "t": 25248435,
+      "fill": 25248436,
+      "exit": 25248466,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "1.35479",
+      "entry_ask": "1.35484",
+      "mark_bid": "1.35626",
+      "mark_ask": "1.35631",
+      "label": 2,
+      "long_net_bps": 9.480418351982522,
+      "short_net_bps": -12.22001195757276,
+      "long_stressed_bps": 9.332730560578662,
+      "short_stressed_bps": -12.367727601529399,
+      "scope": "held",
+      "probabilities": [
+        0.09661926668316838,
+        0.8070815373138787,
+        0.0962991960029529
+      ],
+      "expected_net_bp": [
+        -1.3556419916349811,
+        -1.7380118273809517
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248395,
+      "fill": 25248396,
+      "exit": 25248426,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "2682.269",
+      "entry_ask": "2682.651",
+      "mark_bid": "2688.839",
+      "mark_ask": "2689.231",
+      "label": 2,
+      "long_net_bps": 20.80262110789519,
+      "short_net_bps": -28.220582121744837,
+      "long_stressed_bps": 19.86984524554969,
+      "short_stressed_bps": -29.154051514563974,
+      "scope": "stocked",
+      "probabilities": [
+        0.28988836126260736,
+        0.4053113670343824,
+        0.3048002717030103
+      ],
+      "expected_net_bp": [
+        -3.9836073911736736,
+        -3.454341986192948
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248400,
+      "fill": 25248401,
+      "exit": 25248431,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "2685.769",
+      "entry_ask": "2686.231",
+      "mark_bid": "2689.27",
+      "mark_ask": "2689.73",
+      "label": 2,
+      "long_net_bps": 9.328556139779442,
+      "short_net_bps": -16.733535024435653,
+      "long_stressed_bps": 8.397543271915131,
+      "short_stressed_bps": -17.665239247812327,
+      "scope": "stocked",
+      "probabilities": [
+        0.31955498730485804,
+        0.34606404475129177,
+        0.3343809679438502
+      ],
+      "expected_net_bp": [
+        -3.9774140985894446,
+        -3.4418794460649287
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "2684.089",
+      "entry_ask": "2684.431",
+      "mark_bid": "2689.469",
+      "mark_ask": "2689.931",
+      "label": 2,
+      "long_net_bps": 16.56091051483721,
+      "short_net_bps": -23.972711200368124,
+      "long_stressed_bps": 15.628957523205054,
+      "short_stressed_bps": -24.90535666378514,
+      "scope": "stocked",
+      "probabilities": [
+        0.27268634737763553,
+        0.4552747309831332,
+        0.27203892163923116
+      ],
+      "expected_net_bp": [
+        -3.799602370966164,
+        -3.6343400746238443
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "2684.089",
+      "entry_ask": "2684.431",
+      "mark_bid": "2689.469",
+      "mark_ask": "2689.931",
+      "label": 2,
+      "long_net_bps": 16.56091051483721,
+      "short_net_bps": -23.972711200368124,
+      "long_stressed_bps": 15.628957523205054,
+      "short_stressed_bps": -24.90535666378514,
+      "scope": "stocked",
+      "probabilities": [
+        0.24193589414531907,
+        0.5157542810660545,
+        0.24230982478862645
+      ],
+      "expected_net_bp": [
+        -3.700158939140262,
+        -3.734046454006945
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248420,
+      "fill": 25248421,
+      "exit": 25248451,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "2688.469",
+      "entry_ask": "2688.931",
+      "mark_bid": "2690.964",
+      "mark_ask": "2691.431",
+      "label": 1,
+      "long_net_bps": 5.591141935423891,
+      "short_net_bps": -12.987641003226916,
+      "long_stressed_bps": 4.661237542763647,
+      "short_stressed_bps": -13.918235250353396,
+      "scope": "stocked",
+      "probabilities": [
+        0.2969429093032014,
+        0.47146810442877657,
+        0.23158898626802205
+      ],
+      "expected_net_bp": [
+        -5.4045332152506775,
+        -1.81548695318963
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248435,
+      "fill": 25248436,
+      "exit": 25248466,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "2689.469",
+      "entry_ask": "2689.931",
+      "mark_bid": "2689.339",
+      "mark_ask": "2690.731",
+      "label": 1,
+      "long_net_bps": -2.4497458249305315,
+      "short_net_bps": -4.941760478930586,
+      "long_stressed_bps": -3.378930934503011,
+      "short_stressed_bps": -5.871634686895731,
+      "scope": "stocked",
+      "probabilities": [
+        0.157414762607581,
+        0.68631762593594,
+        0.15626761145647908
+      ],
+      "expected_net_bp": [
+        -3.816481224044439,
+        -3.602173699511425
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248395,
+      "fill": 25248396,
+      "exit": 25248426,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "2682.269",
+      "entry_ask": "2682.651",
+      "mark_bid": "2688.839",
+      "mark_ask": "2689.231",
+      "label": 2,
+      "long_net_bps": 20.80262110789519,
+      "short_net_bps": -28.220582121744837,
+      "long_stressed_bps": 19.86984524554969,
+      "short_stressed_bps": -29.154051514563974,
+      "scope": "held",
+      "probabilities": [
+        0.29651721797875186,
+        0.3794637034780443,
+        0.3240190785432038
+      ],
+      "expected_net_bp": [
+        -3.406184171190004,
+        -3.7980975480279753
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248400,
+      "fill": 25248401,
+      "exit": 25248431,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "2685.769",
+      "entry_ask": "2686.231",
+      "mark_bid": "2689.27",
+      "mark_ask": "2689.73",
+      "label": 2,
+      "long_net_bps": 9.328556139779442,
+      "short_net_bps": -16.733535024435653,
+      "long_stressed_bps": 8.397543271915131,
+      "short_stressed_bps": -17.665239247812327,
+      "scope": "held",
+      "probabilities": [
+        0.3217127051214604,
+        0.33238427472467524,
+        0.3459030201538644
+      ],
+      "expected_net_bp": [
+        -3.4837592951251763,
+        -3.713474767499005
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "2684.089",
+      "entry_ask": "2684.431",
+      "mark_bid": "2689.469",
+      "mark_ask": "2689.931",
+      "label": 2,
+      "long_net_bps": 16.56091051483721,
+      "short_net_bps": -23.972711200368124,
+      "long_stressed_bps": 15.628957523205054,
+      "short_stressed_bps": -24.90535666378514,
+      "scope": "held",
+      "probabilities": [
+        0.2677361698328359,
+        0.4379770181919931,
+        0.294286811975171
+      ],
+      "expected_net_bp": [
+        -3.451279916556591,
+        -3.75079912624597
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "2684.089",
+      "entry_ask": "2684.431",
+      "mark_bid": "2689.469",
+      "mark_ask": "2689.931",
+      "label": 2,
+      "long_net_bps": 16.56091051483721,
+      "short_net_bps": -23.972711200368124,
+      "long_stressed_bps": 15.628957523205054,
+      "short_stressed_bps": -24.90535666378514,
+      "scope": "held",
+      "probabilities": [
+        0.22424821330128586,
+        0.519576132538044,
+        0.2561756541606702
+      ],
+      "expected_net_bp": [
+        -3.3678563588496253,
+        -3.827581175662586
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248420,
+      "fill": 25248421,
+      "exit": 25248451,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "2688.469",
+      "entry_ask": "2688.931",
+      "mark_bid": "2690.964",
+      "mark_ask": "2691.431",
+      "label": 1,
+      "long_net_bps": 5.591141935423891,
+      "short_net_bps": -12.987641003226916,
+      "long_stressed_bps": 4.661237542763647,
+      "short_stressed_bps": -13.918235250353396,
+      "scope": "held",
+      "probabilities": [
+        0.29133609100479624,
+        0.4558521704847408,
+        0.25281173851046296
+      ],
+      "expected_net_bp": [
+        -5.092821334740698,
+        -1.860719585774612
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USA500",
+      "t": 25248435,
+      "fill": 25248436,
+      "exit": 25248466,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "2689.469",
+      "entry_ask": "2689.931",
+      "mark_bid": "2689.339",
+      "mark_ask": "2690.731",
+      "label": 1,
+      "long_net_bps": -2.4497458249305315,
+      "short_net_bps": -4.941760478930586,
+      "long_stressed_bps": -3.378930934503011,
+      "short_stressed_bps": -5.871634686895731,
+      "scope": "held",
+      "probabilities": [
+        0.1397368921689796,
+        0.6896112669207268,
+        0.17065184091029345
+      ],
+      "expected_net_bp": [
+        -3.350576096298927,
+        -3.8314983325634646
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USTech",
+      "t": 25248395,
+      "fill": 25248396,
+      "exit": 25248426,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "6421.069",
+      "entry_ask": "6422.131",
+      "mark_bid": "6473.05",
+      "mark_ask": "6474.03",
+      "label": 2,
+      "long_net_bps": 78.76081734980282,
+      "short_net_bps": -83.00596848732134,
+      "long_stressed_bps": 78.37000358138303,
+      "short_stressed_bps": -83.39692576038374,
+      "scope": "stocked",
+      "probabilities": [
+        0.3487257449603463,
+        0.32677191052088944,
+        0.32450234451876425
+      ],
+      "expected_net_bp": [
+        -2.6899823452447755,
+        -1.6681898909560569
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USTech",
+      "t": 25248400,
+      "fill": 25248401,
+      "exit": 25248431,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "6443.769",
+      "entry_ask": "6444.0",
+      "mark_bid": "6474.369",
+      "mark_ask": "6475.431",
+      "label": 2,
+      "long_net_bps": 46.01847582332773,
+      "short_net_bps": -50.245134270384796,
+      "long_stressed_bps": 45.62964857233457,
+      "short_stressed_bps": -50.634103862651685,
+      "scope": "stocked",
+      "probabilities": [
+        0.2866532635022855,
+        0.41003157521667116,
+        0.30331516128104336
+      ],
+      "expected_net_bp": [
+        -2.5989563705646472,
+        -1.7170045783642562
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USTech",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 5,
+      "date": "2018-01-02",
+      "entry_bid": "6455.669",
+      "entry_ask": "6456.731",
+      "mark_bid": "6473.769",
+      "mark_ask": "6474.831",
+      "label": 2,
+      "long_net_bps": 25.927058850861332,
+      "short_net_bps": -30.143320179837588,
+      "long_stressed_bps": 25.53936221289513,
+      "short_stressed_bps": -30.53115851108323,
+      "scope": "stocked",
+      "probabilities": [
+        0.260771553412094,
+        0.4620427407265086,
+        0.27718570586139735
+      ],
+      "expected_net_bp": [
+        -2.591594760812941,
+        -1.714782117228064
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USTech",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "6455.669",
+      "entry_ask": "6456.731",
+      "mark_bid": "6473.769",
+      "mark_ask": "6474.831",
+      "label": 2,
+      "long_net_bps": 25.927058850861332,
+      "short_net_bps": -30.143320179837588,
+      "long_stressed_bps": 25.53936221289513,
+      "short_stressed_bps": -30.53115851108323,
+      "scope": "stocked",
+      "probabilities": [
+        0.30778581862696913,
+        0.3826114682898813,
+        0.3096027130831496
+      ],
+      "expected_net_bp": [
+        -2.517721182712171,
+        -1.8030307051187968
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USTech",
+      "t": 25248420,
+      "fill": 25248421,
+      "exit": 25248451,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "6472.569",
+      "entry_ask": "6473.631",
+      "mark_bid": "6485.37",
+      "mark_ask": "6486.42",
+      "label": 2,
+      "long_net_bps": 17.66439199966015,
+      "short_net_bps": -21.868687453893067,
+      "long_stressed_bps": 17.277867029164607,
+      "short_stressed_bps": -22.255353335599295,
+      "scope": "stocked",
+      "probabilities": [
+        0.41743671314068276,
+        0.28118500312804806,
+        0.30137828373126924
+      ],
+      "expected_net_bp": [
+        -4.063786165145894,
+        -0.046175545227946646
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USTech",
+      "t": 25248435,
+      "fill": 25248436,
+      "exit": 25248466,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "6473.769",
+      "entry_ask": "6474.831",
+      "mark_bid": "6487.369",
+      "mark_ask": "6488.431",
+      "label": 2,
+      "long_net_bps": 18.904423774166272,
+      "short_net_bps": -23.108083581444024,
+      "long_stressed_bps": 18.517946500278,
+      "short_stressed_bps": -23.49470172078223,
+      "scope": "stocked",
+      "probabilities": [
+        0.3077029465191113,
+        0.4116964359205341,
+        0.28060061756035465
+      ],
+      "expected_net_bp": [
+        -2.445911036590899,
+        -1.8765580003380826
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USTech",
+      "t": 25248405,
+      "fill": 25248406,
+      "exit": 25248436,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "6455.669",
+      "entry_ask": "6456.731",
+      "mark_bid": "6473.769",
+      "mark_ask": "6474.831",
+      "label": 2,
+      "long_net_bps": 25.927058850861332,
+      "short_net_bps": -30.143320179837588,
+      "long_stressed_bps": 25.53936221289513,
+      "short_stressed_bps": -30.53115851108323,
+      "scope": "held",
+      "probabilities": [
+        0.30545532931580666,
+        0.4399612498225366,
+        0.2545834208616567
+      ],
+      "expected_net_bp": [
+        -2.9219801725811703,
+        -1.6576850267423744
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USTech",
+      "t": 25248420,
+      "fill": 25248421,
+      "exit": 25248451,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "6472.569",
+      "entry_ask": "6473.631",
+      "mark_bid": "6485.37",
+      "mark_ask": "6486.42",
+      "label": 2,
+      "long_net_bps": 17.66439199966015,
+      "short_net_bps": -21.868687453893067,
+      "long_stressed_bps": 17.277867029164607,
+      "short_stressed_bps": -22.255353335599295,
+      "scope": "held",
+      "probabilities": [
+        0.3834143034573485,
+        0.3837488014448293,
+        0.23283689509782218
+      ],
+      "expected_net_bp": [
+        -4.799672074876726,
+        0.4825803355949203
+      ],
+      "phase": "forward"
+    },
+    {
+      "market": "USTech",
+      "t": 25248435,
+      "fill": 25248436,
+      "exit": 25248466,
+      "frame": 15,
+      "date": "2018-01-02",
+      "entry_bid": "6473.769",
+      "entry_ask": "6474.831",
+      "mark_bid": "6487.369",
+      "mark_ask": "6488.431",
+      "label": 2,
+      "long_net_bps": 18.904423774166272,
+      "short_net_bps": -23.108083581444024,
+      "long_stressed_bps": 18.517946500278,
+      "short_stressed_bps": -23.49470172078223,
+      "scope": "held",
+      "probabilities": [
+        0.23301364636350103,
+        0.5764680622427175,
+        0.1905182913937815
+      ],
+      "expected_net_bp": [
+        -3.0081150108723493,
+        -1.5591482782172874
+      ],
+      "phase": "forward"
+    }
+  ]
+}

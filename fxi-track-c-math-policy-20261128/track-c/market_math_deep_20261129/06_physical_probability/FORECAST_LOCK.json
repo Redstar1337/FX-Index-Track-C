@@ -1,0 +1,16 @@
+{
+  "files": {
+    "FIT_LOCK.json": "f0de44d32cddf13cb41b2e163c4ebe4ff3c37ce9033c65386d30470754e59a47",
+    "FORECAST_SOURCE.json": "615d05fac3ad3ef0b05345b3b0c09c45afb1393c440eaea4cd457e67e8b7f9af",
+    "CALLS_EURUSD.parquet": "16e536078b5a5febb95373f78bebbdede6bf850797c4607ee1456cdad205feef",
+    "CALLS_GBPUSD.parquet": "e299400d4574d39b3d596da8b9eec7448c24f7c09e7eb896f3cbc083fcc502ee",
+    "CALLS_USA500.parquet": "8378fdd36e7a585980842efbf970d7059a89062abb0867c9a572020748b37645",
+    "CALLS_USTech.parquet": "ff508375ed20c6d43db0f9527806b8f7699e54835f3cfa674aa9cb1c8d9296e1",
+    "CALLS_NQ_padded.parquet": "a495371eef326dda3ea6f00f260201072b76c0d1d64e382cf649d73f14a427e4",
+    "CALLS_NQ_trade.parquet": "974b98a5e0f8a23857845d6230b402b07230d50e8e6642d8d99d30f57e6211d3",
+    "PRE_FIT_FIX_V2.json": "e048b0abba6badeb3d53a783a76bab9b35dece9d9ee36eca3e69bd5f59c51c1a"
+  },
+  "forward_targets_joined": 0,
+  "max_decision_date": "2021-12-20",
+  "utc": "2026-11-29T11:20:23.409391+00:00"
+}

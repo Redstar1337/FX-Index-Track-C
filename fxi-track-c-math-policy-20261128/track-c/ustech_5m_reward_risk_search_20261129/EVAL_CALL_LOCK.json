@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-29T16:47:27.509660+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "6771a4649caea0251d016d1a64b5fbfdbe5a7903b2b256b1d36a12ee724fa6b2",
+    "PATH_CODE_LOCK.json": "de5d258f9a7decb64043c081cb6d12214013d7cbc46ebcf934907b4609cda058",
+    "LEARN_CODE_LOCK.json": "7f4198c04517118b3d604bc129de810224aa302a1f88254f6966670868a29e3c",
+    "REACH_CODE_LOCK.json": "59989fdd1a60ac06c4239272355d254143c4528c9fc05c35c47b9cd69ba587af",
+    "learn/FORECAST_SEAL.json": "9b89d07bc07c161ac2aadc986bd326e0962b6852085e5b0a271a6ea3774a7328",
+    "learn/2020_2021_FORECASTS.parquet": "6819f8a19ec5c6cf4fcc408723374c8423450af30da624c4f172bef60487954c",
+    "reach/REACH_FORECAST_SEAL.json": "2f6749642321273f668f7f0cfc3d73b1d5b960a6f8f8ca9720bd2bb1c9dc172c",
+    "reach/REACH_FORECASTS.parquet": "e0ed569ab59eddcc651fd2e6940f51e286b8af131a5b1ef3fb465b0f20626547",
+    "reach/score.py": "dd3afa267ee27dd7650545cf78b7fdb8393c869c86d0f9eadab1ca013686cb2f",
+    "economics/evidence.py": "518c63c1498935db34bca05092e7c76f4cf735f989c089e5dfc6d2a00debbeae",
+    "economics/score.py": "be7f4cb6befbb14fa95c56049953d8bacfd2e6e3d336c868360e237f9bf85e40",
+    "economics/replay.py": "22be486fea1e2782f5e93fe762b9aeccf391b0d40edab84587a8c18c68a8ca83",
+    "economics/fixture_checks.py": "bdfb2029c252cedd20cdbc51b3f52493f35e292720d75bf2a9298a4ffa33a991",
+    "audit/REFIT_READBACK.json": "03aba346752a9aa43bc6cad40e8e7fa57668846a1a8b5c6ffc77368522a2efa1",
+    "audit/DEVELOPMENT_SELECTION.json": "a78fba86dba2d4709ca70e85de62885dd37b47b3212314f8ceda72905de1d5c1"
+  },
+  "design_lock_sha256": "6771a4649caea0251d016d1a64b5fbfdbe5a7903b2b256b1d36a12ee724fa6b2",
+  "design_sha256": "dea74442d1a6ac95ca65f3c3242efb83214ae875b7d04486ac94e15902cac9e7",
+  "selected_config_ids": [
+    8
+  ],
+  "scheduled_profile_rows": 34506,
+  "release": "USTech 2020, 2021 through 20 December; selected configurations only",
+  "eval_paths_already_written": 0
+}

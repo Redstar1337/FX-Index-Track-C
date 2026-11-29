@@ -1,0 +1,65 @@
+{
+  "status": "passed",
+  "method": "separate vector implementation and archived raw tick lines; Track C local verification",
+  "forecasts_and_actions_checked": 16608,
+  "annual_model_specifications_checked": 16,
+  "weekly_blocks_reproduced": 208,
+  "scaled_numerical_maxima": {
+    "predictions": 1.7141843500212417e-13,
+    "ridge_gradient": 1.5798727724011138e-14,
+    "logistic_gradient": 5.690932240970219e-08
+  },
+  "changed_orders_after_tick_precision_correction": 0,
+  "dated_source_window": "2013-01-01 through 2021-12-22",
+  "raw_first_tick_matches": [
+    {
+      "actual": "2013-01-02T10:01:00.037+00:00",
+      "ask": 1.32617,
+      "bid": 1.3261,
+      "file": "EURUSD_Ticks_2013.01.01_2013.12.31.csv",
+      "byte_offset": 2237111,
+      "line_sha256": "3d6349ee78d53b905c00a8d4ed05f41f2467f241e455195035bff32bae45a7f4"
+    },
+    {
+      "actual": "2013-01-02T10:16:00.158+00:00",
+      "ask": 1.32623,
+      "bid": 1.32616,
+      "file": "EURUSD_Ticks_2013.01.01_2013.12.31.csv",
+      "byte_offset": 2298045,
+      "line_sha256": "9b22c2a265509ab13bbfad8e0d4d0b261e453170f1e526b731eec73561f0fc97"
+    },
+    {
+      "actual": "2013-01-02T10:31:00.026+00:00",
+      "ask": 1.32393,
+      "bid": 1.32385,
+      "file": "EURUSD_Ticks_2013.01.01_2013.12.31.csv",
+      "byte_offset": 2381249,
+      "line_sha256": "97cf54a322f39264770941c26074e0f6926073841eb0f66450cfec3e437717f2"
+    },
+    {
+      "actual": "2018-01-02T10:01:00.507+00:00",
+      "ask": 1.20757,
+      "bid": 1.20754,
+      "file": "EURUSD_Ticks_2014.01.01_2019.12.31.csv",
+      "byte_offset": 5009318750,
+      "line_sha256": "a69b07cc7df8cf7913bd28c1798f4ac8ebd86710002bbb8a071221e5a17b8f63"
+    },
+    {
+      "actual": "2018-01-02T10:16:01.201+00:00",
+      "ask": 1.2067,
+      "bid": 1.20668,
+      "file": "EURUSD_Ticks_2014.01.01_2019.12.31.csv",
+      "byte_offset": 5009380394,
+      "line_sha256": "5614ae8bf4c69b8c2d774a5dbb67bacbcd76d020aefcd466d4e4baaf2822aab4"
+    },
+    {
+      "actual": "2018-01-02T10:31:00.474+00:00",
+      "ask": 1.20717,
+      "bid": 1.20715,
+      "file": "EURUSD_Ticks_2014.01.01_2019.12.31.csv",
+      "byte_offset": 5009440550,
+      "line_sha256": "f8f8b9dcfd9e3d95e3c3deb714b92ae319e781393b79e23dcd71345377ea3367"
+    }
+  ],
+  "raw_source_files_end_by_2019": true
+}

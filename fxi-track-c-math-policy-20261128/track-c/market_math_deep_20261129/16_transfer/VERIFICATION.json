@@ -1,0 +1,11 @@
+{
+  "forward_clock_rows_including_held_10m": 6320514,
+  "market_clock_cells_verified": 40,
+  "independent_native_and_pool_brier_recomputations": 160,
+  "chronological_training_maturity_checked": 223,
+  "archive_indicator_sha256": {
+    "fx_index/fast_trend_sweep.py": "1a2e6f6896f600ae4f0a26484e4cb9c793f53a3468ebc1b4829bb0a266747d06",
+    "fx_index/shopster_stochastic_completion.py": "0bd42b0da9c99f0deb86eb5327c19bdde3276a3a6cd69ef2343b0c4fac37ef49"
+  },
+  "reserve_rows_in_scores": 0
+}

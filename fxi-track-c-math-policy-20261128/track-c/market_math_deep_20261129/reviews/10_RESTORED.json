@@ -1,0 +1,8 @@
+{
+  "files": {
+    "reviews/fib_prefit_sources/fibonacci_data_first.py": "bf110e5f4fb527425e4d7a6df89bcf27f020fa4f7a7f7671d0ff5621dae180fa",
+    "reviews/fib_prefit_sources/fibonacci_data_second.py": "bb70c5a552872df2d57c05e73edc017025c773fe8030f7577ff067b878c1334e"
+  },
+  "final_source_sha256": "4d7fed7fe445b0a5900662b60f6ba8eb2b6d4855a3b5074805ca943e21a27fc9",
+  "verification": "Both earlier source digests reproduced exactly; no fit or data replay"
+}

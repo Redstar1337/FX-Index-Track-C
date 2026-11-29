@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "market": "GBPUSD",
+      "frame": 1,
+      "t_minute": 25247703,
+      "feature_bar_last_source_minute": 25247702,
+      "mature_minute": 25247733,
+      "higher_source_close_minute": 25247700,
+      "source_close_bid": 1.35141,
+      "native_return_1_bps": 0.07399706542491913,
+      "prefix_perturbation_features": 35
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 5,
+      "t_minute": 25248945,
+      "feature_bar_last_source_minute": 25248944,
+      "mature_minute": 25248975,
+      "higher_source_close_minute": 25248945,
+      "source_close_bid": 1.35965,
+      "native_return_1_bps": -0.6619131565093994,
+      "prefix_perturbation_features": 35
+    },
+    {
+      "market": "GBPUSD",
+      "frame": 240,
+      "t_minute": 25373820,
+      "feature_bar_last_source_minute": 25373819,
+      "mature_minute": 25373850,
+      "higher_source_close_minute": 25372620,
+      "source_close_bid": 1.40331,
+      "native_return_1_bps": -13.743748664855957,
+      "prefix_perturbation_features": 35
+    }
+  ],
+  "calendar_expected": 2337,
+  "calendar_admitted": 2319
+}

@@ -1,0 +1,7 @@
+market,frame,phase,tag,clean_days,confirmed_same_leg_days,same_leg_positive_days,same_leg_within_positive_days,positive_unique_legs
+EURUSD,5,forward,20,13,12,5,0,5
+EURUSD,5,forward,25,10,9,4,0,4
+EURUSD,5,forward,30,8,8,4,0,4
+EURUSD,15,forward,20,6,6,2,0,2
+EURUSD,15,forward,25,7,7,3,0,3
+EURUSD,15,forward,30,6,6,3,0,3

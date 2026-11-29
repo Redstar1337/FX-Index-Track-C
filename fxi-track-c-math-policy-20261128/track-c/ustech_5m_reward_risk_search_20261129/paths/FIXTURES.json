@@ -1,0 +1,22 @@
+{
+  "fixtures_passed": 10,
+  "checks": [
+    "mirrored expiry and exact gross, sided, normal and stress cash",
+    "first observed opening crossing and sided slippage",
+    "same-minute order ambiguity and exact next-open economic settlement",
+    "possible-only touch retains survival until later assured target, stop or expiry",
+    "structural possible or certain cancellation, including a missing competing observation",
+    "unknown prefill state distinct from fixed geometry and confirmed cancellation",
+    "known event survives missing settlement and an earlier path gap broadens order",
+    "last cash open cap, opening priority and rejection of entry at the flatten",
+    "separate unavailable decision reasons retain absent payoff and event bounds",
+    "canonical full-roster output, absolute times and selected subset ordering"
+  ],
+  "market_files_opened": 0,
+  "files": {
+    "paths/brackets.py": "a672aa2104ef745f889feb5f7a162b1104baa289a8c5c8c20e29e980fed23bec",
+    "paths/bind_source.py": "cb7f73e34379706b7b6a57234582d48cf2cffba6436dacd0fdb7646e852a20d1",
+    "paths/release_paths.py": "d818fecb999e8e482bf11a9dd0d8ae945e0a9278bb17a4010c158983c1372757",
+    "paths/path_fixtures.py": "b97f1f4de9d0b36f113527b0b0cbf88e0a927c93098436e2b4f15ba855ca68f4"
+  }
+}

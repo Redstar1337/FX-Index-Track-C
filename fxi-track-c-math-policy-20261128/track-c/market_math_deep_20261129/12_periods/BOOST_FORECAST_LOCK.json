@@ -1,0 +1,18 @@
+{
+  "files": {
+    "BOOST_CALLS_EURUSD.parquet": "d5c2bc4d282ba2f6ee1525dc2ac57896bbd538c1ae808360e17d82c2161d291e",
+    "BOOST_CALLS_GBPUSD.parquet": "80a40ada954d69e78d46b1339ef77e74ca65446433fc738220e25856a74e5f1d",
+    "BOOST_CALLS_USA500.parquet": "807bc3f6e186dd1aa75f303602b29b92aaf5d8a94cff3fdc8e906e703ec18037",
+    "BOOST_CALLS_USTech.parquet": "16f6d2f02b4648b08f071d253d8e151de2b90d28fb6ed933b84d767feec2af8d",
+    "BOOST_DESIGN.json": "209c2c728bc08e760741880e4d4b1f6c17da0aa02e1793e1f49b22a249de8e23",
+    "BOOST_EARLIER_SEARCH.json": "0341fafef13d74a1daa8d45c1aa4ead57c398d93a1553ee962f26389caeaa1e8",
+    "BOOST_FITS_EURUSD.joblib": "0e304dc0f65f06ba1877b3eed562c464f2fc5c006c2f532f1ba4f220cbc66cb5",
+    "BOOST_FITS_GBPUSD.joblib": "01ce227da5ab761bff65f145f7adad7000e43f7b37a5ee5a89d65160217999a3",
+    "BOOST_FITS_USA500.joblib": "6b7c0bf87eadadfcace15766a42adeff4da3f6fbd563b06ff10b4f3b81bde326",
+    "BOOST_FITS_USTech.joblib": "625c31f8499dd055b968777f6ee90ff2e1edbb29a2c41b42b2bb23a8638830b3"
+  },
+  "outcome_labels_joined_on_these_calls": 0,
+  "reserve_opened": false,
+  "same_reused_history": true,
+  "utc": "2026-11-29T11:44:10.011255+00:00"
+}

@@ -1,0 +1,46 @@
+{
+  "cells": {
+    "EURUSD_5": {
+      "entry_gate": false,
+      "state": "entry_gate_not_earned",
+      "n": 0
+    },
+    "EURUSD_15": {
+      "entry_gate": false,
+      "state": "entry_gate_not_earned",
+      "n": 0
+    },
+    "GBPUSD_5": {
+      "entry_gate": false,
+      "state": "entry_gate_not_earned",
+      "n": 0
+    },
+    "GBPUSD_15": {
+      "entry_gate": false,
+      "state": "entry_gate_not_earned",
+      "n": 0
+    },
+    "USA500_5": {
+      "entry_gate": false,
+      "state": "entry_gate_not_earned",
+      "n": 0
+    },
+    "USA500_15": {
+      "entry_gate": false,
+      "state": "entry_gate_not_earned",
+      "n": 0
+    },
+    "USTech_5": {
+      "entry_gate": false,
+      "state": "entry_gate_not_earned",
+      "n": 0
+    },
+    "USTech_15": {
+      "entry_gate": false,
+      "state": "entry_gate_not_earned",
+      "n": 0
+    }
+  },
+  "critical": 2.451468199793955,
+  "all_new_forward_outcomes_unopened": true
+}

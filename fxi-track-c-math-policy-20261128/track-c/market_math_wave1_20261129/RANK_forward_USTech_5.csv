@@ -1,0 +1,6 @@
+market,frame,phase,method,paired_clocks,paired_decided,discordant,correct,wrong,ties,accuracy
+USTech,5,forward,full,71338,68772,36219,18913,17306,0,0.522184488804219
+USTech,5,forward,price,71338,68772,36219,18830,17389,0,0.519892873905961
+USTech,5,forward,frozen_old_full,71338,68772,36219,18166,18053,0,0.501559954719898
+USTech,5,forward,frozen_old_price,71338,68772,36219,18634,17581,4,0.514536569204009
+USTech,5,forward,wider_old_stop,71338,68772,36219,18078,18133,8,0.499240730003589

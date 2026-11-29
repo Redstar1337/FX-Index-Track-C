@@ -1,0 +1,13 @@
+{
+  "specification_sha256": {
+    "PROTOCOL.md": "6c1068b28f1b699b04027b7632258c12196daae1dc238e3abc35b6c190230ddf",
+    "EW_SPEC.md": "e61b9c7d2073a479d225f0ffa5d36e56cbb9b6e37a0095646bf2f0f262170c58",
+    "SOURCES.json": "204bf7247ccd48efe5fd638b3466efe5aae19dfe963943cf2edc1c09ee7b4fff"
+  },
+  "cells": 8,
+  "arms": 7,
+  "annual_arm_predictions": 224,
+  "primary_economic_tests": 64,
+  "new_panel_outcome_joins": 0,
+  "sealed_utc": "2026-11-28T17:08:44.163094+00:00"
+}

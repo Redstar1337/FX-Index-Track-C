@@ -1,0 +1,26 @@
+[
+  {
+    "market": "EURUSD",
+    "source_label_sha256": "84d486bfb1104700ef6f3edf7b668ab0b0f0dac7fef3a4848adce059c61e447a",
+    "tight_H60_scenario_sides": 57918,
+    "through_2021_only": true
+  },
+  {
+    "market": "GBPUSD",
+    "source_label_sha256": "ffd56fd849c7c9d27132943f87ee7c91876b697ae41d8d7142d837d41186fad0",
+    "tight_H60_scenario_sides": 57918,
+    "through_2021_only": true
+  },
+  {
+    "market": "USA500",
+    "source_label_sha256": "74c2de3155a12a9020843ed2a6f74a0e04e90f924f96786fb96dcacc075e983e",
+    "tight_H60_scenario_sides": 12740,
+    "through_2021_only": true
+  },
+  {
+    "market": "USTech",
+    "source_label_sha256": "ebe4115579a59e14ae692371b3e259bbafb0752274cdcadaa7d07f0b9bd859b2",
+    "tight_H60_scenario_sides": 12740,
+    "through_2021_only": true
+  }
+]

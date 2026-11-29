@@ -1,0 +1,41 @@
+{
+  "utc": "2026-11-29T20:14:29.767350+00:00",
+  "model": "gpt-6-astra",
+  "intelligence": "pro",
+  "status": "completed answer recovered from the original request's saved accessibility transcript",
+  "original_bridge_status": "ambiguous_send",
+  "original_error": "send was attempted but response completion is uncertain",
+  "route_proof": "[bridge] proved selected immediately before send: gpt-6-astra -> 6 Pro / GPT-6 / Pro",
+  "both_attachments_ready": true,
+  "same_turn_prompt_fully_matched": true,
+  "submission_fingerprint": "0948d0fe96f5ec87ee07ef2d90a24e10be494fd63e0f41af012354400d53af1f",
+  "conversation_url": "https://chatgpt.com/c/6b0c63cf-6448-83ed-9787-717ef646fae1",
+  "sent_utc": "2026-11-29T18:41:25.152Z",
+  "workspace": "fxi-track-c-taylor-revisit-20261129",
+  "package": {
+    "utc": "2026-11-29T18:39:55.387512+00:00",
+    "zip": "E:\\Python 3.12\\gptpro_targeted_fxi_track_c_after_hold_20261129.zip",
+    "manifest": "E:\\Python 3.12\\gptpro_targeted_fxi_track_c_after_hold_20261129.manifest.json",
+    "zip_sha256": "3480e79e4b8956de7e718365e8869ec02db41e4d6c74eed5f7a97832fe5e0e4e",
+    "manifest_sha256": "e3b3a838a71ac6bde91412d2c2e360943e02744d621d454d12620405a49a3815",
+    "archive_entries": 28,
+    "bytes": 85214,
+    "common_brief_sha256": "ee4c27e9d34bc222cdfe6d2079173c2501de38822d581e1cc97dd10b33180e62"
+  },
+  "original_record_sha256": "18bc083fa90dade27c08bb02fc2d26f809444cb94295c0e8afc467d51b4201bf",
+  "original_failure_snapshot_sha256": "d42c58ad25e8098e2b38672a6b272a08c70149513263033b3096c8782a8c9408",
+  "answer_sha256": "d1a638c6d26281bf47398de519b6da4a43d4850321679dd1f50c66045844fe02",
+  "answer_bytes": 6450,
+  "answer_format": "assistant_accessibility_tree",
+  "original_request_file": "GPTPRO_REQUEST.md",
+  "completion_snapshot": "GPTPRO_COMPLETION.aria.txt",
+  "completion_binding": {
+    "capture_format": "assistant_accessibility_tree",
+    "conversation_url": "https://chatgpt.com/c/6b0c63cf-6448-83ed-9787-717ef646fae1",
+    "prior_role_count": 2,
+    "new_role_count": 2,
+    "answer_sha256": "d1a638c6d26281bf47398de519b6da4a43d4850321679dd1f50c66045844fe02",
+    "main_aria_sha256": "d42c58ad25e8098e2b38672a6b272a08c70149513263033b3096c8782a8c9408"
+  },
+  "recovery_model_sends": 0
+}

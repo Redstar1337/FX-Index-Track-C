@@ -1,0 +1,28 @@
+{
+  "files": {
+    "FORECASTS_2018.csv": "f89125ebdbc374999cf977d2d72f71c316bdd3cc9ae0fa74e3d178dfb36a4d21",
+    "FORECASTS_2019.csv": "b0fe67acfce30f2fcd8decaad0cec346df982352a3abf9c25c40e0a0e24f9350",
+    "FORECASTS_2020.csv": "bb24dbc5a83d779c5280b50750e4047911280956f6c33d794c95b1643760acca",
+    "FORECASTS_2021.csv": "f4aca1a5fc9b51ee45744472940919fa4ed02697865eebde60e5a37de77e529a",
+    "FITS.json": "0eb6bcde08d2340e508c0a0296f29b7eaf83a749fd7d60729c3250dbe5edbecb",
+    "IMPLEMENTATION_SEAL.json": "90d98953525c8a1a3b5f2ef23a12c0955cd96865c847d0e52349cbba828c356a"
+  },
+  "scheduled_by_year": {
+    "2013": 1044,
+    "2014": 1044,
+    "2015": 1044,
+    "2016": 1044,
+    "2017": 1040,
+    "2018": 1044,
+    "2019": 1044,
+    "2020": 1048,
+    "2021": 1016
+  },
+  "source_row_groups": [
+    0,
+    336
+  ],
+  "max_physically_decoded_source_minute": "2021-12-23T10:28:00.000+00:00",
+  "forward_labels_joined_in_prediction_stage": false,
+  "sealed_utc": "2026-11-28T16:43:15.182297+00:00"
+}

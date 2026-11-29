@@ -1,0 +1,9 @@
+{
+  "block_calendar_days": 28,
+  "bootstrap_draws": 3000,
+  "files": {
+    "range_score.py": "962ed644176be4fe79e1db26f562a06d44fd9eaf1948b1e3d6d565eca9dd3060"
+  },
+  "forward_labels_opened": 0,
+  "utc": "2026-11-29T11:16:56.136560+00:00"
+}

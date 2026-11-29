@@ -1,0 +1,223 @@
+{
+  "finite_fixture": {
+    "scalar_vs_compressed_729_max_abs_error": 1.7763568394002505e-15,
+    "ternary_clause_truth_tables_checked": 1470
+  },
+  "reserve_decoded": false,
+  "market": {
+    "EURUSD": {
+      "earlier_direct_objective": [
+        {
+          "name": "unpenalized",
+          "direct_2016_log_loss": 0.6188134163659232
+        },
+        {
+          "name": "sparse",
+          "direct_2016_log_loss": 0.6194423009144031
+        },
+        {
+          "name": "soft",
+          "direct_2016_log_loss": 0.6194423009144031
+        },
+        {
+          "name": "regional",
+          "direct_2016_log_loss": 0.6194423009144031
+        },
+        {
+          "name": "relation_null_0",
+          "direct_2016_log_loss": 0.6194423009144031
+        },
+        {
+          "name": "relation_null_1",
+          "direct_2016_log_loss": 0.6194423009144031
+        },
+        {
+          "name": "relation_null_2",
+          "direct_2016_log_loss": 0.6199139150626676
+        },
+        {
+          "name": "relation_null_3",
+          "direct_2016_log_loss": 0.6199139150626676
+        },
+        {
+          "name": "bank_null_0",
+          "direct_2016_log_loss": 0.6430698291968345
+        },
+        {
+          "name": "bank_null_1",
+          "direct_2016_log_loss": 0.6458341570701128
+        },
+        {
+          "name": "bank_null_2",
+          "direct_2016_log_loss": 0.6339649875872537
+        },
+        {
+          "name": "bank_null_3",
+          "direct_2016_log_loss": 0.6333487892494902
+        }
+      ],
+      "held": {
+        "predictions_recovered": 337866,
+        "paired_scores": [
+          {
+            "frame": 5,
+            "log_loss_gain": -0.0511639049462951,
+            "resolved": 161579
+          },
+          {
+            "frame": 15,
+            "log_loss_gain": -0.05174136848881578,
+            "resolved": 159018
+          }
+        ],
+        "quote_witnesses": [
+          {
+            "market": "EURUSD",
+            "frame": 5,
+            "utc_decision": 25276265,
+            "latest_closed_source_minute": 25276264,
+            "opening_utc_minute": 25276266,
+            "side": 1,
+            "fill": 1.22574,
+            "raw_open_bid_ask": [
+              1.22567,
+              1.22574
+            ],
+            "event_mask": 2,
+            "signed_prefix_returns_15_60_bps": [
+              -1.0196486299675216,
+              -5.994042835030146
+            ],
+            "archive_macd_and_rads_bits_matched": true
+          },
+          {
+            "market": "EURUSD",
+            "frame": 15,
+            "utc_decision": 25276260,
+            "latest_closed_source_minute": 25276259,
+            "opening_utc_minute": 25276261,
+            "side": 1,
+            "fill": 1.22582,
+            "raw_open_bid_ask": [
+              1.22579,
+              1.22582
+            ],
+            "event_mask": 2,
+            "signed_prefix_returns_15_60_bps": [
+              2.039484425410664,
+              -9.172536033809674
+            ],
+            "archive_macd_and_rads_bits_matched": true
+          }
+        ]
+      }
+    },
+    "USTech": {
+      "earlier_direct_objective": [
+        {
+          "name": "unpenalized",
+          "direct_2016_log_loss": 1.0241090423996635
+        },
+        {
+          "name": "sparse",
+          "direct_2016_log_loss": 1.0251050999640225
+        },
+        {
+          "name": "soft",
+          "direct_2016_log_loss": 1.0241090423996635
+        },
+        {
+          "name": "regional",
+          "direct_2016_log_loss": 1.0241090423996635
+        },
+        {
+          "name": "relation_null_0",
+          "direct_2016_log_loss": 1.0251050999640225
+        },
+        {
+          "name": "relation_null_1",
+          "direct_2016_log_loss": 1.0251050999640225
+        },
+        {
+          "name": "relation_null_2",
+          "direct_2016_log_loss": 1.0251050999640225
+        },
+        {
+          "name": "relation_null_3",
+          "direct_2016_log_loss": 1.0251050999640225
+        },
+        {
+          "name": "bank_null_0",
+          "direct_2016_log_loss": 1.0690540483414728
+        },
+        {
+          "name": "bank_null_1",
+          "direct_2016_log_loss": 1.0663690092552391
+        },
+        {
+          "name": "bank_null_2",
+          "direct_2016_log_loss": 1.067567248707487
+        },
+        {
+          "name": "bank_null_3",
+          "direct_2016_log_loss": 1.066726964654449
+        }
+      ],
+      "held": {
+        "predictions_recovered": 79632,
+        "paired_scores": [
+          {
+            "frame": 5,
+            "log_loss_gain": -0.03856345157326987,
+            "resolved": 39915
+          },
+          {
+            "frame": 15,
+            "log_loss_gain": -0.037735970804554986,
+            "resolved": 38046
+          }
+        ],
+        "quote_witnesses": [
+          {
+            "market": "USTech",
+            "frame": 5,
+            "utc_decision": 25248455,
+            "latest_closed_source_minute": 25248454,
+            "opening_utc_minute": 25248456,
+            "side": 1,
+            "fill": 6487.475,
+            "raw_open_bid_ask": [
+              6486.569,
+              6487.631
+            ],
+            "event_mask": 2,
+            "signed_prefix_returns_15_60_bps": [
+              13.883759699449563,
+              99.60967739840797
+            ],
+            "archive_macd_and_rads_bits_matched": true
+          },
+          {
+            "market": "USTech",
+            "frame": 15,
+            "utc_decision": 25248450,
+            "latest_closed_source_minute": 25248449,
+            "opening_utc_minute": 25248451,
+            "side": 1,
+            "fill": 6486.27,
+            "raw_open_bid_ask": [
+              6485.37,
+              6486.42
+            ],
+            "event_mask": 1,
+            "signed_prefix_returns_15_60_bps": [
+              21.54801630410256,
+              85.85019284167649
+            ],
+            "archive_macd_and_rads_bits_matched": true
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "e2156b8d7b14f7e7d24c31fb8c88a34c4eda2dfa8bbba4365f9b3cd438c2fae0",
+    "QUOTE_REPLAY.json": "a8b8c7645e9dfcc31d78f364c4733bb8638f552bba0ec9e346137b7ba2166fe6",
+    "LABELS_EURUSD.parquet": "84d486bfb1104700ef6f3edf7b668ab0b0f0dac7fef3a4848adce059c61e447a",
+    "LABELS_GBPUSD.parquet": "ffd56fd849c7c9d27132943f87ee7c91876b697ae41d8d7142d837d41186fad0",
+    "LABELS_USA500.parquet": "74c2de3155a12a9020843ed2a6f74a0e04e90f924f96786fb96dcacc075e983e",
+    "LABELS_USTech.parquet": "ebe4115579a59e14ae692371b3e259bbafb0752274cdcadaa7d07f0b9bd859b2",
+    "LABELS_NQ_padded.parquet": "b0f04e51260fd1779e032465c8ade1247824c7812cc553692ebb5ae2a9fc3092",
+    "LABELS_NQ_trade.parquet": "2da7d56d311b39afe5b586e5204197c3767c77d95091998d8a0d59dedb39fa06",
+    "PRE_FIT_FIX_V2.json": "e048b0abba6badeb3d53a783a76bab9b35dece9d9ee36eca3e69bd5f59c51c1a"
+  },
+  "reserve_decoded": false,
+  "utc": "2026-11-29T11:20:43.727680+00:00"
+}

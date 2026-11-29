@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-29T16:48:19.238460+00:00",
+  "files": {
+    "reach/score.py": "dd3afa267ee27dd7650545cf78b7fdb8393c869c86d0f9eadab1ca013686cb2f",
+    "reach/SCORES.csv": "e15028d27021b8b0669f2fb1259edc1f03e2167a92e07fbcf6dc47710caae6f0",
+    "reach/INTERVALS.csv": "13d18d05f8a20439637e9ce1b8787872f89ec37a255e820f8e5ee3af126dbe6f",
+    "reach/DAILY.parquet": "e9da28c86e6e68839ce0ea36a1a7de988f0d96e0a5841bb8bed1b83c7ad7d225",
+    "reach/REACH_FORECAST_SEAL.json": "2f6749642321273f668f7f0cfc3d73b1d5b960a6f8f8ca9720bd2bb1c9dc172c",
+    "EVAL_CALL_LOCK.json": "f0251c95a62081dec4935cc3d39dc03cb1cb1982df3416eb239a539e4fb24ff2",
+    "paths/PATHS_2020.json": "4181770dae56fed26fef8d38ca16ea6d0f012a6fcecdcadfd13f25da6e3a067f",
+    "paths/PATHS_2021.json": "80fdcaf477265e116cca6ffa9fbfbb4f3342643620693895e6f11cf895478ff5"
+  },
+  "selected_config_ids": [
+    8
+  ],
+  "graded": "2020–2021 development",
+  "separate_families": [
+    "any-side Brier gain",
+    "side rank gains"
+  ]
+}

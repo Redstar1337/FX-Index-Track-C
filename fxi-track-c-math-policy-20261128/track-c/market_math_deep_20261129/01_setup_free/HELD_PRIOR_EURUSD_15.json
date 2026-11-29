@@ -1,0 +1,36 @@
+{
+  "files": {
+    "EARLIER_POSITIONS_EURUSD_15.parquet": "08adc73a782af6d89658f1065cb93bc8667f84411b678efcd21c8d5b54ebb338",
+    "EARLIER_STATES_EURUSD_15.parquet": "54589cd832a217e52a7d058ee5773a1e8ce1cc743436903ec82eaee5ec052a8e",
+    "EXIT_ISSUED_EURUSD_15.json": "476bdfbcb6597cedd735659a271f3960babc9ef191067301fae557bfda52915e"
+  },
+  "positions": 11156,
+  "states": 32939,
+  "quote_trace": {
+    "market": "EURUSD",
+    "frame": 15,
+    "session": "2015-01-22",
+    "side": -1,
+    "decision_utc": "2015-01-21T22:30:00+00:00",
+    "entry_open_utc": "2015-01-21T22:31:00+00:00",
+    "review_utc": "2015-01-21T22:45:00+00:00",
+    "competing_exit_utc": "2015-01-21T22:46:00+00:00",
+    "entry_archive_bid_ask": [
+      1.16142,
+      1.16151
+    ],
+    "exit_archive_bid_ask": [
+      1.16151,
+      1.16159
+    ],
+    "entry_source_open_ms": 1421879460992.0,
+    "exit_source_open_ms": 1421880360470.0,
+    "entry_price": 1.16142,
+    "competing_exit_price": 1.16159,
+    "early_net_bps": -2.4637986258201474,
+    "fixed_net_bps": -7.888464121507586,
+    "protected_exit_priority": false,
+    "verified_visible_minutes": 14
+  },
+  "utc": "2026-11-29T10:50:53.495151+00:00"
+}

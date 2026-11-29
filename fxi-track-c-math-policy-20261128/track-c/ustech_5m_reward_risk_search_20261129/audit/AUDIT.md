@@ -1,0 +1,18 @@
+# USTech five-minute reward and risk independent audit
+
+The continuous movement score yielded a small positive reachability gain on the reused development years. The directional and economic gates failed. The evaluated geometry was 0.10 lagged ADR14 target, 0.05 ADR14 stop and a deadline 30 minutes from the decision. [Evaluation readback](EVAL_INDEPENDENT_READBACK.json)
+
+## Custody and reproducibility
+
+- Before opening any new study price body, 31 synthetic checks covered signed projections, open gaps, first-event masks, exact expiry, unpriced settlement, structural latency and costs, including 15 reference-to-production comparisons. [Prescore audit](PRESCORE_REVIEW.md) · [Fixture receipt](PRESCORE_FIXTURES.json)
+- Decoding the original dated BID/ASK cache reproduced 328 transition-stratified development paths. Independently checked both fitted ridge systems, all 56 validation books, 974,120 validation forecast rows, and all 56 selection results. Ranking used 243 of 245 scheduled 2019 dates. The expected-net winner traded on eight dates and earned 0.1631 bp per common date. Its 27 priced trades did not meet the robustness floors for the other objectives, and no other profile qualified. [2018 source readback](PATH_READBACK_2018.json) · [2019 source readback](PATH_READBACK_2019.json) · [Development selection](DEVELOPMENT_SELECTION.json)
+- Verified the dated 2018–19 ridge refits and regenerated all 103,518 frozen ordinary, augmented and fixed decisions. The independent logistic refit reproduced 66,296 issued probabilities exactly from 30,452 settled 2018–19 targets. [Payoff refit](REFIT_READBACK.json) · [Reachability refit](REACH_REFIT_READBACK.json)
+- The 2020 and 2021 receipts bind the already-frozen evaluation call bytes and use the released geometry only. Independently decoded 972 raw BID/ASK daily files and reproduced every field checked across all 69,012 evaluation path rows with zero numeric difference. The books and their paired estimates matched across all 2,916 policy-session and 31,677 issued-order rows. All 5,604 score rows and 12 simultaneous reachability and side intervals matched. [2020 source readback](PATH_READBACK_2020.json) · [2021 source readback](PATH_READBACK_2021.json) · [Evaluation readback](EVAL_INDEPENDENT_READBACK.json)
+
+## Verified decision
+
+- The adverse equal-session Brier gain was 0.000322, with simultaneous 95% bounds [0.000191, 0.000452]. The uncertainty calculation covered 467 represented dates. Its target is whether either side reaches the selected barrier first.
+- The adverse incremental side-rank gain was 0.000449 with simultaneous 95% bounds [−0.001180, 0.002077]. Resolved ordinary and augmented side ranks were correct 49.25% and 49.30% of the time with equal session weighting.
+- The ordinary book earned −0.1403 bp per scheduled session with 30 priced trades, a 33.3% net win rate and a 1.439 realized payoff ratio. The augmented book earned −0.0703 bp with 25 priced trades, a 36.0% net win rate and a 1.457 payoff ratio. All 486 evaluation sessions were identified for both. The augmented-minus-ordinary simultaneous interval was [−0.1395, 0.2796] bp per session. Stress reduced both means. Both book gates and the incremental movement gate failed. [Economics and reachability receipt](EVAL_INDEPENDENT_READBACK.json)
+
+This audit covers the registered CFD-proxy execution model, the 56-geometry development selection and the frozen geometry on the 2020–21 development evaluation. The price-source witness is date-qualified paired minute candle data. Execution uses modeled same-slot openings and a completed-minute possible-contact rule.

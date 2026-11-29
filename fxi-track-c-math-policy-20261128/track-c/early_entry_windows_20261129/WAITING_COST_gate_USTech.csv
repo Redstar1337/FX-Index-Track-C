@@ -1,0 +1,5 @@
+market,frame,phase,side,issued,both_filled,median_signed_later_price_in_ADR,median_worse_points,both_certified,immediate_only_certified,delayed_only_certified,delayed_definite_latency,delayed_possible_latency
+USTech,5,gate,-1,6,5,-0.0201555174129396,-0.699999999999818,0,0,0,1,0
+USTech,5,gate,1,13,11,-0.0217728909733819,-0.700000000000728,0,0,1,2,0
+USTech,15,gate,-1,2,1,0.495054588207513,27.5500000000002,0,1,0,1,0
+USTech,15,gate,1,7,4,0.0153535210531025,0.924999999999727,0,0,0,3,0

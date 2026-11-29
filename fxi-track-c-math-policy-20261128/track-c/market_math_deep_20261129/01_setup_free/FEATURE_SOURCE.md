@@ -1,0 +1,11 @@
+# Pre-score feature source addendum
+
+The coordinator supplied an exact-timestamp reader for the immutable cross-timeframe feature archive after the main design was written. The experiment uses its existing native oscillator and price fields at the exact same UTC close and direction. Archived MACD, RADS and EMA use the project's documented contiguity and warm-up rules on their native source bars. This replaces the proposed local session-boundary carry for those indicators. A clock or field with no exact support stays missing. The source market clock can have observed prices outside the NY17/XNYS book. Availability still ends at the linked close timestamp.
+
+**Price control.** Archived return offsets 1, 3, 5, 12 and 24, TR20, TR5/TR20, recent ranges and ordinary directional edges, session flags, contiguous input age, clock gap, opening gap, and prior session position. Local paired-source prefixes supply 5/15/30/60 elapsed-minute returns and 15/30/60 realized variance, native decision eligibility, clock, observed spread, modeled costs, half-width, session range and location, move from open and prior-level distance. These local controls remain available where the archived intersection is absent.
+
+**Structure.** Current relative consumption of prior ADR10/14/20, prior observed range-break age at the decision, round-level distance, causal 15/30/60 elapsed-minute path efficiency, signed candle body and wick imbalance, and a subset of additional past range edges.
+
+**Oscillators.** The five common fields MACD, MACD change, RADS level, RADS gap and EMA174 distance, with the archived five-bar MACD slope, slope change and RADS one-bar change. No signal-gap or cross dependency enters the fit. All timings, endpoints, folds, costs, models, thresholds and inference in the protocol stand.
+
+**Exposure semantics.** The first feasible clock control nominates its first observably held review. Like the learned arms, it leaves an already-due fixed exit in charge. Each fitted arm's replay picks the first positive prediction among observably held states. State errors include known-zero cases where priority makes both actions identical and exclude unresolved target differences with their counts retained.

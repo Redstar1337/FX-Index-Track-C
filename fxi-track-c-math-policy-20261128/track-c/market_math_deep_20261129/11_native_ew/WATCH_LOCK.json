@@ -1,0 +1,9 @@
+{
+  "files": {
+    "APPEND_RESULT_LOCK.json": "b196f9caf6380186c16b65897aacf198195c78c0bc25cecd20cca1a54fb62164",
+    "GUIDE_TRANSITIONS.csv": "a9079766e002b0322e9cd7c8b82b2294d3d4347b5859bc511c522556095ab9b7"
+  },
+  "adjacent_guide_records": 204,
+  "confirmation_basis": "prior-close active, four-scenario root",
+  "utc": "2026-11-29T11:37:35.992070+00:00"
+}

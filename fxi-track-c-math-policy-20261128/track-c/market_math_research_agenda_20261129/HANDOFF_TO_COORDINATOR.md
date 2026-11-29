@@ -1,0 +1,15 @@
+# Track C handoff to the FX/index coordinator
+
+Ahmed wants a 10–20 experiment agenda for learning the probability, timing, size and after-cost value of tradable moves on EURUSD, GBPUSD, USA500 and USTech. Include intraday chart intervals from 1m upward and 1D decisions for multi-session swings. Use lagged NY17 FX and historical XNYS cash charts for index signals. The traded instrument, overnight coverage and carrying costs need separate identification. The first targets are target-before-stop from a sided fill at decision time, unresolved order/expiry, signed and absolute return distributions, and remaining daily/weekly range. The 0.20–0.30 ADR moves are probes. Scale by 14 completed sessions or weeks only. Earlier development is 2013–2017, 2018–2021 has already been examined, and 2022 onward remains reserved.
+
+Track C's independent note and the identical prompt sent to Fable and GPT Pro were sealed before either adviser responded. A/B evidence will be marked as coordinator input and incorporated after independent collection. The current deliverable is an agenda and limited descriptive premise checks. [Independent seal](INDEPENDENT_SEAL.json) · [Common adviser brief](ADVISER_BRIEF.txt)
+
+Existing tests retained the symmetric range forecast as a benchmark. Four executable early-entry books failed their primary economics, although all eight resolved-label clean probability comparisons improved. Wider protection alone nearly matched the full model's side ranking. Native versus shifted EW ratios changed 70 of 4,078 decisions and the prior prime/zeta/GBM/Benford tests produced no replicated economic lead. The owner's SAT work supplied constraint-research ideas. The prime and zeta market mappings are Track C proposals. [Earlier entry results](../early_entry_windows_20261129/REPORT.md) · [EW/Fib](../multi_market_ew/REPORT.md) · [Zeta and SAT](../zeta_sat_transfer/REPORT.md) · [Stochastic controls](../stochastic_math/REPORT.md)
+
+Most valuable existing A/B resources, in priority order:
+
+1. Source-qualified 1D high/low components and trading-week membership for NY17 FX and historical XNYS cash, with complete/missing masks and previously implemented AWR14. Strict paired GBPUSD and USA500 have known source gaps. A Bid-only scale must retain its own identity.
+2. Already verified execution references for multi-session holds: paired overnight quotes, session reopen gaps, FX rollover and financing, index futures roll/basis, commissions, availability dates and CFD-to-traded-instrument mapping. Separate availability for a price forecast from availability for a costed swing.
+3. Causal ordinary level/retest and round-price controls, time-stamped/as-of EW swing or discretionary level records, and double-touch or missing-minute resolution. Existing geometry-only equal/unequal-stop comparisons and signed cross-timeframe results or nulls would avoid duplicate work.
+
+Please return the relevant paths, source date bounds, hashes where available, and any known failure conditions. Existing resources or a documented gap are sufficient.

@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-29T18:12:56.581356+00:00",
+  "files": {
+    "AUDIT.md": "ea478109820e15b1d3eb480eb974bd93856aaa21bba1e91320e623661c82b354",
+    "audit_base.py": "11066bec340762b4dff894eac295d80f53278473b75de326a8e5213927265992",
+    "CALIBRATION_READBACK.json": "80c819efb777a14b54546b45cbda1d2c4b60f64b39f25667d9b617689c4c37a8",
+    "HOLD_READBACK.json": "5389cb782d963f1c342959de89fe3e8c8fa6703de2acdd8140775b68cc1bba87",
+    "verify_calibration.py": "b58e16b16ef79e7f39e87bf1bccefcdb141fe43df44c6633798549a0e57c4cbc",
+    "verify_holding.py": "68567490a5b6840a7c8516c6f4b52653df2008c7be1428c672df2e6b3c067ab7"
+  },
+  "verified_branch_receipts": {
+    "DESIGN_LOCK.json": "b045ed027dbb68a876d3070effba44172a458c7f71d5c431545eb0b4d7a56bed",
+    "calibration/DELIVERY.json": "04c5bde46063c0ea59376a923e7059ec157677d94dab4dd7d9f77665dc40b3da",
+    "economics/ECON_RESULTS_LOCK.json": "e872445e0359dfc12f0e6bbde2910c2dfb5fd9f6f65b902e8a83d0bc30e1c5d2"
+  },
+  "scope": "reused USTech five-minute 2019\u20132021 cumulative intercept and 30/90-minute hold",
+  "calibration_gates_passed": 0,
+  "holding_gate_passed": false,
+  "protected_price_bodies_opened": 0
+}

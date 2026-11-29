@@ -1,0 +1,72 @@
+{
+  "utc": "2026-11-29T09:16:16.351893+00:00",
+  "status": "complete",
+  "base_delivery_sha256": "eef16f2f299a1695aab648bb65b97fec0c91f0d1d55f08e8dbbcb1eb2770f2cd",
+  "reviewed_original_designs": 18,
+  "adopted_additions": [
+    19,
+    20
+  ],
+  "combined_designs": 20,
+  "shopster_thread": "01a1f485-cae1-72a3-bc8e-75359abd15e5",
+  "shopster_note": "H:\\FX-Index-Research-evidence\\fxi-track-c-agenda-additions-20261129\\SHOPSTER_PROPOSALS.md",
+  "shopster_note_sha256": "5defff4959cd788a746f8d15a0f50cd4dc6ec2653f9fe431dceef92ba632960f",
+  "project_manager_thread": "01a1ee37-b529-7d20-98b3-217e8ebce57f",
+  "project_manager_card": "D:\\pm-task-evidence\\equity-daily-data-pointers-20261129-pm-01\\SOURCE_POINTERS.md",
+  "project_manager_card_sha256": "f81c6b2304c83c08d0ce94a37c41902cccc2462385cbb04322a1120bcd3518f1",
+  "pm_paths_checked": {
+    "unified manifest": {
+      "path": "D:\\gcc-task-evidence\\gcc-a161-unified-source-20261126-coordinator-01\\VERSION\\PANELS\\MANIFEST.json",
+      "sha256": "862d7ce9d12d470747f021315b1f7035d18a9624924e901d8960495226acc89c"
+    },
+    "DFM calendar correction": {
+      "path": "D:\\gcc-task-evidence\\gcc-a161-dfm-all13-v4-ready-20261128-coordinator-01\\RUN_DFM_ALL13_V4\\CORRECTED\\MANIFEST.json",
+      "sha256": "1a79bcbd6bd1031f4c6672ad7251a46a00e8ba67af36c55ee96af31b6436047c"
+    },
+    "source lineage handoff": {
+      "path": "D:\\gcc-task-evidence\\gcc-dynamic-base61-funded-ledger-20261128-coordinator-01\\SOURCE_LINEAGE_HANDOFF.md",
+      "sha256": "1d9f01d49b340e38f598eef97239b09696cde85381e1870aabed5aaf2e9aa715"
+    },
+    "Named data gaps": {
+      "path": "D:\\gcc-task-evidence\\gcc-a161-complete-first-blocker-map-20261127-coordinator-01\\HANDOFF.md",
+      "sha256": "a9eab300c2c513f7d9f6644bffc66d946e3c8fcbe5c52720a426449203427ea2"
+    },
+    "paired source receipt": {
+      "path": "D:\\US\\coordination\\us-hma-2020-source-reconciliation-repeat-20261127-019f6b7b-v2\\TERMINAL_V2.md",
+      "sha256": "b9e8bd8d88591598e8b3983909184769f1065e11e498ebb1beaef7f85e9d7a3c"
+    },
+    "Staging index": {
+      "path": "D:\\US\\coordination\\us-hma-2020-unfunded-20261127-019f6b7b-v1\\STAGED\\READY.json",
+      "sha256": "6f883f2021dca99bfa8d2d10bc9d276b089f2aeab38b94b327229d8a8565ae08"
+    },
+    "Preparation and field mapping": {
+      "path": "D:\\US\\coordination\\us-hma-2020-unfunded-20261127-019f6b7b-v1\\PREPARE.py",
+      "sha256": "a2ca7983b55b52b31ae3088a70a1fa4a10559494f30ee255a15a62075b2fadec"
+    },
+    "model description": {
+      "path": "D:\\US\\coordination\\us-hma-2020-unfunded-20261127-019f6b7b-v1\\MODELED_PREMISES.md",
+      "sha256": "cf4e267c35c087bca0f00bd6c7814b493c5ee720c90ea90b67311e8642f02253"
+    },
+    "2021 roster audit": {
+      "path": "D:\\US\\coordination\\us-hma-2021-universe-coverage-20261127-019f6b7b-v1\\HANDOFF.md",
+      "sha256": "013c707a469e80cf8f0cd2778c526429150b295910a646518b613df4e31b26b8"
+    },
+    "development-window inventory": {
+      "path": "D:\\US\\coordination\\us-hma-development-window-20261127-019f6b7b-v1\\HANDOFF.md",
+      "sha256": "5869e81dd5636f2185e07ac07e5a3a3d8e4b8a3518f35c889a01c98f0a191b86"
+    }
+  },
+  "additional_us_chronology": {
+    "path": "D:\\US\\coordination\\us-hma-development-window-20261127-019f6b7b-v1\\CHRONOLOGY.md",
+    "sha256": "c9a46e6a5fe90f8ef7cc1d984eb279461299eb2ca2609fc5bfcc6b0ec286d60b"
+  },
+  "new_price_bodies_opened": 0,
+  "new_models_fitted": 0,
+  "published_source_ref": "784f9bb719dcf0b15f510f322a53249440b210dc",
+  "files": {
+    "ATTRIBUTION.md": "c9173c6cc29d37db77cd9c683553c029ac34df96db284f8dbbaf7ce5bbacf9e1",
+    "EQUITY_EXTENSION.md": "ba8f6f1e34bcb5a8bee73cf514ef46b75c605365826d9afbaf77740174af0d5e",
+    "EXPERIMENTS_01_20.csv": "15fc6d2cf2008058ecce6e450f20ed865b99eb88ab86f7e19dbb0a3e9945adad",
+    "SHOPSTER_ADDITIONS.md": "a41f49bfcc0be1a49e4e29211f96bc262c9b0ed5271395623f306c9da7d61261"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "files": {
+    "FEATURES_USTech_5.parquet": "9818639173e847988955aad97f027378f3902df44aae9e75e16158ad39c0c0fe",
+    "FEATURES_USTech_15.parquet": "6716928df9e1b5baeb19fde9367c8bf5feab2abaed8b064701fb8c90955b385b"
+  },
+  "tape": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+  "max_decoded": "2021-12-30T13:13:00+00:00",
+  "mode": "features",
+  "utc": "2026-11-29T09:34:21.091681+00:00"
+}

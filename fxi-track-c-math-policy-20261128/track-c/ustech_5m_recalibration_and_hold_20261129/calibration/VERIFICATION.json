@@ -1,0 +1,12 @@
+{
+  "utc": "2026-11-29T18:06:03.662524+00:00",
+  "intercepts": 12,
+  "maximum_abs_equal_date_score": 2.1661469318887334e-15,
+  "maximum_abs_probability_reconstruction_error": 2.220446049250313e-16,
+  "forward_calls": 51901,
+  "eligible_forward_calls": 49124,
+  "day_gain_rows": 29232,
+  "max_day_gain_reconstruction_error": 6.938893903907228e-17,
+  "intervals": 7,
+  "critical_reproduced": 2.4116861575877353
+}

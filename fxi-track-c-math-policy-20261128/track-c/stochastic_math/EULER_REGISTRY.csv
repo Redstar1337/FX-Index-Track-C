@@ -1,0 +1,17 @@
+market,frame,form,tier,min_adjusted_low,minimum_positive_years
+EURUSD,5,learned,not_selected,-0.00569814713647257,2
+EURUSD,5,raw,not_selected,-0.156728472468311,0
+EURUSD,15,learned,not_selected,-0.00662181291930449,1
+EURUSD,15,raw,not_selected,-0.0891271413328804,0
+GBPUSD,5,learned,not_selected,-0.00914162621216085,1
+GBPUSD,5,raw,not_selected,-0.17163638078548,0
+GBPUSD,15,learned,not_selected,-0.00647097444787123,1
+GBPUSD,15,raw,not_selected,-0.104234960177397,0
+USA500,5,learned,not_selected,-0.0169549113808743,0
+USA500,5,raw,not_selected,-0.154274244373135,0
+USA500,15,learned,not_selected,-0.00858795270314497,1
+USA500,15,raw,not_selected,-0.107494370170399,0
+USTech,5,learned,not_selected,-0.00588143612889245,2
+USTech,5,raw,not_selected,-0.158308664327601,0
+USTech,15,learned,not_selected,-0.00713271325026219,0
+USTech,15,raw,not_selected,-0.116248519568863,0

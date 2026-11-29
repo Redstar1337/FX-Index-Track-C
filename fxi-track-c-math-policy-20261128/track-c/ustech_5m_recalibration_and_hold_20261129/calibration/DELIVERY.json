@@ -1,0 +1,48 @@
+{
+  "utc": "2026-11-29T18:06:03.663323+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "8cd47b829c1b1f5d96197c61e0071e108ed457a4fa6b55fa939dae60c6293d2b",
+    "PROTOCOL.md": "06a0f2a96d2d808214ede72c48ef4c37b4f45789e94a90829e7b513822b3a640",
+    "calibrate.py": "caa0bab168fc38fae86eaf33b7f6d7e0d004297789dd06788b43f205a5bc2008",
+    "verify_calibration.py": "fa2b39c5f70458978879ed238bd980968bf96d4a46f9705b0e01f926d8bf6aa6",
+    "FITS.json": "702449628160a4966bc92b27f8cdeb94a87eecb785f1994f6edb4d69a749828c",
+    "CALLS.parquet": "cd09d36fb3f7b5be319012ef83b3d3a1389343cf26afed08eb71b060e79dd3a4",
+    "CALL_LOCK.json": "f236f752918be3adcbdfc93d60e928610f067b7f36b1006176a45e2535696b1f",
+    "DAY_SCORES.parquet": "b6835f25d1acfc5eb602d7e53d38b6e16568d21577c8a9bdd5602d6a43ac2f98",
+    "CONTRASTS.csv": "27552572a95c08f4d841d7e36ec12e37c586c1a24857cca5d7da4ccff63169dd",
+    "ADVERSE_INTERVALS.csv": "ff375256b3cc5afab4817462dafd02e358c54bb195d3d5df13a9833d76f2b0de",
+    "LEVELS.csv": "9fff67cccfd18e91b117d9798c048b9ac611454c1929f2e1a3db2347a0ab2e86",
+    "RELIABILITY.csv": "f2396399df12ffe97c0d593646ecf07e279480a4ae735a4a01ee38493b659f9f",
+    "COVERAGE.csv": "926299cd54250528ebdb93159b2669cbfbf954132d2527699b5ffb8262c15e3c",
+    "BASELINE_READBACK.json": "83f804afc61a4e67617789ded6f0e30dee9942217f3677d1b4bb805a231f5c77",
+    "RESULT.json": "0b1ef38d8e2e5f26470ac36a9f96f350703461618c27058fd170553d70827f8d",
+    "REPORT.md": "476bc6d261341859fb36d76772602d318f6e4ae5c628fe24c872f70431b91f34",
+    "VERIFICATION.json": "8db038eb00d0f6d065652bc856e5760f4c361708fe76b0fff3bbe4331296ec7d"
+  },
+  "sources": {
+    "ustech_5m_discrete_taylor_nomination_20261129/PROTOCOL.md": "85f547dd8eddd15a6ad0e7840def1c755b4618919b93e9c5d679a14da20a772b",
+    "ustech_5m_discrete_taylor_nomination_20261129/FORECAST_LOCK.json": "4cd3410e52291e8f94ab1888bdccbcc611c1e4ad4df7cadf443d7274c62806ba",
+    "ustech_5m_discrete_taylor_nomination_20261129/FORWARD_LABEL_LOCK.json": "79be7468a439c138dd22f5cc76dd0e8f7ab3e285d04c58ab39a37b777c7a194d",
+    "ustech_5m_discrete_taylor_nomination_20261129/RESULTS_LOCK.json": "86fc041cfe7a9a163274dadc91c184c875508a3910093494a773e9423cb4badd",
+    "ustech_5m_discrete_taylor_nomination_20261129/FORECASTS.parquet": "9ee9c0affe7fea0b4ea7b7c36bee8c6cbd01c8c603ea8c67c73786864cb1207b",
+    "ustech_5m_discrete_taylor_nomination_20261129/FORWARD_LABELS.parquet": "dc6336508f526a3d109047242775a3dda0702c1d76d90beb910d1044577548b8",
+    "ustech_5m_discrete_taylor_nomination_20261129/PROBABILITY_LEVELS.csv": "1d5b5cba52762096d95a8763f027dff4d185851809946f42cf9814a8899ee69c",
+    "ustech_5m_discrete_taylor_nomination_20261129/DAILY_PROBABILITY_GAINS.parquet": "1a0e56d3156b35f475743b1a13b17d13f9d0f846d30bb82b950bcfb6f75cec5c",
+    "taylor_opus_gptpro_review_20261129/NEXT_TEST.md": "c53fb632ff2cc9d0b2246dfdb32b6469a942548c02e7cbe7fe3cbfbc58182475"
+  },
+  "source_paths_base": "track-c",
+  "result": {
+    "arms_earning_further_validation": [],
+    "taylor_specific_gate": false,
+    "seven_adverse_comparisons": 7,
+    "default_baseline": "A additive",
+    "years": [
+      2019,
+      2020,
+      2021
+    ],
+    "prior_exposure": "forward development"
+  },
+  "design_lock_sha256": "8cd47b829c1b1f5d96197c61e0071e108ed457a4fa6b55fa939dae60c6293d2b",
+  "call_lock_sha256": "f236f752918be3adcbdfc93d60e928610f067b7f36b1006176a45e2535696b1f"
+}

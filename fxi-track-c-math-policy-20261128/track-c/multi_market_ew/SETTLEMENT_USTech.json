@@ -1,0 +1,9 @@
+{
+  "file": "LABELS_USTech.parquet",
+  "sha256": "05f4fdde3b9337d401f9424801279e62f0a7562114ed8033858b1374868b75e4",
+  "rows": 3900,
+  "eligible_entry_quotes": 3899,
+  "eligible_mark_quotes": 3900,
+  "complete": 3899,
+  "last_year_seal": "33d84bfc6f091d65cc728bdd2e6d5c48d0e22ea011379af8fe4b572fa8433e18"
+}

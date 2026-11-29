@@ -1,0 +1,11 @@
+{
+  "files": {
+    "FEATURES.md": "1f1cb94fd607dc2199ad2c4b0716bae537b20bca5c418e8e9c041a92b8315153",
+    "FREQUENCIES.json": "8c0e2a00f4e113f15c5f777b1abadcdbfdb9b97c6603fd028f6a10eef8e79e39",
+    "PROTOCOL.md": "0c780bedf5a985abd78052b6df1b2903d82ef3a002a34735a6aff295ec6b91a3",
+    "SOURCE_PINS.json": "a453b8b2d4ddbf7b9e2925e329653862629fab7e3143c24fa1fd886eba511bb4",
+    "period_data.py": "c81297e1ce22c3107485acb1d878aec16431d2f3c1da8b59f7b16bbccc071651"
+  },
+  "forward_outcomes_opened": 0,
+  "utc": "2026-11-29T11:31:31.437803+00:00"
+}

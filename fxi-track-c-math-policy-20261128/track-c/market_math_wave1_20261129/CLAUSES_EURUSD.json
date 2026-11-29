@@ -1,0 +1,12 @@
+[
+  {
+    "market": "EURUSD",
+    "clauses": 40,
+    "chosen": [
+      1,
+      2,
+      0,
+      0
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "after_last_forecast": 629,
+  "before_first_forecast": 0,
+  "created_utc": "2026-11-29T20:32:32.652568+00:00",
+  "development_ordinary_flags": 1341,
+  "development_payoff_bodies_opened": 0,
+  "development_score_flags": 1471,
+  "earlier_supported_watches": 366,
+  "exact_decision_stamp": 3519,
+  "exact_stamp_without_supported_score": 0,
+  "files": {
+    "COVERAGE.csv": "3595f2e46f01de4a6845b66321b4a0c7467402c7210579461b373112f3a9e54b",
+    "DEVELOPMENT_WATCH_GATES.parquet": "8878e6eefe50a8f9d077f1aa4730afd13af4bf4c46bb368bd1b544cc1c9315c6",
+    "EARLIER_CALIBRATION.json": "71b0e29b119a5c68a604decb677ace113289a8243f7ecb753e571b24b8b862da",
+    "EARLIER_WATCH_GATES.parquet": "8f40162d7304fb3a3de2e3788037db7edf1c80ed285a9986600c2ca67a586605",
+    "METHOD_LOCK.json": "a0ee0d01f5d6547ba1ccf7bf032f360d7ed7aad62da8374c4b55db5c839644ad",
+    "SESSIONS.parquet": "358d3d692dffd7f697050d52b78da969f28c60b68c1abbe3b2d884cfebfd4595"
+  },
+  "parent_method_created": "2026-11-29T20:32:31.072744+00:00",
+  "raw_quote_bodies_opened": 0,
+  "reserved_years_opened": 0,
+  "risk_set": "original fixed-break parents",
+  "scheduled_sessions": 975,
+  "watch_records": 4148,
+  "with_issued_score": 3519
+}

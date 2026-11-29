@@ -1,0 +1,12 @@
+{
+  "arms_earning_further_validation": [],
+  "taylor_specific_gate": false,
+  "seven_adverse_comparisons": 7,
+  "default_baseline": "A additive",
+  "years": [
+    2019,
+    2020,
+    2021
+  ],
+  "prior_exposure": "forward development"
+}

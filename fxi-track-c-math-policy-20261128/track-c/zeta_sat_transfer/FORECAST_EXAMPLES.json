@@ -1,0 +1,338 @@
+{
+  "EURUSD_5": {
+    "decision_ms": 1514977200000,
+    "last_mid": 1.20178,
+    "b_bps": 5.569663003408982,
+    "scale_80_halfwidth_bps_at_5_10_15": [
+      4.739602994062839,
+      6.714365623647907,
+      7.977545640867713
+    ],
+    "zeta_upper_lower_none_at_15": [
+      0.23533054172280257,
+      0.21970385610744222,
+      0.5449656021697552
+    ],
+    "zero_filter_up_probability": 0.5512733604630234,
+    "top_soft_three_bar_paths": [
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.06415565963954831
+      },
+      {
+        "path": [
+          "up",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.05101030965138093
+      },
+      {
+        "path": [
+          "quiet",
+          "up",
+          "quiet"
+        ],
+        "probability": 0.05022473215432106
+      }
+    ]
+  },
+  "EURUSD_15": {
+    "decision_ms": 1514977200000,
+    "last_mid": 1.20178,
+    "b_bps": 5.569663003408982,
+    "scale_80_halfwidth_bps_at_5_10_15": [
+      4.772117702358108,
+      6.7604276334648,
+      8.032273340582211
+    ],
+    "zeta_upper_lower_none_at_15": [
+      0.22861884817127112,
+      0.22641554965897367,
+      0.5449656021697552
+    ],
+    "zero_filter_up_probability": 0.5357132505095014,
+    "top_soft_three_bar_paths": [
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.06913211194413392
+      },
+      {
+        "path": [
+          "up",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.05009897513782322
+      },
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "down"
+        ],
+        "probability": 0.048499840857498415
+      }
+    ]
+  },
+  "GBPUSD_5": {
+    "decision_ms": 1514977200000,
+    "last_mid": 1.357575,
+    "b_bps": 5.433059985163466,
+    "scale_80_halfwidth_bps_at_5_10_15": [
+      5.061079283948415,
+      7.1697854873642335,
+      8.518644078486137
+    ],
+    "zeta_upper_lower_none_at_15": [
+      0.23047007019504215,
+      0.19903277521925902,
+      0.570497154585699
+    ],
+    "zero_filter_up_probability": 0.5605717231132854,
+    "top_soft_three_bar_paths": [
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.05728234028201494
+      },
+      {
+        "path": [
+          "up",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.05283585659284658
+      },
+      {
+        "path": [
+          "down",
+          "up",
+          "quiet"
+        ],
+        "probability": 0.04592331266250561
+      }
+    ]
+  },
+  "GBPUSD_15": {
+    "decision_ms": 1514977200000,
+    "last_mid": 1.357575,
+    "b_bps": 5.433059985163466,
+    "scale_80_halfwidth_bps_at_5_10_15": [
+      4.707690449000693,
+      6.669156669269913,
+      7.923831482726529
+    ],
+    "zeta_upper_lower_none_at_15": [
+      0.21979473965855262,
+      0.20970810575574855,
+      0.570497154585699
+    ],
+    "zero_filter_up_probability": 0.533964587105664,
+    "top_soft_three_bar_paths": [
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.07266866428081149
+      },
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "down"
+        ],
+        "probability": 0.05098091977566722
+      },
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "up"
+        ],
+        "probability": 0.05049024682306214
+      }
+    ]
+  },
+  "USA500_5": {
+    "decision_ms": 1515433500000,
+    "last_mid": 2743.6145,
+    "b_bps": 3.0487069222984777,
+    "scale_80_halfwidth_bps_at_5_10_15": [
+      7.103015146230125,
+      10.062496960576789,
+      11.955564123790026
+    ],
+    "zeta_upper_lower_none_at_15": [
+      0.2134138157791073,
+      0.24162058205113748,
+      0.5449656021697552
+    ],
+    "zero_filter_up_probability": 0.4509320746732943,
+    "top_soft_three_bar_paths": [
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.05927018164899275
+      },
+      {
+        "path": [
+          "down",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.04879952449262906
+      },
+      {
+        "path": [
+          "down",
+          "up",
+          "quiet"
+        ],
+        "probability": 0.04862473277305372
+      }
+    ]
+  },
+  "USA500_15": {
+    "decision_ms": 1515433500000,
+    "last_mid": 2743.6145,
+    "b_bps": 3.0487069222984777,
+    "scale_80_halfwidth_bps_at_5_10_15": [
+      6.962115527827601,
+      9.862891306818002,
+      11.71840646775955
+    ],
+    "zeta_upper_lower_none_at_15": [
+      0.23249365703574812,
+      0.22254074079449668,
+      0.5449656021697552
+    ],
+    "zero_filter_up_probability": 0.44353486025112543,
+    "top_soft_three_bar_paths": [
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.06726877825540084
+      },
+      {
+        "path": [
+          "down",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.04738877965665589
+      },
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "down"
+        ],
+        "probability": 0.04719261350935954
+      }
+    ]
+  },
+  "USTech_5": {
+    "decision_ms": 1514915100000,
+    "last_mid": 6491.1,
+    "b_bps": 4.020406120277506,
+    "scale_80_halfwidth_bps_at_5_10_15": [
+      9.144806478954491,
+      12.955003685777193,
+      15.392240901642698
+    ],
+    "zeta_upper_lower_none_at_15": [
+      0.2122005056014697,
+      0.21730233981283148,
+      0.570497154585699
+    ],
+    "zero_filter_up_probability": 0.5141685475050604,
+    "top_soft_three_bar_paths": [
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.06304201282696714
+      },
+      {
+        "path": [
+          "quiet",
+          "up",
+          "quiet"
+        ],
+        "probability": 0.04716180316393666
+      },
+      {
+        "path": [
+          "quiet",
+          "down",
+          "quiet"
+        ],
+        "probability": 0.04668307003535606
+      }
+    ]
+  },
+  "USTech_15": {
+    "decision_ms": 1514915100000,
+    "last_mid": 6491.1,
+    "b_bps": 4.020406120277506,
+    "scale_80_halfwidth_bps_at_5_10_15": [
+      9.3416764861915,
+      13.233899874039231,
+      15.723606096157628
+    ],
+    "zeta_upper_lower_none_at_15": [
+      0.25961841776939293,
+      0.16988442764490824,
+      0.570497154585699
+    ],
+    "zero_filter_up_probability": 0.47274693807484824,
+    "top_soft_three_bar_paths": [
+      {
+        "path": [
+          "quiet",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.05850956028560217
+      },
+      {
+        "path": [
+          "up",
+          "quiet",
+          "quiet"
+        ],
+        "probability": 0.058261469368910405
+      },
+      {
+        "path": [
+          "up",
+          "quiet",
+          "down"
+        ],
+        "probability": 0.04659857286194017
+      }
+    ]
+  }
+}

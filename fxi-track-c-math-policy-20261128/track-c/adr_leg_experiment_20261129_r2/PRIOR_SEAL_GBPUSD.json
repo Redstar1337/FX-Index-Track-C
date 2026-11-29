@@ -1,0 +1,20 @@
+{
+  "files": {
+    "PARENTS_GBPUSD_5.parquet": "9ca5acc8eb22b814b73efa605a0a44e398f7efe78053ebb3908d0b845f52d7c9",
+    "PRIOR_GBPUSD_5.parquet": "3e2e1daf81b2f2d873d93bf6171d4ca7570075ad6a0d87b5173b2223b17416df",
+    "PARENTS_GBPUSD_15.parquet": "5f3969ca039119d9547400b269b0fa31cc82f041ebbe6b566808681bab00c4f5",
+    "PRIOR_GBPUSD_15.parquet": "129d91e20a89bebb55056208fcebf13a84f7b8d4e28d8c2cc64ab8b8120ffb48",
+    "SESSIONS_GBPUSD.parquet": "9a77f03e43051afef34fab1ba119ef596715e88f63b77cb44a8c1e27637bd30a",
+    "CLOCKS_GBPUSD.parquet": "efa5bb9956e8567d8e71de02d351849255e92e3f69a26096ea4baa6d31d37053",
+    "PRIOR_ATLAS_GBPUSD.parquet": "a9a819ab039caab52c94020278162baa556abf6d251fe78c6e17b0807d848f50",
+    "PRIOR_LEGS_GBPUSD.parquet": "7d10c1126a9203f68487360cc69f78cf6ad632017b5b9e0d2823bfa0119ee71c"
+  },
+  "tape": "bc197013084c59034bcba12bedde557e4f38cbf1cb6322415e98ed9d6d652fab",
+  "max_decoded_minute": "2021-12-20T12:49:00+00:00",
+  "source": {
+    "leg_sources.py": "7f5b4feb26810a9a8d4f0215109917be001e878218ebe8cff5a5179e2cdc1865",
+    "leg_paths.py": "594faadebedf73816f6a0e3592d771f0e00dd2981d2b05fdb3690124f0375c69",
+    "leg_watch.py": "50941e1bbb528a376901b609728a2c304c3a128f65f233ae53832295ce9232d4"
+  },
+  "utc": "2026-11-29T05:56:04.036158+00:00"
+}

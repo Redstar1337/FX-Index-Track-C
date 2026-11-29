@@ -1,0 +1,116 @@
+{
+  "alert_boundaries": {
+    "additive": 0.6689034584438935,
+    "price_vol": 0.5708583746723696,
+    "simple": 0.6720650671420036
+  },
+  "design_sha256": "a6845ef7a6c45a1610ad2146460ae0f5883d600bce826a159547016dabed3fe8",
+  "inputs": {
+    "market_math_deep_20261129/17_combinations/CALENDAR_USTech.csv": "9ef78b9943477aeedd54f6a781977e24726f52fc5483e172675637a8512fcfcf",
+    "market_math_deep_20261129/17_combinations/DELIVERY.json": "0c2e4cad1dc1324b9aa813dd453e8500b927f799ad27d090c72d2a6d9cc231e6",
+    "market_math_deep_20261129/17_combinations/EARLIER_USTech.parquet": "631b1c0480819d7461bad9022a244853715ca75ce3031ea0b3875059222586cb",
+    "market_math_deep_20261129/17_combinations/FORECAST_LOCK.json": "d0a29ab9fef7465e0535cc7c45f76aca35102bba2511c48dfe7c266712e38330",
+    "market_math_deep_20261129/17_combinations/MODELS.joblib": "31cc4896f47d5f3a8532e66f4f6d1dc29833a452e47c2ee74ccaf5f33f7595c8",
+    "market_math_deep_20261129/17_combinations/PREFIX_USTech.parquet": "4b5c3f019963730909c11dc694a7dcdeadf2e3cdb854c376f92bcc18f074b485",
+    "market_math_deep_20261129/17_combinations/PROTOCOL.md": "e9cca7b76b59a8114dc098682ba213f364d57c8c5c0ca611057e7adcbe9ecdc8",
+    "market_math_deep_20261129/17_combinations/REHEARSAL.json": "648a3ef74b00fe175c1a9b8f6378313fad4b6e0e2bb309268cdf9bcd05212637",
+    "market_math_deep_20261129/17_combinations/SOURCE_USTech.json": "a78f230f0280b68b25800a880c6b2e2e01b849860f05f8ca714610da0353f635",
+    "market_math_deep_20261129/17_combinations/build_combinations.py": "75c444da946a2de7c20db3073ee9db2db0f3fcb44384d56cfa0577ec9128acf0",
+    "market_math_deep_20261129/17_combinations/fit_combinations.py": "7af64467e330043fe2cce3c52f754ded5ff032930bf93004366b75c1af7e3693",
+    "market_math_deep_20261129/project_features.py": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+    "market_math_deep_20261129/reviews/17_AUDIT.json": "89b4b7870a2d0e0f9d8833ef5241fd3d2db6990928155463a5d478649d649ce5",
+    "market_math_deep_20261129/stack_solver_review/DELIVERY.json": "2e5f7b2e8b71c4d94ef7f782e4200ef1bb6aade374fe9110bff2e791ab245c94",
+    "market_math_deep_20261129/stack_solver_review/FORECASTS.parquet": "89348acc990b908fa11c8da4c3b7ef92f1159131a4c6149c69881234230bd7bc",
+    "market_math_deep_20261129/stack_solver_review/FORECAST_LOCK.json": "f48f2ce9bb956ea213d3efb7c551cbb1b33ce08e275707b379bc68ae0e1f2352",
+    "market_math_deep_20261129/stack_solver_review/NUMERICAL_HEADS.joblib": "25b3c4dbc19ff44c93d8db41ceaa37183a7ed956bb91623cc1b8177d5056c406",
+    "market_math_deep_20261129/stack_solver_review/review_solver.py": "383cb3e67a80057de1e2de2fc133faff91d70834a1055c5972c4ccf3cedfc243",
+    "market_math_independent_reviews_20261129/ATTRIBUTION_INTERVALS.csv": "a2bfdb7bd918b029fff38fb0d2b24770bccb105005f289dea4a54247cbd4a645",
+    "market_math_independent_reviews_20261129/ATTRIBUTION_VERIFIED.json": "e17975538929b20882f38a87e2e8affa88e55722f845fd657d598c5b6641a60f",
+    "market_math_independent_reviews_20261129/COMPARISON.md": "00960922f406172862a90f5e85c4ab6381cdbfd9432781118e228e1d906bfefb"
+  },
+  "minimum_binary_brier_gain": 0.0037407161984403664,
+  "primary_models": {
+    "additive": "NUMERICAL_HEADS.joblib [stocked][additive][1] with original temperature",
+    "component": "original frozen price_vol with original temperature",
+    "model_family": "stocked"
+  },
+  "review_master_sha256": "63d65dd48bf4af6cff71f6bc2bd9a57dee96bf5cdda2dd8f48e7a07e255a3847",
+  "simple_reference": {
+    "cell_rates": [
+      0.32948577418804226,
+      0.4163909333577814,
+      0.530302318184061,
+      0.6779402171007332,
+      0.6720650671420036,
+      0.28855483215778377,
+      0.41560956269719984,
+      0.5369197321843868,
+      0.6969814310698453,
+      0.2974391079377101,
+      0.28537142056961823,
+      0.4250687296441273,
+      0.5734791075748641,
+      0.7094660153577828,
+      0.38545290776155583
+    ],
+    "days": 869,
+    "equal_day_exposure_per_cell": [
+      16.34667409471229,
+      41.873304693397984,
+      76.52224134230799,
+      97.3891735603852,
+      77.3086713741015,
+      108.42182006305737,
+      91.28378244462826,
+      67.51721888689909,
+      50.04228637159638,
+      8.846857201772902,
+      66.9975773892075,
+      58.61940144194754,
+      47.7379534765445,
+      44.353246028327,
+      15.739791631168726
+    ],
+    "n": 59456,
+    "observed_rows_per_cell": [
+      1122,
+      2889,
+      5240,
+      6757,
+      5210,
+      7423,
+      6294,
+      4680,
+      3499,
+      272,
+      4668,
+      4076,
+      3334,
+      3099,
+      893
+    ],
+    "overall": 0.4983655964318184,
+    "volatility30_quartiles": [
+      11.383633291007838,
+      15.865428107419508,
+      22.609387291362175
+    ]
+  },
+  "software": {
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.8.0"
+  },
+  "source_master_sha256": "75435827524ff91227a0f34a7b68104787eb277c75c33a303ba1273674ade498",
+  "threshold_source": {
+    "actual_earlier_session_weighted_alert_fraction": {
+      "additive": 0.10000914578379366,
+      "price_vol": 0.10000548747027618,
+      "simple": 0.16762941284068042
+    },
+    "issued": 7808,
+    "represented_sessions": 110,
+    "scheduled": 7810,
+    "stage": "2017 select features, outcomes unused"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "20261129-122635-e54115c4",
+  "model": "claude-opus-5",
+  "effort": "xhigh",
+  "finished": "2026-11-29T12:27:44.1930666Z",
+  "exit_code": 0,
+  "source_summary_sha256": "c8318d4cc71e77813ee6424c5d97da733a77788e7db969fe7357d536bb133a27",
+  "source_response_sha256": "97e27e8c1bf99c98788ec0eebb5fde3ed82a79b4f0d4ecc01d462a692f2f8ecd",
+  "normalized_response_sha256": "da68d9819509bc1a8daeb9bcc8c0accb8311a59f4ff4d097c592140a92cbe6c2"
+}

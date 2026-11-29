@@ -1,0 +1,410 @@
+{
+  "EURUSD": {
+    "full_fit_resolved": 426525,
+    "source_archive": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+    "fit_days": 939,
+    "class_support": [
+      32889,
+      72932,
+      320704
+    ],
+    "row_key_sha256": "b7166c3f8b9dff31e9e00b4f3f32002bfe623f60e8b78038566bac7e7c34887c",
+    "feature_matrix_sha256": "9aafb6f3ddd71dc4a0e30e85801a64f524a5cb6d099fb5d42b57f8aac4ab910d",
+    "actual_fit_weights_sha256": "d78ec1df1d84278dd9f56a8f2bd4ffaa7ae9b25781a09cc88d7c6ae81f4caca5",
+    "first_last_fit_day": [
+      "2013-01-22",
+      "2016-12-16"
+    ],
+    "training_mixture": [
+      {
+        "geometry": "equal10",
+        "deadline": 15,
+        "rows": 41117
+      },
+      {
+        "geometry": "equal10",
+        "deadline": 30,
+        "rows": 40477
+      },
+      {
+        "geometry": "equal10",
+        "deadline": 60,
+        "rows": 39579
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 15,
+        "rows": 41120
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 30,
+        "rows": 40469
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 60,
+        "rows": 39473
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 15,
+        "rows": 41122
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 30,
+        "rows": 40474
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 60,
+        "rows": 39477
+      },
+      {
+        "geometry": "tight",
+        "deadline": 15,
+        "rows": 21187
+      },
+      {
+        "geometry": "tight",
+        "deadline": 30,
+        "rows": 21078
+      },
+      {
+        "geometry": "tight",
+        "deadline": 60,
+        "rows": 20952
+      }
+    ],
+    "reconstruct_and_matrix_seconds": 26.952249000023585,
+    "heads": {
+      "direct": {
+        "iterations_at_start": 40,
+        "added_iterations": 280,
+        "prefix_trees_identical": true,
+        "unchanged_40_round_snapshot": true,
+        "added_fit_seconds": {
+          "160": 9.478879200003576,
+          "320": 20.59909340000013
+        }
+      },
+      "residual": {
+        "iterations_at_start": 40,
+        "added_iterations": 280,
+        "prefix_trees_identical": true,
+        "unchanged_40_round_snapshot": true,
+        "added_fit_seconds": {
+          "160": 8.902652900025714,
+          "320": 20.0738167000236
+        }
+      }
+    }
+  },
+  "GBPUSD": {
+    "full_fit_resolved": 476675,
+    "source_archive": "bc197013084c59034bcba12bedde557e4f38cbf1cb6322415e98ed9d6d652fab",
+    "fit_days": 988,
+    "class_support": [
+      32270,
+      94609,
+      349796
+    ],
+    "row_key_sha256": "7d9ca91f46a775e6cd87818a77de035b0794b555d7d0a8d9c2a2ea9d661da4b4",
+    "feature_matrix_sha256": "479ea5c14d2ae8bad605e99c8fdf0c08f70fce4a86c3b5bc04df01de8595c0e8",
+    "actual_fit_weights_sha256": "72b7c85b7f71227b368c8eb364fb68240663460ed408325aad9c7e77d3045d73",
+    "first_last_fit_day": [
+      "2013-01-22",
+      "2016-12-16"
+    ],
+    "training_mixture": [
+      {
+        "geometry": "equal10",
+        "deadline": 15,
+        "rows": 43781
+      },
+      {
+        "geometry": "equal10",
+        "deadline": 30,
+        "rows": 43481
+      },
+      {
+        "geometry": "equal10",
+        "deadline": 60,
+        "rows": 43069
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 15,
+        "rows": 43782
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 30,
+        "rows": 43467
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 60,
+        "rows": 42978
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 15,
+        "rows": 43780
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 30,
+        "rows": 43468
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 60,
+        "rows": 42980
+      },
+      {
+        "geometry": "tight",
+        "deadline": 15,
+        "rows": 28720
+      },
+      {
+        "geometry": "tight",
+        "deadline": 30,
+        "rows": 28634
+      },
+      {
+        "geometry": "tight",
+        "deadline": 60,
+        "rows": 28535
+      }
+    ],
+    "reconstruct_and_matrix_seconds": 28.398030999989714,
+    "heads": {
+      "direct": {
+        "iterations_at_start": 40,
+        "added_iterations": 280,
+        "prefix_trees_identical": true,
+        "unchanged_40_round_snapshot": true,
+        "added_fit_seconds": {
+          "160": 10.70157409994863,
+          "320": 23.29218619997846
+        }
+      },
+      "residual": {
+        "iterations_at_start": 40,
+        "added_iterations": 280,
+        "prefix_trees_identical": true,
+        "unchanged_40_round_snapshot": true,
+        "added_fit_seconds": {
+          "160": 10.080772000015713,
+          "320": 22.637479299970437
+        }
+      }
+    }
+  },
+  "USA500": {
+    "full_fit_resolved": 11774,
+    "source_archive": "d39003b7d37670ec3dac0783b735842036af0d6d9b0f8a985814134e91257fd1",
+    "fit_days": 100,
+    "class_support": [
+      1581,
+      4620,
+      5573
+    ],
+    "row_key_sha256": "cce280e4a6b57a3ed6293f5ef94f38d5433f8713c1928c3b45e830602ba6f14f",
+    "feature_matrix_sha256": "0e6b1a1fda65865326bd6989746c98ebc92d6599180dc63ce074d1c36710e460",
+    "actual_fit_weights_sha256": "056d5f4c418f10d616589d3735ed3ba48d187c13852d4247f96426554f3b5bfd",
+    "first_last_fit_day": [
+      "2015-09-15",
+      "2016-10-24"
+    ],
+    "training_mixture": [
+      {
+        "geometry": "equal10",
+        "deadline": 15,
+        "rows": 987
+      },
+      {
+        "geometry": "equal10",
+        "deadline": 30,
+        "rows": 999
+      },
+      {
+        "geometry": "equal10",
+        "deadline": 60,
+        "rows": 1003
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 15,
+        "rows": 1016
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 30,
+        "rows": 1005
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 60,
+        "rows": 1003
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 15,
+        "rows": 1041
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 30,
+        "rows": 1028
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 60,
+        "rows": 1022
+      },
+      {
+        "geometry": "tight",
+        "deadline": 15,
+        "rows": 883
+      },
+      {
+        "geometry": "tight",
+        "deadline": 30,
+        "rows": 890
+      },
+      {
+        "geometry": "tight",
+        "deadline": 60,
+        "rows": 897
+      }
+    ],
+    "reconstruct_and_matrix_seconds": 19.57924540003296,
+    "heads": {
+      "direct": {
+        "iterations_at_start": 40,
+        "added_iterations": 280,
+        "prefix_trees_identical": true,
+        "unchanged_40_round_snapshot": true,
+        "added_fit_seconds": {
+          "160": 0.2759171000216156,
+          "320": 0.6103922000038438
+        }
+      },
+      "residual": {
+        "iterations_at_start": 40,
+        "added_iterations": 280,
+        "prefix_trees_identical": true,
+        "unchanged_40_round_snapshot": true,
+        "added_fit_seconds": {
+          "160": 0.2635238000075333,
+          "320": 0.5979454999906011
+        }
+      }
+    }
+  },
+  "USTech": {
+    "full_fit_resolved": 77111,
+    "source_archive": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+    "fit_days": 672,
+    "class_support": [
+      11835,
+      27943,
+      37333
+    ],
+    "row_key_sha256": "75b6930f35c04ffaecb08c4f4988861ebc89cee6187fc52e61c60add5aa67f47",
+    "feature_matrix_sha256": "e346bb78a3ac35dd96b1774ada25a1729834f80d82695fa57b43b63231402efc",
+    "actual_fit_weights_sha256": "5630fce04ace866ef504af157bae5b9b3362357eb2909985585d72c24adff826",
+    "first_last_fit_day": [
+      "2013-06-24",
+      "2016-12-16"
+    ],
+    "training_mixture": [
+      {
+        "geometry": "equal10",
+        "deadline": 15,
+        "rows": 6449
+      },
+      {
+        "geometry": "equal10",
+        "deadline": 30,
+        "rows": 6440
+      },
+      {
+        "geometry": "equal10",
+        "deadline": 60,
+        "rows": 6485
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 15,
+        "rows": 6741
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 30,
+        "rows": 6617
+      },
+      {
+        "geometry": "equal20",
+        "deadline": 60,
+        "rows": 6513
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 15,
+        "rows": 6846
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 30,
+        "rows": 6740
+      },
+      {
+        "geometry": "equal30",
+        "deadline": 60,
+        "rows": 6600
+      },
+      {
+        "geometry": "tight",
+        "deadline": 15,
+        "rows": 5860
+      },
+      {
+        "geometry": "tight",
+        "deadline": 30,
+        "rows": 5879
+      },
+      {
+        "geometry": "tight",
+        "deadline": 60,
+        "rows": 5941
+      }
+    ],
+    "reconstruct_and_matrix_seconds": 20.41783019999275,
+    "heads": {
+      "direct": {
+        "iterations_at_start": 40,
+        "added_iterations": 280,
+        "prefix_trees_identical": true,
+        "unchanged_40_round_snapshot": true,
+        "added_fit_seconds": {
+          "160": 1.6485705000231974,
+          "320": 3.561829200014472
+        }
+      },
+      "residual": {
+        "iterations_at_start": 40,
+        "added_iterations": 280,
+        "prefix_trees_identical": true,
+        "unchanged_40_round_snapshot": true,
+        "added_fit_seconds": {
+          "160": 1.5631778000388294,
+          "320": 3.4954465000191703
+        }
+      }
+    }
+  }
+}

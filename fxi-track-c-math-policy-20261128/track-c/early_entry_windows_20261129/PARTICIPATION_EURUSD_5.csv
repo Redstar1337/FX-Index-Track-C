@@ -1,0 +1,4 @@
+market,frame,phase,clocks,scorable,full_intents,both_qualified,risk_sides,outside_1_99,outside_min_max
+EURUSD,5,train,294413,265204,1248,205,530408,0.0200015836865206,0
+EURUSD,5,gate,71750,71481,141,4,142962,0.0112897133504008,0
+EURUSD,5,forward,293601,266789,822,149,533578,0.0108643909606468,0

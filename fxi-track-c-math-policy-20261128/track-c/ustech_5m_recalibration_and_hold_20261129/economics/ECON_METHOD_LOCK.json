@@ -1,0 +1,45 @@
+{
+  "utc": "2026-11-29T18:09:52.053522+00:00",
+  "files": {
+    "DESIGN_LOCK.json": "b045ed027dbb68a876d3070effba44172a458c7f71d5c431545eb0b4d7a56bed",
+    "PROTOCOL.md": "aebd37d9a42be46be4534916160376c0a3292bf44c490b71ad94230c3f0527f5",
+    "economics/gate.py": "54d79d82a9960c6d66cc1bb3841462016f2477102d158024e695c7ce12a42462",
+    "economics/settle.py": "1445c4025db07171f39caaf8858df7f9a0522d6f61375a1a61334816447637cf",
+    "economics/economics.py": "d0318a152abf8d5996ec93c864e25084fac898b592be6953e6bdffc956568227",
+    "economics/checks.py": "c4ebc6e1277cd64deaf350227fbe017ccdbe3c32d7ff4cc4cd0599939f658faa"
+  },
+  "sources": {
+    "parent_delivery_sha256": "1523e43b8e0dbbf880d7c2f0d7a294372dede313113ccc25b45eabde510eabff",
+    "parent_files": {
+      "PREFIX_LOCK.json": "2df2abd090b4c3eb0745d1fd3e566caab24c11c73fbe2dece0bd3af73561f66c",
+      "common.py": "d2a72bc575174efca938e520a773f6383d1153c4dd9ab5007b8cdeac7991ef4f",
+      "source.py": "e698b3649d2b32c89cc8cbdf4e77716e7c9a065af7588b83f5b4010d3c43c0f4",
+      "learn.py": "fa34514c624c9c8861d70e8d4af1c5358749df6f4520e770dc7d9cd9b992821e",
+      "grade.py": "548ae96cac37127bd019ac6faa98e919759e461918d7edfbd0280bd98606c169",
+      "ASOF_DAY_BINDINGS.json": "3e2ce27abc0a291ce63f9337c94e0407ea3c4e4df6c4ce9c8631d04383bf20f9",
+      "PREFIX.parquet": "fec21ef367466ba03ecac20c6b20ce5ff192c52babf0fd1cbe2d00b33915b409",
+      "FORECASTS.parquet": "9ee9c0affe7fea0b4ea7b7c36bee8c6cbd01c8c603ea8c67c73786864cb1207b",
+      "FORWARD_LABELS.parquet": "dc6336508f526a3d109047242775a3dda0702c1d76d90beb910d1044577548b8",
+      "ORDERS.parquet": "209f1ff2cb722bece379b9d26c94331bb75952e2012e3511c621ee3a44fee598"
+    },
+    "raw_snapshot": "H:\\FX-Index-Research\\data\\raw\\jforex-cache\\USATECHIDXUSD\\SNAPSHOT.json",
+    "raw_snapshot_sha256": "b0afd14e261b00f6abe160f4c4a5d579d04356049c7bec6d2477cd40b2f51144",
+    "native_commit": "482443ddc5774150d9b35dc48a8c557ed8c19cdc",
+    "native_files": {
+      "fx_index/track_b_features.py": "b3ce56f4af26eaaff262c8ce1ce1dbd6f611a8ef4044694c1d126c0ebc34b255",
+      "fx_index/cfd_quotes.py": "0e0df1ef9cadd0809c2212cd9efaab6c01f2275a25c2ce99cdc749e1ce2946d0"
+    },
+    "archive_feature_module_sha256": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+    "source_kind": "paired side-specific JForex USATECHIDXUSD minute candle openings",
+    "raw_access": "parent Snapshot.day; calendar-date lookups only, 2019 through 2021-12-20",
+    "opening_support": "both volume fields positive and pair admitted by parent reader; strictly positive bid and spread"
+  },
+  "primary_comparisons": 4,
+  "first_budget_year": 2018,
+  "scored_years": [
+    2019,
+    2020,
+    2021
+  ],
+  "settlement_or_payoff_bodies_read": 0
+}

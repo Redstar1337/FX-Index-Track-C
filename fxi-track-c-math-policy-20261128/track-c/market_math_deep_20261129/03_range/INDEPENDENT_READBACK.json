@@ -1,0 +1,9 @@
+{
+  "daily_weekly_close_traces": 14,
+  "forecast_rows": 104150,
+  "intraday_clock_traces": 8,
+  "recomputed_formula_points": 38,
+  "sealed_receipts_checked": 4,
+  "status": "PASS",
+  "target_rows": 98572
+}

@@ -1,0 +1,15 @@
+{
+  "run": "20261129-132154-208fb180",
+  "mode": "agent",
+  "model": "claude-fable-5",
+  "effort": "xhigh",
+  "exit_code": 0,
+  "finished": "2026-11-29T13:25:26.0777836Z",
+  "prompt_sha256": "c7323d3d5d709f670d03ae2e7cea1ddfb10955cddf9e5c6b73604cbace5fddcc",
+  "normalized_prompt_verified": true,
+  "source_sha256": "2210abdc6a4ab0cc186b54f706776e468d2c74d818166b19ead04175c082e4d3",
+  "saved_response_sha256": "3c4b3a93546c12bc3f63e826cccdddbddb3b6880957bcfaf7830989f6aa9d105",
+  "source_summary_sha256": "27eaa794787b89336d909a3e3c29339880f931c060429cfd90972aea14ac04c6",
+  "common_brief_sha256": "ff46b93d0bf0b099b4b35b30a80ac6f7783472df645692b28c952010f81d8d94",
+  "source_folder": "E:\\Python 3.12\\tmp\\claude-fable-b-runs\\20261129-132154-208fb180"
+}

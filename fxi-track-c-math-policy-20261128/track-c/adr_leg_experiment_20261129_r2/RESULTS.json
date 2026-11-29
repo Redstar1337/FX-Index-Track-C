@@ -1,0 +1,23 @@
+{
+  "cells": 8,
+  "primary_comparisons": 16,
+  "critical": 2.731698556917535,
+  "economic_tiers": {
+    "no_economic_lead": 8
+  },
+  "probability": {
+    "contrasts": 70,
+    "qualified": 16,
+    "critical": 3.010309843628239
+  },
+  "held_gates": {
+    "EURUSD_5": "entry_gate_not_earned",
+    "EURUSD_15": "entry_gate_not_earned",
+    "GBPUSD_5": "entry_gate_not_earned",
+    "GBPUSD_15": "entry_gate_not_earned",
+    "USA500_5": "entry_gate_not_earned",
+    "USA500_15": "entry_gate_not_earned",
+    "USTech_5": "entry_gate_not_earned",
+    "USTech_15": "entry_gate_not_earned"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "verified_utc": "2026-11-29T20:48:18.464807+00:00",
+  "repo": "Redstar1337/FX-Index-Track-C",
+  "tag": "research-evidence-2026-11-30",
+  "release_id": 462647706,
+  "research_reserve_from": "2023-01-01",
+  "latest_experiment_delivery": "58b6b2d2915d1dc93f28d46a55d74f067a423416cdd3b422468a11f9695aa30d",
+  "catalog_file_class_counts": {
+    "bound_external": 57,
+    "git": 2275,
+    "release": 1377,
+    "excluded_operational": 16,
+    "bound_reserve": 15
+  },
+  "source_and_asset_fields": "Release ZIP SHA-256 and byte size checked against the local index and GitHub API; historical provenance is recorded by FILES.tsv and the original immutable receipts.",
+  "catalog_sha256": {
+    "FILES.tsv": "c1dacf06059b77466016a60f1776a080c1ef38b8f2819a51156ad782de1e2ea9",
+    "STUDIES.tsv": "4c7b0bd8c2b9bb32260a87a59f9709490798b110073e009d15939a8b4f54df7c",
+    "RELEASES.json": "e5df7f2c05df152c5f88151f35e737124b110cd05b2d6003d41d148a42d3404d"
+  },
+  "uploaded_evidence_assets": [
+    {
+      "name": "shopster-corrected-cross-lane-c--01.zip",
+      "asset_id": 809805321,
+      "bytes": 7711492,
+      "sha256": "1f672131069d0bc09a058fdf90a2764f25c5f2468aa4603aaccdda43b6705cc4"
+    },
+    {
+      "name": "track-c--01.zip",
+      "asset_id": 809805417,
+      "bytes": 1039097,
+      "sha256": "919780577c390fa09f529713e97afe48701a1c250d0e3e42720a02a2216a1663"
+    },
+    {
+      "name": "track-c--adr_leg_experiment_20261129--01.zip",
+      "asset_id": 809815069,
+      "bytes": 151245552,
+      "sha256": "e7c816d84525d007abb4cbb1c88836f17752598a3d72914502d55809bc6c424b"
+    },
+    {
+      "name": "track-c--adr_leg_experiment_20261129_r2--01.zip",
+      "asset_id": 809816293,
+      "bytes": 205674435,
+      "sha256": "1a83d2fe337ef88bf91ec13907bcbf3a424087a5f87511d042ea0047101e8264"
+    },
+    {
+      "name": "track-c--asymmetric_range--01.zip",
+      "asset_id": 809811665,
+      "bytes": 55605070,
+      "sha256": "b0fefcfaa936d6bcc0b4f9ffef35b0757fedc7f42b7beb8f56c2adac19b4ea26"
+    },
+    {
+      "name": "track-c--early_entry_windows_20261129--01.zip",
+      "asset_id": 809814201,
+      "bytes": 342553468,
+      "sha256": "b6ec19f522f00bd8f0199423ab6e5d31bd24d2e3d80b83e77f5126705a55d0b9"
+    },
+    {
+      "name": "track-c--five_minute_replication--01.zip",
+      "asset_id": 809811311,
+      "bytes": 43177200,
+      "sha256": "7d19b88f419b00ac5a0fad031420d4f6eca022b85370916575371986b2f10bbc"
+    },
+    {
+      "name": "track-c--gbpusd_direction_and_ustech_break_20261130--01.zip",
+      "asset_id": 809814963,
+      "bytes": 51973063,
+      "sha256": "1fba588dd0bb5c1d53d4ef1e597b935894bed49ca4541cac43a212fc0f3af55c"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--01_setup_free--01.zip",
+      "asset_id": 809811935,
+      "bytes": 512353872,
+      "sha256": "c35cba0dcc0303207eaaacd6519cc23ee2938ea4f854ac9bae96afb298e028a8"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--02_memory--01.zip",
+      "asset_id": 809812044,
+      "bytes": 594349329,
+      "sha256": "8e702af390aa7ff56a20a3a0b5245e747a345f83011c65cf332d5d245e96c935"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--02_memory--02.zip",
+      "asset_id": 809806839,
+      "bytes": 131459652,
+      "sha256": "1650dac6b5ad55f2a3e24ab3302616bda326e89fa08866bbf59ea52d3472aa36"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--03_range--01.zip",
+      "asset_id": 809815965,
+      "bytes": 22409929,
+      "sha256": "b75fd11e4019e91c7eb7ecb74d59e4ac3129eb42c9d71242a46fc8105890030b"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--04_remaining_adr--01.zip",
+      "asset_id": 809807633,
+      "bytes": 473667335,
+      "sha256": "e1ac3fe2c2cf4287716d3977b6592b04f1d9fb93334124a67be07a851ce79cdf"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--05_weekly--01.zip",
+      "asset_id": 809805477,
+      "bytes": 12923512,
+      "sha256": "ce72e8a4369a1b9eb2040de6b6a6b9f6a03d5e47e1fc5222e06bb675322da703"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--06_physical_probability--01.zip",
+      "asset_id": 809809276,
+      "bytes": 134084911,
+      "sha256": "c34b1fe2319ac8ea0695c8ff102d39313f0f6f0b3f5348e4a34444c9e7a8a19e"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--07_hazard--01.zip",
+      "asset_id": 809806729,
+      "bytes": 422174859,
+      "sha256": "d5648ed9a8b71439726a829d67e99bd39ba70d060f5987767fb0d7213b0a5610"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--08_events--01.zip",
+      "asset_id": 809805478,
+      "bytes": 9514531,
+      "sha256": "57fd4979b10bcd1169a445ca8b28f9ad76371c7c0fbf8dca231bc494fc41879d"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--09_levels--01.zip",
+      "asset_id": 809815291,
+      "bytes": 405827765,
+      "sha256": "714bc48a98996519930a0079d75e7c423365b0f81ef218232419cd53126b056f"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--10_fibonacci--01.zip",
+      "asset_id": 809810623,
+      "bytes": 167065491,
+      "sha256": "e3d2323022bf779ddcac2206a4a5cc815f3c3da2c9a8b422569c8356045150c3"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--11_native_ew--01.zip",
+      "asset_id": 809805739,
+      "bytes": 2416898,
+      "sha256": "29cb74212a2d71bb392d316257e39e91af032ef48ba1185abb4797731a07ac9a"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--12_periods--01.zip",
+      "asset_id": 809815271,
+      "bytes": 517560426,
+      "sha256": "5dec379fed8fff8b2542ff744307b2b56bdea1595b3ca429dfa170aa3bd97b53"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--13_primes--01.zip",
+      "asset_id": 809806734,
+      "bytes": 143679557,
+      "sha256": "2e7abc7f077100b3714efbd9d45bfc0ef50ecc80f3bbafadcf3d126f89220289"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--14_zeta--01.zip",
+      "asset_id": 809815553,
+      "bytes": 139599318,
+      "sha256": "f9cfefbc1a6e7dff997f7f9990071f1d3f060b028901392de8f1a1d67d02a393"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--15_sat--01.zip",
+      "asset_id": 809805943,
+      "bytes": 34104463,
+      "sha256": "d3dcf2b688726a641cb91fcf339a184fc2561e7a44787ad5beb0ab865b283a4a"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--16_transfer--01.zip",
+      "asset_id": 809807896,
+      "bytes": 606713802,
+      "sha256": "87c1588a7c470b9615103cc44ada321b258eca5bb3fe3c2bb4735f9616104222"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--16_transfer--02.zip",
+      "asset_id": 809811790,
+      "bytes": 592821988,
+      "sha256": "b55ad43b0f551ef9943ef27d835d74d17a529bb04af7e65cd27ae4ffd8790416"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--16_transfer--03.zip",
+      "asset_id": 809805949,
+      "bytes": 533155089,
+      "sha256": "957611834f0be9feda8e0791236bf80ba5592a456c3838f214ad5da64ff97b36"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--16_transfer--04.zip",
+      "asset_id": 809809200,
+      "bytes": 394227373,
+      "sha256": "ab39a0f239842b4bf6e57b9d24b580472b7805b7a6721fcbefb2c84c4a5c9998"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--17_combinations--01.zip",
+      "asset_id": 809809605,
+      "bytes": 513775885,
+      "sha256": "c51eec2e174b7d6596ea0cc394bb72c243088e85e9a6115da2615acfb6b87096"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--18_swing--01.zip",
+      "asset_id": 809805622,
+      "bytes": 30290625,
+      "sha256": "239680f1e1bc50c5af2b7c4babb9b731fe0b94431a23ffc7ab944b5f74de8d7f"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--19_routing--01.zip",
+      "asset_id": 809805548,
+      "bytes": 17511375,
+      "sha256": "d3dacae76d17721f7d797b715cd77490887145a3d454f2f342cf3eeb215243d9"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--20_repeat_visit--01.zip",
+      "asset_id": 809810375,
+      "bytes": 15520357,
+      "sha256": "882595820828fd53edb0e44591fc232e506f83232274a05ddd73f4390f7466db"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--event_calendar_review--01.zip",
+      "asset_id": 809805320,
+      "bytes": 387218,
+      "sha256": "7144d807772d9d0203e11106b65898090509d46c4bb94af5d86dab4125f58a45"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--physical_capacity_review--01.zip",
+      "asset_id": 809806217,
+      "bytes": 8894225,
+      "sha256": "a8aae72d56998e6c725815c0570b9aa5c8f2565ab2259184214638f44562d238"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--shared_context--01.zip",
+      "asset_id": 809805990,
+      "bytes": 120550167,
+      "sha256": "2f8e9fdbb1ac135eb4925df6b3d6f2ee809474e329630b6b1ec1da3cf1e90142"
+    },
+    {
+      "name": "track-c--market_math_deep_20261129--stack_solver_review--01.zip",
+      "asset_id": 809805310,
+      "bytes": 20724330,
+      "sha256": "7a9e316bdcea1d878eb847b3a7532d666981799cf769ca40f12c56814f003d38"
+    },
+    {
+      "name": "track-c--market_math_independent_reviews_20261129--01.zip",
+      "asset_id": 809805324,
+      "bytes": 26335,
+      "sha256": "eea08b3ca139d53d55d3d32674d6929890529d83777d30120594a95464f9ebce"
+    },
+    {
+      "name": "track-c--market_math_wave1_20261129--01.zip",
+      "asset_id": 809811955,
+      "bytes": 561055137,
+      "sha256": "bf66e22914c05e661faee36f06ae66546008ab57d30e657b1cb732ae34211e00"
+    },
+    {
+      "name": "track-c--market_math_wave1_20261129--02.zip",
+      "asset_id": 809805620,
+      "bytes": 233111281,
+      "sha256": "c0ff2fdf20cfbe0dcc8d2caf46a2aadb92857160450f6dbd31732cb9c6187cab"
+    },
+    {
+      "name": "track-c--multi_market_ew--01.zip",
+      "asset_id": 809806656,
+      "bytes": 19786613,
+      "sha256": "a5e1c7fc394f49336fb538dddadd111cac2f579a42b90fca5646117abf55d33c"
+    },
+    {
+      "name": "track-c--quote_precision--01.zip",
+      "asset_id": 809805436,
+      "bytes": 1039163,
+      "sha256": "30645a7e42a97eb931fd1280098e72bc0ebeeb3273df001aa16516533aa4d59f"
+    },
+    {
+      "name": "track-c--stochastic_math--01.zip",
+      "asset_id": 809811299,
+      "bytes": 132447338,
+      "sha256": "589dc135971e8242c41a082fff462bcf0830181465da9fbb09c28de02618af19"
+    },
+    {
+      "name": "track-c--ustech_5m_discrete_taylor_nomination_20261129--01.zip",
+      "asset_id": 809805680,
+      "bytes": 17782981,
+      "sha256": "c58b4bedc85d1ba52e52c35c48519c5e1a3ff3f9fe18511cad2fda6e2a9c8b7c"
+    },
+    {
+      "name": "track-c--ustech_5m_recalibration_and_hold_20261129--01.zip",
+      "asset_id": 809805531,
+      "bytes": 9489727,
+      "sha256": "4997131fcf0edb60808315d19a248b1aaf4c82db3428562e59e9f94d06559cfa"
+    },
+    {
+      "name": "track-c--ustech_5m_reward_risk_search_20261129--01.zip",
+      "asset_id": 809806383,
+      "bytes": 83101561,
+      "sha256": "00eaa430538acacc1b52d41c9bc86a997db167d3b780c69b0a7ea7676bbaa958"
+    },
+    {
+      "name": "track-c--zeta_sat_transfer--01.zip",
+      "asset_id": 809808574,
+      "bytes": 70024483,
+      "sha256": "68e1b9cb0255e5cc651437fb9426363d288a42be709e7abcdc55a01906c2b1f6"
+    }
+  ],
+  "total_release_member_bytes_compressed": 8564608278,
+  "original_adviser_packet_index": "adviser-packets/INDEX.json",
+  "dependencies": "dependencies/manifest.json",
+  "inbound_sources": "incoming/REFERENCES.json"
+}

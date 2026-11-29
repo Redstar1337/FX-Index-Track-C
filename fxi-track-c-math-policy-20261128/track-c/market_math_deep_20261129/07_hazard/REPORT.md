@@ -1,0 +1,34 @@
+# 07 · USTech first-passage timing and learned expiry
+
+The 15-minute hazard lead held at both off-quarter USTech origins. The original quarter-hour comparison was inconclusive. The hazard gave no integrated Brier improvement over matched direct models, and the learned expiry failed its after-cost comparison. Keep the off-quarter 15-minute result as a narrow forecasting lead. [Protocol](PROTOCOL.md) · [Timing scores](PAIRED_TIMING.csv) · [Paired expiry results](PAIRED_ECONOMICS.csv)
+
+## Event timing
+
+Positive gains mean lower three-class Brier loss for the price hazard versus separately fitted deadline heads with the same inputs. Origins are elapsed minutes from session opening modulo 15. Brackets, paid openings, endpoints and market source are identical within each pair. Intervals use simultaneous 95% four-week blocks across the registered forecast family. The adverse figures give the smallest paired gain among coherent first-event paths for the ambiguous rows. [Paired timing, all years and deadlines](PAIRED_TIMING.csv)
+
+| USTech origin | +15 graded sides | +15 Brier gain, resolved | +15 adverse-label gain | Integrated Brier gain, resolved |
+| --- | ---: | ---: | ---: | ---: |
+| Quarter-hour | 38,454 | +0.001579 [−0.000715, +0.003873] | +0.001150 [−0.001095, +0.003395] | −0.000004 [−0.001239, +0.001230] |
+| +5 minutes | 40,256 | +0.003240 [+0.000909, +0.005571] | +0.002820 [+0.000522, +0.005117] | −0.001850 [−0.003054, −0.000645] |
+| +10 minutes | 40,346 | +0.003208 [+0.000938, +0.005478] | +0.002789 [+0.000595, +0.004984] | −0.001795 [−0.002921, −0.000668] |
+
+The quarter-hour 15-minute Brier gain was positive in 2018, 2020 and 2021 and negative in 2019. Both off-quarter gains were positive in all four years, including adverse label assignments. At +30 the quarter-hour estimate was −0.000106. Both off-quarter origins showed losses under adverse labels. The different origins have distinct decision, fill and deadline timestamps and share market trajectories. The native 5m/15m views shared 38,872 USTech side rows with both calls available. Native bar returns differed on 38,838 of those rows. The price hazard issued identical predictions at all shared times, and the indicator model changed on 10,100 rows. [Annual timing scores](PAIRED_TIMING.csv) · [Duplicate-clock audit](DUPLICATE_CLOCKS.csv)
+
+On USTech quarter-hour clocks the price hazard beat the time/volatility logistic and empirical hazards at +15 and across all seven deadlines. The integrated gains were +0.006001 [0.003800, 0.008201] and +0.012211 [0.008097, 0.016324]. Adding path context gained +0.000540 integrated Brier [−0.000455, +0.001535]. The subsequent MACD, RADS and EMA174 block gained +0.000034 [−0.000108, +0.000176]. The full-feature hazard versus full-feature direct integrated estimate was −0.000237 with an interval spanning zero. The same fitted USTech price hazard transferred to EURUSD lost to local direct by 0.007895 at +15 [0.004218, 0.011571] in loss units. A local EURUSD hazard also had a negative quarter-hour point estimate, −0.000269 [−0.000592, +0.000054], with no positive year there. [Comparator and ablation results](PAIRED_TIMING.csv)
+
+The USTech quarter-hour price hazard had 1.920 joint time-bin/cause log loss versus 1.955 for the projected direct model. The raw direct price forecast had 1,288 nonmonotone cause curves on the 38,904 paid rows. Projection applies only to joint log loss. At +15, the hazard forecast 17.37% any contact against 17.56% observed, and direct forecast 14.76%. Fixed-bin absolute calibration errors were 1.97 and 2.77 percentage points, respectively. At +60 the hazard had higher calibration error than direct, 3.07 versus 2.41 points. At +15 the quarter-hour log loss was 0.47545 versus 0.47527 for direct. The Brier lead and calibration gain therefore describe specific scores and endpoints. [Per-year Brier and log scores](SCORECARD.csv) · [Reliability bins](CALIBRATION.csv)
+
+## Expiry on identical entries
+
+A separate book scheduled at most one setup-free side each hour. The score fixed the choice at decision time between a 15-minute and 60-minute expiry, using forecast favorable minus adverse event incidence conditional on survival to +15. Both policies used the same entry, initial bracket, monitoring, and sided execution charges. The purge before 2018 and the 2017 selection frozen in the fit receipt apply to both the hazard and simple comparator. Their fixed thresholds yielded different participation in early expiry. [Earlier cutoffs](TRAINING.json) · [Absolute economic levels](ECONOMICS.csv)
+
+| Market | Sessions / intents | Orders / learned prices | Learned known net bp per session | Gain vs fixed 60, known bp per session | Unpriced divergent differences |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| USTech | 975 / 4,875 | 4,629 / 4,621 | −9.208 | −0.857 [−3.293, +1.579] | 7 |
+| EURUSD | 1,023 / 23,529 | 21,343 / 20,188 | −26.108 | −0.094 [−1.580, +1.392] | 39 |
+
+USTech fixed-15, fixed-60 and simple learned expiry known nets were −9.480, −8.346 and −8.555 bp per eligible session. Learned-minus-simple was −0.648 [−3.114, +1.819]. The 48 no-order sessions remained in the denominator. The learned rule changed 1,823 priced release times against fixed-60 and left 200 sessions without a priced release change. The quiet stratum contributed +0.206 bp per eligible session [−0.547, +0.959]. Stressed learned nets were −10.509 for USTech and −29.532 for EURUSD. The missing differences would need to average +119.36 bp in USTech or +2.46 bp in EURUSD to offset the known shortfall against fixed-60. The level estimates are known subtotals over all sessions. Index prices and costs are modeled on the inherited CFD reference. [Paired normal, quiet and stress results](PAIRED_ECONOMICS.csv)
+
+## Coverage and readback
+
+Both markets used static 2013–16 quarter-hour fits, purged 2017 rehearsal and reused 2018–21 development through 20 December 2021, a 1,450-calendar-day window. USTech had 40,950 quarter-hour side views across 975 scheduled sessions. A valid bar and ADR issued 38,908 calls, of which four had no confirmed opening. Of the 38,904 paid rows, 38,454 had a resolved +15 state and 37,054 had a resolved event bin and cause through +60. The 2018–21 labels rebuilt all three prior 15/30/60 masks for 120,424 USTech and 510,466 EURUSD paid side rows exactly. A raw source trace verified the last completed price, fill, scaled bracket and payoff. A separate readback recovered all five USTech momentum values at two supported clocks and verified their invariance after appending twelve future bars. The 2022 reserve stayed closed. An audit-only join fix resolved a duplicate side-key column before calls were issued. [Coverage by clock and year](COVERAGE.csv) · [Quote trace](SOURCE_TRACE.json) · [Indicator prefix](INDICATOR_PREFIX.json) · [Issue repair](ISSUE_REPAIR.json) · [Independent readback](VERIFICATION.json)

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checked_arm_forecasts_and_actions": 232064,
+  "independently_checked_supported_prefixes": 29410,
+  "independently_rebuilt_ew_bases_and_exact_target_triples": 4078,
+  "joint_intervals_rebuilt": 64,
+  "joint_critical_value": 3.489155893592843,
+  "max_errors": {
+    "ridge_gradient": 8.527553663206788e-14,
+    "logit_gradient": 1.9709748297455816e-07,
+    "forecast_values": 1.0480505352461478e-13
+  },
+  "source": "verified paired JForex minute inputs; separate pivot, exact projection, cash-flow, model and interval calculations"
+}

@@ -1,0 +1,70 @@
+{
+  "source_git": "10e4cf1c032222a519db8f633043fbed235f8baf",
+  "role_sha256": "8882d76642cf036830e742aaddddce42fd8860d43b4b45e2f6c56fb2a681fada",
+  "shopster_design": "23d76d30d786861ff9cc0a3515bda769b4c0c69726616f8cc972c3f13db0a5a6",
+  "shopster_19_20": "5defff4959cd788a746f8d15a0f50cd4dc6ec2653f9fe431dceef92ba632960f",
+  "fx_index": {
+    "EURUSD": {
+      "admitted_2018_2021": 1023,
+      "archive_sha256": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+      "max_physically_decoded_normalized": "2021-12-23T10:28:00+00:00",
+      "analysis_through": "2021-12-20"
+    },
+    "GBPUSD": {
+      "admitted_2018_2021": 1023
+    },
+    "USA500": {
+      "admitted_2018_2021": 975
+    },
+    "USTech": {
+      "admitted_2018_2021": 975,
+      "archive_sha256": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+      "max_physically_decoded_normalized": "2021-12-30T13:13:00+00:00",
+      "analysis_through": "2021-12-20"
+    }
+  },
+  "train_first_T": "2013-01-01",
+  "fit_U_strictly_before": "2016-12-19",
+  "rehearsal_U_strictly_before": "2017-12-18",
+  "development": [
+    "2018-01-01",
+    "2021-12-20"
+  ],
+  "calendar_days_inclusive": 1450,
+  "us": {
+    "source_through": "2020-12-31",
+    "named": {
+      "AAPL": {
+        "sha256": "7a8f6e2d71fe25ab1d7d7cbeb4a42b2aad42f7eee9469892daa4772e94ebaff3",
+        "identity": "8590932301",
+        "retained": 2015,
+        "paired_2020": 253
+      },
+      "MSFT": {
+        "sha256": "394d0c9744cb0fee5678033c5f5cb9e88f66c3ad0ba8c2ea0af2e6e9b93c0a60",
+        "identity": "8590921450",
+        "retained": 2015,
+        "paired_2020": 253
+      },
+      "HBI": {
+        "sha256": "3136decc5dce85e28f75bf939faa479362819099b79ba49f14fdc0d508a46bc9",
+        "identity": "8589950755",
+        "retained": 2015,
+        "paired_2020": 253
+      }
+    },
+    "paired_raw_adjusted_range_checks": 759,
+    "larger_2021_universe": "receipt metadata only"
+  },
+  "gcc": {
+    "folder": "D:\\gcc-task-evidence\\gcc-track-c-range-2007-2021-20261129-release-01",
+    "release_manifest": "e01dcbe3db14d5a3bd7ef1a9e10fcde9c78d52729f77e2bf2c3a675a96f3e7d7",
+    "range_min": "2007-01-02",
+    "range_max": "2021-12-30",
+    "authorized_next_pairs_during_experiment": 0,
+    "mixed_price_panels_opened_by_track_c": 0
+  },
+  "tick_hours_verified": 74,
+  "reserve_starts": "2022-01-01",
+  "permissions": "Historical research in Track C output. GCC regional owner applied the one-way pre-2022 projection."
+}

@@ -1,0 +1,3604 @@
+{
+  "ewaves": {
+    "access": "Private repository membership required",
+    "commit": "f8013913a5e61c3895dd79706a03f0c01aa1365d",
+    "historical_arithmetic_use": "EW explicitly approved reuse of its Fibonacci arithmetic for Ahmed's historical 5m/15m research.",
+    "license_paths": [],
+    "redistributed": false,
+    "repository": "Redstar1337/Ewaves",
+    "source_paths": [
+      {
+        "bytes": 18210,
+        "git_blob": "1ca2abf8824b46dadb49609ef51b19c26af37fdf",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/candle_wave_engine_v1_20261118/run_prefixes.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/candle_wave_engine_v1_20261118/run_prefixes.py",
+        "sha256": "034d8c20679bc83e1f857e8103e369510071f8e8ced5f00c9edf50182d672ea5",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/candle_wave_engine_v1_20261118/run_prefixes.py"
+      },
+      {
+        "bytes": 12433,
+        "git_blob": "5cb1619a325afbfd2269c23ea20fa823ce4592ac",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/candle_wave_engine_v1_20261118/wave_engine.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/candle_wave_engine_v1_20261118/wave_engine.py",
+        "sha256": "1ac9e76efae367ff68f33e055cfacca921e72664321ea5c6806be12834ad436e",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/candle_wave_engine_v1_20261118/wave_engine.py"
+      },
+      {
+        "bytes": 11654,
+        "git_blob": "cc0b61569720d4b36243f1a02e5270ca707f55fb",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/candle_wave_engine_v2_20261118/leg_fib.py",
+          "multi_market_ew/ew_source/leg_fib.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/candle_wave_engine_v2_20261118/leg_fib.py",
+        "sha256": "dd9dcf34c3070f64524f54a587e335a83784f08b173d8f2cf79368ff5ea3b42c",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/candle_wave_engine_v2_20261118/leg_fib.py"
+      },
+      {
+        "bytes": 12846,
+        "git_blob": "860432eda6963dff41f25d3e81a578c926476068",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/candle_wave_engine_v2_20261118/linked_engine.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/candle_wave_engine_v2_20261118/linked_engine.py",
+        "sha256": "839ea51d431fba31bda80ef8522c92a37f8605816ba71bbf576f2c068d01c34f",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/candle_wave_engine_v2_20261118/linked_engine.py"
+      },
+      {
+        "bytes": 8276,
+        "git_blob": "0ef569342cdfae4a14a1c96ad2e08a3e5a31cfdc",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/confluence_v1_20261103/projection_math.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/confluence_v1_20261103/projection_math.py",
+        "sha256": "691d3abd19f6f122cace0c66ed862520f2d9a932bc5e94ddea9aa1164a23e67d",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/confluence_v1_20261103/projection_math.py"
+      },
+      {
+        "bytes": 368,
+        "git_blob": "f5beec6f8dc01ec3aa294749bfe6a8a478784fa8",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/corrective_envelopes_v3_20261102/bootstrap.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/corrective_envelopes_v3_20261102/bootstrap.py",
+        "sha256": "50edc55434357918f354611c1ad16695a741c46c370e4bdec4fc1babab20144c",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/corrective_envelopes_v3_20261102/bootstrap.py"
+      },
+      {
+        "bytes": 12542,
+        "git_blob": "44cb238b828f75cfc744cf0b2a89ba7bfa4a79ce",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/corrective_envelopes_v3_20261102/envelopes.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/corrective_envelopes_v3_20261102/envelopes.py",
+        "sha256": "d1280da366a097b90c21ae14d99e188a40d29c20cf925e0f5423cfe33749a7f9",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/corrective_envelopes_v3_20261102/envelopes.py"
+      },
+      {
+        "bytes": 7786,
+        "git_blob": "eb2d18f4200199d376e3d7a00ac2b59ab1159ebf",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/corrective_envelopes_v3_20261102/order_coverage.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/corrective_envelopes_v3_20261102/order_coverage.py",
+        "sha256": "fd59e5762e7403143da344f6fc716d7dcc0937c924f81230b99c48bd6cdc3852",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/corrective_envelopes_v3_20261102/order_coverage.py"
+      },
+      {
+        "bytes": 6091,
+        "git_blob": "f81f426de691e6aaa81d26b71b3e07d8c60f7098",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/engine/candidate_checks.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/engine/candidate_checks.py",
+        "sha256": "b1f0f7d30fe55b053b589e578846089f80ec084625791ac461b4d8cfb40489ee",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/engine/candidate_checks.py"
+      },
+      {
+        "bytes": 7827,
+        "git_blob": "5fa66f738bf50913da70076d506696480e9d5369",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/engine/pivot_inventory.py",
+          "multi_market_ew/ew_source/pivot_inventory.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/engine/pivot_inventory.py",
+        "sha256": "0a039ed522368cfc1bcc63548c3c4710db1eeba163c3c03de0d000dbce5f7188",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/engine/pivot_inventory.py"
+      },
+      {
+        "bytes": 9094,
+        "git_blob": "0487e0eda76cff4877b4ce27c8f6eca24b8bde2b",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/engine/proposal_bank.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/engine/proposal_bank.py",
+        "sha256": "69189d6ac7efae8849e6d48c961e7b4ecab5aea10de1fdc2408f86649263d722",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/engine/proposal_bank.py"
+      },
+      {
+        "bytes": 6478,
+        "git_blob": "4dbe0ac79148f22e5b4aceb9da5fbb079514708f",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/engine/proposal_candidates.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/engine/proposal_candidates.py",
+        "sha256": "c2e9bf3406fa30dbd0232553d4dd12cdbfb9a4b65a2590932deda6ab2807da41",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/engine/proposal_candidates.py"
+      },
+      {
+        "bytes": 2645,
+        "git_blob": "266a32a7cab218898f806256e425e1d51032cf5a",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/engine/proposal_paths.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/engine/proposal_paths.py",
+        "sha256": "d11ef4c870546a44a2c16c4ad23e67cad09cc29e617f085e92b8c869d295bc3a",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/engine/proposal_paths.py"
+      },
+      {
+        "bytes": 8345,
+        "git_blob": "73277971f342178f331fbc7408332dbf1ac14c81",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/engine_integration_v1_20261102/common.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/engine_integration_v1_20261102/common.py",
+        "sha256": "95519d60ce179da99673c91d98c5927dd72d2a2c768824747059db4f52f180f0",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/engine_integration_v1_20261102/common.py"
+      },
+      {
+        "bytes": 14489,
+        "git_blob": "785d7b66e889275eb4ae70b0f593ebeb36d64bd8",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/engine_v2/abc_hierarchy.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/engine_v2/abc_hierarchy.py",
+        "sha256": "10e6f501c37b174368501ae4227cc918e1d8bf9a1c96f922ca5c43a1e1dc5adb",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/engine_v2/abc_hierarchy.py"
+      },
+      {
+        "bytes": 10545,
+        "git_blob": "58e0af578aabd234dafbef92864dcb54becb6eb4",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/engine_v3/interior_guard.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/engine_v3/interior_guard.py",
+        "sha256": "2797e64cf404f6ad396adacc851f5318c80b3b2a4e024e6de9954b2702b9d4a8",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/engine_v3/interior_guard.py"
+      },
+      {
+        "bytes": 357,
+        "git_blob": "e5cc303222af86196d9d56aa0c04030259a14a4c",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/fib_extension_defaults_v1_20261118/DEFAULT_RATIOS.json"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/fib_extension_defaults_v1_20261118/DEFAULT_RATIOS.json",
+        "sha256": "678bd5b62c2b6e6600fdabb6b71003db1e7fb98fd620877331a3cd56d0b749ff",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/fib_extension_defaults_v1_20261118/DEFAULT_RATIOS.json"
+      },
+      {
+        "bytes": 8548,
+        "git_blob": "35807cecd005f01971065c0e6be456e026c9b8e4",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/flat_family_v1_20261103/flat_core.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/flat_family_v1_20261103/flat_core.py",
+        "sha256": "fec0586fbff3a63a45b7550b4d95a9733d098b1178015a8190914dbebc74d586",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/flat_family_v1_20261103/flat_core.py"
+      },
+      {
+        "bytes": 17177,
+        "git_blob": "bbbfd6b884c06a54891c2f568558c104a0e338d5",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/interval_extrema_v1_20261110/gate.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/interval_extrema_v1_20261110/gate.py",
+        "sha256": "8d957fabba6796baf9f9a875ec326317ac30a831e2f13e5fb8ed85279f138537",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/interval_extrema_v1_20261110/gate.py"
+      },
+      {
+        "bytes": 6836,
+        "git_blob": "c580fb4ea4944a7f3f5b02de7d46ef4f310fad7f",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/minute_subdivision_v1_20261104/path_binding.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/minute_subdivision_v1_20261104/path_binding.py",
+        "sha256": "21bcbe9dcc34358f7f9d11a626e5687ba961ff6321b3e4afc72acf81bb4c75c0",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/minute_subdivision_v1_20261104/path_binding.py"
+      },
+      {
+        "bytes": 1441,
+        "git_blob": "4d85bc8b43454685bfda90c7c000b1a0d5dc293e",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/minute_subdivision_v1_20261104/product_api.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/minute_subdivision_v1_20261104/product_api.py",
+        "sha256": "f809169a2a765cdd95aaec5eb26c5a483a9c32d280d59b4b8ad60827a1eb0899",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/minute_subdivision_v1_20261104/product_api.py"
+      },
+      {
+        "bytes": 5549,
+        "git_blob": "9ee693d2e58a0b8ab7a85c5d792defcd9d0c1edb",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/minute_subdivision_v1_20261104/source.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/minute_subdivision_v1_20261104/source.py",
+        "sha256": "05c17f245a91da708eb5ac526b87f1758dc2554f35d084f2a954d59e7fb22e7d",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/minute_subdivision_v1_20261104/source.py"
+      },
+      {
+        "bytes": 2343,
+        "git_blob": "4f031e2d549a7776c7b18edbc3c4a1008517fe45",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/minute_subdivision_v1_20261104/store.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/minute_subdivision_v1_20261104/store.py",
+        "sha256": "a06064e5ef0181744f025fa60467a080e95fec216da4373e97ef94211c3c303c",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/minute_subdivision_v1_20261104/store.py"
+      },
+      {
+        "bytes": 6024,
+        "git_blob": "15d401723b80492539c81da2febc9ea9f4c01519",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/motive_endpoint_v2_20261102/origin_filter.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/motive_endpoint_v2_20261102/origin_filter.py",
+        "sha256": "f82021e5209eb56af744a57f017a280ebefbc5635742df2ae3fc5c72beffd3a4",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/motive_endpoint_v2_20261102/origin_filter.py"
+      },
+      {
+        "bytes": 7515,
+        "git_blob": "0ef197136a833a242fe003fb70c859a8a1ee4f6e",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/motive_endpoint_v2_20261102/selector.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/motive_endpoint_v2_20261102/selector.py",
+        "sha256": "ae1d75a33067525249e186858ad81b948dca3a78a66a410339d8b80359a3e8e0",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/motive_endpoint_v2_20261102/selector.py"
+      },
+      {
+        "bytes": 15207,
+        "git_blob": "608855ae6f4d9e1ce32283461b3bbc914c2ed964",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/owner_corpus/corpus.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/owner_corpus/corpus.py",
+        "sha256": "eb7ac4dc94198c031f40bacab8243509afe52c8386424cfbc882b29d843cf6a5",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/owner_corpus/corpus.py"
+      },
+      {
+        "bytes": 54531,
+        "git_blob": "9e3db13ce7196fd57c1fe0df975e94a6083b3f82",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/owner_preference_selector_v6_20261113/preference_v6.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/owner_preference_selector_v6_20261113/preference_v6.py",
+        "sha256": "727150a66c88fa767476465588d36d4c442c9b0333d184d19d5067f820631d0d",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/owner_preference_selector_v6_20261113/preference_v6.py"
+      },
+      {
+        "bytes": 6463,
+        "git_blob": "3bd945a2fde9abc4bcaea9523c946481478e36eb",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/owner_preference_selector_v6_20261113/saved_source_reader.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/owner_preference_selector_v6_20261113/saved_source_reader.py",
+        "sha256": "1f557cda77535b5a3b87de5bb8b56ed6e183b55a2b9aad81675c67254089d237",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/owner_preference_selector_v6_20261113/saved_source_reader.py"
+      },
+      {
+        "bytes": 48346,
+        "git_blob": "8729c13e6e648dd51785808c839b2d9f75ef922e",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/owner_preference_selector_v6_20261113/source_stage.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/owner_preference_selector_v6_20261113/source_stage.py",
+        "sha256": "795d0180d3b81b362069a8020ec8d8d6c459fbd9fa7801bd5e799ce0cac48e17",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/owner_preference_selector_v6_20261113/source_stage.py"
+      },
+      {
+        "bytes": 11243,
+        "git_blob": "78486c2478e770f65f56235e6fbd607040800004",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/owner_preference_selector_v6_20261113/transfer.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/owner_preference_selector_v6_20261113/transfer.py",
+        "sha256": "1f08d7096a7243ecd3ddff632d1a8c3330b0188f8051e691d886fafc8f9f0fcf",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/owner_preference_selector_v6_20261113/transfer.py"
+      },
+      {
+        "bytes": 4287,
+        "git_blob": "950cc92c1b6cfbfef060b6c8d48350382b5fd34e",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/owner_preference_selector_v7_20261114/selector.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/owner_preference_selector_v7_20261114/selector.py",
+        "sha256": "36b626683975990568952507ac14d3bb6b4cc3913e9f81c3c3d2e4d7fc3c66d6",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/owner_preference_selector_v7_20261114/selector.py"
+      },
+      {
+        "bytes": 18800,
+        "git_blob": "eb0009e4af528e10c2c45759252fc538e6232675",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/preference_selector_v5_20261111/infer.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/preference_selector_v5_20261111/infer.py",
+        "sha256": "e550be17bf72563044a6e00cd6d08fd458d834cf10a8acb3b711942772b77fb3",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/preference_selector_v5_20261111/infer.py"
+      },
+      {
+        "bytes": 19122,
+        "git_blob": "c0250165523f428d0529a75c4d1dc72d6655378a",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/preference_selector_v5_20261111/intake.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/preference_selector_v5_20261111/intake.py",
+        "sha256": "fa0352560ba6c6f4111ffaf42ff81fae39d471f377972017842e5c82b620ab1a",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/preference_selector_v5_20261111/intake.py"
+      },
+      {
+        "bytes": 15149,
+        "git_blob": "002c717c030f47f93105551d9b89e50ba69fab9c",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/preference_selector_v5_20261111/preference.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/preference_selector_v5_20261111/preference.py",
+        "sha256": "bd2bb0768afa37862bc3e90ac7d09d08d9a3cf67ba7a1e1fdda34b235c90430c",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/preference_selector_v5_20261111/preference.py"
+      },
+      {
+        "bytes": 9748,
+        "git_blob": "bf64a257a6fd13a9b601e943060fc9108d840ff3",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/selection_stock_pilot_20261104/capture.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/selection_stock_pilot_20261104/capture.py",
+        "sha256": "5f3b083c1a608a19d4364be7880ebadee1b3d9bc7b2b5d4ee74cc992510e0f72",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/selection_stock_pilot_20261104/capture.py"
+      },
+      {
+        "bytes": 687,
+        "git_blob": "e3aa9afcbab329ff07ea7fd3754a78029257c6fc",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/selection_stock_pilot_20261104/kernels.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/selection_stock_pilot_20261104/kernels.py",
+        "sha256": "a586fcb327ddcc0167a4ab0706ae8e7a0fa4cf6a6efe2ae113441a5f6f7ef01a",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/selection_stock_pilot_20261104/kernels.py"
+      },
+      {
+        "bytes": 9663,
+        "git_blob": "991f11b82dee534d9f2f296f1531f722718f0875",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/selection_stock_pilot_20261104/pilot_selection.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/selection_stock_pilot_20261104/pilot_selection.py",
+        "sha256": "62a4a9d4c0fa3ec0a24e1db06d6f2a85d13518f56e0faa4d4cda00f29d7220b1",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/selection_stock_pilot_20261104/pilot_selection.py"
+      },
+      {
+        "bytes": 12540,
+        "git_blob": "6d97d71ffb338f6712c7a718b40926615d41add0",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/selector_retention_v1_20261107/retention.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/selector_retention_v1_20261107/retention.py",
+        "sha256": "c64b1e397769f2abeb3e4c4cd2d71fb53d1531cd751cce31ef688d355294788e",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/selector_retention_v1_20261107/retention.py"
+      },
+      {
+        "bytes": 16184,
+        "git_blob": "3035fc72d2784c8d9ac4019619dd6410d2e46fd6",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/selector_retention_v1_20261107/runtime.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/selector_retention_v1_20261107/runtime.py",
+        "sha256": "5f69ba4243bcea83bd00b76c14fd09cc1b26b5fedb2770e3ca252a8d0bbc1873",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/selector_retention_v1_20261107/runtime.py"
+      },
+      {
+        "bytes": 17799,
+        "git_blob": "314db494d0e19135a5d4c9fe4e5d85268cf00043",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/selector_retention_v1_20261107/test_retention.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/selector_retention_v1_20261107/test_retention.py",
+        "sha256": "6047ee158431c2262a2045eccf8a0324cd0308e31fa8aa6a3cdc16e4ce5c2f80",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/selector_retention_v1_20261107/test_retention.py"
+      },
+      {
+        "bytes": 4251,
+        "git_blob": "8ca78363daa9107428d7bdfb8563ee3359d2f67e",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/shared_fib_candidate_selector_v1_20261118/selector.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/shared_fib_candidate_selector_v1_20261118/selector.py",
+        "sha256": "81d99f7e0455b73acbf310708e0071873da24154e50d6dc322c5396a0fa600e8",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/shared_fib_candidate_selector_v1_20261118/selector.py"
+      },
+      {
+        "bytes": 14134,
+        "git_blob": "6e1c90772c23cb7cdc7f98c12d9ff0ae7134ecc0",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/spy_one_minute_source_v1_20261103/admission_core.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/spy_one_minute_source_v1_20261103/admission_core.py",
+        "sha256": "9034dd68ad4722fbad909e367a34531a0a50edbe4143ad1be615586fe8b11117",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/spy_one_minute_source_v1_20261103/admission_core.py"
+      },
+      {
+        "bytes": 7858,
+        "git_blob": "4cd458989c47372c2bd7b3560081ccf8cf9ea79f",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/spy_one_minute_source_v1_20261103/admit.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/spy_one_minute_source_v1_20261103/admit.py",
+        "sha256": "e0bf9e0e376c7789bd8a39cfb90ed16af86a070fc211a4696ff3f8fb1746a707",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/spy_one_minute_source_v1_20261103/admit.py"
+      },
+      {
+        "bytes": 3650,
+        "git_blob": "299cc0e00a79ee0ae009cd8e139e434b86e24222",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/spy_one_minute_source_v1_20261103/read_admitted.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/spy_one_minute_source_v1_20261103/read_admitted.py",
+        "sha256": "e03cb3d9287f02f21bfe0a41bdc1a213fe49baf00a2015d086b0c85ef80fb176",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/spy_one_minute_source_v1_20261103/read_admitted.py"
+      },
+      {
+        "bytes": 1646,
+        "git_blob": "ef2a7a38d39560c597889625504ca9e9adfe87e3",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/spy_one_minute_source_v1_20261103/runtime_memory.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/spy_one_minute_source_v1_20261103/runtime_memory.py",
+        "sha256": "219cd370a6384e9e20241a9a516d918af97f4b1a941f2f83bac9986ec15647cc",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/spy_one_minute_source_v1_20261103/runtime_memory.py"
+      },
+      {
+        "bytes": 5087,
+        "git_blob": "72c83b0c48536384e5c3868e454ba6ab8332b099",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/whole_chart_grouping_v1_20261107/count_source.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/count_source.py",
+        "sha256": "b18627ace0e91ba849c5ddefb94353dd76269b6a53cdefe902c5d1bb8727ec17",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/count_source.py"
+      },
+      {
+        "bytes": 1980,
+        "git_blob": "7ec821882bde3e7ee8811f449f44f24bbe72508a",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/whole_chart_grouping_v1_20261107/dependencies.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/dependencies.py",
+        "sha256": "0761b633f759e1a79935200e359c0a3878768939cd0993ce4a212828ccb55350",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/dependencies.py"
+      },
+      {
+        "bytes": 20031,
+        "git_blob": "cc30c8f8b7665af84321a13bc8518f06063905ce",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/whole_chart_grouping_v1_20261107/grouping.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/grouping.py",
+        "sha256": "56262a8132f8d5b5b84b9ad9d29e39cec934305ba8434363eaec074e78ce3225",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/grouping.py"
+      },
+      {
+        "bytes": 4383,
+        "git_blob": "2533378c87034a953a3973f31016d2f7bf60c6fc",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/whole_chart_grouping_v1_20261107/intake.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/intake.py",
+        "sha256": "db26916a537dbe6cbbac1d561201ec1ddddde6bac5871c415edb3f9c849a6e77",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/intake.py"
+      },
+      {
+        "bytes": 3884,
+        "git_blob": "42d99ae0b98a51139389bf53c07e1c6c55d3c74e",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/whole_chart_grouping_v1_20261107/read_saved.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/read_saved.py",
+        "sha256": "c2e01f5639c8783ce75381757b3bda01c8725533c9f0811005b48e5b9e59b743",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/read_saved.py"
+      },
+      {
+        "bytes": 3732,
+        "git_blob": "d99296a0c356255235dc6a58a919bd44ae97fcf7",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/whole_chart_grouping_v1_20261107/run_source.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/run_source.py",
+        "sha256": "0a33f3062442950544f106adad9b6d00ead8bd662ea803fb639b18c46baac93f",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/run_source.py"
+      },
+      {
+        "bytes": 14301,
+        "git_blob": "a0963b2474ec298cab9f4b1bffe00d7a92e6112e",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/whole_chart_grouping_v1_20261107/test_grouping.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/test_grouping.py",
+        "sha256": "df1021c371cddd9ea1cc5f4344103a74406e12289adcde0ef38fac7ee7ac8b4f",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/test_grouping.py"
+      },
+      {
+        "bytes": 7009,
+        "git_blob": "e1d5f6dcdb5db2e1e34ae9225b9e994697acae17",
+        "historical_paths": [
+          "market_math_deep_20261129/shared_ew_source/whole_chart_grouping_v1_20261107/worker.py"
+        ],
+        "private_source_url": "https://github.com/Redstar1337/Ewaves/blob/f8013913a5e61c3895dd79706a03f0c01aa1365d/Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/worker.py",
+        "sha256": "1b7daa7eb22bf19000468627199655ef7d38996d6969e616f93b8b12d0d5c824",
+        "source_path": "Tradingview/pine_forks/ahmed_methodology_20261025/whole_chart_grouping_v1_20261107/worker.py"
+      }
+    ]
+  },
+  "external_evidence_pointers": {
+    "depth_quote_bindings": {
+      "bytes": 3992,
+      "evidence_relative_path": "fxi-track-a-limit-depth-20261128/track-a/depth_common.py",
+      "sha256": "5a8caf7abf235ee36409ced502a348b89053c192e95df17a0dcb9cbb7fb7c04b"
+    },
+    "depth_quote_reader": {
+      "bytes": 5624,
+      "evidence_relative_path": "fxi-track-a-limit-depth-20261128/track-a/depth_quotes.py",
+      "sha256": "fab56854074d1657ead4b4ac08d113efd59510aa8484d32a83ab062f87780f40"
+    },
+    "ew_arithmetic_receipt": {
+      "bytes": 3610,
+      "evidence_relative_path": "fxi-track-c-math-policy-20261128/track-c/multi_market_ew/SOURCES.json",
+      "sha256": "204bf7247ccd48efe5fd638b3466efe5aae19dfe963943cf2edc1c09ee7b4fff"
+    },
+    "ew_native_receipt": {
+      "bytes": 9282,
+      "evidence_relative_path": "fxi-track-c-math-policy-20261128/track-c/market_math_deep_20261129/EW_NATIVE_SOURCE.json",
+      "sha256": "12de0c727fbf4097fff3ffea93c036c041968ae4150558298509f92cbdee63dc"
+    },
+    "exact_fx_tick_decoder": {
+      "bytes": 4799,
+      "evidence_relative_path": "fxi-next-both-tracks-20261127/track-a/tick_source.py",
+      "sha256": "4e1858413c1e05df155d762281eabee6af74a38a55cc41d96c417ae544af580f"
+    },
+    "indicator_handoff_note": {
+      "bytes": 2005,
+      "evidence_relative_path": "fxi-track-c-feature-handoff-20261129/INDICATOR_SOURCES.md",
+      "sha256": "3175508680b8b5d6ffad0dbf4d8069152198b4ace1db403e1d3f9f7be6ec941b"
+    },
+    "optional_shopster_indicator_definitions": {
+      "bytes": 10634,
+      "evidence_relative_path": "fxi-shopster-feature-action-selection-20261128/features.py",
+      "sha256": "0c8d978c6484931d78f568064fa9de5f99ad49da20ccbe40af9247c9c2242205"
+    },
+    "session_ruler_build": {
+      "bytes": 8778,
+      "evidence_relative_path": "fxi-track-c-feature-handoff-20261129/build_rulers.py",
+      "sha256": "ed8127b7c961192750bd8740031610769286652c6a2d0285d33e9959c5b1d9a7"
+    },
+    "session_ruler_check": {
+      "bytes": 6174,
+      "evidence_relative_path": "fxi-track-c-feature-handoff-20261129/verify_rulers.py",
+      "sha256": "f8bb9d1d011a050a9626630ee6111cd56a72bbbe9e93427ca7d33e67df0087f6"
+    },
+    "session_ruler_delivery": {
+      "bytes": 4483,
+      "evidence_relative_path": "fxi-track-c-feature-handoff-20261129/DELIVERY.json",
+      "sha256": "a5a2d7d214a4555708993c0e5d9a8d70f76928d9fed227cb0af34bd3fb882b5b"
+    },
+    "shopster_macd_checker": {
+      "bytes": 2416,
+      "evidence_relative_path": "fxi-shopster-corrected-references-20261129/cross-lane/shared-fixture/check_export.py",
+      "sha256": "6678890b4ce29cef3e945026decfb7e470a3fdb715be47dae5122c1311200158"
+    },
+    "track_b_feature_tape_delivery": {
+      "bytes": 11355,
+      "evidence_relative_path": "fxi-track-b-cross-timeframe-20261126/run/DELIVERY.json",
+      "sha256": "4178b9c2408a1f4bc276e5e28b00578a62640bac6b62e8cb8e598f80f51464de"
+    }
+  },
+  "files_relative_to": "dependencies/",
+  "local_custody": {
+    "calendar": "fxi-track-b-cash-close-20261128/track-b/CALENDAR_ROSTER.csv",
+    "feature_tapes": "fxi-track-b-cross-timeframe-20261126/run/04_development_tapes",
+    "fx_and_cfd_bars": "FX-Index-Research/data/derived/shopster paired-minute archives and receipts",
+    "historical_study_outputs": "Sealed opportunity rosters, forecast/model artifacts and run receipts in original evidence roots",
+    "jforex_ticks": "Original JForex cache and date-fenced USTech snapshot",
+    "macro_calendar": "fxi-owner-replay-and-fed-calendar-20261128/track-b",
+    "native_futures": "Trade bars, quote witnesses and receipts referenced by market_math_deep_20261129/native_sources.py",
+    "owner_sat": "Owner originals retained by their custodian. Track C's finite controls are documented by its release",
+    "regional_equities": "Separately governed US identity receipts and GCC pre-2022 range projection",
+    "reserve": "2023 onward remains reserved under the current Track C directive. Earlier run-specific fences are preserved",
+    "session_range_lookup": "fxi-track-c-feature-handoff-20261129/SESSION_RULERS.parquet"
+  },
+  "schema": "track-c-shared-source-v1",
+  "scope": "Private Track C cloud handoff. Source and read-only references.",
+  "source_revisions": [
+    {
+      "additional_local_source_pointers": [
+        {
+          "git_blob": "66f2bf9c117af094316c7955f18ff84a4d801537",
+          "source_path": "framework/gcc-pm/source/GCC Project/scripts/gcc_fib79_v1.py"
+        },
+        {
+          "git_blob": "26ad59f79bb98b5d0634f89208db92d685d6094c",
+          "source_path": "framework/gcc-pm/source/GCC Project/scripts/gcc_fib61_daily_causal_v2.py"
+        },
+        {
+          "git_blob": "3e6e3f0b86056ef456fb8a272d0a59e8b018e88f",
+          "source_path": "framework/gcc-pm/source/FX/rd/fx_model_zoo_factory.py"
+        }
+      ],
+      "commit": "10e4cf1c032222a519db8f633043fbed235f8baf",
+      "deferred_local_source_pointers": [
+        {
+          "git_blob": "02fb914452fdfb8abc7cf7223de5a97d498966db",
+          "source_path": "fx_index/hma_campaign_zoo.py"
+        },
+        {
+          "git_blob": "a7c2456e1e27b9e1db1d970971ec4b39de8f66d4",
+          "source_path": "fx_index/shopster_nq_geometry_study.py"
+        }
+      ],
+      "external_python_import_roots": [
+        "PIL",
+        "matplotlib",
+        "numba",
+        "numpy",
+        "pandas",
+        "pyarrow",
+        "scipy",
+        "sklearn",
+        "threadpoolctl"
+      ],
+      "git_tree": "a4bd6346576bd12822218162409e2764caf2f4a4",
+      "historical_local_repository": "H:/FX-Index-Research",
+      "license_paths": [],
+      "package_root": "fx-index-shared-10e4cf1c",
+      "repository": "FX-Index-Research",
+      "source_files": [
+        {
+          "bytes": 22929,
+          "export_path": "fx-index-shared-10e4cf1c/framework/fx-baselines/FX/rd/shopster/development.py",
+          "git_blob": "980c22389d98ac93629c71fadc47027659ec98bf",
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "980c22389d98ac93629c71fadc47027659ec98bf",
+            "path": "FX/rd/shopster/development.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "registration_byte_comparison",
+          "sha256": "a2d7ae386e24088ac5ef51ad5a623891fdd10eba064a695fd54bde25d75937ea",
+          "source_path": "framework/fx-baselines/FX/rd/shopster/development.py"
+        },
+        {
+          "bytes": 21310,
+          "export_path": "fx-index-shared-10e4cf1c/framework/fx-baselines/FX/rd/shopster/replay.py",
+          "git_blob": "afe53087a262ab105a54b4b1b5f5d30702cf5e63",
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "afe53087a262ab105a54b4b1b5f5d30702cf5e63",
+            "path": "FX/rd/shopster/replay.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "registration_byte_comparison",
+          "sha256": "55c7af381edc209322fdb68766722e2d2186a07444f107ad39e714dd3568c92a",
+          "source_path": "framework/fx-baselines/FX/rd/shopster/replay.py"
+        },
+        {
+          "bytes": 183,
+          "export_path": "fx-index-shared-10e4cf1c/framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+          "git_blob": "c198917968fa8e45b2fbd5979ab1c263b6675ba8",
+          "local_imports": [],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "c198917968fa8e45b2fbd5979ab1c263b6675ba8",
+            "path": "FX/rd/shopster/__init__.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "815c693cc0cb2da6565b697e7efeacbe207ae5c4de911bd255e0235c8541f2ff",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/__init__.py"
+        },
+        {
+          "bytes": 22929,
+          "export_path": "fx-index-shared-10e4cf1c/framework/gcc-pm/source/FX/rd/shopster/development.py",
+          "git_blob": "980c22389d98ac93629c71fadc47027659ec98bf",
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "980c22389d98ac93629c71fadc47027659ec98bf",
+            "path": "FX/rd/shopster/development.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "registration_byte_comparison",
+          "sha256": "a2d7ae386e24088ac5ef51ad5a623891fdd10eba064a695fd54bde25d75937ea",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/development.py"
+        },
+        {
+          "bytes": 10948,
+          "export_path": "fx-index-shared-10e4cf1c/framework/gcc-pm/source/FX/rd/shopster/entry_playbook.py",
+          "git_blob": "6890770a91e9804b40758f3c5062b65bddfb9976",
+          "local_imports": [
+            "framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+            "framework/gcc-pm/source/FX/rd/shopster/expansion.py",
+            "framework/gcc-pm/source/FX/rd/shopster/indicators.py",
+            "framework/gcc-pm/source/FX/rd/shopster/market.py",
+            "framework/gcc-pm/source/FX/rd/shopster/replay.py",
+            "framework/gcc-pm/source/FX/rd/shopster/setups.py"
+          ],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "6890770a91e9804b40758f3c5062b65bddfb9976",
+            "path": "FX/rd/shopster/entry_playbook.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "ddf26527102ca8ee240c8f4c7e1610824d357ad66432b3d9f6815686ec0d5be6",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/entry_playbook.py"
+        },
+        {
+          "bytes": 2105,
+          "export_path": "fx-index-shared-10e4cf1c/framework/gcc-pm/source/FX/rd/shopster/expansion.py",
+          "git_blob": "d50e5bbf30f08084f41bf4d08e3292e3d2ea5b02",
+          "local_imports": [],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "d50e5bbf30f08084f41bf4d08e3292e3d2ea5b02",
+            "path": "FX/rd/shopster/expansion.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "34734aa9421de4543ca1700e3751370dda8e6ec6afe7c8f72200d0aad4c0185a",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/expansion.py"
+        },
+        {
+          "bytes": 6182,
+          "export_path": "fx-index-shared-10e4cf1c/framework/gcc-pm/source/FX/rd/shopster/indicators.py",
+          "git_blob": "8352c51b2fa4c68ee9c87ba8988c171cc99a1504",
+          "local_imports": [
+            "framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+            "framework/gcc-pm/source/FX/rd/shopster/market.py"
+          ],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "8352c51b2fa4c68ee9c87ba8988c171cc99a1504",
+            "path": "FX/rd/shopster/indicators.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "9ce48dc82748610787d044d5f25a3024a4cc81b042aca9cdcea2b796ffc73bfb",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/indicators.py"
+        },
+        {
+          "bytes": 12572,
+          "export_path": "fx-index-shared-10e4cf1c/framework/gcc-pm/source/FX/rd/shopster/market.py",
+          "git_blob": "8e19f62e31562d258cddad6baff970ae31d36a7f",
+          "local_imports": [],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "8e19f62e31562d258cddad6baff970ae31d36a7f",
+            "path": "FX/rd/shopster/market.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "0128c55c7b1bb6e2d561991a6a88abbbe2c82b84297e45ed04c825ad93a4496b",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/market.py"
+        },
+        {
+          "bytes": 21310,
+          "export_path": "fx-index-shared-10e4cf1c/framework/gcc-pm/source/FX/rd/shopster/replay.py",
+          "git_blob": "afe53087a262ab105a54b4b1b5f5d30702cf5e63",
+          "local_imports": [
+            "framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+            "framework/gcc-pm/source/FX/rd/shopster/expansion.py",
+            "framework/gcc-pm/source/FX/rd/shopster/market.py",
+            "framework/gcc-pm/source/FX/rd/shopster/setups.py"
+          ],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "afe53087a262ab105a54b4b1b5f5d30702cf5e63",
+            "path": "FX/rd/shopster/replay.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "55c7af381edc209322fdb68766722e2d2186a07444f107ad39e714dd3568c92a",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/replay.py"
+        },
+        {
+          "bytes": 16941,
+          "export_path": "fx-index-shared-10e4cf1c/framework/gcc-pm/source/FX/rd/shopster/setups.py",
+          "git_blob": "9117160c3d9181635f9a7483fbd90385dd89a3a2",
+          "local_imports": [
+            "framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+            "framework/gcc-pm/source/FX/rd/shopster/expansion.py",
+            "framework/gcc-pm/source/FX/rd/shopster/indicators.py",
+            "framework/gcc-pm/source/FX/rd/shopster/market.py"
+          ],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "9117160c3d9181635f9a7483fbd90385dd89a3a2",
+            "path": "FX/rd/shopster/setups.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "55a11ecd406be7c1e56771e763c180615947b355b50397f16afc239ee57bf4bb",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/setups.py"
+        },
+        {
+          "bytes": 74,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/__init__.py",
+          "git_blob": "9293b05200b7e30af9620b550573f809fa7f5001",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "800e40f9a99d730a7ddcb3db1d6d757f6aaea3e637c3cabc05daabac12c72d1f",
+          "source_path": "fx_index/__init__.py"
+        },
+        {
+          "bytes": 4502,
+          "direct_consumers": [
+            "market_math_deep_20261129/context_features.py"
+          ],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/adx.py",
+          "git_blob": "a4d73bb061fc8e1da2a49fbdb60ee848ffdd9335",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "55c18fe0dd0ed6a926d11ddf5950a913d999bebb3175cbed3681c5c6548132a3",
+          "source_path": "fx_index/adx.py"
+        },
+        {
+          "bytes": 6164,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/bars.py",
+          "git_blob": "783fa76c0b18e5ea73627e9d2e6d6405253ac82b",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "b553d4235b648088bb627bf0d645b39b8f0714dd65136b84fc1c39ef7dd77a51",
+          "source_path": "fx_index/bars.py"
+        },
+        {
+          "bytes": 12537,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/book_comparison.py",
+          "git_blob": "b9fee1f1ff553133e179f5bb614a4fe4a793b321",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "9610f37319f37a2dd91211cc8286ab95f27f498076f0df2da9e65de628ded2ba",
+          "source_path": "fx_index/book_comparison.py"
+        },
+        {
+          "bytes": 7964,
+          "direct_consumers": [
+            "multi_market_ew/panel_market.py",
+            "ustech_5m_reward_risk_search_20261129/paths/bind_source.py"
+          ],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/cfd_quotes.py",
+          "git_blob": "9775bf992e3cbb461e3bf6c46d8c4591260d5107",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "0e0df1ef9cadd0809c2212cd9efaab6c01f2275a25c2ce99cdc749e1ce2946d0",
+          "source_path": "fx_index/cfd_quotes.py"
+        },
+        {
+          "bytes": 19223,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/dynamic_sleeves.py",
+          "git_blob": "9b0eae1435bf27637645ab86e08949f45066aa94",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/bars.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/futures_costs.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster_development.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "b8e8c3a121fba56fbe0906f4200bdba1c6561bb91a4ed9ed3fc78b88e96fb73c",
+          "source_path": "fx_index/dynamic_sleeves.py"
+        },
+        {
+          "bytes": 2020,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/entry_clock.py",
+          "git_blob": "cc5ab224e922f3959022d914213557186a754724",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sessions.py"
+          ],
+          "role": "eager_import",
+          "sha256": "2875901fefd5aaa6f9293617f65dbac79909f5ea4fec665a51dea72eb3dca5d0",
+          "source_path": "fx_index/entry_clock.py"
+        },
+        {
+          "bytes": 15300,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/fast_trend_context.py",
+          "git_blob": "9dea317f8ce4a3090c6ff0fadac19e31b87ab392",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/zlag_sma9_diagnostics.py",
+            "fx_index/zlag_sma9_study.py"
+          ],
+          "role": "eager_import",
+          "sha256": "74a526cfc3d251d8155af52b837cf343f722d19c5218857920eb49b6dae691eb",
+          "source_path": "fx_index/fast_trend_context.py"
+        },
+        {
+          "bytes": 14765,
+          "direct_consumers": [
+            "market_math_deep_20261129/02_memory/memory_data.py",
+            "market_math_deep_20261129/16_transfer/build_transfer.py"
+          ],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/fast_trend_sweep.py",
+          "git_blob": "e66f5a3e3fdbb77f75da9ffe0052bd9dbcccd554",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/entry_clock.py",
+            "fx_index/fast_trend_context.py",
+            "fx_index/hma_feature_math.py",
+            "fx_index/hma_native_feature_study.py",
+            "fx_index/pooling_fit.py",
+            "fx_index/pooling_registry.py",
+            "fx_index/zlag_sma9_study.py"
+          ],
+          "role": "eager_import",
+          "sha256": "1a2e6f6896f600ae4f0a26484e4cb9c793f53a3468ebc1b4829bb0a266747d06",
+          "source_path": "fx_index/fast_trend_sweep.py"
+        },
+        {
+          "bytes": 2815,
+          "direct_consumers": [
+            "multi_market_ew/panel_market.py"
+          ],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/futures_costs.py",
+          "git_blob": "9ed64d2faf264f1aff5a18d5d8a0297f43cac2c2",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "496229ab30e7a2cf62fba9048e636bd4ea060ad217c5e1a93b0e4a4f3c07b840",
+          "source_path": "fx_index/futures_costs.py"
+        },
+        {
+          "bytes": 13114,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/hma_diagnostics.py",
+          "git_blob": "cc9ee9f33f193798c431400f402ac640d0e3f8a2",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/book_comparison.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/entry_clock.py",
+            "fx_index/native_a0.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "e702c019753e5a48470f1ea82ca043036157b493d56455bb9df429bc427ee145",
+          "source_path": "fx_index/hma_diagnostics.py"
+        },
+        {
+          "bytes": 7298,
+          "direct_consumers": [
+            "market_math_deep_20261129/context_features.py"
+          ],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/hma_feature_math.py",
+          "git_blob": "044461352c70dfa6ad975d2e259222cdc553a2a2",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/shopster_price_path.py"
+          ],
+          "role": "eager_import",
+          "sha256": "2646693eb1575089eee1e28bee9bf1031c46dae7f1c1cca8f8b9152c9254d26f",
+          "source_path": "fx_index/hma_feature_math.py"
+        },
+        {
+          "bytes": 17172,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/hma_matched_limit_study.py",
+          "git_blob": "f22543b278b9e48fc4bbba188c8864fb5a6385f4",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/entry_clock.py",
+            "fx_index/hma_diagnostics.py",
+            "fx_index/hma_order_control.py",
+            "fx_index/native_a0.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "73a7ba42cc2f41062ce617cfafb850ae65bbef543cb70f6cec04ce4554ff7fa4",
+          "source_path": "fx_index/hma_matched_limit_study.py"
+        },
+        {
+          "bytes": 27080,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/hma_native_feature_study.py",
+          "git_blob": "479ac501fee3f11a4581cfa91283a122a56e1c1c",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/entry_clock.py",
+            "fx_index/hma_feature_math.py",
+            "fx_index/hma_matched_limit_study.py",
+            "fx_index/hma_order_control.py",
+            "fx_index/native_a0.py",
+            "fx_index/native_clock_study.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_pooling_study.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "78ebe186da22cd6f94e9cb709ccc7a0c43e13bfbf6dbf85f7af098b6041c3b4d",
+          "source_path": "fx_index/hma_native_feature_study.py"
+        },
+        {
+          "bytes": 10622,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/hma_order_control.py",
+          "git_blob": "2bb2ca97e8bea51b4b0449b93707c7677f3052ea",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "27bf8b3646fc443962204ae8afbcd6a496d53bab87c6c629d8854ff3bc640b61",
+          "source_path": "fx_index/hma_order_control.py"
+        },
+        {
+          "bytes": 16186,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/native_a0.py",
+          "git_blob": "27ed29672965a978471a94fca93dde05e7872ad1",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/bars.py",
+            "fx_index/book_comparison.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/entry_clock.py",
+            "fx_index/native_clock_study.py",
+            "fx_index/replay_calendar.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "70709771b1fa0367531dc444c4c93b3e00e1cbeb66cddce481e6645577863605",
+          "source_path": "fx_index/native_a0.py"
+        },
+        {
+          "bytes": 2758,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/native_clock_labels.py",
+          "git_blob": "fe1870893074f691ba3daafcf0647cb37e657912",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "af55fb348be87d1c9d2206bf4e1e030289adabe4ac2eb31d63d9fb8ec91b7c31",
+          "source_path": "fx_index/native_clock_labels.py"
+        },
+        {
+          "bytes": 17922,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/native_clock_study.py",
+          "git_blob": "16342d5428220d1221f33c10147f3732cc98c831",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/bars.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/entry_clock.py",
+            "fx_index/futures_costs.py",
+            "fx_index/native_clock_labels.py",
+            "fx_index/shopster_clock_features.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_pooling_data.py",
+            "fx_index/shopster_pooling_study.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "c8be950a12a1b5e6df6bc40dfd51e5d3339b51c5d3a88efb5a5f8129a21c06a4",
+          "source_path": "fx_index/native_clock_study.py"
+        },
+        {
+          "bytes": 5220,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/paired_archive.py",
+          "git_blob": "0b048c711ada4a7c910e5d75aedc8bd803713673",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py"
+          ],
+          "role": "eager_import",
+          "sha256": "4be0a6293b64a5d0da413162dc794e6b5d3cc3d70cde958c72ab7b32a9aa09f0",
+          "source_path": "fx_index/paired_archive.py"
+        },
+        {
+          "bytes": 41151,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/pooling_fit.py",
+          "git_blob": "dcee06e50ac5c48bb267fafa3d48a2d11a6e03ce",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/entry_clock.py",
+            "fx_index/shopster_learning.py",
+            "fx_index/shopster_pooling_data.py"
+          ],
+          "role": "eager_import",
+          "sha256": "51dac69139afe9a3c2974fd5ad534a55947f779a985270576b15448f316e6d59",
+          "source_path": "fx_index/pooling_fit.py"
+        },
+        {
+          "bytes": 8757,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/pooling_registry.py",
+          "git_blob": "dc286bf0f8ab3abdff6118092e764db053e695a4",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "64a644aadf44e2a70d7de420052a05c08a35558a750524281173c665b7dfaf30",
+          "source_path": "fx_index/pooling_registry.py"
+        },
+        {
+          "bytes": 11337,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/replay_calendar.py",
+          "git_blob": "072a57f10032c82c3e5003ea062af5115935d82c",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "8816846b0007388670fc2748bb7f964922af85e98e3bc9637a6aef53c2a2987b",
+          "source_path": "fx_index/replay_calendar.py"
+        },
+        {
+          "bytes": 1446,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/sessions.py",
+          "git_blob": "b2431422724fdca2e921b7cbd0e04a533528cb05",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "94d9aad9ab6396eb9251b5000998ed28b3abe848fe645a14837e6cc6ad669f05",
+          "source_path": "fx_index/sessions.py"
+        },
+        {
+          "bytes": 14391,
+          "direct_consumers": [
+            "track_c_market.py",
+            "quote_precision/track_c_market.py"
+          ],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster.py",
+          "git_blob": "96444c48f6707d36fa5a7323c2ea00b3e15561b8",
+          "local_imports": [
+            "framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+            "framework/gcc-pm/source/FX/rd/shopster/entry_playbook.py",
+            "framework/gcc-pm/source/FX/rd/shopster/expansion.py",
+            "framework/gcc-pm/source/FX/rd/shopster/indicators.py",
+            "framework/gcc-pm/source/FX/rd/shopster/market.py",
+            "framework/gcc-pm/source/FX/rd/shopster/replay.py",
+            "framework/gcc-pm/source/FX/rd/shopster/setups.py",
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster_sequence.py"
+          ],
+          "role": "eager_import",
+          "sha256": "c501bb2b0869d5c2c9d15c1e5e4a805101d81e237e3c3b673c85ef3b9b2bc953",
+          "source_path": "fx_index/shopster.py"
+        },
+        {
+          "bytes": 35932,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_absolute_alpha.py",
+          "git_blob": "51e798edb97aad886710de3db1e63bd95d386172",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_learning.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_pooling_data.py",
+            "fx_index/shopster_pooling_features.py"
+          ],
+          "role": "eager_import",
+          "sha256": "23f7a10e62cc9e594bd2f94af160c4b162618216440c89e62f69498b097c97c2",
+          "source_path": "fx_index/shopster_absolute_alpha.py"
+        },
+        {
+          "bytes": 7000,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_action_books.py",
+          "git_blob": "daf8331633caf94b40a0a7071c902cefb2b053ef",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "f842f42c330f24f5e34c9f6d0a4553aaf7f8a3a1d935eb3496362872d91a9b8a",
+          "source_path": "fx_index/shopster_action_books.py"
+        },
+        {
+          "bytes": 10329,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_action_replay.py",
+          "git_blob": "0a2d433434e487af2dbba70bc8d6d7a8a17895c0",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "c5cde677cc01dd0edf940935c8f6db5ca114a79fab8b9927d829bc922a1c9931",
+          "source_path": "fx_index/shopster_action_replay.py"
+        },
+        {
+          "bytes": 13614,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_action_states.py",
+          "git_blob": "9d613e731d4feef62df69fc281bec23653ff336f",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_replay.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_drive_timing.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "6ad9b51fb708f41de6397e8a90a3386c688cfb774b58b72923222d84bce58a55",
+          "source_path": "fx_index/shopster_action_states.py"
+        },
+        {
+          "bytes": 10483,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_action_study.py",
+          "git_blob": "46e14d12c791251dceb79b8ce6d847b288558e6c",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_replay.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_anchor_parity.py",
+            "fx_index/shopster_context_check.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "3d9b2c74dca6c78670d76a57c680517953e6446dc2994dc93c58bb411a9f1b10",
+          "source_path": "fx_index/shopster_action_study.py"
+        },
+        {
+          "bytes": 4496,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_anchor_parity.py",
+          "git_blob": "d7ebab1cff5badfce9ce4c242756b52cba1c987a",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "863a3b80f6866d4d5963ca4ee33f4e52d55658ad8aff4a583b18b598ac20f1c3",
+          "source_path": "fx_index/shopster_anchor_parity.py"
+        },
+        {
+          "bytes": 3438,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_c_prearm_entry.py",
+          "git_blob": "3d089ce85691427448ab55fc019e3430b3602b69",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "af1bc869d011288953b8881c3f83d3ef551a960ddcca4a7e6094c0c22864a53c",
+          "source_path": "fx_index/shopster_c_prearm_entry.py"
+        },
+        {
+          "bytes": 18716,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_c_prearm_gate.py",
+          "git_blob": "21eda5c55b369ddb2910532e398972cd917eadb4",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_c_prearm_entry.py",
+            "fx_index/shopster_c_prearm_pilot.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "ce8ec37790869fa80a0e44e4e670e95bbee79c4ad52fbf5aa481bee0d2c85b36",
+          "source_path": "fx_index/shopster_c_prearm_gate.py"
+        },
+        {
+          "bytes": 39344,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_c_prearm_pilot.py",
+          "git_blob": "a1b22000064d005b5613d5faedaf602a0cc8cc72",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_c_prearm_entry.py",
+            "fx_index/shopster_pilot_charts.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_retest_scores.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "8783df1f4c2f127aa8fa6c971794df12f64112c646b516d8e44dd597b0311a49",
+          "source_path": "fx_index/shopster_c_prearm_pilot.py"
+        },
+        {
+          "bytes": 4035,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_cfd.py",
+          "git_blob": "2db5136ab901b7da54dd123c36d6edf8669d8c20",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py"
+          ],
+          "role": "eager_import",
+          "sha256": "3ee298c1e55af065d30511beccbcdbdd5d35f457056dde6f35563bb3393d5d04",
+          "source_path": "fx_index/shopster_cfd.py"
+        },
+        {
+          "bytes": 4990,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_chart_preview.py",
+          "git_blob": "0ea0d1b3489e9baeeb3ada7c9b2f1a71915bcff4",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py"
+          ],
+          "role": "eager_import",
+          "sha256": "ebc3378b8ca08d579e4fbbd6375066db462de0fafda0b2f53eb496185526cda2",
+          "source_path": "fx_index/shopster_chart_preview.py"
+        },
+        {
+          "bytes": 6776,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_clock_features.py",
+          "git_blob": "b8eda4d12872dd120de11c95678adb800032aad7",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_market_development.py",
+            "fx_index/shopster_market_tapes.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_pooling_features.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "13d6ae5faee150c0975e39d9611d6c6fe0829801d71af54b4017fc1d5b423423",
+          "source_path": "fx_index/shopster_clock_features.py"
+        },
+        {
+          "bytes": 6694,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_context_check.py",
+          "git_blob": "8c6c2c3afc3aacd78bb47fbb0e1057120724f528",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_anchor_parity.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "3f2f4af9ea60733cf2d444c189a6d18ef3d544c08dc64ba3f873a38c192f090f",
+          "source_path": "fx_index/shopster_context_check.py"
+        },
+        {
+          "bytes": 15380,
+          "direct_consumers": [
+            "track_c_market.py",
+            "quote_precision/track_c_market.py"
+          ],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_development.py",
+          "git_blob": "6ba73b022a06f0202e05f027e21f27ef54c0c6be",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "7957a09bc4dcb3cc5f893da6f8b9497dd3f3c5aa52d23ee2d595c4ceaf6808f5",
+          "source_path": "fx_index/shopster_development.py"
+        },
+        {
+          "bytes": 15330,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_drive_minutes.py",
+          "git_blob": "12d15059f601d68c6c3541a5a9c539c38f87c870",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/paired_archive.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_pilot.py",
+            "fx_index/shopster_drive_timing.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_retest_scores.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "faaa471a749a048540653c3d8b31ff283020cf2a3cde8dd5221ece6595950925",
+          "source_path": "fx_index/shopster_drive_minutes.py"
+        },
+        {
+          "bytes": 15440,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_drive_pilot.py",
+          "git_blob": "4db46ec222b6a88bd3e1198a28e5ab81c2dcdab2",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_drive_timing.py",
+            "fx_index/shopster_pilot_charts.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_retest_pilot.py",
+            "fx_index/shopster_retest_scores.py",
+            "fx_index/shopster_tick_entry.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "0a0c64f54877bcc4b001b49224adc59d61f7ca1a2886c329a57365126b601ffe",
+          "source_path": "fx_index/shopster_drive_pilot.py"
+        },
+        {
+          "bytes": 6848,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_drive_timing.py",
+          "git_blob": "f3887f295fb71ea8dc85314ba6a14dc1120ef8ca",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "bc16e92bb332f4138d660f4b18f3a4765d4534759b69e7c684394dd62dd8b5fc",
+          "source_path": "fx_index/shopster_drive_timing.py"
+        },
+        {
+          "bytes": 15097,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_entry_compare.py",
+          "git_blob": "88f4f8fc1a5b201ee6e616eb046d25524b14999b",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/paired_archive.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "dead31f3545123d639b43ce3636a018749cda499a8a2ea2be3cc4b6b90826b06",
+          "source_path": "fx_index/shopster_entry_compare.py"
+        },
+        {
+          "bytes": 10177,
+          "direct_consumers": [
+            "track_c_market.py",
+            "quote_precision/track_c_market.py"
+          ],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_entry_economics.py",
+          "git_blob": "7862884f115fbc527119b83369f9601f9b57d69a",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/book_comparison.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_c_prearm_pilot.py",
+            "fx_index/shopster_chart_preview.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_prearm_rebook.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "24bcb239f6474fba9068ba0104e2a0480c3e88dbaef749f8d3a15db610537c9d",
+          "source_path": "fx_index/shopster_entry_economics.py"
+        },
+        {
+          "bytes": 12504,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_geometry.py",
+          "git_blob": "a67adbf8573198e6d40d9769c295f27855beb9da",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_entry_compare.py"
+          ],
+          "role": "eager_import",
+          "sha256": "18fca2d6d367d9fe3faf17716459b09f0fb7df9512e9e3ff9339edb5d39a10c6",
+          "source_path": "fx_index/shopster_geometry.py"
+        },
+        {
+          "bytes": 14017,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_learning.py",
+          "git_blob": "55fde8165e46911832e273b65b620fa3c91a2139",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_action_books.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_action_study.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "edf0234dda644f3288483747e17cd7bb2be941132f063e67d2d17b7684104eb4",
+          "source_path": "fx_index/shopster_learning.py"
+        },
+        {
+          "bytes": 13098,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_market_development.py",
+          "git_blob": "7f37520c1b7ee52d027e575ebb6faf6821886f91",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_market_tapes.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/shopster_timing_policies.py",
+            "fx_index/shopster_timing_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "c531f3fb317b8d922ae31f086c4d0d71efca7263a1f763b48112a412a2f4cdff",
+          "source_path": "fx_index/shopster_market_development.py"
+        },
+        {
+          "bytes": 8271,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_market_tapes.py",
+          "git_blob": "0dff8c1764e2be45650bad40046d9fe75bf23075",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/paired_archive.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_nq_close_witness.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_nq_stop_proof.py"
+          ],
+          "role": "eager_import",
+          "sha256": "c39f5e34423afcef3c123473ff5cd65e683c0eadb3ab97a9d37300cb2bbb5b11",
+          "source_path": "fx_index/shopster_market_tapes.py"
+        },
+        {
+          "bytes": 6296,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_multiframe.py",
+          "git_blob": "aed8179f8b9c65bd54586e89a03ee970649171b3",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_development.py"
+          ],
+          "role": "eager_import",
+          "sha256": "bc473524155592dbb7b5f1117ca02a6035d83ea1c475d08a407d19f1c9911ef9",
+          "source_path": "fx_index/shopster_multiframe.py"
+        },
+        {
+          "bytes": 7852,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_nq_close_witness.py",
+          "git_blob": "9a38cbb083a7a1fa7f3c3e264bee2ddc69745cd8",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/shopster_timing_policies.py"
+          ],
+          "role": "eager_import",
+          "sha256": "a653538bfc417313b9523358c8129df96935e25b865a329fcccfa5a489330681",
+          "source_path": "fx_index/shopster_nq_close_witness.py"
+        },
+        {
+          "bytes": 13939,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_nq_development.py",
+          "git_blob": "856d570ead8070da9122921b627fb77c651f4dd1",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/paired_archive.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_replay.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_nq_geometry.py",
+            "fx_index/shopster_nq_stop_proof.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/shopster_timing_policies.py",
+            "fx_index/shopster_timing_replay.py",
+            "fx_index/shopster_timing_sample.py"
+          ],
+          "role": "eager_import",
+          "sha256": "a80f069f741a3395e3b96387fa3d982e37f4ce7b820e5f2e52704f75114fcb99",
+          "source_path": "fx_index/shopster_nq_development.py"
+        },
+        {
+          "bytes": 7181,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_nq_geometry.py",
+          "git_blob": "5e6de19832a489b3295c5364529e2aec1a8d5ac4",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_drive_timing.py"
+          ],
+          "role": "eager_import",
+          "sha256": "62d6fc139a6aca0a3bd539d5b022b1b8fad2dcf5fef68ecf70071bde792cfdac",
+          "source_path": "fx_index/shopster_nq_geometry.py"
+        },
+        {
+          "bytes": 5302,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_nq_stop_proof.py",
+          "git_blob": "175fba72a2a803871734a9d0ab7a4be6bc936f49",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "275def38d0873427081736204ee8c3e134cf6375ba461b11df1bccccd3c2ca39",
+          "source_path": "fx_index/shopster_nq_stop_proof.py"
+        },
+        {
+          "bytes": 12242,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_outcomes.py",
+          "git_blob": "a55170653aba088235c4a79b1544d3e384e7bd0d",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/futures_costs.py",
+            "fx_index/paired_archive.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "637e3f2359c880e793fd46a1e2bae9fb3ec3e97dd1c0a584f1284e7a6d59e24a",
+          "source_path": "fx_index/shopster_outcomes.py"
+        },
+        {
+          "bytes": 6026,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_pilot_charts.py",
+          "git_blob": "acae7df9b400d3e6e1a85cf815126ceff9530813",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_pilot_ticks.py"
+          ],
+          "role": "eager_import",
+          "sha256": "31dc42bfd13a7ceb2b2b224cbfcdb3d6cbe2d62f0f9f038c09f59589111c2b9e",
+          "source_path": "fx_index/shopster_pilot_charts.py"
+        },
+        {
+          "bytes": 5375,
+          "direct_consumers": [
+            "quote_precision/track_c_market.py"
+          ],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_pilot_ticks.py",
+          "git_blob": "ff37acf1c708d7024731af0ba979b9ebe7db30ad",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "cdef6c8822fcfe8f24f9fe35b7e5715b6a0f3eb72e487580a676b1db19766065",
+          "source_path": "fx_index/shopster_pilot_ticks.py"
+        },
+        {
+          "bytes": 7750,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_pooling_data.py",
+          "git_blob": "12a0c0392c771f8484b8c9c87a1c54688aa38b94",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_pooling_features.py",
+            "fx_index/shopster_positions.py"
+          ],
+          "role": "eager_import",
+          "sha256": "f9f02a75b8b24565b246950c48b906eefa6f59058280fa157c0dfd392d843d59",
+          "source_path": "fx_index/shopster_pooling_data.py"
+        },
+        {
+          "bytes": 12728,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_pooling_features.py",
+          "git_blob": "9fddba48bf12203c86bb02bc3ca40ec39e930203",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_market_development.py",
+            "fx_index/shopster_market_tapes.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_nq_geometry.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "fe76deddfa3b6894ed7d988735b1f7b32fc33154e3d2877de8ec387962432a2c",
+          "source_path": "fx_index/shopster_pooling_features.py"
+        },
+        {
+          "bytes": 18035,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_pooling_study.py",
+          "git_blob": "53eda23990ceef910a90522d0ae4bcce64fc292a",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_learning.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_pooling_data.py",
+            "fx_index/shopster_pooling_features.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/shopster_timing_policies.py"
+          ],
+          "role": "eager_import",
+          "sha256": "9761ef4a18fc3fa2b1938f7fef87ea2bf982cc78995d9f51f4af7362127d7bab",
+          "source_path": "fx_index/shopster_pooling_study.py"
+        },
+        {
+          "bytes": 10266,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_positions.py",
+          "git_blob": "c507dfd10d907a1250995ea45d977ce9cdef508e",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "31a04bb468cae2cb10086d28a2639a3d63cf8b84d9364d6e93b8fee0d2627beb",
+          "source_path": "fx_index/shopster_positions.py"
+        },
+        {
+          "bytes": 8904,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_prearm_rebook.py",
+          "git_blob": "58259e7e8d24ea9f6133eb047854e4ba8e3e8500",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/book_comparison.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/shopster_c_prearm_entry.py",
+            "fx_index/shopster_c_prearm_gate.py",
+            "fx_index/shopster_c_prearm_pilot.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_range_exit.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "9eaf0dcf3cdd420dfcf4fc9b2fbe1d10afe9777fad8f87eb7027ff3cc599f3bd",
+          "source_path": "fx_index/shopster_prearm_rebook.py"
+        },
+        {
+          "bytes": 3437,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_price_path.py",
+          "git_blob": "771bc33b36333627e9e70fc367515e8ac95edc3a",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "1dd2c602033fefe3985a904e80394c8fc28df36138dd17dd55bdea86382612f0",
+          "source_path": "fx_index/shopster_price_path.py"
+        },
+        {
+          "bytes": 10814,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_price_path_comparison.py",
+          "git_blob": "98a04a4c28ac6b131e554a3d76296af5937b3cbb",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/entry_clock.py",
+            "fx_index/hma_order_control.py",
+            "fx_index/shopster_absolute_alpha.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_entry_compare.py",
+            "fx_index/shopster_pooling_data.py",
+            "fx_index/shopster_pooling_study.py",
+            "fx_index/shopster_price_path_intake.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "20839169aa9d206f54f4b5edf0e24a338d346a07eef17bf3532e97d765504793",
+          "source_path": "fx_index/shopster_price_path_comparison.py"
+        },
+        {
+          "bytes": 12866,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_price_path_intake.py",
+          "git_blob": "7361a1db7535ed05b65ae5abfab5a623b56e2eed",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_entry_compare.py",
+            "fx_index/shopster_geometry.py",
+            "fx_index/shopster_market_development.py",
+            "fx_index/shopster_market_tapes.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_pooling_features.py",
+            "fx_index/shopster_price_path.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "bb200c2ef80eb0a5026806dc549061630af2b783fb143b593d87d37b7160f8ff",
+          "source_path": "fx_index/shopster_price_path_intake.py"
+        },
+        {
+          "bytes": 13455,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_range_exit.py",
+          "git_blob": "e85676e1aa2437ad7e046ea11d1300b7a3bb1b7b",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "6a0ea5896a490970d14652748240fcab981afc5fb468c0a376ccdb1374e3a23d",
+          "source_path": "fx_index/shopster_range_exit.py"
+        },
+        {
+          "bytes": 6187,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_replay.py",
+          "git_blob": "cbfe1b259db06772bb2555cbc66e2c1a752d02a6",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py"
+          ],
+          "role": "eager_import",
+          "sha256": "73f1d7b14dd8a75484a4524be28f1c749e93cce3e78d0ff480ce96ad96f55ad5",
+          "source_path": "fx_index/shopster_replay.py"
+        },
+        {
+          "bytes": 13645,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_retest_pilot.py",
+          "git_blob": "537e15c4d747170d4b0717dd446bf54f0b9dc9b6",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_pilot_charts.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_retest_scores.py",
+            "fx_index/shopster_tick_entry.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "3863ab8bcf2ae953319e4c80429a0e615c14e5b9d70f26c91bd1d182ff15dbe6",
+          "source_path": "fx_index/shopster_retest_pilot.py"
+        },
+        {
+          "bytes": 4238,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_retest_scores.py",
+          "git_blob": "6ace3a51902dec8e6cea0a6c0604011a1ca69230",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "3300c2d112adb940aa1862a21d1ba3514df7b534e110fcbcc8e0733972f1f409",
+          "source_path": "fx_index/shopster_retest_scores.py"
+        },
+        {
+          "bytes": 7218,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_sequence.py",
+          "git_blob": "d9432635d3d6e96efca00f206cdbf510f484eeb1",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "fc8fc81f7970ad344c71ffdcff45dd64df74dfa4fbbcda24082481f547b66255",
+          "source_path": "fx_index/shopster_sequence.py"
+        },
+        {
+          "bytes": 8863,
+          "direct_consumers": [
+            "market_math_deep_20261129/16_transfer/build_transfer.py"
+          ],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_stochastic_completion.py",
+          "git_blob": "532229f6e49966f4210126fa1922b039a2e4f3c7",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/entry_clock.py",
+            "fx_index/hma_feature_math.py",
+            "fx_index/hma_native_feature_study.py",
+            "fx_index/shopster_absolute_alpha.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_entry_compare.py",
+            "fx_index/shopster_geometry.py",
+            "fx_index/shopster_market_tapes.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_pooling_features.py",
+            "fx_index/shopster_price_path_comparison.py",
+            "fx_index/shopster_price_path_intake.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "0bd42b0da9c99f0deb86eb5327c19bdde3276a3a6cd69ef2343b0c4fac37ef49",
+          "source_path": "fx_index/shopster_stochastic_completion.py"
+        },
+        {
+          "bytes": 10963,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_tick_entry.py",
+          "git_blob": "d4aa865b6dd3ead0b2c99323f7e6a4e1fea2a3d9",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_chart_preview.py",
+            "fx_index/shopster_pilot_ticks.py"
+          ],
+          "role": "eager_import",
+          "sha256": "5ddd3fc46be0aa3f15cac04e8fee58b08e0efcec766a83506f0ad643f1afa0ef",
+          "source_path": "fx_index/shopster_tick_entry.py"
+        },
+        {
+          "bytes": 12755,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_tick_pilot.py",
+          "git_blob": "eabcd46f99fe3c8f49cedb94e2ec55d88dea4c2a",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_pilot_charts.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "fd203e9686c6b24b89ec865d48e89567de2dbcd82b365fc50e161312a1cd6f4c",
+          "source_path": "fx_index/shopster_tick_pilot.py"
+        },
+        {
+          "bytes": 9810,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_timing_policies.py",
+          "git_blob": "bb4e30b460e6891245d4a55bef15157be6a6023e",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_replay.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_drive_minutes.py"
+          ],
+          "role": "eager_import",
+          "sha256": "e3853c4e36e76d0a49aa6ac129b616e2eed6ce4d84d121616613f8c35432a1c3",
+          "source_path": "fx_index/shopster_timing_policies.py"
+        },
+        {
+          "bytes": 6079,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_timing_replay.py",
+          "git_blob": "65cb8f5417e99ff0a2c2fd2942d1a05a6dfe4aad",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_replay.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_positions.py"
+          ],
+          "role": "eager_import",
+          "sha256": "9b3b3ba7be81ce3a4f45ef6718d8bbedb42fe29a45df159b6f435c011a8a5abe",
+          "source_path": "fx_index/shopster_timing_replay.py"
+        },
+        {
+          "bytes": 7572,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/shopster_timing_sample.py",
+          "git_blob": "55cf41fed56cd2e06e1bed2f9ab931184c2e7bce",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_action_study.py",
+            "fx_index/shopster_anchor_parity.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/shopster_timing_policies.py",
+            "fx_index/shopster_timing_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "ff71cdf5cec919825f1a16a5b75b0f340bf864f29cf1b3b0d7e68b0385efab31",
+          "source_path": "fx_index/shopster_timing_sample.py"
+        },
+        {
+          "bytes": 20585,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/sleeve_replay.py",
+          "git_blob": "fe0884a1a8e8d3a17807e061d4784ddb6d21e118",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "112007921fa6863420e9944afd665ab9584afc1b0bba16b04091388a3a9b12aa",
+          "source_path": "fx_index/sleeve_replay.py"
+        },
+        {
+          "bytes": 21272,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/zlag_sma9_diagnostics.py",
+          "git_blob": "8ec897fc05f4ade2c39e4670b8dd43eb6a7f4bf7",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/zlag_sma9_study.py"
+          ],
+          "role": "eager_import",
+          "sha256": "6c18e2e29cdc7e72810404c82ae967276b0b2e87ab07d6030cd94245fe31bc99",
+          "source_path": "fx_index/zlag_sma9_diagnostics.py"
+        },
+        {
+          "bytes": 21273,
+          "direct_consumers": [],
+          "export_path": "fx-index-shared-10e4cf1c/fx_index/zlag_sma9_study.py",
+          "git_blob": "d37545bed06c8705d4f10d431d4349ddeca27ab7",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/bars.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/futures_costs.py",
+            "fx_index/hma_feature_math.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "7a379394c0603e27fc15adece515d119d1afa841d618bff9a5cf85f3d6ba3d6a",
+          "source_path": "fx_index/zlag_sma9_study.py"
+        }
+      ],
+      "source_handoff_manifest_pointers": [
+        {
+          "bytes": 72117,
+          "git_blob": "10aef017eb8eaef68d1709852dffa29bbb3c864e",
+          "sha256": "c344988384fa8756e44ae34b714e2c0256f9cfc0ec25f2da13aa9e9a90de6488",
+          "source_path": "framework/gcc-pm/MANIFEST.json"
+        },
+        {
+          "bytes": 4341,
+          "git_blob": "6574494cd3c3bc62b03cad2f6a4900a4a698ac90",
+          "sha256": "e3ca856c9e09e4b80de29446091e73b7ede15da331fa9f90b11c5c70b7c98718",
+          "source_path": "framework/fx-baselines/SOURCE.json"
+        }
+      ]
+    },
+    {
+      "additional_local_source_pointers": [
+        {
+          "git_blob": "66f2bf9c117af094316c7955f18ff84a4d801537",
+          "source_path": "framework/gcc-pm/source/GCC Project/scripts/gcc_fib79_v1.py"
+        },
+        {
+          "git_blob": "26ad59f79bb98b5d0634f89208db92d685d6094c",
+          "source_path": "framework/gcc-pm/source/GCC Project/scripts/gcc_fib61_daily_causal_v2.py"
+        },
+        {
+          "git_blob": "3e6e3f0b86056ef456fb8a272d0a59e8b018e88f",
+          "source_path": "framework/gcc-pm/source/FX/rd/fx_model_zoo_factory.py"
+        }
+      ],
+      "commit": "482443ddc5774150d9b35dc48a8c557ed8c19cdc",
+      "deferred_local_source_pointers": [
+        {
+          "git_blob": "02fb914452fdfb8abc7cf7223de5a97d498966db",
+          "source_path": "fx_index/hma_campaign_zoo.py"
+        },
+        {
+          "git_blob": "a7c2456e1e27b9e1db1d970971ec4b39de8f66d4",
+          "source_path": "fx_index/shopster_nq_geometry_study.py"
+        }
+      ],
+      "external_python_import_roots": [
+        "PIL",
+        "dateutil",
+        "matplotlib",
+        "numba",
+        "numpy",
+        "pandas",
+        "pyarrow",
+        "scipy",
+        "sklearn",
+        "threadpoolctl"
+      ],
+      "git_tree": "2158d26084b663ff87a740ff592d4df7630407e9",
+      "historical_local_repository": "H:/FX-Index-Research",
+      "license_paths": [],
+      "package_root": "track-b-cross-timeframe-482443dd",
+      "repository": "FX-Index-Research",
+      "source_files": [
+        {
+          "bytes": 183,
+          "export_path": "track-b-cross-timeframe-482443dd/framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+          "git_blob": "c198917968fa8e45b2fbd5979ab1c263b6675ba8",
+          "local_imports": [],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "c198917968fa8e45b2fbd5979ab1c263b6675ba8",
+            "path": "FX/rd/shopster/__init__.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "815c693cc0cb2da6565b697e7efeacbe207ae5c4de911bd255e0235c8541f2ff",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/__init__.py"
+        },
+        {
+          "bytes": 10948,
+          "export_path": "track-b-cross-timeframe-482443dd/framework/gcc-pm/source/FX/rd/shopster/entry_playbook.py",
+          "git_blob": "6890770a91e9804b40758f3c5062b65bddfb9976",
+          "local_imports": [
+            "framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+            "framework/gcc-pm/source/FX/rd/shopster/expansion.py",
+            "framework/gcc-pm/source/FX/rd/shopster/indicators.py",
+            "framework/gcc-pm/source/FX/rd/shopster/market.py",
+            "framework/gcc-pm/source/FX/rd/shopster/replay.py",
+            "framework/gcc-pm/source/FX/rd/shopster/setups.py"
+          ],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "6890770a91e9804b40758f3c5062b65bddfb9976",
+            "path": "FX/rd/shopster/entry_playbook.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "ddf26527102ca8ee240c8f4c7e1610824d357ad66432b3d9f6815686ec0d5be6",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/entry_playbook.py"
+        },
+        {
+          "bytes": 2105,
+          "export_path": "track-b-cross-timeframe-482443dd/framework/gcc-pm/source/FX/rd/shopster/expansion.py",
+          "git_blob": "d50e5bbf30f08084f41bf4d08e3292e3d2ea5b02",
+          "local_imports": [],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "d50e5bbf30f08084f41bf4d08e3292e3d2ea5b02",
+            "path": "FX/rd/shopster/expansion.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "34734aa9421de4543ca1700e3751370dda8e6ec6afe7c8f72200d0aad4c0185a",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/expansion.py"
+        },
+        {
+          "bytes": 6182,
+          "export_path": "track-b-cross-timeframe-482443dd/framework/gcc-pm/source/FX/rd/shopster/indicators.py",
+          "git_blob": "8352c51b2fa4c68ee9c87ba8988c171cc99a1504",
+          "local_imports": [
+            "framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+            "framework/gcc-pm/source/FX/rd/shopster/market.py"
+          ],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "8352c51b2fa4c68ee9c87ba8988c171cc99a1504",
+            "path": "FX/rd/shopster/indicators.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "9ce48dc82748610787d044d5f25a3024a4cc81b042aca9cdcea2b796ffc73bfb",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/indicators.py"
+        },
+        {
+          "bytes": 12572,
+          "export_path": "track-b-cross-timeframe-482443dd/framework/gcc-pm/source/FX/rd/shopster/market.py",
+          "git_blob": "8e19f62e31562d258cddad6baff970ae31d36a7f",
+          "local_imports": [],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "8e19f62e31562d258cddad6baff970ae31d36a7f",
+            "path": "FX/rd/shopster/market.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "0128c55c7b1bb6e2d561991a6a88abbbe2c82b84297e45ed04c825ad93a4496b",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/market.py"
+        },
+        {
+          "bytes": 21310,
+          "export_path": "track-b-cross-timeframe-482443dd/framework/gcc-pm/source/FX/rd/shopster/replay.py",
+          "git_blob": "afe53087a262ab105a54b4b1b5f5d30702cf5e63",
+          "local_imports": [
+            "framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+            "framework/gcc-pm/source/FX/rd/shopster/expansion.py",
+            "framework/gcc-pm/source/FX/rd/shopster/market.py",
+            "framework/gcc-pm/source/FX/rd/shopster/setups.py"
+          ],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "afe53087a262ab105a54b4b1b5f5d30702cf5e63",
+            "path": "FX/rd/shopster/replay.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "55c7af381edc209322fdb68766722e2d2186a07444f107ad39e714dd3568c92a",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/replay.py"
+        },
+        {
+          "bytes": 16941,
+          "export_path": "track-b-cross-timeframe-482443dd/framework/gcc-pm/source/FX/rd/shopster/setups.py",
+          "git_blob": "9117160c3d9181635f9a7483fbd90385dd89a3a2",
+          "local_imports": [
+            "framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+            "framework/gcc-pm/source/FX/rd/shopster/expansion.py",
+            "framework/gcc-pm/source/FX/rd/shopster/indicators.py",
+            "framework/gcc-pm/source/FX/rd/shopster/market.py"
+          ],
+          "original_handoff_source": {
+            "commit": "13bc784f04f51c3abe1f4d7b809a52b77931ab69",
+            "git_blob": "9117160c3d9181635f9a7483fbd90385dd89a3a2",
+            "path": "FX/rd/shopster/setups.py",
+            "repository": "Python 3.12 framework source"
+          },
+          "role": "eager_import",
+          "sha256": "55a11ecd406be7c1e56771e763c180615947b355b50397f16afc239ee57bf4bb",
+          "source_path": "framework/gcc-pm/source/FX/rd/shopster/setups.py"
+        },
+        {
+          "bytes": 74,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/__init__.py",
+          "git_blob": "9293b05200b7e30af9620b550573f809fa7f5001",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "800e40f9a99d730a7ddcb3db1d6d757f6aaea3e637c3cabc05daabac12c72d1f",
+          "source_path": "fx_index/__init__.py"
+        },
+        {
+          "bytes": 4502,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/adx.py",
+          "git_blob": "a4d73bb061fc8e1da2a49fbdb60ee848ffdd9335",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "55c18fe0dd0ed6a926d11ddf5950a913d999bebb3175cbed3681c5c6548132a3",
+          "source_path": "fx_index/adx.py"
+        },
+        {
+          "bytes": 6164,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/bars.py",
+          "git_blob": "783fa76c0b18e5ea73627e9d2e6d6405253ac82b",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "b553d4235b648088bb627bf0d645b39b8f0714dd65136b84fc1c39ef7dd77a51",
+          "source_path": "fx_index/bars.py"
+        },
+        {
+          "bytes": 12537,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/book_comparison.py",
+          "git_blob": "b9fee1f1ff553133e179f5bb614a4fe4a793b321",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "9610f37319f37a2dd91211cc8286ab95f27f498076f0df2da9e65de628ded2ba",
+          "source_path": "fx_index/book_comparison.py"
+        },
+        {
+          "bytes": 7964,
+          "direct_consumers": [
+            "ustech_5m_discrete_taylor_nomination_20261129/source.py"
+          ],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/cfd_quotes.py",
+          "git_blob": "9775bf992e3cbb461e3bf6c46d8c4591260d5107",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "0e0df1ef9cadd0809c2212cd9efaab6c01f2275a25c2ce99cdc749e1ce2946d0",
+          "source_path": "fx_index/cfd_quotes.py"
+        },
+        {
+          "bytes": 19223,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/dynamic_sleeves.py",
+          "git_blob": "9b0eae1435bf27637645ab86e08949f45066aa94",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/bars.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/futures_costs.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster_development.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "b8e8c3a121fba56fbe0906f4200bdba1c6561bb91a4ed9ed3fc78b88e96fb73c",
+          "source_path": "fx_index/dynamic_sleeves.py"
+        },
+        {
+          "bytes": 2020,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/entry_clock.py",
+          "git_blob": "cc5ab224e922f3959022d914213557186a754724",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sessions.py"
+          ],
+          "role": "eager_import",
+          "sha256": "2875901fefd5aaa6f9293617f65dbac79909f5ea4fec665a51dea72eb3dca5d0",
+          "source_path": "fx_index/entry_clock.py"
+        },
+        {
+          "bytes": 15300,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/fast_trend_context.py",
+          "git_blob": "9dea317f8ce4a3090c6ff0fadac19e31b87ab392",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/zlag_sma9_diagnostics.py",
+            "fx_index/zlag_sma9_study.py"
+          ],
+          "role": "eager_import",
+          "sha256": "74a526cfc3d251d8155af52b837cf343f722d19c5218857920eb49b6dae691eb",
+          "source_path": "fx_index/fast_trend_context.py"
+        },
+        {
+          "bytes": 14765,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/fast_trend_sweep.py",
+          "git_blob": "e66f5a3e3fdbb77f75da9ffe0052bd9dbcccd554",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/entry_clock.py",
+            "fx_index/fast_trend_context.py",
+            "fx_index/hma_feature_math.py",
+            "fx_index/hma_native_feature_study.py",
+            "fx_index/pooling_fit.py",
+            "fx_index/pooling_registry.py",
+            "fx_index/zlag_sma9_study.py"
+          ],
+          "role": "eager_import",
+          "sha256": "1a2e6f6896f600ae4f0a26484e4cb9c793f53a3468ebc1b4829bb0a266747d06",
+          "source_path": "fx_index/fast_trend_sweep.py"
+        },
+        {
+          "bytes": 2815,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/futures_costs.py",
+          "git_blob": "9ed64d2faf264f1aff5a18d5d8a0297f43cac2c2",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "496229ab30e7a2cf62fba9048e636bd4ea060ad217c5e1a93b0e4a4f3c07b840",
+          "source_path": "fx_index/futures_costs.py"
+        },
+        {
+          "bytes": 13114,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/hma_diagnostics.py",
+          "git_blob": "cc9ee9f33f193798c431400f402ac640d0e3f8a2",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/book_comparison.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/entry_clock.py",
+            "fx_index/native_a0.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "e702c019753e5a48470f1ea82ca043036157b493d56455bb9df429bc427ee145",
+          "source_path": "fx_index/hma_diagnostics.py"
+        },
+        {
+          "bytes": 7298,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/hma_feature_math.py",
+          "git_blob": "044461352c70dfa6ad975d2e259222cdc553a2a2",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/shopster_price_path.py"
+          ],
+          "role": "eager_import",
+          "sha256": "2646693eb1575089eee1e28bee9bf1031c46dae7f1c1cca8f8b9152c9254d26f",
+          "source_path": "fx_index/hma_feature_math.py"
+        },
+        {
+          "bytes": 17172,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/hma_matched_limit_study.py",
+          "git_blob": "f22543b278b9e48fc4bbba188c8864fb5a6385f4",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/entry_clock.py",
+            "fx_index/hma_diagnostics.py",
+            "fx_index/hma_order_control.py",
+            "fx_index/native_a0.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "73a7ba42cc2f41062ce617cfafb850ae65bbef543cb70f6cec04ce4554ff7fa4",
+          "source_path": "fx_index/hma_matched_limit_study.py"
+        },
+        {
+          "bytes": 27080,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/hma_native_feature_study.py",
+          "git_blob": "479ac501fee3f11a4581cfa91283a122a56e1c1c",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/entry_clock.py",
+            "fx_index/hma_feature_math.py",
+            "fx_index/hma_matched_limit_study.py",
+            "fx_index/hma_order_control.py",
+            "fx_index/native_a0.py",
+            "fx_index/native_clock_study.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_pooling_study.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "78ebe186da22cd6f94e9cb709ccc7a0c43e13bfbf6dbf85f7af098b6041c3b4d",
+          "source_path": "fx_index/hma_native_feature_study.py"
+        },
+        {
+          "bytes": 10622,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/hma_order_control.py",
+          "git_blob": "2bb2ca97e8bea51b4b0449b93707c7677f3052ea",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "27bf8b3646fc443962204ae8afbcd6a496d53bab87c6c629d8854ff3bc640b61",
+          "source_path": "fx_index/hma_order_control.py"
+        },
+        {
+          "bytes": 16186,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/native_a0.py",
+          "git_blob": "27ed29672965a978471a94fca93dde05e7872ad1",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/bars.py",
+            "fx_index/book_comparison.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/entry_clock.py",
+            "fx_index/native_clock_study.py",
+            "fx_index/replay_calendar.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "70709771b1fa0367531dc444c4c93b3e00e1cbeb66cddce481e6645577863605",
+          "source_path": "fx_index/native_a0.py"
+        },
+        {
+          "bytes": 2758,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/native_clock_labels.py",
+          "git_blob": "fe1870893074f691ba3daafcf0647cb37e657912",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "af55fb348be87d1c9d2206bf4e1e030289adabe4ac2eb31d63d9fb8ec91b7c31",
+          "source_path": "fx_index/native_clock_labels.py"
+        },
+        {
+          "bytes": 17922,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/native_clock_study.py",
+          "git_blob": "16342d5428220d1221f33c10147f3732cc98c831",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/bars.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/entry_clock.py",
+            "fx_index/futures_costs.py",
+            "fx_index/native_clock_labels.py",
+            "fx_index/shopster_clock_features.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_pooling_data.py",
+            "fx_index/shopster_pooling_study.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "c8be950a12a1b5e6df6bc40dfd51e5d3339b51c5d3a88efb5a5f8129a21c06a4",
+          "source_path": "fx_index/native_clock_study.py"
+        },
+        {
+          "bytes": 5220,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/paired_archive.py",
+          "git_blob": "0b048c711ada4a7c910e5d75aedc8bd803713673",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py"
+          ],
+          "role": "eager_import",
+          "sha256": "4be0a6293b64a5d0da413162dc794e6b5d3cc3d70cde958c72ab7b32a9aa09f0",
+          "source_path": "fx_index/paired_archive.py"
+        },
+        {
+          "bytes": 41151,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/pooling_fit.py",
+          "git_blob": "dcee06e50ac5c48bb267fafa3d48a2d11a6e03ce",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/entry_clock.py",
+            "fx_index/shopster_learning.py",
+            "fx_index/shopster_pooling_data.py"
+          ],
+          "role": "eager_import",
+          "sha256": "51dac69139afe9a3c2974fd5ad534a55947f779a985270576b15448f316e6d59",
+          "source_path": "fx_index/pooling_fit.py"
+        },
+        {
+          "bytes": 8757,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/pooling_registry.py",
+          "git_blob": "dc286bf0f8ab3abdff6118092e764db053e695a4",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "64a644aadf44e2a70d7de420052a05c08a35558a750524281173c665b7dfaf30",
+          "source_path": "fx_index/pooling_registry.py"
+        },
+        {
+          "bytes": 11337,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/replay_calendar.py",
+          "git_blob": "072a57f10032c82c3e5003ea062af5115935d82c",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "8816846b0007388670fc2748bb7f964922af85e98e3bc9637a6aef53c2a2987b",
+          "source_path": "fx_index/replay_calendar.py"
+        },
+        {
+          "bytes": 1446,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/sessions.py",
+          "git_blob": "b2431422724fdca2e921b7cbd0e04a533528cb05",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "94d9aad9ab6396eb9251b5000998ed28b3abe848fe645a14837e6cc6ad669f05",
+          "source_path": "fx_index/sessions.py"
+        },
+        {
+          "bytes": 14391,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster.py",
+          "git_blob": "96444c48f6707d36fa5a7323c2ea00b3e15561b8",
+          "local_imports": [
+            "framework/gcc-pm/source/FX/rd/shopster/__init__.py",
+            "framework/gcc-pm/source/FX/rd/shopster/entry_playbook.py",
+            "framework/gcc-pm/source/FX/rd/shopster/expansion.py",
+            "framework/gcc-pm/source/FX/rd/shopster/indicators.py",
+            "framework/gcc-pm/source/FX/rd/shopster/market.py",
+            "framework/gcc-pm/source/FX/rd/shopster/replay.py",
+            "framework/gcc-pm/source/FX/rd/shopster/setups.py",
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster_sequence.py"
+          ],
+          "role": "eager_import",
+          "sha256": "c501bb2b0869d5c2c9d15c1e5e4a805101d81e237e3c3b673c85ef3b9b2bc953",
+          "source_path": "fx_index/shopster.py"
+        },
+        {
+          "bytes": 35932,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_absolute_alpha.py",
+          "git_blob": "51e798edb97aad886710de3db1e63bd95d386172",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_learning.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_pooling_data.py",
+            "fx_index/shopster_pooling_features.py"
+          ],
+          "role": "eager_import",
+          "sha256": "23f7a10e62cc9e594bd2f94af160c4b162618216440c89e62f69498b097c97c2",
+          "source_path": "fx_index/shopster_absolute_alpha.py"
+        },
+        {
+          "bytes": 7000,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_action_books.py",
+          "git_blob": "daf8331633caf94b40a0a7071c902cefb2b053ef",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "f842f42c330f24f5e34c9f6d0a4553aaf7f8a3a1d935eb3496362872d91a9b8a",
+          "source_path": "fx_index/shopster_action_books.py"
+        },
+        {
+          "bytes": 10329,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_action_replay.py",
+          "git_blob": "0a2d433434e487af2dbba70bc8d6d7a8a17895c0",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "c5cde677cc01dd0edf940935c8f6db5ca114a79fab8b9927d829bc922a1c9931",
+          "source_path": "fx_index/shopster_action_replay.py"
+        },
+        {
+          "bytes": 13614,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_action_states.py",
+          "git_blob": "9d613e731d4feef62df69fc281bec23653ff336f",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_replay.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_drive_timing.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "6ad9b51fb708f41de6397e8a90a3386c688cfb774b58b72923222d84bce58a55",
+          "source_path": "fx_index/shopster_action_states.py"
+        },
+        {
+          "bytes": 10483,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_action_study.py",
+          "git_blob": "46e14d12c791251dceb79b8ce6d847b288558e6c",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_replay.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_anchor_parity.py",
+            "fx_index/shopster_context_check.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "3d9b2c74dca6c78670d76a57c680517953e6446dc2994dc93c58bb411a9f1b10",
+          "source_path": "fx_index/shopster_action_study.py"
+        },
+        {
+          "bytes": 4496,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_anchor_parity.py",
+          "git_blob": "d7ebab1cff5badfce9ce4c242756b52cba1c987a",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "863a3b80f6866d4d5963ca4ee33f4e52d55658ad8aff4a583b18b598ac20f1c3",
+          "source_path": "fx_index/shopster_anchor_parity.py"
+        },
+        {
+          "bytes": 4035,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_cfd.py",
+          "git_blob": "2db5136ab901b7da54dd123c36d6edf8669d8c20",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py"
+          ],
+          "role": "eager_import",
+          "sha256": "3ee298c1e55af065d30511beccbcdbdd5d35f457056dde6f35563bb3393d5d04",
+          "source_path": "fx_index/shopster_cfd.py"
+        },
+        {
+          "bytes": 4990,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_chart_preview.py",
+          "git_blob": "0ea0d1b3489e9baeeb3ada7c9b2f1a71915bcff4",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py"
+          ],
+          "role": "eager_import",
+          "sha256": "ebc3378b8ca08d579e4fbbd6375066db462de0fafda0b2f53eb496185526cda2",
+          "source_path": "fx_index/shopster_chart_preview.py"
+        },
+        {
+          "bytes": 6776,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_clock_features.py",
+          "git_blob": "b8eda4d12872dd120de11c95678adb800032aad7",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_market_development.py",
+            "fx_index/shopster_market_tapes.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_pooling_features.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "13d6ae5faee150c0975e39d9611d6c6fe0829801d71af54b4017fc1d5b423423",
+          "source_path": "fx_index/shopster_clock_features.py"
+        },
+        {
+          "bytes": 6694,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_context_check.py",
+          "git_blob": "8c6c2c3afc3aacd78bb47fbb0e1057120724f528",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_anchor_parity.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "3f2f4af9ea60733cf2d444c189a6d18ef3d544c08dc64ba3f873a38c192f090f",
+          "source_path": "fx_index/shopster_context_check.py"
+        },
+        {
+          "bytes": 15380,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_development.py",
+          "git_blob": "6ba73b022a06f0202e05f027e21f27ef54c0c6be",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "7957a09bc4dcb3cc5f893da6f8b9497dd3f3c5aa52d23ee2d595c4ceaf6808f5",
+          "source_path": "fx_index/shopster_development.py"
+        },
+        {
+          "bytes": 15330,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_drive_minutes.py",
+          "git_blob": "12d15059f601d68c6c3541a5a9c539c38f87c870",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/paired_archive.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_pilot.py",
+            "fx_index/shopster_drive_timing.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_retest_scores.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "faaa471a749a048540653c3d8b31ff283020cf2a3cde8dd5221ece6595950925",
+          "source_path": "fx_index/shopster_drive_minutes.py"
+        },
+        {
+          "bytes": 15440,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_drive_pilot.py",
+          "git_blob": "4db46ec222b6a88bd3e1198a28e5ab81c2dcdab2",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_drive_timing.py",
+            "fx_index/shopster_pilot_charts.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_retest_pilot.py",
+            "fx_index/shopster_retest_scores.py",
+            "fx_index/shopster_tick_entry.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "0a0c64f54877bcc4b001b49224adc59d61f7ca1a2886c329a57365126b601ffe",
+          "source_path": "fx_index/shopster_drive_pilot.py"
+        },
+        {
+          "bytes": 6848,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_drive_timing.py",
+          "git_blob": "f3887f295fb71ea8dc85314ba6a14dc1120ef8ca",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "bc16e92bb332f4138d660f4b18f3a4765d4534759b69e7c684394dd62dd8b5fc",
+          "source_path": "fx_index/shopster_drive_timing.py"
+        },
+        {
+          "bytes": 15097,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_entry_compare.py",
+          "git_blob": "88f4f8fc1a5b201ee6e616eb046d25524b14999b",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/paired_archive.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "dead31f3545123d639b43ce3636a018749cda499a8a2ea2be3cc4b6b90826b06",
+          "source_path": "fx_index/shopster_entry_compare.py"
+        },
+        {
+          "bytes": 12504,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_geometry.py",
+          "git_blob": "a67adbf8573198e6d40d9769c295f27855beb9da",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_entry_compare.py"
+          ],
+          "role": "eager_import",
+          "sha256": "18fca2d6d367d9fe3faf17716459b09f0fb7df9512e9e3ff9339edb5d39a10c6",
+          "source_path": "fx_index/shopster_geometry.py"
+        },
+        {
+          "bytes": 14017,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_learning.py",
+          "git_blob": "55fde8165e46911832e273b65b620fa3c91a2139",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_action_books.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_action_study.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "edf0234dda644f3288483747e17cd7bb2be941132f063e67d2d17b7684104eb4",
+          "source_path": "fx_index/shopster_learning.py"
+        },
+        {
+          "bytes": 13098,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_market_development.py",
+          "git_blob": "7f37520c1b7ee52d027e575ebb6faf6821886f91",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_market_tapes.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/shopster_timing_policies.py",
+            "fx_index/shopster_timing_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "c531f3fb317b8d922ae31f086c4d0d71efca7263a1f763b48112a412a2f4cdff",
+          "source_path": "fx_index/shopster_market_development.py"
+        },
+        {
+          "bytes": 8271,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_market_tapes.py",
+          "git_blob": "0dff8c1764e2be45650bad40046d9fe75bf23075",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/paired_archive.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_nq_close_witness.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_nq_stop_proof.py"
+          ],
+          "role": "eager_import",
+          "sha256": "c39f5e34423afcef3c123473ff5cd65e683c0eadb3ab97a9d37300cb2bbb5b11",
+          "source_path": "fx_index/shopster_market_tapes.py"
+        },
+        {
+          "bytes": 6296,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_multiframe.py",
+          "git_blob": "aed8179f8b9c65bd54586e89a03ee970649171b3",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_development.py"
+          ],
+          "role": "eager_import",
+          "sha256": "bc473524155592dbb7b5f1117ca02a6035d83ea1c475d08a407d19f1c9911ef9",
+          "source_path": "fx_index/shopster_multiframe.py"
+        },
+        {
+          "bytes": 7852,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_nq_close_witness.py",
+          "git_blob": "9a38cbb083a7a1fa7f3c3e264bee2ddc69745cd8",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/shopster_timing_policies.py"
+          ],
+          "role": "eager_import",
+          "sha256": "a653538bfc417313b9523358c8129df96935e25b865a329fcccfa5a489330681",
+          "source_path": "fx_index/shopster_nq_close_witness.py"
+        },
+        {
+          "bytes": 13939,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_nq_development.py",
+          "git_blob": "856d570ead8070da9122921b627fb77c651f4dd1",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/paired_archive.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_replay.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_nq_geometry.py",
+            "fx_index/shopster_nq_stop_proof.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/shopster_timing_policies.py",
+            "fx_index/shopster_timing_replay.py",
+            "fx_index/shopster_timing_sample.py"
+          ],
+          "role": "eager_import",
+          "sha256": "a80f069f741a3395e3b96387fa3d982e37f4ce7b820e5f2e52704f75114fcb99",
+          "source_path": "fx_index/shopster_nq_development.py"
+        },
+        {
+          "bytes": 7181,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_nq_geometry.py",
+          "git_blob": "5e6de19832a489b3295c5364529e2aec1a8d5ac4",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_drive_timing.py"
+          ],
+          "role": "eager_import",
+          "sha256": "62d6fc139a6aca0a3bd539d5b022b1b8fad2dcf5fef68ecf70071bde792cfdac",
+          "source_path": "fx_index/shopster_nq_geometry.py"
+        },
+        {
+          "bytes": 5302,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_nq_stop_proof.py",
+          "git_blob": "175fba72a2a803871734a9d0ab7a4be6bc936f49",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "275def38d0873427081736204ee8c3e134cf6375ba461b11df1bccccd3c2ca39",
+          "source_path": "fx_index/shopster_nq_stop_proof.py"
+        },
+        {
+          "bytes": 12242,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_outcomes.py",
+          "git_blob": "a55170653aba088235c4a79b1544d3e384e7bd0d",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/futures_costs.py",
+            "fx_index/paired_archive.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_positions.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "637e3f2359c880e793fd46a1e2bae9fb3ec3e97dd1c0a584f1284e7a6d59e24a",
+          "source_path": "fx_index/shopster_outcomes.py"
+        },
+        {
+          "bytes": 6026,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_pilot_charts.py",
+          "git_blob": "acae7df9b400d3e6e1a85cf815126ceff9530813",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_pilot_ticks.py"
+          ],
+          "role": "eager_import",
+          "sha256": "31dc42bfd13a7ceb2b2b224cbfcdb3d6cbe2d62f0f9f038c09f59589111c2b9e",
+          "source_path": "fx_index/shopster_pilot_charts.py"
+        },
+        {
+          "bytes": 5375,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_pilot_ticks.py",
+          "git_blob": "ff37acf1c708d7024731af0ba979b9ebe7db30ad",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "cdef6c8822fcfe8f24f9fe35b7e5715b6a0f3eb72e487580a676b1db19766065",
+          "source_path": "fx_index/shopster_pilot_ticks.py"
+        },
+        {
+          "bytes": 7750,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_pooling_data.py",
+          "git_blob": "12a0c0392c771f8484b8c9c87a1c54688aa38b94",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_pooling_features.py",
+            "fx_index/shopster_positions.py"
+          ],
+          "role": "eager_import",
+          "sha256": "f9f02a75b8b24565b246950c48b906eefa6f59058280fa157c0dfd392d843d59",
+          "source_path": "fx_index/shopster_pooling_data.py"
+        },
+        {
+          "bytes": 12728,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_pooling_features.py",
+          "git_blob": "9fddba48bf12203c86bb02bc3ca40ec39e930203",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_market_development.py",
+            "fx_index/shopster_market_tapes.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_nq_geometry.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "fe76deddfa3b6894ed7d988735b1f7b32fc33154e3d2877de8ec387962432a2c",
+          "source_path": "fx_index/shopster_pooling_features.py"
+        },
+        {
+          "bytes": 18035,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_pooling_study.py",
+          "git_blob": "53eda23990ceef910a90522d0ae4bcce64fc292a",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_learning.py",
+            "fx_index/shopster_multiframe.py",
+            "fx_index/shopster_pooling_data.py",
+            "fx_index/shopster_pooling_features.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/shopster_timing_policies.py"
+          ],
+          "role": "eager_import",
+          "sha256": "9761ef4a18fc3fa2b1938f7fef87ea2bf982cc78995d9f51f4af7362127d7bab",
+          "source_path": "fx_index/shopster_pooling_study.py"
+        },
+        {
+          "bytes": 10266,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_positions.py",
+          "git_blob": "c507dfd10d907a1250995ea45d977ce9cdef508e",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "31a04bb468cae2cb10086d28a2639a3d63cf8b84d9364d6e93b8fee0d2627beb",
+          "source_path": "fx_index/shopster_positions.py"
+        },
+        {
+          "bytes": 3437,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_price_path.py",
+          "git_blob": "771bc33b36333627e9e70fc367515e8ac95edc3a",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "1dd2c602033fefe3985a904e80394c8fc28df36138dd17dd55bdea86382612f0",
+          "source_path": "fx_index/shopster_price_path.py"
+        },
+        {
+          "bytes": 10814,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_price_path_comparison.py",
+          "git_blob": "98a04a4c28ac6b131e554a3d76296af5937b3cbb",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/entry_clock.py",
+            "fx_index/hma_order_control.py",
+            "fx_index/shopster_absolute_alpha.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_entry_compare.py",
+            "fx_index/shopster_pooling_data.py",
+            "fx_index/shopster_pooling_study.py",
+            "fx_index/shopster_price_path_intake.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "20839169aa9d206f54f4b5edf0e24a338d346a07eef17bf3532e97d765504793",
+          "source_path": "fx_index/shopster_price_path_comparison.py"
+        },
+        {
+          "bytes": 12866,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_price_path_intake.py",
+          "git_blob": "7361a1db7535ed05b65ae5abfab5a623b56e2eed",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_entry_compare.py",
+            "fx_index/shopster_geometry.py",
+            "fx_index/shopster_market_development.py",
+            "fx_index/shopster_market_tapes.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_pooling_features.py",
+            "fx_index/shopster_price_path.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "bb200c2ef80eb0a5026806dc549061630af2b783fb143b593d87d37b7160f8ff",
+          "source_path": "fx_index/shopster_price_path_intake.py"
+        },
+        {
+          "bytes": 6187,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_replay.py",
+          "git_blob": "cbfe1b259db06772bb2555cbc66e2c1a752d02a6",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py"
+          ],
+          "role": "eager_import",
+          "sha256": "73f1d7b14dd8a75484a4524be28f1c749e93cce3e78d0ff480ce96ad96f55ad5",
+          "source_path": "fx_index/shopster_replay.py"
+        },
+        {
+          "bytes": 13645,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_retest_pilot.py",
+          "git_blob": "537e15c4d747170d4b0717dd446bf54f0b9dc9b6",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_pilot_charts.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_retest_scores.py",
+            "fx_index/shopster_tick_entry.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "3863ab8bcf2ae953319e4c80429a0e615c14e5b9d70f26c91bd1d182ff15dbe6",
+          "source_path": "fx_index/shopster_retest_pilot.py"
+        },
+        {
+          "bytes": 4238,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_retest_scores.py",
+          "git_blob": "6ace3a51902dec8e6cea0a6c0604011a1ca69230",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "3300c2d112adb940aa1862a21d1ba3514df7b534e110fcbcc8e0733972f1f409",
+          "source_path": "fx_index/shopster_retest_scores.py"
+        },
+        {
+          "bytes": 7218,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_sequence.py",
+          "git_blob": "d9432635d3d6e96efca00f206cdbf510f484eeb1",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "fc8fc81f7970ad344c71ffdcff45dd64df74dfa4fbbcda24082481f547b66255",
+          "source_path": "fx_index/shopster_sequence.py"
+        },
+        {
+          "bytes": 8863,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_stochastic_completion.py",
+          "git_blob": "532229f6e49966f4210126fa1922b039a2e4f3c7",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/entry_clock.py",
+            "fx_index/hma_feature_math.py",
+            "fx_index/hma_native_feature_study.py",
+            "fx_index/shopster_absolute_alpha.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_entry_compare.py",
+            "fx_index/shopster_geometry.py",
+            "fx_index/shopster_market_tapes.py",
+            "fx_index/shopster_nq_development.py",
+            "fx_index/shopster_pooling_features.py",
+            "fx_index/shopster_price_path_comparison.py",
+            "fx_index/shopster_price_path_intake.py",
+            "fx_index/shopster_tick_pilot.py"
+          ],
+          "role": "eager_import",
+          "sha256": "0bd42b0da9c99f0deb86eb5327c19bdde3276a3a6cd69ef2343b0c4fac37ef49",
+          "source_path": "fx_index/shopster_stochastic_completion.py"
+        },
+        {
+          "bytes": 10963,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_tick_entry.py",
+          "git_blob": "d4aa865b6dd3ead0b2c99323f7e6a4e1fea2a3d9",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/sessions.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_chart_preview.py",
+            "fx_index/shopster_pilot_ticks.py"
+          ],
+          "role": "eager_import",
+          "sha256": "5ddd3fc46be0aa3f15cac04e8fee58b08e0efcec766a83506f0ad643f1afa0ef",
+          "source_path": "fx_index/shopster_tick_entry.py"
+        },
+        {
+          "bytes": 12755,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_tick_pilot.py",
+          "git_blob": "eabcd46f99fe3c8f49cedb94e2ec55d88dea4c2a",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster_pilot_charts.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_entry.py"
+          ],
+          "role": "eager_import",
+          "sha256": "fd203e9686c6b24b89ec865d48e89567de2dbcd82b365fc50e161312a1cd6f4c",
+          "source_path": "fx_index/shopster_tick_pilot.py"
+        },
+        {
+          "bytes": 9810,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_timing_policies.py",
+          "git_blob": "bb4e30b460e6891245d4a55bef15157be6a6023e",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_replay.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_drive_minutes.py"
+          ],
+          "role": "eager_import",
+          "sha256": "e3853c4e36e76d0a49aa6ac129b616e2eed6ce4d84d121616613f8c35432a1c3",
+          "source_path": "fx_index/shopster_timing_policies.py"
+        },
+        {
+          "bytes": 6079,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_timing_replay.py",
+          "git_blob": "65cb8f5417e99ff0a2c2fd2942d1a05a6dfe4aad",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/futures_costs.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_replay.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_positions.py"
+          ],
+          "role": "eager_import",
+          "sha256": "9b3b3ba7be81ce3a4f45ef6718d8bbedb42fe29a45df159b6f435c011a8a5abe",
+          "source_path": "fx_index/shopster_timing_replay.py"
+        },
+        {
+          "bytes": 7572,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/shopster_timing_sample.py",
+          "git_blob": "55cf41fed56cd2e06e1bed2f9ab931184c2e7bce",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/shopster.py",
+            "fx_index/shopster_action_states.py",
+            "fx_index/shopster_action_study.py",
+            "fx_index/shopster_anchor_parity.py",
+            "fx_index/shopster_cfd.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/shopster_outcomes.py",
+            "fx_index/shopster_pilot_ticks.py",
+            "fx_index/shopster_tick_pilot.py",
+            "fx_index/shopster_timing_policies.py",
+            "fx_index/shopster_timing_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "ff71cdf5cec919825f1a16a5b75b0f340bf864f29cf1b3b0d7e68b0385efab31",
+          "source_path": "fx_index/shopster_timing_sample.py"
+        },
+        {
+          "bytes": 20585,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/sleeve_replay.py",
+          "git_blob": "fe0884a1a8e8d3a17807e061d4784ddb6d21e118",
+          "local_imports": [],
+          "role": "eager_import",
+          "sha256": "112007921fa6863420e9944afd665ab9584afc1b0bba16b04091388a3a9b12aa",
+          "source_path": "fx_index/sleeve_replay.py"
+        },
+        {
+          "bytes": 5355,
+          "direct_consumers": [
+            "ustech_5m_discrete_taylor_nomination_20261129/source.py (via track_b_features)"
+          ],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/track_b_calendar.py",
+          "git_blob": "4092aac3ab065367529b613b9b0da5c03b516c23",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/track_b_sources.py"
+          ],
+          "role": "eager_import",
+          "sha256": "83b5c1cdb0cbf7e360bc429f5fc89e4bf527f1b597d9d8282e39007857883b71",
+          "source_path": "fx_index/track_b_calendar.py"
+        },
+        {
+          "bytes": 35867,
+          "direct_consumers": [
+            "ustech_5m_discrete_taylor_nomination_20261129/source.py"
+          ],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/track_b_features.py",
+          "git_blob": "d55c3ff2157264b4374aedc45bff512ab88caf6b",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/adx.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/fast_trend_sweep.py",
+            "fx_index/futures_costs.py",
+            "fx_index/hma_feature_math.py",
+            "fx_index/shopster_geometry.py",
+            "fx_index/shopster_stochastic_completion.py",
+            "fx_index/sleeve_replay.py",
+            "fx_index/track_b_calendar.py",
+            "fx_index/track_b_sources.py",
+            "fx_index/zlag_sma9_study.py"
+          ],
+          "role": "eager_import",
+          "sha256": "b3ce56f4af26eaaff262c8ce1ce1dbd6f611a8ef4044694c1d126c0ebc34b255",
+          "source_path": "fx_index/track_b_features.py"
+        },
+        {
+          "bytes": 17465,
+          "direct_consumers": [
+            "ustech_5m_discrete_taylor_nomination_20261129/source.py (via track_b_features)"
+          ],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/track_b_sources.py",
+          "git_blob": "d43d320d9a528fcfd69b73bd6e209c84180b153b",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/shopster_development.py"
+          ],
+          "role": "eager_import",
+          "sha256": "f3f71ac2da5acbd9895b8ce56c3433728d90dae46f0b6777bbb8757328259ce8",
+          "source_path": "fx_index/track_b_sources.py"
+        },
+        {
+          "bytes": 21272,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/zlag_sma9_diagnostics.py",
+          "git_blob": "8ec897fc05f4ade2c39e4670b8dd43eb6a7f4bf7",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/zlag_sma9_study.py"
+          ],
+          "role": "eager_import",
+          "sha256": "6c18e2e29cdc7e72810404c82ae967276b0b2e87ab07d6030cd94245fe31bc99",
+          "source_path": "fx_index/zlag_sma9_diagnostics.py"
+        },
+        {
+          "bytes": 21273,
+          "direct_consumers": [],
+          "export_path": "track-b-cross-timeframe-482443dd/fx_index/zlag_sma9_study.py",
+          "git_blob": "d37545bed06c8705d4f10d431d4349ddeca27ab7",
+          "local_imports": [
+            "fx_index/__init__.py",
+            "fx_index/bars.py",
+            "fx_index/cfd_quotes.py",
+            "fx_index/dynamic_sleeves.py",
+            "fx_index/futures_costs.py",
+            "fx_index/hma_feature_math.py",
+            "fx_index/shopster_development.py",
+            "fx_index/shopster_drive_minutes.py",
+            "fx_index/sleeve_replay.py"
+          ],
+          "role": "eager_import",
+          "sha256": "7a379394c0603e27fc15adece515d119d1afa841d618bff9a5cf85f3d6ba3d6a",
+          "source_path": "fx_index/zlag_sma9_study.py"
+        }
+      ],
+      "source_handoff_manifest_pointers": [
+        {
+          "bytes": 72117,
+          "git_blob": "10aef017eb8eaef68d1709852dffa29bbb3c864e",
+          "sha256": "c344988384fa8756e44ae34b714e2c0256f9cfc0ec25f2da13aa9e9a90de6488",
+          "source_path": "framework/gcc-pm/MANIFEST.json"
+        },
+        {
+          "bytes": 4341,
+          "git_blob": "6574494cd3c3bc62b03cad2f6a4900a4a698ac90",
+          "sha256": "e3ca856c9e09e4b80de29446091e73b7ede15da331fa9f90b11c5c70b7c98718",
+          "source_path": "framework/fx-baselines/SOURCE.json"
+        }
+      ]
+    }
+  ]
+}

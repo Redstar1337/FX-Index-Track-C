@@ -1,0 +1,10 @@
+{
+  "files": {
+    "PRIOR_USTech_5.parquet": "b651a9e82afc571ef6d32a3b90e80c458c5ce9d37970fc7c36e01564a94b8ef1",
+    "PRIOR_USTech_15.parquet": "5e320442a8647ea42bb92dced1cc17bb652a1a68446a14981c6b6fcf89d331bd"
+  },
+  "tape": "3c4440bbd22f611542312f5ef52a2acc8acae7c9c502cc182d566983f0f2cc06",
+  "max_decoded": "2021-12-30T13:13:00+00:00",
+  "mode": "prior",
+  "utc": "2026-11-29T09:34:19.041050+00:00"
+}

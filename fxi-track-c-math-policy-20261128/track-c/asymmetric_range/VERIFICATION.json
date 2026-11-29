@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "raw_forward_market_timestamps": 16088,
+  "history_samples": 356,
+  "rehearsal_and_forward_actions_verified": 179160,
+  "joint_intervals_reproduced": 520,
+  "registry_decisions_reconstructed": 112,
+  "weeks": 208,
+  "retained_width_reproduced_all_cells": true
+}

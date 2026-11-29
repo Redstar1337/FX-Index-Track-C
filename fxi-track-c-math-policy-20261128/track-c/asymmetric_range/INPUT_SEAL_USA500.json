@@ -1,0 +1,7 @@
+{
+  "file": "INPUTS_USA500.parquet",
+  "sha256": "046834b2c679d8aae19f12da897fef02d3c171b8838aea7f6c1eaf9046bbfdb2",
+  "data_code": "ee82eff532743d31599449a9668e67589dca74813d7cf7f41b7599ab388e80fd",
+  "latest_decoded_normalized_minute": "2021-11-02T17:28:00+00:00",
+  "source_archive": "d39003b7d37670ec3dac0783b735842036af0d6d9b0f8a985814134e91257fd1"
+}

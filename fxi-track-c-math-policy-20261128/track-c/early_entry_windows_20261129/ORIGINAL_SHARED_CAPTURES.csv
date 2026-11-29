@@ -1,0 +1,9 @@
+market,frame,unit,new,original,shared,new_only,original_only,union
+EURUSD,5,physical_leg,4,8,0,4,8,12
+EURUSD,5,session,4,8,0,4,8,12
+EURUSD,15,physical_leg,3,7,0,3,7,10
+EURUSD,15,session,3,7,1,2,6,9
+USTech,5,physical_leg,29,29,0,29,29,58
+USTech,5,session,29,29,2,27,27,56
+USTech,15,physical_leg,9,24,0,9,24,33
+USTech,15,session,9,24,0,9,24,33

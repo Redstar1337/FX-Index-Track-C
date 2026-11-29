@@ -1,0 +1,13 @@
+{
+  "files": {
+    "FIT_EURUSD.json": "156fa73087caa8a314ca32b594159ffba0f8025a4612295be02adcf258a6fc05",
+    "FIT_EURUSD.joblib": "4e05126baef49f99ad56535ca95048a5d8fe8e0eb521dffc05f61364780c0af6",
+    "CALLS_EURUSD_5.parquet": "3391cbf3b5d6c028f437d36879139687e1a04eba4de55db1bd20fb13511f188d",
+    "PARTICIPATION_EURUSD_5.csv": "4eab03917b43e0b99dd5c6f6827bd11e5c9140554ac442856e07900a3a40a757",
+    "CALLS_EURUSD_15.parquet": "32b1cff3169cade600314eb2d378d781a3396f18285c6d35e029363fc7577bf0",
+    "PARTICIPATION_EURUSD_15.csv": "99393fdbe64eb985e3ea728105cbf0b5e4ee2d0048ca1d08fa52e4a9072530ec"
+  },
+  "models_from_frame": 5,
+  "forward_outcomes_joined": 0,
+  "utc": "2026-11-29T07:38:58.793982+00:00"
+}

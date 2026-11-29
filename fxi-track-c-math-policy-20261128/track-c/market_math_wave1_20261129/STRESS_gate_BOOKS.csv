@@ -1,0 +1,9 @@
+market,frame,policy,days,booked,priced,unknown,known_bps_session
+EURUSD,5,full,250,21,21,0,-0.00387784366447534
+EURUSD,5,price,250,20,20,0,0.155511305775943
+EURUSD,15,full,250,11,11,0,0.0760188379698959
+EURUSD,15,price,250,11,11,0,0.186727107271142
+USTech,5,full,238,0,0,0,0
+USTech,5,price,238,0,0,0,0
+USTech,15,full,238,0,0,0,0
+USTech,15,price,238,0,0,0,0

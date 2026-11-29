@@ -1,0 +1,7 @@
+{
+  "file": "FORWARD_USTech.parquet",
+  "sha256": "459f9b65417e42b0bdc408b6653d945a7a3d5424eeeb1354f8eec759f3794c34",
+  "last_maturity_ms": 1640033220000,
+  "max_future_label_clock": 45,
+  "input_code": "08662786619c668e68b8fbd0638f7b70815662c51df7de2f1a38a3edfe20df8a"
+}

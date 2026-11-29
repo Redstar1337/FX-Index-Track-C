@@ -1,0 +1,16 @@
+{
+  "frozen_utc": "2026-11-29T14:35:26.437349+00:00",
+  "first_round_verified": true,
+  "first_round_answer_sha256": "ef63aa7deaf9b0443f5e5602c4d38217d54091cd519c71c5161a14820e77c3fd",
+  "verified_gptpro_supplement": false,
+  "status": "awaiting_response",
+  "capture_phase": "WAITING_FOR_ASSISTANT_CONTENT",
+  "conversation": "https://chatgpt.com/c/6b0c26c0-a944-83ed-85df-bc194d12a8e6",
+  "supplement_zip": "d3fb42aec3dba42ab9d364eb5fe038634876c82708fc3d56f4375a0b47968f40",
+  "two_ready_attachments": true,
+  "proved_route": "[bridge] proved selected immediately before send: gpt-6-astra -> 6 Pro / GPT-6 / Pro",
+  "send_attempted_utc": "2026-11-29T13:37:43.764Z",
+  "new_fingerprint": "244f7bf51d0651e76d621d8059a86c6481611bacb06af4452d94b88b54913315",
+  "capture_status_path": "optional_followup/STATUS.md",
+  "resubmissions": 0
+}

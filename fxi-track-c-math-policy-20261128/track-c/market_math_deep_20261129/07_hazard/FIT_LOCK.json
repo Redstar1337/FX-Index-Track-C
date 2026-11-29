@@ -1,0 +1,17 @@
+{
+  "files": {
+    "REGISTRATION.json": "21815a10d5ea383ef0120d57463aafa1c5d849b40f86e9f402d8390eb2e2b2e7",
+    "TRAINING.json": "52aa99ef456c3ea29a5913e02169c839012bdeb8794280dbc83e10abf9e46f2c",
+    "GATE_CALLS_USTech.parquet": "37d5006910bcd82a8f13760c72997ee509ade35500187c3c87681e91f23c9b5d",
+    "GATE_LABELS_USTech.parquet": "87d046f6e207bc3a0a1bda5bcb07aeed1337012aa810d119baa6e8b28fc7c5c2",
+    "GATE_BOOK_USTech.parquet": "94b6bf14b1d55f895c76821c169d48ed8d41cfd706e5c779b4421f406030b76f",
+    "MODELS_USTech.joblib": "99091bed9d808cddf1ea0c3c3fbf387713d24a239c6cb77db9def4d5b30404ef",
+    "GATE_CALLS_EURUSD.parquet": "d3327f901e333af093825e96f021f56cebf7c1c15da7b09f399eca9b46cbb90a",
+    "GATE_LABELS_EURUSD.parquet": "538fe00758a891c959b08793be43fc0630e2c54d1095b51e36deeeb9a1e9153d",
+    "GATE_BOOK_EURUSD.parquet": "09cc5ea15382905b1a987abecf0b849a61a0cb9045f111152af3fb33769e3395",
+    "MODELS_EURUSD.joblib": "8e713b710e9c6f83dc3ef5138ab7e559202c91d182b11c7fdfe08b32d24ba2b2"
+  },
+  "earlier_cutoffs_sealed": true,
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T10:50:37.553167+00:00"
+}

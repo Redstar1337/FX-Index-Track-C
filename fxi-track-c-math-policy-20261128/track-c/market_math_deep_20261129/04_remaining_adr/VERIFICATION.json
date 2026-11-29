@@ -1,0 +1,21 @@
+{
+  "files": {
+    "RAW_TRACES.csv": "6a3bb27bff3c233f6e8fd9a8d96cf6f60607c9002d44f41dc98dd33b9b24fc48",
+    "verify_remaining.py": "5971e9e33637cdb237fa51c9d1f0cc3188ab6e7dd67a873d04bb65c43d4758cf",
+    "SCORES.json": "d57cc8b08aa1709efe2b98e1e85c86451af4ff0c65c019fd49461ba29d791502"
+  },
+  "constructed_paths": [
+    "flat",
+    "same_minute_cross_and_stop",
+    "latency_cancel",
+    "deadline_opening_cross",
+    "missing_deadline_opening",
+    "clean_gradual_close",
+    "gap_after_adverse_budget"
+  ],
+  "raw_paths": 132,
+  "primary_intervals_rederived": 72,
+  "source_prefix_rulers_and_project_exact_clock": true,
+  "reserve_start": "2022-01-01",
+  "utc": "2026-11-29T10:55:09.050298+00:00"
+}

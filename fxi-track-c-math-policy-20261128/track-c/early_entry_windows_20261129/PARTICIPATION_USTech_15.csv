@@ -1,0 +1,4 @@
+market,frame,phase,clocks,scorable,full_intents,both_qualified,risk_sides,outside_1_99,outside_min_max
+USTech,15,train,24400,16484,134,0,32968,0.0717665615141956,9.09973307449648e-05
+USTech,15,gate,5950,5597,10,1,11194,0.0686975165267107,0
+USTech,15,forward,24375,23143,296,3,46286,0.127554768180443,0.0180616169035994

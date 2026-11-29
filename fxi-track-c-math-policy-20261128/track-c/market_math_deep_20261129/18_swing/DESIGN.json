@@ -1,0 +1,13 @@
+{
+  "files": {
+    "PROTOCOL.md": "ef6c5e63e7c5fc0892eafbeabdfd64a93c68e23a7afb3e021070dea8e4232e2e",
+    "SOURCE_BINDINGS.json": "949d3cff6a652225f9e7af7a35666b4bb8c158235924dba6db367e5d89b9d041",
+    "swing.py": "8f92ad3e63db349b1ff54141636edaf3eec8930e2fdaf728cff4aecca4055213",
+    "swing_sources.py": "8ba1ef9ef5e7699b9f37f9195f27fd4c96d5d7a5710e2177f6884d66ad1904bf",
+    "swing_models.py": "078071556ddbfb21da4f4467d97a8faea6731f27f5dae07a51498cf62ffd460b",
+    "swing_carry.py": "0536abc436b87a7fc3d1d4bda24c3372faba81b6546d517d4705d92c1024dbc0",
+    "swing_score.py": "f4f94ee14be633648321496c4ed8364cc50ca6c184c6f36b0b1c3782603767f7"
+  },
+  "forward_target_joins": 0,
+  "utc": "2026-11-29T11:15:17.213362+00:00"
+}

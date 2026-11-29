@@ -1,0 +1,68 @@
+{
+  "batch": 2,
+  "ids": [
+    3,
+    5,
+    6,
+    8,
+    18
+  ],
+  "files": {
+    "BRIEF.md": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+    "REVIEW_STANDARD.md": "c640a9dacfeeb9f84555bdfbde23c0b141acdd7b72c042a67b51d0b3495da98b",
+    "reviews/BATCH_2.md": "46bf3861f09603db87ec7ce70465ae6fa02e0f8d5cefe7982f3da185feddf9b0",
+    "reviews/03_AUDIT.json": "2469b9a1a194055cded6bd1264687e42ab157a735d368cb3f6c0b00046eca519",
+    "03_range/DELIVERY.json": "658c72ee69af5b8627f35bef903e0e041f5a424a69071483676c132efae7e19d",
+    "03_range/REPORT.md": "afdd9ca4de725a9c6c7e54a2b30e7899a980f76547e07f827157a8333b234d60",
+    "reviews/03_RECOUNT.json": "d9fef30b1101f1044f144d8e4ba7060a815c99181ca88d6d9e53b650994d4a18",
+    "reviews/05_AUDIT.json": "13f825159d7887701e319043a096a9b53cd4fee70c536ad48e09c37a580e7dd9",
+    "05_weekly/DELIVERY.json": "bee41d761cec6c99ecd8e101ba60d2f48c71439fb409ff33568ef14cff044ec7",
+    "05_weekly/REPORT.md": "c3e3c647b4caeffff153c3bc4eae4e9e747f722fc33f93fd59cd204c077e0d89",
+    "reviews/05_RECOUNT.json": "bfc0b348f6a6a6c450a79a422abd206139b736608aab7243edf3496155dc8ebb",
+    "reviews/06_AUDIT.json": "1baafaddedb982955272ab1be726085b6cddecec121a8409d883fd48b522cb8d",
+    "06_physical_probability/DELIVERY.json": "9df4bb2a44ae0b9184dfcc4aa8b006df2063fd3cbdf9da53377685d81ac527b9",
+    "06_physical_probability/REPORT.md": "4f9d019806377bccd6cf47f572bdc45dcc0ecad864c28f65f620733d6b143989",
+    "reviews/06_RECOUNT.json": "535b100615d4917e11514eae1f0ed211d97d642ad5ce28aa67ccb3205a558a02",
+    "reviews/08_AUDIT.json": "408a0b16a456d406d286e96c747604566099798f4c6484e18e77db782d3af5bf",
+    "08_events/DELIVERY.json": "4ac0a1d7edc09d311b82a446f33267b822fac758cc2f8efd89ff5da8b4b444d6",
+    "08_events/REPORT.md": "f33cf77e10326b922595aa73a311c78e236ef280569d1384618ae25e95b000d5",
+    "reviews/08_RECOUNT.json": "ad80e810ada5be1f6bf3bda9ed9aeb73efb102622f99d85a8ac6b6d03de521ea",
+    "reviews/18_AUDIT.json": "f3b4cd5a5e50ed248b23bb843146bc09050cae8ba43c215f8acdb9ff4fa1a46e",
+    "18_swing/DELIVERY.json": "ce60b68625eb223188f46e2f75fcc0b0e95d9fa5c3dba845e88fdfb58580989a",
+    "18_swing/REPORT.md": "cd70ff6973bba5fb2e7656d9e0a132922f5adf8182329c4963456ad71e05466d",
+    "reviews/18_RECOUNT.json": "f93b51cb59a3b883b90f5f066acf34684c8c6fd635f6b731ed4285e7f014a1cf"
+  },
+  "experiments": {
+    "3": {
+      "directory": "03_range",
+      "delivery": "658c72ee69af5b8627f35bef903e0e041f5a424a69071483676c132efae7e19d",
+      "verified_hashes": 178,
+      "distinct_dated_tables": 38
+    },
+    "5": {
+      "directory": "05_weekly",
+      "delivery": "bee41d761cec6c99ecd8e101ba60d2f48c71439fb409ff33568ef14cff044ec7",
+      "verified_hashes": 27,
+      "distinct_dated_tables": 3
+    },
+    "6": {
+      "directory": "06_physical_probability",
+      "delivery": "9df4bb2a44ae0b9184dfcc4aa8b006df2063fd3cbdf9da53377685d81ac527b9",
+      "verified_hashes": 60,
+      "distinct_dated_tables": 20
+    },
+    "8": {
+      "directory": "08_events",
+      "delivery": "4ac0a1d7edc09d311b82a446f33267b822fac758cc2f8efd89ff5da8b4b444d6",
+      "verified_hashes": 22,
+      "distinct_dated_tables": 5
+    },
+    "18": {
+      "directory": "18_swing",
+      "delivery": "ce60b68625eb223188f46e2f75fcc0b0e95d9fa5c3dba845e88fdfb58580989a",
+      "verified_hashes": 34,
+      "distinct_dated_tables": 7
+    }
+  },
+  "closed_utc": "2026-11-29T11:24:14.942316+00:00"
+}

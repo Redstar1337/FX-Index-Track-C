@@ -1,0 +1,16 @@
+{
+  "files": {
+    "MODEL_EURUSD_5.joblib": "fec7d66b590984b0ad3f041b9e77cfc030cff009c41a5bfde0f4459845481360",
+    "CALLS_EURUSD_5.parquet": "afe344af537990fc2e273e110070db35751031b53d25d6ad43730c79e583ca3e",
+    "ACTIONS_EURUSD_5.parquet": "3d2bf3660c63048e15961a6f24e37ac025add522ea4029ce455b018c658e7311",
+    "REACH_EURUSD_5.csv": "543b8d7e2e34e9915b7719ba06d63bfaa4beadccde6b611a291ff10742b48c61",
+    "TRAIN_EURUSD_5.csv": "35d921f66733205ec9095974f99959e1d9a8a67293403ec1b12b7e93fdce3449",
+    "VISITS_EURUSD_5.parquet": "5ee47383e8a5c4720e8cacc1983d2f5cb48b5a0a0dc6df7f62d0699e6efd9fbc"
+  },
+  "forward_labels_joined": 0,
+  "models": 36,
+  "first_visit_clocks": 16353,
+  "issued_out_of_sample": 40402,
+  "matched_learned_levels": 6,
+  "utc": "2026-11-29T11:34:56.726130+00:00"
+}

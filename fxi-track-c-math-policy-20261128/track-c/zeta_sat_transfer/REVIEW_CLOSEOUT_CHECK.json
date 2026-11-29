@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "registered_tiers_reconstructed": 160,
+  "short_flat_candidate_cell_tests": 32,
+  "transferred_policy_arm_cells": 152,
+  "source_long_orders": 0,
+  "local_control_long_orders": 1630,
+  "best_observed_source_long_margin_bps": -0.833837327230108,
+  "strong_benchmark_rows": 16,
+  "distinct_strong_benchmark_results": 15,
+  "strong_benchmark_rows_without_positive_worst_case_gain": 6,
+  "all_local_band_worst_case_gains_positive": true
+}

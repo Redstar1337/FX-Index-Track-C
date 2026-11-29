@@ -1,0 +1,16 @@
+{
+  "primary_claims": 4,
+  "primary_tiers": {
+    "nominal": 3,
+    "did_not_replicate": 1
+  },
+  "all_schedule_versions": 16,
+  "all_tiers": {
+    "did_not_replicate": 13,
+    "nominal": 3
+  },
+  "matched_contrasts": 72,
+  "shared_four_week_blocks": 52,
+  "draws": 8192,
+  "critical": 3.159520850261186
+}

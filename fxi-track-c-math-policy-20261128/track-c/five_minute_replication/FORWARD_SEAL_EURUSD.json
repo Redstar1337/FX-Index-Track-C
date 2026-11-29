@@ -1,0 +1,21 @@
+{
+  "files": {
+    "FORWARD_EURUSD_separate.parquet": "fe648558eabd2ce062c3331ad4541eb21c19bc297615b4f258d8dc47b379a870",
+    "FORWARD_EURUSD_nearby.parquet": "b8fe9bad2d1c36b2f76da1eb00e767b3aafa4928075e15e722529ae27d4ed380"
+  },
+  "market": "EURUSD",
+  "data_code": "52ccfbce7809d079e8e39749045666821ce517714db568423962e352e2ed334b",
+  "rosters": {
+    "separate": {
+      "eligible": 4144,
+      "joint_2018_21": 3983
+    },
+    "nearby": {
+      "eligible": 4144,
+      "joint_2018_21": 3957
+    }
+  },
+  "latest_decoded_normalized_minute": "2021-12-23T10:28:00+00:00",
+  "archive": "705895bf87e9778a5bbc9690c2cd13d8febe7fb337b6f5658e4be1a1373ef7b0",
+  "utc": "2026-11-28T19:41:26.665774+00:00"
+}

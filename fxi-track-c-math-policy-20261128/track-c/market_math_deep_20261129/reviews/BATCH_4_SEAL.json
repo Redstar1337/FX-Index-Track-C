@@ -1,0 +1,68 @@
+{
+  "batch": 4,
+  "ids": [
+    14,
+    15,
+    17,
+    19,
+    20
+  ],
+  "files": {
+    "BRIEF.md": "f95d82364080879ce0accb9ca25886daae6f605e47c4e75ea99be436e3c3eafd",
+    "REVIEW_STANDARD.md": "c640a9dacfeeb9f84555bdfbde23c0b141acdd7b72c042a67b51d0b3495da98b",
+    "reviews/BATCH_4.md": "ba94d2d0a825cd0e036b1ec5f212ca8c3b2fb20cb32eb0d0e67e01d724372724",
+    "reviews/14_AUDIT.json": "cb8ba16c57289dc4bb9a699d3e6f8dae7734a8c64182141f008d498fa1aecfac",
+    "14_zeta/DELIVERY.json": "9fb171720c225f94b2b3ac04fb4d55cdf0d10d2151222e50002965f1167a84b9",
+    "14_zeta/REPORT.md": "bbea6807ed7b39e4b7a18b1c93e0d11187a7075f0812ee5a4cce45ff689c7979",
+    "reviews/14_RECOUNT.json": "c2adee8c99acc96aedc411c7bfaab1eb012544e17f19c676f512f3cff5a32740",
+    "reviews/15_AUDIT.json": "0faf53afa5833fff625a9d539194a509c27cbb0bb574b0f0b3c301b1fc70124a",
+    "15_sat/DELIVERY.json": "2b2fb3b3170806a3b3a2139d54d4bc34aebce929699a6b646d607873c2a10378",
+    "15_sat/REPORT.md": "10fe49aba0c1e1bcf32db02f6eb2cea5efa00d5f8bd07198270ecbbb8fbfd9db",
+    "reviews/15_RECOUNT.json": "b9ad22bb16b6787f7f7e3701ff52ba3396263409169709b979610b07e9d2ee2f",
+    "reviews/17_AUDIT.json": "89b4b7870a2d0e0f9d8833ef5241fd3d2db6990928155463a5d478649d649ce5",
+    "17_combinations/DELIVERY.json": "0c2e4cad1dc1324b9aa813dd453e8500b927f799ad27d090c72d2a6d9cc231e6",
+    "17_combinations/REPORT.md": "a47faabce564c831a260ce01ba280c87d9fca06e0fd19b2460a43b3286e6c28c",
+    "reviews/17_RECOUNT.json": "4f987a72dc5b04571f45a27b0cda8379c8f587bf9ae122c2418c0a86b741ae08",
+    "reviews/19_AUDIT.json": "43e1254b716f95d674a54a81968fd39dd2e4cdc9b7151d61e9fc0344e17860df",
+    "19_routing/DELIVERY.json": "400a9d4498ebd0f44b5120806a135abb9c46e12db8d7d5b10f5ba3eb70c81edb",
+    "19_routing/REPORT.md": "c76b838fac4b810a1ab9f73286b815dc032517ce14da59ac07a3e1937cfcc8d8",
+    "reviews/19_RECOUNT.json": "1bf65a4209d80ffdca7d4b4e22c73bda95a8b70c6ead263e73c3f7a10e798c92",
+    "reviews/20_AUDIT.json": "ab24bc684d805109e07108463ddecdcbb2d21ab3a2792ea7afbddec684aae2e8",
+    "20_repeat_visit/DELIVERY.json": "5d317423fdbaa1210efba84e63f8a325326de17e33b0e90c31b0df1e9098bd43",
+    "20_repeat_visit/REPORT.md": "33d321cd504798f8591826da74922f01167486e5f7810dcf77a8de08eb428194",
+    "reviews/20_RECOUNT.json": "2dc09cf40b2a7c8cdba66a9145d65ac94b5be81324ba311af37bc1f34fb79f15"
+  },
+  "experiments": {
+    "14": {
+      "directory": "14_zeta",
+      "delivery": "9fb171720c225f94b2b3ac04fb4d55cdf0d10d2151222e50002965f1167a84b9",
+      "verified_hashes": 153,
+      "distinct_dated_tables": 32
+    },
+    "15": {
+      "directory": "15_sat",
+      "delivery": "2b2fb3b3170806a3b3a2139d54d4bc34aebce929699a6b646d607873c2a10378",
+      "verified_hashes": 39,
+      "distinct_dated_tables": 10
+    },
+    "17": {
+      "directory": "17_combinations",
+      "delivery": "0c2e4cad1dc1324b9aa813dd453e8500b927f799ad27d090c72d2a6d9cc231e6",
+      "verified_hashes": 24,
+      "distinct_dated_tables": 24
+    },
+    "19": {
+      "directory": "19_routing",
+      "delivery": "400a9d4498ebd0f44b5120806a135abb9c46e12db8d7d5b10f5ba3eb70c81edb",
+      "verified_hashes": 32,
+      "distinct_dated_tables": 5
+    },
+    "20": {
+      "directory": "20_repeat_visit",
+      "delivery": "5d317423fdbaa1210efba84e63f8a325326de17e33b0e90c31b0df1e9098bd43",
+      "verified_hashes": 78,
+      "distinct_dated_tables": 18
+    }
+  },
+  "closed_utc": "2026-11-29T12:11:11.832613+00:00"
+}

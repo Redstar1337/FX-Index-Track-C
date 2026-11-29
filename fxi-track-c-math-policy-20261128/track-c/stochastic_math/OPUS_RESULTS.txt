@@ -1,0 +1,21 @@
+## Verdict
+
+Inference machinery is sound. The **interpretation of the single lead is not yet defensible** — one unused diagnostic overturns it.
+
+### Changes the conclusion
+
+**1. The lead is ~82% a broken control, not a GBM result.** `FORECAST_SCORES.csv`, USA500 5m, n=3009: gbm0 0.51893, **shuffled 0.52081**, local 0.52910. The protocol's own signal-destruction arm (`estimate.py:178-182`, local features fit to slot-permuted outcomes) beats the real local arm by **0.00829 of the 0.01017 gain**. Residual gbm0-vs-shuffled is 0.00188 — identical to the cross-cell mean (0.00183) of the other seven cells. USA500 5m is *unexceptional* once the local pathology is removed; it is the only cell where shuffled beats local. Headline must read: the USA500 5m local location head is worse than noise. Not a GBM finding.
+
+**2. Likely mechanism, unpublished.** USA500 has 315/948 supported rehearsal rows vs 904–997 elsewhere (`PREFLIGHT.json`). `core_rows`/`cal_rows` exist only inside the joblib — never surfaced. The lead rests on a control whose training n is undisclosed, guarded only by `assert core.sum() > 500`.
+
+**3. Index "unchanged" class is unmodelled.** `estimate.py:83` uses `1/(2*1000*m0)`; USA500 5m observed_tie 0.0189 vs predicted 0.00010 (190×). FX is correct (0.0068 vs 0.0070). Worst mismatch is in the lead cell on the *primary* metric. Effect on the paired gain is ≤~0.0005, so it doesn't cause the lead — but it inflates index Brier levels and must be disclosed.
+
+**4. "No after-cost lead" overstates.** 23/128 claims (all economic) were *unevaluable*, not negative: no arm trades at all in USA500 rehearsal, so pre_ok fails cell-wide. Say unevaluable.
+
+**5. Metric-specific.** gbm0 loses to local on pinball in **all 8** cells; coverage 0.807 vs 0.770 confirms a calibration/width story, not direction.
+
+### Clean
+Embargo (`days[-10]`), threshold causality (`loc+1` from bars ≤ loc), censored-age exclusion (`age>=0`), exact martingale drift, scale-then-correct order, Brier/pinball missing bounds, shared Rademacher signs, decade-invariance assert. Wigner over-forecasts and loses to all three controls everywhere.
+
+### Cheap fix
+2017 rehearsal Brier is never scored (`scoring.py:130` uses `pre` for economics only). It would settle fluke vs. persistent pathology.

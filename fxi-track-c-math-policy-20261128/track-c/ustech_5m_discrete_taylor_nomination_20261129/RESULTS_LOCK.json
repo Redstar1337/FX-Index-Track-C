@@ -1,0 +1,22 @@
+{
+  "utc": "2026-11-29T17:23:47.229505+00:00",
+  "files": {
+    "SCORER_LOCK.json": "e43c24a4d9fb59c473928205e3eb8b81ea9d6f7bc427792c05f9aaf6d9ddc03e",
+    "FORECAST_LOCK.json": "4cd3410e52291e8f94ab1888bdccbcc611c1e4ad4df7cadf443d7274c62806ba",
+    "FORWARD_LABEL_LOCK.json": "79be7468a439c138dd22f5cc76dd0e8f7ab3e285d04c58ab39a37b777c7a194d",
+    "PROBABILITY_LEVELS.csv": "1d5b5cba52762096d95a8763f027dff4d185851809946f42cf9814a8899ee69c",
+    "RELIABILITY.csv": "15a727f6d27ddf7307ca40e59b3b70aad6ff594c2f6a9764abc24cc9bea24e8c",
+    "PAIRED_INTERVALS.csv": "4ce0d8f168798ef52e3aa33fbe506db36128f41008c74d2b0d7c78e5c9d901a2",
+    "CASH_LEVELS.csv": "2f7ba6a746cdcb627bc6357a2e5982c31d4b1293f9b0be63b113d877bd69fb63",
+    "CASH_INTERVALS.csv": "f30e2695f262a11387f423e5028356fb7c0fbca18253f145f9944a029eb6812a",
+    "DAILY_PROBABILITY_GAINS.parquet": "1a0e56d3156b35f475743b1a13b17d13f9d0f846d30bb82b950bcfb6f75cec5c",
+    "SESSION_BOOKS.parquet": "754251a93f0b8b9ce70b9e8d0630c162bf019904668aced428f727a8343a94e6",
+    "ORDERS.parquet": "209f1ff2cb722bece379b9d26c94331bb75952e2012e3511c621ee3a44fee598"
+  },
+  "nomination_increment_over_all_controls": false,
+  "scheduled": 69225,
+  "issued": 64878,
+  "graded": 63978,
+  "cash_model_sides": "fixed HMA20 slope sign",
+  "reserve_sealed_from": "2022-01-01"
+}

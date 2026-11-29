@@ -1,0 +1,7 @@
+{
+  "file": "PRIOR_V2_USA500.parquet",
+  "sha256": "13e259f63d8091a442893e477cec40602fc42a531107e8ef49e98c5718029cd3",
+  "last_maturity_ms": 1514580420000,
+  "max_future_label_clock": 45,
+  "input_code": "08662786619c668e68b8fbd0638f7b70815662c51df7de2f1a38a3edfe20df8a"
+}

@@ -1,0 +1,18 @@
+{
+  "files": {
+    "FORECAST_LOCK.json": "9ddfa65be7c00998454a715715373e13c15ea162a333124044f72149cbe6c697",
+    "FORWARD_PATHS.parquet": "f751c2f1bac8b07b84acfbd6319c3622dc79bfcc82d07012a94e07ef086a4171",
+    "SCORES.csv": "4c9c955679132ae6b8ea9e27ed1e16d6e85170e4ddf36b78139ab185f4984609",
+    "COVERAGE.csv": "0a5b1d74f7aa6bf1b3f7a2a5e5674b35ae77a1b9c444cfbd6a1b6948a0714e2c",
+    "PAIR_LOSSES.parquet": "49c1900e9165a47a110cf8fc363f6800d7de0ff22d01c49fa4e92e3119a61eec",
+    "COMPARISONS.csv": "5cc9bb6c78a19e55c3f4b94e1479c26c44e2c5d1ec05a8aa09e03c3e58222d66",
+    "PRIOR_POWER.csv": "b4dd073575a746552ee8e5b80f99c534708990348d161797a48c1c8105a2da69",
+    "OBSERVED_RESPONSE.csv": "3060052d45b758ffa130549e7e51b83d7fc1d8540b79e24340eb9ac56207c668",
+    "DATED_ASSESSMENT.parquet": "4f8104521615bdc89773db6cef795a7a4128253e772d003342631b7e563ff2ac"
+  },
+  "inference": "year-stratified shared event-week bootstrap",
+  "samples": 10000,
+  "primary_family": 16,
+  "reserved_from": "2022-01-01",
+  "utc": "2026-11-29T11:18:11.558952+00:00"
+}

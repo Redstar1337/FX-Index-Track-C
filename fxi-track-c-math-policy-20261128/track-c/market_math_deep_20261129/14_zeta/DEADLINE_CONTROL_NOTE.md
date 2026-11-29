@@ -1,0 +1,3 @@
+# Same-forecast deadline specificity
+
+The primary full-timing analysis committed all placebo distributions before the outcome join. Two local deadline gains warrant examining the corresponding placebo probabilities at those deadlines. Evaluate all 49 already issued controls and both fixed neighbors at all three deadlines, for every supported local family and clock. Compute the same matched log-loss inference by calendar blocks and the finite-library ranks. For each frozen transfer compare the nominated pair with its already issued earlier-selected source pair. This is an additional readout on the same reused labels. All distributions, parameters and choices remain bound by the earlier forecast lock.

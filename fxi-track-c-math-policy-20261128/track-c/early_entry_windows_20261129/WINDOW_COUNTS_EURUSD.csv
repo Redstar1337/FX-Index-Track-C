@@ -1,0 +1,7 @@
+market,frame,tag,eligible_sessions,certified_sided_clocks,certain_days,matched_clocks,certified_clocks_outside_segment,confirmed_segments,matched_unique_segments,possible_not_certified
+EURUSD,5,20,1037,7819,878,7585,234,9426,3386,19464
+EURUSD,5,25,1037,5105,782,4920,185,6327,2159,20259
+EURUSD,5,30,1037,3408,638,3217,191,4325,1390,20857
+EURUSD,15,20,1037,3139,818,3008,131,9426,2289,8630
+EURUSD,15,25,1037,2095,689,1995,100,6327,1475,9078
+EURUSD,15,30,1037,1394,543,1297,97,4325,925,9441

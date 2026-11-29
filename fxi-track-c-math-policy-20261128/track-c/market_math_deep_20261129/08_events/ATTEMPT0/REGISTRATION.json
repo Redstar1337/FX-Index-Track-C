@@ -1,0 +1,21 @@
+{
+  "files": {
+    "PROTOCOL.md": "c4e3c2517f5637c3896a5814ef9437d877b152820a364af54ac550323d2b48d0",
+    "build_events.py": "49e05cb326ef1bb8799063e6a4a0c5aa205be7c235a42e04813ddadfdc224d99",
+    "model_events.py": "47c83f89049cd0abf0946be3621264246806a5c07f42d77704bac3c98430ce34",
+    "score_events.py": "1a9c240870d4c5944a249a67735c4249401d613fcd9e2885af2fb3df1829571a"
+  },
+  "dated_calendar_sha256": "4e95a84b6bbb8241e884c6cd18d477b14eac89ed68d66341428115295324445d",
+  "previous_wave_sha256": "586697af947a1cd925d80f30202070e2f5464f9abe4389865101331171b6f098",
+  "momentum_reader_sha256": "9e3f9b3fd0801c53e1263782b220602e5cae6569e0c9805b8ba7e0ad084f6a6a",
+  "calendar_roles": {
+    "ordinary_candidate": 3211,
+    "scheduled": 70,
+    "outside_regular_calendar_statement_audit": 4,
+    "announced_clock_unknown": 1,
+    "cancelled_known": 1
+  },
+  "physical_pairs": 70,
+  "forward_values_joined": 0,
+  "utc": "2026-11-29T11:15:02.743826+00:00"
+}

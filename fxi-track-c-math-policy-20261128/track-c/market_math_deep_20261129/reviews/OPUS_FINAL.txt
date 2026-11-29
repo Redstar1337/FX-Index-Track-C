@@ -1,0 +1,31 @@
+## What I inspected directly
+
+BRIEF.md, REVIEW_STANDARD.md, ASSIGNMENTS.json; reviews/BATCH_1–4.md (BATCH_4.md, 14_AUDIT/RECOUNT and MATH_NUMERIC.json appeared mid-review — the directory was still being written at 16:07); REPORT.md for 06, 08, 14, 15, 17, 19, 20; and as exact reads: `06_physical_probability/experiment.py:180-260` and `PROTOCOL.md:22`, `17_combinations/FIRST_STAGE_CUTOFFS.csv` + `SOLVER_SENSITIVITY.csv/json` + `audit_optimizer.py`, `19_routing/route_score.py:45-100`, `14_zeta/DEADLINE_RANKS.csv`, `08_events/SCORES.csv` (filtered) + `CALENDAR_MATCHES.csv` + `REGISTRATION.json` + `THRESHOLDS.csv`, `20_repeat_visit/FIT_USA500.csv`. No edits, fits or reserve access.
+
+## Most credible findings
+
+**#17's out-of-fold chronology is verifiably genuine.** `FIRST_STAGE_CUTOFFS.csv` reconciles exactly: issue_rows 15,333+15,946+15,457 = **46,736** and 11,848+12,072+11,698 = **35,618**, matching the report's OOF key counts. Every fold has `max_fit_maturity < exclusive_training_cutoff < first_issued_t` with `train_unique_market_t=True`, and the held roster is literally `EURUSD,GBPUSD,USTech` / frame `5`, confirming USA500 and 15m were withheld. The solver audit is self-penalizing and leak-clean (`audit_optimizer.py:88`: `development_features_read=0`, `rehearsal_outcomes_read=0`).
+
+**#14's negative result is the batch's cleanest.** `DEADLINE_RANKS.csv` row `USA500,15,physical,boost,60`: zeta 0.404738 vs ordinary 0.405040 (gain +0.000302, rank 30/50), best placebo 0.403346 — the best matched control beats the nominee by 0.001392, **4.6× the nominee's own gain**. The EURUSD `15,physical,linear,30` row reproduces +0.000051 at rank 6. Custody arithmetic is fully self-consistent (239,889 − 182,458 = 57,431; 181,170 + 1,288 = 182,458).
+
+**#19's all-opportunities accounting is exactly auditable.** `route_score.py:78-84` divides the bounded-pair sum by all *n* originals and adds ±50 bp per unbounded pair: −0.07876 − 250/6138 = **−0.11949**, matching the reported −0.1195.
+
+## Substantiated shortcomings
+
+**#08 prevalence.** `SCORES.csv` (calendar roster, USTech, pre_05, forward) decomposes the headline +0.17230 into **+0.29897 on 31 event dates and +0.04563 on 31 ordinary dates** (mean = +0.172299). At real prevalence (~8/252 sessions) the calendar-average gain is ≈+0.054, only ~+0.0095 of it from event days — and the ordinary-date component is largely the comparator's induced miscalibration (`calibration_gap` +0.1090 for price vs −0.0432 for calendar), an artifact of 1:1 training prevalence. The deployable gain is roughly an order of magnitude below the headline. BATCH_2.md notes base rates differ but never quantifies this.
+
+**#08 label drift inflates separation.** Thresholds are fixed 2013–16 80th percentiles (`THRESHOLDS.csv` EURUSD pre_05 = 4.5715 bp, 936 fit rows) applied to 2018–21. EURUSD's calendar-matched ordinary prevalence is **1/31 = 3.2%** against a 20% design target; USTech's is 29%. Part of the measured discrimination is regime drift, not calendar information.
+
+**#08 undocumented exclusion.** `CALENDAR_MATCHES.csv` has 7 forward rows for 2020 vs 8 elsewhere — the March 2020 scheduled meeting is absent. It is registered only as `REGISTRATION.json` keys `cancelled_known:1` / `announced_clock_unknown:1`, never in prose, while REPORT.md asserts "Thirty-one physical forward events drive every feed and clock comparison." Pre-registered, so not a leak, but it removes the forward window's most volatile month.
+
+**#06 confounds information with initialization.** `experiment.py:223-231` is a correct matched design (same `cols`, `label`, `weight`, `ROUNDS`; anchor from the frozen `bundle["clock"]`/`["regime"]`). But both arms are fixed at depth 3 / 40 rounds / eta .08 — total margin shrinkage ≈3.2 — and GEOM already contains `above, below, offset, t, left, deadline`. A calibrated `base_margin` is then a near-optimal *initialization*, so +0.00350/+0.00287/+0.00273 at tight H60 establishes better initialization at that budget, not information unavailable from the same inputs. `PROTOCOL.md:22` pre-declares exactly this rule; no round-budget/capacity arm exists anywhere in the packet. This is the one methodological gap I'd call material.
+
+**#17 audit gap.** The only full-vs-additive row whose interval excludes zero (Held USTech 15m, −0.000417 [−0.000719, −0.000116]) is absent from `17_RECOUNT.json`, and is ~8× smaller than the 0.004970 solver-continuation probability shift the same packet documents.
+
+No leak is substantiated anywhere. `20_repeat_visit/MODELS_USA500.joblib` (13 bytes) loads as `{}`, consistent with `FIT_USA500.csv` `fit=False`, `train_rows=5` — correctly recorded absence, not a defect.
+
+## Economics
+
+Nothing qualified, and the reports say so. #17: all 13 views non-positive (USTech 5m additive −2.007, full −3.744 bp/session; FX full books lose to cash in every fully trained cell). #19: cash is the best fixed route; the −0.0788 bp/watch is diluted across 5,545 cash choices of 6,138 (≈−0.82 bp per *acted* watch), and post-over-cross +0.18034 collapses to [−2.052, +2.494] under ±50 bp on 273 unbounded differences and to −0.2318 [−0.3484, −0.1152] with the no-fill branch. #20: −33.82 / −254.57 / −6.12 bp vs cash, matched-price intervals covering zero. #15: −1.060 to −1.850 bp/clock.
+
+**Against promotion.** The only replication candidate is #17's additive-over-best-single (+0.011511 [+0.006275, +0.016747]), but that is generic stacking, not the registered interaction hypothesis — which returned 0 of 6 cells. #06 needs a capacity control before its lead means what BATCH_2.md's "equal-input direct learning" implies; #08 needs a prevalence-weighted restatement and prose disclosure of the 2020 exclusion.

@@ -1,0 +1,251 @@
+{
+  "name": "Track C independent recommendations after the Taylor test",
+  "format": 1,
+  "research_git": "10e4cf1c032222a519db8f633043fbed235f8baf",
+  "source_deliveries": {
+    "taylor": "1523e43b8e0dbbf880d7c2f0d7a294372dede313113ccc25b45eabde510eabff",
+    "context/reward_risk": "ff2afd67f444ee6ae9961ac405e24bcd5ef6b568df31e0601b75305931127ac1",
+    "context/move_confirmation": "2f1e6bdf86e62f79933458a904f4637fa1c66a83802f41f68eab77b2a13d2236",
+    "context/grouping": "32a33ab44f5b4c010bb48b6681b1b12eeb5428f9efe1cb01a02baa1552cd8028",
+    "context/deep": "75435827524ff91227a0f34a7b68104787eb277c75c33a303ba1273674ade498",
+    "context/07_hazard": "45d3c13f1a5c320dc56a9d863fc8c1cec3305a216017bebbf87240a0551268f9",
+    "context/15_sat": "2b2fb3b3170806a3b3a2139d54d4bc34aebce929699a6b646d607873c2a10378",
+    "context/17_combinations": "0c2e4cad1dc1324b9aa813dd453e8500b927f799ad27d090c72d2a6d9cc231e6"
+  },
+  "members": [
+    {
+      "path": "README_GPTPRO_CONTEXT.md",
+      "source": "review",
+      "bytes": 1435,
+      "sha256": "95f66ef6cfe272e8748f2a1085dd08d47ac6c36fb7845dc9d2a995b6c9a59f56"
+    },
+    {
+      "path": "COMMON_BRIEF.md",
+      "source": "review",
+      "bytes": 2923,
+      "sha256": "8ad05cdb9f33f9ae3297a7ba7cd3238bda87a3dd4d3dcdd93de6d301615ff487"
+    },
+    {
+      "path": "taylor/REPORT.md",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/REPORT.md",
+      "bytes": 7826,
+      "sha256": "71546b5e98722f959ed5717853d56f313990bd21f8ab17b466643c6c58223a80"
+    },
+    {
+      "path": "taylor/PROTOCOL.md",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/PROTOCOL.md",
+      "bytes": 9589,
+      "sha256": "85f547dd8eddd15a6ad0e7840def1c755b4618919b93e9c5d679a14da20a772b"
+    },
+    {
+      "path": "taylor/CANDIDATES.csv",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/CANDIDATES.csv",
+      "bytes": 7159,
+      "sha256": "ba5dae03c2b4a1aa4583c0000c7b93e76d3d71633318e722c6a21177c31a9f74"
+    },
+    {
+      "path": "taylor/FOLD_CONTRASTS.csv",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/FOLD_CONTRASTS.csv",
+      "bytes": 4930,
+      "sha256": "c151e7f76ce759f245eea328999c69f0dcb8ae5d27700c6937a2549a899704f4"
+    },
+    {
+      "path": "taylor/OOF_CELLS.csv",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/OOF_CELLS.csv",
+      "bytes": 42487,
+      "sha256": "784365fbb3c207f8051d7890ccf60f3d66dc0467d8b71341e852cb65f5a5ef72"
+    },
+    {
+      "path": "taylor/SPARSE_COEFFICIENTS.csv",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/SPARSE_COEFFICIENTS.csv",
+      "bytes": 4104,
+      "sha256": "fb4a6b90ba274a9ddb8f6d5485346b138e42c2a9d0124243d48d5cce303ff022"
+    },
+    {
+      "path": "taylor/NOMINATIONS.json",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/NOMINATIONS.json",
+      "bytes": 1170,
+      "sha256": "f4b0bebcccffa28661c7990e46fd076d0895987657c0b8fccb4732a683c64a0d"
+    },
+    {
+      "path": "taylor/MODELS.json",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/MODELS.json",
+      "bytes": 4473,
+      "sha256": "04014583413e0f64b6d5f6881931889eaf03fa15fa8e6f34ac5f32664684f526"
+    },
+    {
+      "path": "taylor/PROBABILITY_LEVELS.csv",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/PROBABILITY_LEVELS.csv",
+      "bytes": 3155,
+      "sha256": "1d5b5cba52762096d95a8763f027dff4d185851809946f42cf9814a8899ee69c"
+    },
+    {
+      "path": "taylor/PAIRED_INTERVALS.csv",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/PAIRED_INTERVALS.csv",
+      "bytes": 4254,
+      "sha256": "4ce0d8f168798ef52e3aa33fbe506db36128f41008c74d2b0d7c78e5c9d901a2"
+    },
+    {
+      "path": "taylor/RELIABILITY.csv",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/RELIABILITY.csv",
+      "bytes": 23375,
+      "sha256": "15a727f6d27ddf7307ca40e59b3b70aad6ff594c2f6a9764abc24cc9bea24e8c"
+    },
+    {
+      "path": "taylor/FEATURE_SUPPORT.csv",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/FEATURE_SUPPORT.csv",
+      "bytes": 688,
+      "sha256": "85854f2f399a6ab67cf3404485b5662d103a34d4331dee2de4c106ed5dc7a4a1"
+    },
+    {
+      "path": "taylor/CASH_LEVELS.csv",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/CASH_LEVELS.csv",
+      "bytes": 5319,
+      "sha256": "2f7ba6a746cdcb627bc6357a2e5982c31d4b1293f9b0be63b113d877bd69fb63"
+    },
+    {
+      "path": "taylor/CASH_INTERVALS.csv",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/CASH_INTERVALS.csv",
+      "bytes": 830,
+      "sha256": "f30e2695f262a11387f423e5028356fb7c0fbca18253f145f9944a029eb6812a"
+    },
+    {
+      "path": "taylor/VERIFICATION.json",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/VERIFICATION.json",
+      "bytes": 3344,
+      "sha256": "08be9cda5f8da2821ef9ea176967e64457b7cbfe1fdc0af3cd96e89a6a4cd351"
+    },
+    {
+      "path": "taylor/CALIBRATION_READBACK.json",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/CALIBRATION_READBACK.json",
+      "bytes": 575,
+      "sha256": "98756118286ad7f99fd30d7e3248e4d8c16e8cc3be62d6c8bf87465762bf4e2c"
+    },
+    {
+      "path": "taylor/learn.py",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/learn.py",
+      "bytes": 11631,
+      "sha256": "fa34514c624c9c8861d70e8d4af1c5358749df6f4520e770dc7d9cd9b992821e"
+    },
+    {
+      "path": "taylor/source.py",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/source.py",
+      "bytes": 13010,
+      "sha256": "e698b3649d2b32c89cc8cbdf4e77716e7c9a065af7588b83f5b4010d3c43c0f4"
+    },
+    {
+      "path": "taylor/common.py",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/common.py",
+      "bytes": 1929,
+      "sha256": "d2a72bc575174efca938e520a773f6383d1153c4dd9ab5007b8cdeac7991ef4f"
+    },
+    {
+      "path": "taylor/labels.py",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/labels.py",
+      "bytes": 3550,
+      "sha256": "534373e58e3b9db86639119fa6eb81ae81deafff679980c79220f85e6defff48"
+    },
+    {
+      "path": "taylor/grade.py",
+      "source": "ustech_5m_discrete_taylor_nomination_20261129/grade.py",
+      "bytes": 9881,
+      "sha256": "548ae96cac37127bd019ac6faa98e919759e461918d7edfbd0280bd98606c169"
+    },
+    {
+      "path": "context/reward_risk/REPORT.md",
+      "source": "ustech_5m_reward_risk_search_20261129/REPORT.md",
+      "bytes": 7239,
+      "sha256": "8a1006a7abb281855e4e2f0a599ba46bc931af8e9d9fb761e8d0e93e114e5c63"
+    },
+    {
+      "path": "context/reward_risk/GEOMETRY_SEARCH_2019.csv",
+      "source": "ustech_5m_reward_risk_search_20261129/GEOMETRY_SEARCH_2019.csv",
+      "bytes": 15981,
+      "sha256": "78f4f1976e070ea787b9542d87ece6b19f6c0e04e94326dff99daa0b6216c440"
+    },
+    {
+      "path": "context/reward_risk/reach/SCORES.csv",
+      "source": "ustech_5m_reward_risk_search_20261129/reach/SCORES.csv",
+      "bytes": 1065,
+      "sha256": "e15028d27021b8b0669f2fb1259edc1f03e2167a92e07fbcf6dc47710caae6f0"
+    },
+    {
+      "path": "context/reward_risk/reach/INTERVALS.csv",
+      "source": "ustech_5m_reward_risk_search_20261129/reach/INTERVALS.csv",
+      "bytes": 2551,
+      "sha256": "13d18d05f8a20439637e9ce1b8787872f89ec37a255e820f8e5ee3af126dbe6f"
+    },
+    {
+      "path": "context/move_confirmation/REPORT.md",
+      "source": "ustech_5m_move_confirmation_2022_2023_run_20261129/REPORT.md",
+      "bytes": 6360,
+      "sha256": "1e637212ad8b322d219eb01818396c4194d2d0eaccdd14caa9bac70b09ea1f87"
+    },
+    {
+      "path": "context/move_confirmation/INTERVALS.csv",
+      "source": "ustech_5m_move_confirmation_2022_2023_run_20261129/INTERVALS.csv",
+      "bytes": 907,
+      "sha256": "23a43299d089020b10e7a27fbd91a8c5070aae0a9cb50db0ad073fc761edb2ca"
+    },
+    {
+      "path": "context/grouping/REPORT.md",
+      "source": "ustech_5m_grouped_alerts_20261129/REPORT.md",
+      "bytes": 6596,
+      "sha256": "300e95b7d75b368613d26021bec5d345df927be3e436a63a76e5ac88c6948286"
+    },
+    {
+      "path": "context/grouping/TIMING_LEVELS.csv",
+      "source": "ustech_5m_grouped_alerts_20261129/TIMING_LEVELS.csv",
+      "bytes": 868,
+      "sha256": "986c8049f8a5282272bb3bb04689a34c39dc31d659ec217f6d5427e9a3bb848a"
+    },
+    {
+      "path": "context/deep/RESULTS_20.csv",
+      "source": "market_math_deep_20261129/RESULTS_20.csv",
+      "bytes": 13533,
+      "sha256": "be3d0afbb8f31a1476b4d4cfee2e14b3fdbb51bdcb41d83c24cc72546f0b6202"
+    },
+    {
+      "path": "context/07_hazard/REPORT.md",
+      "source": "market_math_deep_20261129/07_hazard/REPORT.md",
+      "bytes": 6987,
+      "sha256": "a460fe3e8b376c01a255106eee4dfed3ddba3e431452a1056600f279be7e02c0"
+    },
+    {
+      "path": "context/07_hazard/PROTOCOL.md",
+      "source": "market_math_deep_20261129/07_hazard/PROTOCOL.md",
+      "bytes": 8588,
+      "sha256": "520ff0f2af7a012dda6e872e1ece41a2d7daed4f19409b84037ac8449c88aebb"
+    },
+    {
+      "path": "context/07_hazard/score.py",
+      "source": "market_math_deep_20261129/07_hazard/score.py",
+      "bytes": 19738,
+      "sha256": "addfda1795d6e517b62f018d18b87116bb687e3b9c5ff4bdb7937ef9c4580bd0"
+    },
+    {
+      "path": "context/15_sat/REPORT.md",
+      "source": "market_math_deep_20261129/15_sat/REPORT.md",
+      "bytes": 6153,
+      "sha256": "10fe49aba0c1e1bcf32db02f6eb2cea5efa00d5f8bd07198270ecbbb8fbfd9db"
+    },
+    {
+      "path": "context/15_sat/PROTOCOL.md",
+      "source": "market_math_deep_20261129/15_sat/PROTOCOL.md",
+      "bytes": 7381,
+      "sha256": "8274194461d91d106498c15f57d7dafb39142251099ebd3430e5846d98a47832"
+    },
+    {
+      "path": "context/17_combinations/REPORT.md",
+      "source": "market_math_deep_20261129/17_combinations/REPORT.md",
+      "bytes": 7489,
+      "sha256": "a47faabce564c831a260ce01ba280c87d9fca06e0fd19b2460a43b3286e6c28c"
+    },
+    {
+      "path": "context/17_combinations/PROTOCOL.md",
+      "source": "market_math_deep_20261129/17_combinations/PROTOCOL.md",
+      "bytes": 6326,
+      "sha256": "e9cca7b76b59a8114dc098682ba213f364d57c8c5c0ca611057e7adcbe9ecdc8"
+    }
+  ]
+}

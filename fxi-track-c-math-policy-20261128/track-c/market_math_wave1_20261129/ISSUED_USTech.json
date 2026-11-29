@@ -1,0 +1,10 @@
+{
+  "files": {
+    "TRAIN_USTech.json": "f2190af85451bca968991d2667191885e3920e88a55814a0fe360422734db933",
+    "MODELS_USTech.joblib": "3a60e6a9d3081c45dc832cac43cfdee339844149e1ae42c946b9e431a661d3c5",
+    "CALLS_USTech_5.parquet": "2bc20d576c528c637080b21f8622986d96d97f14587e1fb43b295cc4ea2211fd",
+    "CALLS_USTech_15.parquet": "1eb0dd0d38df18bce2a1d7d7fce6b8e20dac93dcbdb7eefadd2eb6da2068caf4"
+  },
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T09:38:07.077847+00:00"
+}

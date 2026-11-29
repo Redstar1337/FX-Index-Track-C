@@ -1,0 +1,7 @@
+market,frame,tag,eligible_sessions,certified_sided_clocks,certain_days,matched_clocks,certified_clocks_outside_segment,confirmed_segments,matched_unique_segments,possible_not_certified
+USTech,5,20,985,4641,629,4347,294,6048,2317,2261
+USTech,5,25,985,3292,562,3052,240,4222,1580,2471
+USTech,5,30,985,2405,485,2186,219,2994,1126,2683
+USTech,15,20,985,1705,573,1582,123,6048,1385,908
+USTech,15,25,985,1221,493,1103,118,4222,948,1037
+USTech,15,30,985,897,416,792,105,2994,683,1158

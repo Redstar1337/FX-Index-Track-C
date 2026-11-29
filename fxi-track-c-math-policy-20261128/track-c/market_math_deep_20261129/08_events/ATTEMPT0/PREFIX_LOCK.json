@@ -1,0 +1,13 @@
+{
+  "files": {
+    "PREFIX.parquet": "b82e681bfc79bb429d97a39aaa671558ba6fe4c567ba1f78c6c9f42ed805a091",
+    "EARLY_PATHS.parquet": "473ba012c7ac29910342ecf06e5d889307642dcce4f245a1afa8f8c4fecd3deb",
+    "CALENDAR_MATCHES.csv": "823fe823b52389206c433e8d780f28a42152c17d2e8b9fa55ceaed91d09bfad5",
+    "BALANCED_MATCHES.csv": "bf544d5d3a534fdd5f653e5f8277400c2830492c903b0a50c377dc7825239c9e",
+    "DATA_SOURCES.json": "cbf57ad03b97b23f75e8d26e12f43b35eaab6d27563cb7a2f46c6243c80ebb5f",
+    "REGISTRATION.json": "9f69e1c17fdc00900461319f2f5f615d48aff57cba037929eb682603baa5de5b"
+  },
+  "original_physical_pairs": 70,
+  "alternatives_matched": 68,
+  "utc": "2026-11-29T11:15:17.699079+00:00"
+}

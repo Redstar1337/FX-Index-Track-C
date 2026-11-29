@@ -1,0 +1,76 @@
+{
+  "oracle_native": [
+    {
+      "kind": "left36",
+      "key": "EURUSD_5_15722_365",
+      "full_result_sha256": "68fa12cdf489de1e8888b3ec3c937264c582076eafd6e38e492913337d3eb81c",
+      "input_bars": 36
+    },
+    {
+      "kind": "primary",
+      "key": "EURUSD_5_15727_790",
+      "full_result_sha256": "9abf040cee7e802f9fcbebde970e82f318639d9309eefc0bcc83f2db7f270c67",
+      "input_bars": 24
+    },
+    {
+      "kind": "primary",
+      "key": "USTech_5_17563_200",
+      "full_result_sha256": "ac695a6702477f86f6adfa0a2a30b6313f7246333469c4808d6080cae7d72ee3",
+      "input_bars": 24
+    },
+    {
+      "kind": "append",
+      "key": "EURUSD_5_15714_970",
+      "full_result_sha256": "be11a4eb42d5096578fadd006de7ed148c60c795a99d126f85123d24ecfd3596",
+      "input_bars": 25
+    }
+  ],
+  "independent_brier": [
+    {
+      "compared": "ordinary",
+      "known_active_sides": 68,
+      "gain": 0.0028192257794282865
+    },
+    {
+      "compared": "shifted",
+      "known_active_sides": 68,
+      "gain": -0.000699986318099937
+    }
+  ],
+  "known_book_steps": {
+    "changed": 2,
+    "subtotal": 25.047695527964883,
+    "evaluated_clocks": 576
+  },
+  "wave_paid_labels": [
+    {
+      "market": "EURUSD",
+      "frame": 5,
+      "matches": 238
+    },
+    {
+      "market": "EURUSD",
+      "frame": 15,
+      "matches": 190
+    },
+    {
+      "market": "USTech",
+      "frame": 5,
+      "matches": 274
+    },
+    {
+      "market": "USTech",
+      "frame": 15,
+      "matches": 260
+    }
+  ],
+  "watch_readback": {
+    "common_still_ahead_forward_slots": 90,
+    "same_support_certain_touches": {
+      "ordinary": 7,
+      "shifted": 2,
+      "native": 3
+    }
+  },
+  "reserve_decoded": false
+}

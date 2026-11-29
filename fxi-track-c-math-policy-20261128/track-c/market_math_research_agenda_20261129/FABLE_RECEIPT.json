@@ -1,0 +1,12 @@
+{
+  "model": "claude-fable-5",
+  "shard": "b",
+  "id": "20261129-083650-f03997a7",
+  "mode": "consult",
+  "terminal": "completed",
+  "completed_utc": "2026-11-29T08:42:37.2501836Z",
+  "common_prompt_verified": true,
+  "source_reply_sha256": "a3c95cf303a4bcd22733edd96515e0e5f1bb34f5cd1a0648370e681605530289",
+  "saved_reply_sha256": "b9a117b99abac07ce84ece4d915616a9464dd92c14a3569091b4bada9e99208d",
+  "normalized_prompt_sha256": "0a39cd0dcc932a1450d7ff28f37559524c53a74dabd447b7856e3f24b8c96d3c"
+}

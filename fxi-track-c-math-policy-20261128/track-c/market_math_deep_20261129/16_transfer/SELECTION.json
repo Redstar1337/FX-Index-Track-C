@@ -1,0 +1,10 @@
+{
+  "selected_C": 0.05,
+  "candidates": [
+    0.05,
+    0.5
+  ],
+  "phase": "2017 rehearsal only",
+  "tune_metric": "mean of session-equal Brier for each market, clock and target",
+  "forward_labels_joined": 0
+}

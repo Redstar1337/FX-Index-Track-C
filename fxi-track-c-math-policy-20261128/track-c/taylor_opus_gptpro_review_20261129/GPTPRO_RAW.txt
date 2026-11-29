@@ -1,0 +1,72 @@
+    - heading "ChatGPT said:" [level=4]
+    - heading "Verdict" [level=2]
+    - paragraph:
+      - strong: Accept parking the claim of superior Taylor nomination. Prioritize calibration and a separate probability-coherence check.
+      - text: Both attachments are readable. Their supplied SHA-256 hashes match, the internal and external manifests are byte-identical, and all 39 listed member hashes match.
+    - paragraph: "I checked the reported Brier difference directly:"
+    - paragraph:
+      - strong: 0.154316544 − 0.154292326 = +0.000024218.
+    - paragraph:
+      - text: Its simultaneous interval,
+      - strong: −0.000205 to +0.000254
+      - text: ", includes zero; comparisons against sparse and random nomination also remain unresolved. This supports “no demonstrated advantage,” rather than equivalence or universal failure of interactions. (taylor/PROBABILITY_LEVELS.csv, PAIRED_INTERVALS.csv.)"
+    - heading "Interpretation and limitations" [level=2]
+    - paragraph:
+      - strong: I found no demonstrated implementation error in the selected nomination, label or scoring code.
+      - text: The negative
+      - emphasis: adverse-label
+      - text: intervals describe assignments deliberately unfavorable to Taylor; they do not establish its actual underperformance on unknown outcomes. The target is an
+      - strong: either-direction 0.25% entry-price touch within 30 minutes
+      - text: . Quarter-ADR targets, terminal displacement and profit in a prechosen direction are different outcomes. (PROTOCOL.md, labels.py, grade.py.)
+    - paragraph: Stable contrast signs are credible residual patterns, but correlated market states and equal weighting of configurations can produce them without useful incremental logit-product effects. That is an alternative explanation for failure, not evidence that another nomination variant would succeed. (CANDIDATES.csv, learn.py.)
+    - paragraph:
+      - text: The clearest probability limitation is shared underprediction. Reconstructing Taylor’s all-issued mean from RELIABILITY.csv gives
+      - strong: 37.8144%
+      - text: . Even assigning all 900 ambiguous cases as no-touch leaves
+      - strong: 27,583/64,878 = 42.5152%
+      - text: "observed events: at least"
+      - strong: 4.70 percentage points
+      - text: of pooled underprediction. Ambiguity alone cannot explain this. The calibration readback verifies arithmetic, not calibration; pooled calibration and equal-session losses also use different weights.
+    - paragraph:
+      - text: Economically, Taylor produced
+      - strong: −0.865 bp/trade and −3.793 bp/session
+      - text: . However, the fixed HMA side exits after 30 minutes without taking profit at the predicted touch. Each arm’s frozen cutoff permits different participation. This is a valid comparison of those policies, but does not isolate gating value at matched activity. A stronger economic control would include ordinary time/volatility gating under the same earlier-set alert budget, side, exit and costs, alongside cash. (CASH_LEVELS.csv, CASH_INTERVALS.csv, grade.py.)
+    - heading "Ranked revisits" [level=2]
+    - paragraph:
+      - strong: 1. Test one earlier-only calibration correction.
+      - text: The mechanism is shared probability drift or misspecification, a more substantial measured issue than nominee differences.
+    - paragraph:
+      - text: Use saved probabilities and label bounds for all four arms. Fit one session-weighted, intercept-only logistic correction using resolved
+      - strong: "2018"
+      - text: outcomes for
+      - strong: "2019"
+      - text: ; expand through 2019 for 2020 and through 2020 for
+      - strong: 2021–20 December
+      - text: . Freeze base models. Compare each corrected arm against its original, and corrected Taylor against equally corrected additive, sparse and random controls.
+    - paragraph:
+      - text: "Primary metric: equal-session paired Brier with adverse ambiguity bounds and simultaneous four-week intervals; log loss is secondary."
+      - strong: "Stop after this single specification:"
+      - text: retain a correction only if its adverse lower bound exceeds zero; retain Taylor’s parked status unless it clears the equally corrected controls. This needs
+      - strong: earlier-only calibrator fits
+      - text: ", using saved calls and labels. A monotone correction does not itself create direction or improve an unchanged ranked trading policy."
+    - paragraph:
+      - strong: 2. Isolate coherence using existing hazard forecasts.
+      - text: This is a genuinely different question from nomination. In context/07_hazard/score.py, isotonic repair and rescaling affect joint log loss, while integrated Brier uses raw direct probabilities.
+    - paragraph:
+      - text: On saved
+      - strong: 2018–20 December 2021
+      - text: seven-deadline calls and coherent outcome masks, compare one fixed, jointly constrained, Brier-weighted projection with raw direct forecasts, existing isotonic-plus-rescaling, and the matched hazard. Preserve deadline weights, origins and ambiguity handling. This needs
+      - strong: no model refit
+      - text: .
+    - paragraph: Support would be a material score improvement beyond the existing repair; negligible improvement ends the research branch. Ordinary convex projection is the strongest fair coherence comparator. Its mathematical squared-error improvement must not be presented as discovered alpha or a special SAT contribution.
+    - heading "What to stop" [level=2]
+    - paragraph:
+      - text: Stop additional Taylor-selector sweeps, learned logical-penalty claims, and expanding the reward/risk geometry grid without new directional evidence. Preserve the confirmed 2022–23 terminal-movement result; keep the examined first-alert timing rule parked. Probability quality has not established tradable side or positive net expectancy. Any selected revision still needs later authorized independent confirmation;
+      - strong: 2024 onward remains sealed
+      - text: .
+    - paragraph:
+      - strong: "Main missing artifact:"
+      - text: the keyed per-call probability/outcome ledger, including ambiguity masks, needed for independent reaggregation.
+    - paragraph:
+      - strong: "Inspected:"
+      - text: both manifests; Taylor report/protocol, candidate/nomination, probability/reliability, paired/cash and verification files; learn.py, labels.py, grade.py; reward/risk, confirmation, grouping, SAT and combinations reports; hazard report/protocol and selected scorer functions.

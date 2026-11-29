@@ -1,0 +1,13 @@
+{
+  "utc": "2026-11-29T17:29:45.965268+00:00",
+  "files": {
+    "verify_reporting.py": "c4c3efdaadef65e2c6f99dc1101136efb4984b2dde510abd02c7bb4a1caf010e",
+    "VERIFICATION.json": "08be9cda5f8da2821ef9ea176967e64457b7cbfe1fdc0af3cd96e89a6a4cd351",
+    "PROBABILITY_LEVELS.csv": "1d5b5cba52762096d95a8763f027dff4d185851809946f42cf9814a8899ee69c",
+    "RELIABILITY.csv": "15a727f6d27ddf7307ca40e59b3b70aad6ff594c2f6a9764abc24cc9bea24e8c"
+  },
+  "thresholds_reproduced": 4,
+  "forward_alert_bits_checked": 276900,
+  "calibration_bins_checked": 200,
+  "level_rows_checked": 20
+}

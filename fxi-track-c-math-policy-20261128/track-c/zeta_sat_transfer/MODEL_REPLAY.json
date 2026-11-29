@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "range_model_cell_replays": 112,
+  "probability_vectors_checked": 1157192,
+  "range_validation": "independent closed-form ridge on 2013-16, mean correction and three 2017 quantiles",
+  "sequence_validation": "Markov probabilities and three normalized exact rule tilts from saved parameters"
+}

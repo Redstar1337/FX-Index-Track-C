@@ -1,0 +1,32 @@
+{
+  "files": {
+    "PROTOCOL.md": "e9cca7b76b59a8114dc098682ba213f364d57c8c5c0ca611057e7adcbe9ecdc8",
+    "REGISTRATION.json": "6cd7992a0db86557d5a135defeaa50466fbeb11bce5d5ab38c159f9fe77bded1",
+    "build_combinations.py": "75c444da946a2de7c20db3073ee9db2db0f3fcb44384d56cfa0577ec9128acf0",
+    "fit_combinations.py": "7af64467e330043fe2cce3c52f754ded5ff032930bf93004366b75c1af7e3693",
+    "score_combinations.py": "d79167407b7fdfbc7d55e765ae605261ef7d35e5c1902a229cce1fb3368fcf3c",
+    "verify_combinations.py": "6a3cd93dc321d2e429061985f2802829f1a7bbc56d67e85603c6d4b04e13d07e",
+    "FIT_REGISTRATION.json": "c644dcdf74f0594b9dd452f44982851d1d0ef28e0205489fb514e805a0f66672",
+    "FORECAST_LOCK.json": "d0a29ab9fef7465e0535cc7c45f76aca35102bba2511c48dfe7c266712e38330",
+    "SCORE_LOCK.json": "462a448e8fab604560a382561c722466c951c4457809b6bee18b8912ed66d008",
+    "FIRST_STAGE_CUTOFFS.csv": "00ee47d8cc94b46a8cc91330f14fc4e97c4357f842bc2bf1b360619ae4a7c17b",
+    "REHEARSAL.json": "648a3ef74b00fe175c1a9b8f6378313fad4b6e0e2bb309268cdf9bcd05212637",
+    "FORECAST_SCORES.csv": "ecb7d4e3bd59c6e2315c239282e4e0cfb10dcb3c4dead459064e816d62562832",
+    "PAIRED_BRIER.csv": "2324b05d49cf898aeed06ae91d6cc1248dddf3ef9edc4901fa74a798bc807822",
+    "COMMON_TIMESTAMP.csv": "db6549a72ddd5946adac944bb2a292a3329412a248a708f5ba240b51d4d0f96e",
+    "TRANSFER.csv": "647d169b18e13ab180c8ecae9fbf9e2c195020dc0076bc61c2060d75b68ade9a",
+    "COVERAGE.csv": "65d0aa31aa4253162a189b8708f95a2c0f180cf4fd88e1201096d8b185714fcb",
+    "BOOK_LEVELS.csv": "6bc78b6739dafbd2dbe54f8a83e829997f3c1db4411f22d337dd17eb2ffccb17",
+    "PAIRED_ECONOMICS.csv": "4d5ecafb103008a3f32eb304c39cf837114bf19eb78a5beacebc80139d7ab714",
+    "PAIRED_CANDIDATES.csv": "0c7eb89a455ecdd6ade0ff17cc1c975a460b9a2864b845c27fb1cbd808475128",
+    "VERIFICATION.json": "2adbbfa4054b31306992747b08cf5596c04b9155edbfa11f7003a9eee21f1a48",
+    "REPORT.md": "a47faabce564c831a260ce01ba280c87d9fca06e0fd19b2460a43b3286e6c28c",
+    "audit_optimizer.py": "bf7f947b9b38c1188c00ba1dcd50a32695c89d779d5f33a79136d6bd9eda9e21",
+    "SOLVER_SENSITIVITY.csv": "8735e277a9f73fc750fb81a6499621b045500b2d590676c8b583ca3b256ccd57",
+    "SOLVER_SENSITIVITY.json": "b5feb937ff7c7d79f1f609244d0550ba4d0b7a58c6deb844b6cc6dcf1d591ea7"
+  },
+  "experiment_id": 17,
+  "earlier_components_out_of_fold": true,
+  "reserve_used": false,
+  "utc": "2026-11-29T12:06:16.959757+00:00"
+}

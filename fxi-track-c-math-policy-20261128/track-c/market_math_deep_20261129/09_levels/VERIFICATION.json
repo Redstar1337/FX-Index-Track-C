@@ -1,0 +1,2015 @@
+{
+  "status": "PASS",
+  "cells": {
+    "EURUSD_5": {
+      "real_forecasts": 10051,
+      "development_real_visits": 7658,
+      "paired_support": 4143,
+      "strict_support": 679,
+      "independent_touch_and_execution_probes": [
+        {
+          "family": "day_high",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-01-24",
+          "known_by": 25279080,
+          "before_watch_close": 25279170,
+          "contact_utc_minute": 25279174,
+          "decision_utc_minute": 25279175,
+          "prefix_distance_adr": 0.08318237808854842,
+          "quote_check": {
+            "entry_utc_minute": 25279176,
+            "exit_utc_minute": 25279235,
+            "quote_side_entry": 1.2302,
+            "quote_side_exit": 1.23,
+            "verified_net_bps": -2.6256706226628026,
+            "fx_first_quote_ms": [
+              1516750561020,
+              1516754101110
+            ]
+          }
+        },
+        {
+          "family": "day_high",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-23",
+          "known_by": 25277640,
+          "before_watch_close": 25277840,
+          "contact_utc_minute": 25277840,
+          "decision_utc_minute": 25277845,
+          "prefix_distance_adr": 0.05036340944131415,
+          "quote_check": {
+            "entry_utc_minute": 25277846,
+            "exit_utc_minute": 25277905,
+            "quote_side_entry": 1.22699,
+            "quote_side_exit": 1.22527,
+            "verified_net_bps": -15.017343254630791,
+            "fx_first_quote_ms": [
+              1516670760516,
+              1516674300072
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-01-22",
+          "known_by": 25273320,
+          "before_watch_close": 25276570,
+          "contact_utc_minute": 25276573,
+          "decision_utc_minute": 25276575,
+          "prefix_distance_adr": 0.08397774083978818,
+          "quote_check": {
+            "entry_utc_minute": 25276576,
+            "exit_utc_minute": 25276635,
+            "quote_side_entry": 1.22167,
+            "quote_side_exit": 1.22227,
+            "verified_net_bps": -5.91155549370889,
+            "fx_first_quote_ms": [
+              1516594560404,
+              1516598101536
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-22",
+          "known_by": 25273320,
+          "before_watch_close": 25276635,
+          "contact_utc_minute": 25276636,
+          "decision_utc_minute": 25276640,
+          "prefix_distance_adr": 0.08296596082966376,
+          "quote_check": {
+            "entry_utc_minute": 25276641,
+            "exit_utc_minute": 25276700,
+            "quote_side_entry": 1.22192,
+            "quote_side_exit": 1.22238,
+            "verified_net_bps": -4.764755466807377,
+            "fx_first_quote_ms": [
+              1516598460285,
+              1516602001790
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-01-24",
+          "known_by": 25273320,
+          "before_watch_close": 25279445,
+          "contact_utc_minute": 25279445,
+          "decision_utc_minute": 25279450,
+          "prefix_distance_adr": 0.0720237663937382,
+          "quote_check": {
+            "entry_utc_minute": 25279451,
+            "exit_utc_minute": 25279510,
+            "quote_side_entry": 1.23316,
+            "quote_side_exit": 1.23178,
+            "verified_net_bps": -12.19020240682423,
+            "fx_first_quote_ms": [
+              1516767060491,
+              1516770600258
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-01-24",
+          "known_by": 25273320,
+          "before_watch_close": 25279555,
+          "contact_utc_minute": 25279557,
+          "decision_utc_minute": 25279560,
+          "prefix_distance_adr": 0.06999492790378294,
+          "quote_check": {
+            "entry_utc_minute": 25279561,
+            "exit_utc_minute": 25279620,
+            "quote_side_entry": 1.23251,
+            "quote_side_exit": 1.23095,
+            "verified_net_bps": -13.656465261945186,
+            "fx_first_quote_ms": [
+              1516773660489,
+              1516777200215
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "first",
+          "trigger": "level_reached",
+          "session": "2018-02-06",
+          "known_by": 25293480,
+          "before_watch_close": 25298695,
+          "contact_utc_minute": 25298698,
+          "decision_utc_minute": 25298700,
+          "prefix_distance_adr": 0.13642230252967627,
+          "quote_check": {
+            "entry_utc_minute": 25298701,
+            "exit_utc_minute": 25298760,
+            "quote_side_entry": 1.23382,
+            "quote_side_exit": 1.23443,
+            "verified_net_bps": -5.944242271968354,
+            "fx_first_quote_ms": [
+              1517922060188,
+              1517925600225
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-02-07",
+          "known_by": 25293480,
+          "before_watch_close": 25300095,
+          "contact_utc_minute": 25300098,
+          "decision_utc_minute": 25300100,
+          "prefix_distance_adr": 0.079921259842513,
+          "quote_check": {
+            "entry_utc_minute": 25300101,
+            "exit_utc_minute": 25300160,
+            "quote_side_entry": 1.23372,
+            "quote_side_exit": 1.23425,
+            "verified_net_bps": -5.296165256299172,
+            "fx_first_quote_ms": [
+              1518006060408,
+              1518009600173
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-07-25",
+          "known_by": 25541101,
+          "before_watch_close": 25541115,
+          "contact_utc_minute": 25541115,
+          "decision_utc_minute": 25541120,
+          "prefix_distance_adr": 0.08113243397301918,
+          "quote_check": {
+            "entry_utc_minute": 25541121,
+            "exit_utc_minute": 25541180,
+            "quote_side_entry": 1.1683,
+            "quote_side_exit": 1.16822,
+            "verified_net_bps": -1.6847213900527087,
+            "fx_first_quote_ms": [
+              1532467267663,
+              1532470800992
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-22",
+          "known_by": 25276201,
+          "before_watch_close": 25276945,
+          "contact_utc_minute": 25276949,
+          "decision_utc_minute": 25276950,
+          "prefix_distance_adr": 0.09308376093084061,
+          "quote_check": {
+            "entry_utc_minute": 25276951,
+            "exit_utc_minute": 25277010,
+            "quote_side_entry": 1.22621,
+            "quote_side_exit": 1.22575,
+            "verified_net_bps": -4.751209009876995,
+            "fx_first_quote_ms": [
+              1516617060202,
+              1516620600614
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "first",
+          "trigger": "level_reached",
+          "session": "2018-01-22",
+          "known_by": 25276200,
+          "before_watch_close": 25276270,
+          "contact_utc_minute": 25276273,
+          "decision_utc_minute": 25276275,
+          "prefix_distance_adr": 0.06576570065763837,
+          "quote_check": {
+            "entry_utc_minute": 25276276,
+            "exit_utc_minute": 25276335,
+            "quote_side_entry": 1.22451,
+            "quote_side_exit": 1.22539,
+            "verified_net_bps": -8.18690741602757,
+            "fx_first_quote_ms": [
+              1516576560317,
+              1516580101065
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-01-22",
+          "known_by": 25276200,
+          "before_watch_close": 25276840,
+          "contact_utc_minute": 25276840,
+          "decision_utc_minute": 25276845,
+          "prefix_distance_adr": 0.05160078051600874,
+          "quote_check": {
+            "entry_utc_minute": 25276846,
+            "exit_utc_minute": 25276905,
+            "quote_side_entry": 1.22472,
+            "quote_side_exit": 1.22472,
+            "verified_net_bps": -1.0000000000000002,
+            "fx_first_quote_ms": [
+              1516610760515,
+              1516614300416
+            ]
+          }
+        }
+      ]
+    },
+    "EURUSD_15": {
+      "real_forecasts": 9039,
+      "development_real_visits": 6869,
+      "paired_support": 3752,
+      "strict_support": 1147,
+      "independent_touch_and_execution_probes": [
+        {
+          "family": "day_high",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-01-24",
+          "known_by": 25279080,
+          "before_watch_close": 25279170,
+          "contact_utc_minute": 25279174,
+          "decision_utc_minute": 25279185,
+          "prefix_distance_adr": 0.08318237808854842,
+          "quote_check": {
+            "entry_utc_minute": 25279186,
+            "exit_utc_minute": 25279245,
+            "quote_side_entry": 1.23074,
+            "quote_side_exit": 1.22964,
+            "verified_net_bps": -9.937265385051912,
+            "fx_first_quote_ms": [
+              1516751161175,
+              1516754700350
+            ]
+          }
+        },
+        {
+          "family": "day_high",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-01-23",
+          "known_by": 25277640,
+          "before_watch_close": 25277955,
+          "contact_utc_minute": 25277955,
+          "decision_utc_minute": 25277970,
+          "prefix_distance_adr": 0.132589384039352,
+          "quote_check": {
+            "entry_utc_minute": 25277971,
+            "exit_utc_minute": 25278030,
+            "quote_side_entry": 1.22569,
+            "quote_side_exit": 1.22586,
+            "verified_net_bps": 0.3869045190872363,
+            "fx_first_quote_ms": [
+              1516678260749,
+              1516681800531
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-01-22",
+          "known_by": 25273320,
+          "before_watch_close": 25276560,
+          "contact_utc_minute": 25276573,
+          "decision_utc_minute": 25276575,
+          "prefix_distance_adr": 0.14468454144684936,
+          "quote_check": {
+            "entry_utc_minute": 25276576,
+            "exit_utc_minute": 25276635,
+            "quote_side_entry": 1.22167,
+            "quote_side_exit": 1.22227,
+            "verified_net_bps": -5.91155549370889,
+            "fx_first_quote_ms": [
+              1516594560404,
+              1516598101536
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-22",
+          "known_by": 25273320,
+          "before_watch_close": 25276635,
+          "contact_utc_minute": 25276636,
+          "decision_utc_minute": 25276650,
+          "prefix_distance_adr": 0.08296596082966376,
+          "quote_check": {
+            "entry_utc_minute": 25276651,
+            "exit_utc_minute": 25276710,
+            "quote_side_entry": 1.22223,
+            "quote_side_exit": 1.22208,
+            "verified_net_bps": 0.2273262806498979,
+            "fx_first_quote_ms": [
+              1516599060020,
+              1516602601148
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-01-24",
+          "known_by": 25273320,
+          "before_watch_close": 25279440,
+          "contact_utc_minute": 25279445,
+          "decision_utc_minute": 25279455,
+          "prefix_distance_adr": 0.08724005506848145,
+          "quote_check": {
+            "entry_utc_minute": 25279456,
+            "exit_utc_minute": 25279515,
+            "quote_side_entry": 1.23248,
+            "quote_side_exit": 1.23173,
+            "verified_net_bps": -7.084987180319587,
+            "fx_first_quote_ms": [
+              1516767360047,
+              1516770903729
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-24",
+          "known_by": 25273320,
+          "before_watch_close": 25279650,
+          "contact_utc_minute": 25279656,
+          "decision_utc_minute": 25279665,
+          "prefix_distance_adr": 0.059850735453961613,
+          "quote_check": {
+            "entry_utc_minute": 25279666,
+            "exit_utc_minute": 25279725,
+            "quote_side_entry": 1.23111,
+            "quote_side_exit": 1.23281,
+            "verified_net_bps": 12.807986288796574,
+            "fx_first_quote_ms": [
+              1516779960750,
+              1516783500393
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "first",
+          "trigger": "level_reached",
+          "session": "2018-02-06",
+          "known_by": 25293480,
+          "before_watch_close": 25298685,
+          "contact_utc_minute": 25298698,
+          "decision_utc_minute": 25298700,
+          "prefix_distance_adr": 0.12196695921527814,
+          "quote_check": {
+            "entry_utc_minute": 25298701,
+            "exit_utc_minute": 25298760,
+            "quote_side_entry": 1.23382,
+            "quote_side_exit": 1.23443,
+            "verified_net_bps": -5.944242271968354,
+            "fx_first_quote_ms": [
+              1517922060188,
+              1517925600225
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-02-07",
+          "known_by": 25293480,
+          "before_watch_close": 25300095,
+          "contact_utc_minute": 25300098,
+          "decision_utc_minute": 25300110,
+          "prefix_distance_adr": 0.079921259842513,
+          "quote_check": {
+            "entry_utc_minute": 25300111,
+            "exit_utc_minute": 25300170,
+            "quote_side_entry": 1.23481,
+            "quote_side_exit": 1.23408,
+            "verified_net_bps": 4.9121362800746455,
+            "fx_first_quote_ms": [
+              1518006660184,
+              1518010200156
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-07-25",
+          "known_by": 25541101,
+          "before_watch_close": 25541115,
+          "contact_utc_minute": 25541115,
+          "decision_utc_minute": 25541130,
+          "prefix_distance_adr": 0.08113243397301918,
+          "quote_check": {
+            "entry_utc_minute": 25541131,
+            "exit_utc_minute": 25541190,
+            "quote_side_entry": 1.16823,
+            "quote_side_exit": 1.16817,
+            "verified_net_bps": -1.5135718137710128,
+            "fx_first_quote_ms": [
+              1532467863377,
+              1532471400417
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-22",
+          "known_by": 25276201,
+          "before_watch_close": 25276935,
+          "contact_utc_minute": 25276949,
+          "decision_utc_minute": 25276950,
+          "prefix_distance_adr": 0.150755221507551,
+          "quote_check": {
+            "entry_utc_minute": 25276951,
+            "exit_utc_minute": 25277010,
+            "quote_side_entry": 1.22621,
+            "quote_side_exit": 1.22575,
+            "verified_net_bps": -4.751209009876995,
+            "fx_first_quote_ms": [
+              1516617060202,
+              1516620600614
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "first",
+          "trigger": "level_reached",
+          "session": "2018-01-22",
+          "known_by": 25276200,
+          "before_watch_close": 25276260,
+          "contact_utc_minute": 25276273,
+          "decision_utc_minute": 25276275,
+          "prefix_distance_adr": 0.09106020091059176,
+          "quote_check": {
+            "entry_utc_minute": 25276276,
+            "exit_utc_minute": 25276335,
+            "quote_side_entry": 1.22451,
+            "quote_side_exit": 1.22539,
+            "verified_net_bps": -8.18690741602757,
+            "fx_first_quote_ms": [
+              1516576560317,
+              1516580101065
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-01-22",
+          "known_by": 25276200,
+          "before_watch_close": 25276830,
+          "contact_utc_minute": 25276840,
+          "decision_utc_minute": 25276845,
+          "prefix_distance_adr": 0.09207198092073866,
+          "quote_check": {
+            "entry_utc_minute": 25276846,
+            "exit_utc_minute": 25276905,
+            "quote_side_entry": 1.22472,
+            "quote_side_exit": 1.22472,
+            "verified_net_bps": -1.0000000000000002,
+            "fx_first_quote_ms": [
+              1516610760515,
+              1516614300416
+            ]
+          }
+        }
+      ]
+    },
+    "GBPUSD_5": {
+      "real_forecasts": 91,
+      "development_real_visits": 91,
+      "paired_support": 75,
+      "strict_support": 5,
+      "independent_touch_and_execution_probes": [
+        {
+          "family": "day_high",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-02-13",
+          "known_by": 25307880,
+          "before_watch_close": 25308385,
+          "contact_utc_minute": 25308388,
+          "decision_utc_minute": 25308390,
+          "prefix_distance_adr": 0.0630989118076955,
+          "quote_check": {
+            "entry_utc_minute": 25308391,
+            "exit_utc_minute": 25308450,
+            "quote_side_entry": 1.38677,
+            "quote_side_exit": 1.38471,
+            "verified_net_bps": -15.853919539649333,
+            "fx_first_quote_ms": [
+              1518503460247,
+              1518507000496
+            ]
+          }
+        },
+        {
+          "family": "day_high",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-02-13",
+          "known_by": 25307880,
+          "before_watch_close": 25308460,
+          "contact_utc_minute": 25308463,
+          "decision_utc_minute": 25308465,
+          "prefix_distance_adr": 0.0858372584050745,
+          "quote_check": {
+            "entry_utc_minute": 25308466,
+            "exit_utc_minute": 25308525,
+            "quote_side_entry": 1.38662,
+            "quote_side_exit": 1.38649,
+            "verified_net_bps": -1.9374846749647594,
+            "fx_first_quote_ms": [
+              1518507960166,
+              1518511500105
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-02-14",
+          "known_by": 25309320,
+          "before_watch_close": 25310250,
+          "contact_utc_minute": 25310250,
+          "decision_utc_minute": 25310255,
+          "prefix_distance_adr": 0.28588919498010135,
+          "quote_check": {
+            "entry_utc_minute": 25310256,
+            "exit_utc_minute": 25310283,
+            "quote_side_entry": 1.38107,
+            "quote_side_exit": 1.38383,
+            "verified_net_bps": -20.985503993279657,
+            "fx_first_quote_ms": [
+              1518615360158,
+              1518616980090
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-02-19",
+          "known_by": 25313640,
+          "before_watch_close": 25317165,
+          "contact_utc_minute": 25317166,
+          "decision_utc_minute": 25317170,
+          "prefix_distance_adr": 0.054422390926553904,
+          "quote_check": {
+            "entry_utc_minute": 25317171,
+            "exit_utc_minute": 25317230,
+            "quote_side_entry": 1.40058,
+            "quote_side_exit": 1.40178,
+            "verified_net_bps": -9.568307415499936,
+            "fx_first_quote_ms": [
+              1519030264159,
+              1519033800268
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-02-16",
+          "known_by": 25303560,
+          "before_watch_close": 25312610,
+          "contact_utc_minute": 25312612,
+          "decision_utc_minute": 25312615,
+          "prefix_distance_adr": 0.08639189500346169,
+          "quote_check": {
+            "entry_utc_minute": 25312616,
+            "exit_utc_minute": 25312675,
+            "quote_side_entry": 1.41405,
+            "quote_side_exit": 1.41337,
+            "verified_net_bps": -5.8086418443478935,
+            "fx_first_quote_ms": [
+              1518756960026,
+              1518760500924
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-02-12",
+          "known_by": 25306441,
+          "before_watch_close": 25306590,
+          "contact_utc_minute": 25306592,
+          "decision_utc_minute": 25306595,
+          "prefix_distance_adr": 0.05668925149340255,
+          "quote_check": {
+            "entry_utc_minute": 25306596,
+            "exit_utc_minute": 25306655,
+            "quote_side_entry": 1.38182,
+            "quote_side_exit": 1.38362,
+            "verified_net_bps": -14.026949964539691,
+            "fx_first_quote_ms": [
+              1518395761719,
+              1518399300357
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-02-12",
+          "known_by": 25306440,
+          "before_watch_close": 25306730,
+          "contact_utc_minute": 25306732,
+          "decision_utc_minute": 25306735,
+          "prefix_distance_adr": 0.059495650082190904,
+          "quote_check": {
+            "entry_utc_minute": 25306736,
+            "exit_utc_minute": 25306795,
+            "quote_side_entry": 1.38419,
+            "quote_side_exit": 1.38526,
+            "verified_net_bps": 6.729766144820468,
+            "fx_first_quote_ms": [
+              1518404161044,
+              1518407700100
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-02-12",
+          "known_by": 25306440,
+          "before_watch_close": 25306865,
+          "contact_utc_minute": 25306869,
+          "decision_utc_minute": 25306870,
+          "prefix_distance_adr": 0.06510844725975515,
+          "quote_check": {
+            "entry_utc_minute": 25306871,
+            "exit_utc_minute": 25306930,
+            "quote_side_entry": 1.38557,
+            "quote_side_exit": 1.38598,
+            "verified_net_bps": -3.9592189496021244,
+            "fx_first_quote_ms": [
+              1518412260426,
+              1518415800028
+            ]
+          }
+        }
+      ]
+    },
+    "GBPUSD_15": {
+      "real_forecasts": 81,
+      "development_real_visits": 81,
+      "paired_support": 65,
+      "strict_support": 7,
+      "independent_touch_and_execution_probes": [
+        {
+          "family": "day_high",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-02-13",
+          "known_by": 25307880,
+          "before_watch_close": 25308375,
+          "contact_utc_minute": 25308388,
+          "decision_utc_minute": 25308390,
+          "prefix_distance_adr": 0.11880786097124818,
+          "quote_check": {
+            "entry_utc_minute": 25308391,
+            "exit_utc_minute": 25308450,
+            "quote_side_entry": 1.38677,
+            "quote_side_exit": 1.38471,
+            "verified_net_bps": -15.853919539649333,
+            "fx_first_quote_ms": [
+              1518503460247,
+              1518507000496
+            ]
+          }
+        },
+        {
+          "family": "day_high",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-02-13",
+          "known_by": 25307880,
+          "before_watch_close": 25308450,
+          "contact_utc_minute": 25308463,
+          "decision_utc_minute": 25308465,
+          "prefix_distance_adr": 0.16257917817119236,
+          "quote_check": {
+            "entry_utc_minute": 25308466,
+            "exit_utc_minute": 25308525,
+            "quote_side_entry": 1.38662,
+            "quote_side_exit": 1.38649,
+            "verified_net_bps": -1.9374846749647594,
+            "fx_first_quote_ms": [
+              1518507960166,
+              1518511500105
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-02-14",
+          "known_by": 25309320,
+          "before_watch_close": 25310250,
+          "contact_utc_minute": 25310250,
+          "decision_utc_minute": 25310265,
+          "prefix_distance_adr": 0.28588919498010135,
+          "quote_check": {
+            "entry_utc_minute": 25310266,
+            "exit_utc_minute": 25310325,
+            "quote_side_entry": 1.38287,
+            "quote_side_exit": 1.38374,
+            "verified_net_bps": -7.2915783840847395,
+            "fx_first_quote_ms": [
+              1518615960242,
+              1518619500404
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-02-19",
+          "known_by": 25313640,
+          "before_watch_close": 25317165,
+          "contact_utc_minute": 25317166,
+          "decision_utc_minute": 25317180,
+          "prefix_distance_adr": 0.054422390926553904,
+          "quote_check": {
+            "entry_utc_minute": 25317181,
+            "exit_utc_minute": 25317240,
+            "quote_side_entry": 1.4,
+            "quote_side_exit": 1.40171,
+            "verified_net_bps": -13.214896428572146,
+            "fx_first_quote_ms": [
+              1519030860390,
+              1519034400006
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-02-16",
+          "known_by": 25303560,
+          "before_watch_close": 25312605,
+          "contact_utc_minute": 25312612,
+          "decision_utc_minute": 25312620,
+          "prefix_distance_adr": 0.07027400414460294,
+          "quote_check": {
+            "entry_utc_minute": 25312621,
+            "exit_utc_minute": 25312680,
+            "quote_side_entry": 1.414,
+            "quote_side_exit": 1.41317,
+            "verified_net_bps": -6.869579207919989,
+            "fx_first_quote_ms": [
+              1518757260974,
+              1518760800104
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-02-12",
+          "known_by": 25306441,
+          "before_watch_close": 25306590,
+          "contact_utc_minute": 25306592,
+          "decision_utc_minute": 25306605,
+          "prefix_distance_adr": 0.05668925149340255,
+          "quote_check": {
+            "entry_utc_minute": 25306606,
+            "exit_utc_minute": 25306665,
+            "quote_side_entry": 1.38237,
+            "quote_side_exit": 1.38364,
+            "verified_net_bps": -10.187580025607343,
+            "fx_first_quote_ms": [
+              1518396360117,
+              1518399900363
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-02-12",
+          "known_by": 25306440,
+          "before_watch_close": 25306725,
+          "contact_utc_minute": 25306732,
+          "decision_utc_minute": 25306740,
+          "prefix_distance_adr": 0.06398588782423481,
+          "quote_check": {
+            "entry_utc_minute": 25306741,
+            "exit_utc_minute": 25306800,
+            "quote_side_entry": 1.38443,
+            "quote_side_exit": 1.38592,
+            "verified_net_bps": 9.762013969648095,
+            "fx_first_quote_ms": [
+              1518404460450,
+              1518408000211
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-02-12",
+          "known_by": 25306440,
+          "before_watch_close": 25306860,
+          "contact_utc_minute": 25306869,
+          "decision_utc_minute": 25306875,
+          "prefix_distance_adr": 0.07689532133264378,
+          "quote_check": {
+            "entry_utc_minute": 25306876,
+            "exit_utc_minute": 25306935,
+            "quote_side_entry": 1.38564,
+            "quote_side_exit": 1.38622,
+            "verified_net_bps": -5.186000692820826,
+            "fx_first_quote_ms": [
+              1518412560302,
+              1518416100153
+            ]
+          }
+        }
+      ]
+    },
+    "USA500_5": {
+      "real_forecasts": 898,
+      "development_real_visits": 898,
+      "paired_support": 389,
+      "strict_support": 94,
+      "independent_touch_and_execution_probes": [
+        {
+          "family": "day_high",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-04-16",
+          "known_by": 25394160,
+          "before_watch_close": 25398250,
+          "contact_utc_minute": 25398253,
+          "decision_utc_minute": 25398255,
+          "prefix_distance_adr": 0.07955935995898371,
+          "quote_check": {
+            "entry_utc_minute": 25398256,
+            "exit_utc_minute": 25398315,
+            "quote_side_entry": 2677.1245,
+            "quote_side_exit": 2685.2250000000004,
+            "verified_net_bps": 29.346786075882783,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_high",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-04-16",
+          "known_by": 25394160,
+          "before_watch_close": 25398285,
+          "contact_utc_minute": 25398287,
+          "decision_utc_minute": 25398290,
+          "prefix_distance_adr": 0.08567774190916869,
+          "quote_check": {
+            "entry_utc_minute": 25398291,
+            "exit_utc_minute": 25398350,
+            "quote_side_entry": 2681.6245,
+            "quote_side_exit": 2685.875,
+            "verified_net_bps": 14.940570538492999,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-04-13",
+          "known_by": 25392720,
+          "before_watch_close": 25393825,
+          "contact_utc_minute": 25393828,
+          "decision_utc_minute": 25393830,
+          "prefix_distance_adr": 0.17433269319106307,
+          "quote_check": {
+            "entry_utc_minute": 25393831,
+            "exit_utc_minute": 25393890,
+            "quote_side_entry": 2658.275,
+            "quote_side_exit": 2662.0245,
+            "verified_net_bps": -15.022900189031978,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "rearmed",
+          "trigger": "range_overshoot",
+          "session": "2018-04-13",
+          "known_by": 25392720,
+          "before_watch_close": 25394100,
+          "contact_utc_minute": 25394100,
+          "decision_utc_minute": 25394105,
+          "prefix_distance_adr": 0.058110897730354355,
+          "quote_check": {
+            "entry_utc_minute": 25394106,
+            "exit_utc_minute": 25394159,
+            "quote_side_entry": 2650.5249999999996,
+            "quote_side_exit": 2657.7745,
+            "verified_net_bps": -28.271757482009615,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-04-12",
+          "known_by": 25384080,
+          "before_watch_close": 25392360,
+          "contact_utc_minute": 25392360,
+          "decision_utc_minute": 25392365,
+          "prefix_distance_adr": 0.054571920703356556,
+          "quote_check": {
+            "entry_utc_minute": 25392366,
+            "exit_utc_minute": 25392425,
+            "quote_side_entry": 2667.7754999999997,
+            "quote_side_exit": 2664.6755000000003,
+            "verified_net_bps": -12.534787878513221,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-04-12",
+          "known_by": 25384080,
+          "before_watch_close": 25392525,
+          "contact_utc_minute": 25392525,
+          "decision_utc_minute": 25392530,
+          "prefix_distance_adr": 0.0730461154789044,
+          "quote_check": {
+            "entry_utc_minute": 25392531,
+            "exit_utc_minute": 25392568,
+            "quote_side_entry": 2671.475,
+            "quote_side_exit": 2657.325,
+            "verified_net_bps": -53.8803469993172,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-10-29",
+          "known_by": 25676400,
+          "before_watch_close": 25680675,
+          "contact_utc_minute": 25680675,
+          "decision_utc_minute": 25680680,
+          "prefix_distance_adr": 0.06179936801875221,
+          "quote_check": {
+            "entry_utc_minute": 25680681,
+            "exit_utc_minute": 25680698,
+            "quote_side_entry": 2630.3255,
+            "quote_side_exit": 2620.3745,
+            "verified_net_bps": 36.90417782894179,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-11-13",
+          "known_by": 25696620,
+          "before_watch_close": 25702280,
+          "contact_utc_minute": 25702282,
+          "decision_utc_minute": 25702285,
+          "prefix_distance_adr": 0.10068911867665917,
+          "quote_check": {
+            "entry_utc_minute": 25702286,
+            "exit_utc_minute": 25702322,
+            "quote_side_entry": 2719.9255000000003,
+            "quote_side_exit": 2729.875,
+            "verified_net_bps": -37.47712942872779,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-04-17",
+          "known_by": 25399531,
+          "before_watch_close": 25399540,
+          "contact_utc_minute": 25399540,
+          "decision_utc_minute": 25399545,
+          "prefix_distance_adr": 0.0735867024500063,
+          "quote_check": {
+            "entry_utc_minute": 25399546,
+            "exit_utc_minute": 25399605,
+            "quote_side_entry": 2698.7754999999997,
+            "quote_side_exit": 2701.4255,
+            "verified_net_bps": 8.915154298681353,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-04-12",
+          "known_by": 25392331,
+          "before_watch_close": 25392565,
+          "contact_utc_minute": 25392567,
+          "decision_utc_minute": 25392570,
+          "prefix_distance_adr": 0.13499661848000172,
+          "quote_check": {
+            "entry_utc_minute": 25392571,
+            "exit_utc_minute": 25392616,
+            "quote_side_entry": 2656.725,
+            "quote_side_exit": 2667.4750000000004,
+            "verified_net_bps": -41.38177643527446,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-04-12",
+          "known_by": 25392330,
+          "before_watch_close": 25392680,
+          "contact_utc_minute": 25392681,
+          "decision_utc_minute": 25392685,
+          "prefix_distance_adr": 0.06897772423704489,
+          "quote_check": {
+            "entry_utc_minute": 25392686,
+            "exit_utc_minute": 25392718,
+            "quote_side_entry": 2674.375,
+            "quote_side_exit": 2664.925,
+            "verified_net_bps": -36.24772143024003,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-04-13",
+          "known_by": 25393770,
+          "before_watch_close": 25394105,
+          "contact_utc_minute": 25394105,
+          "decision_utc_minute": 25394110,
+          "prefix_distance_adr": 0.05946681867739913,
+          "quote_check": {
+            "entry_utc_minute": 25394111,
+            "exit_utc_minute": 25394159,
+            "quote_side_entry": 2652.925,
+            "quote_side_exit": 2657.7745,
+            "verified_net_bps": -19.19956274677877,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        }
+      ]
+    },
+    "USA500_15": {
+      "real_forecasts": 701,
+      "development_real_visits": 701,
+      "paired_support": 310,
+      "strict_support": 127,
+      "independent_touch_and_execution_probes": [
+        {
+          "family": "day_high",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-04-16",
+          "known_by": 25394160,
+          "before_watch_close": 25398240,
+          "contact_utc_minute": 25398253,
+          "decision_utc_minute": 25398255,
+          "prefix_distance_adr": 0.11624925705362589,
+          "quote_check": {
+            "entry_utc_minute": 25398256,
+            "exit_utc_minute": 25398315,
+            "quote_side_entry": 2677.1245,
+            "quote_side_exit": 2685.2250000000004,
+            "verified_net_bps": 29.346786075882783,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_high",
+          "stage": "rearmed",
+          "trigger": "range_overshoot",
+          "session": "2018-04-16",
+          "known_by": 25394160,
+          "before_watch_close": 25398285,
+          "contact_utc_minute": 25398287,
+          "decision_utc_minute": 25398300,
+          "prefix_distance_adr": 0.08567774190916869,
+          "quote_check": {
+            "entry_utc_minute": 25398301,
+            "exit_utc_minute": 25398360,
+            "quote_side_entry": 2684.875,
+            "quote_side_exit": 2684.625,
+            "verified_net_bps": -1.8399366823408911,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-04-13",
+          "known_by": 25392720,
+          "before_watch_close": 25393815,
+          "contact_utc_minute": 25393828,
+          "decision_utc_minute": 25393830,
+          "prefix_distance_adr": 0.19370299243451453,
+          "quote_check": {
+            "entry_utc_minute": 25393831,
+            "exit_utc_minute": 25393890,
+            "quote_side_entry": 2658.275,
+            "quote_side_exit": 2662.0245,
+            "verified_net_bps": -15.022900189031978,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "rearmed",
+          "trigger": "range_overshoot",
+          "session": "2018-04-13",
+          "known_by": 25392720,
+          "before_watch_close": 25394100,
+          "contact_utc_minute": 25394100,
+          "decision_utc_minute": 25394115,
+          "prefix_distance_adr": 0.058110897730354355,
+          "quote_check": {
+            "entry_utc_minute": 25394116,
+            "exit_utc_minute": 25394159,
+            "quote_side_entry": 2651.2755,
+            "quote_side_exit": 2657.7745,
+            "verified_net_bps": -25.433041568104844,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-04-12",
+          "known_by": 25384080,
+          "before_watch_close": 25392360,
+          "contact_utc_minute": 25392360,
+          "decision_utc_minute": 25392375,
+          "prefix_distance_adr": 0.054571920703356556,
+          "quote_check": {
+            "entry_utc_minute": 25392376,
+            "exit_utc_minute": 25392435,
+            "quote_side_entry": 2670.0249999999996,
+            "quote_side_exit": 2665.975,
+            "verified_net_bps": -16.082246420912643,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-04-12",
+          "known_by": 25384080,
+          "before_watch_close": 25392525,
+          "contact_utc_minute": 25392525,
+          "decision_utc_minute": 25392540,
+          "prefix_distance_adr": 0.0730461154789044,
+          "quote_check": {
+            "entry_utc_minute": 25392541,
+            "exit_utc_minute": 25392568,
+            "quote_side_entry": 2671.7245,
+            "quote_side_exit": 2657.325,
+            "verified_net_bps": -54.809169134018084,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-10-29",
+          "known_by": 25676400,
+          "before_watch_close": 25680675,
+          "contact_utc_minute": 25680675,
+          "decision_utc_minute": 25680690,
+          "prefix_distance_adr": 0.06179936801875221,
+          "quote_check": {
+            "entry_utc_minute": 25680691,
+            "exit_utc_minute": 25680701,
+            "quote_side_entry": 2627.525,
+            "quote_side_exit": 2617.4245,
+            "verified_net_bps": 37.51248798774517,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-11-13",
+          "known_by": 25696620,
+          "before_watch_close": 25702275,
+          "contact_utc_minute": 25702282,
+          "decision_utc_minute": 25702290,
+          "prefix_distance_adr": 0.1561708779474666,
+          "quote_check": {
+            "entry_utc_minute": 25702291,
+            "exit_utc_minute": 25702350,
+            "quote_side_entry": 2722.4255000000003,
+            "quote_side_exit": 2721.175,
+            "verified_net_bps": 3.697070865667772,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-12-26",
+          "known_by": 25763911,
+          "before_watch_close": 25763925,
+          "contact_utc_minute": 25763935,
+          "decision_utc_minute": 25763940,
+          "prefix_distance_adr": 0.1226527293643458,
+          "quote_check": {
+            "entry_utc_minute": 25763941,
+            "exit_utc_minute": 25763957,
+            "quote_side_entry": 2362.425,
+            "quote_side_exit": 2350.1745,
+            "verified_net_bps": 50.822777442670564,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-04-12",
+          "known_by": 25392331,
+          "before_watch_close": 25392555,
+          "contact_utc_minute": 25392567,
+          "decision_utc_minute": 25392570,
+          "prefix_distance_adr": 0.1756990235860973,
+          "quote_check": {
+            "entry_utc_minute": 25392571,
+            "exit_utc_minute": 25392616,
+            "quote_side_entry": 2656.725,
+            "quote_side_exit": 2667.4750000000004,
+            "verified_net_bps": -41.38177643527446,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-04-12",
+          "known_by": 25392330,
+          "before_watch_close": 25392675,
+          "contact_utc_minute": 25392681,
+          "decision_utc_minute": 25392690,
+          "prefix_distance_adr": 0.08377187420745995,
+          "quote_check": {
+            "entry_utc_minute": 25392691,
+            "exit_utc_minute": 25392718,
+            "quote_side_entry": 2674.575,
+            "quote_side_exit": 2664.925,
+            "verified_net_bps": -36.99279324752395,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-04-13",
+          "known_by": 25393770,
+          "before_watch_close": 25394100,
+          "contact_utc_minute": 25394105,
+          "decision_utc_minute": 25394115,
+          "prefix_distance_adr": 0.15050722512161743,
+          "quote_check": {
+            "entry_utc_minute": 25394116,
+            "exit_utc_minute": 25394159,
+            "quote_side_entry": 2651.2755,
+            "quote_side_exit": 2657.7745,
+            "verified_net_bps": -25.433041568104844,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        }
+      ]
+    },
+    "USTech_5": {
+      "real_forecasts": 8748,
+      "development_real_visits": 7666,
+      "paired_support": 6107,
+      "strict_support": 2677,
+      "independent_touch_and_execution_probes": [
+        {
+          "family": "day_high",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-01-02",
+          "known_by": 25243020,
+          "before_watch_close": 25248400,
+          "contact_utc_minute": 25248401,
+          "decision_utc_minute": 25248405,
+          "prefix_distance_adr": 0.19141233132927662,
+          "quote_check": {
+            "entry_utc_minute": 25248406,
+            "exit_utc_minute": 25248411,
+            "quote_side_entry": 6456.575,
+            "quote_side_exit": 6463.485000000001,
+            "verified_net_bps": 9.757495266454372,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_high",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-09",
+          "known_by": 25257420,
+          "before_watch_close": 25258515,
+          "contact_utc_minute": 25258518,
+          "decision_utc_minute": 25258520,
+          "prefix_distance_adr": 0.23183643908159893,
+          "quote_check": {
+            "entry_utc_minute": 25258521,
+            "exit_utc_minute": 25258539,
+            "quote_side_entry": 6679.675,
+            "quote_side_exit": 6664.625,
+            "verified_net_bps": -23.444254398604993,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-01-24",
+          "known_by": 25279020,
+          "before_watch_close": 25280190,
+          "contact_utc_minute": 25280191,
+          "decision_utc_minute": 25280195,
+          "prefix_distance_adr": 0.25023196150705923,
+          "quote_check": {
+            "entry_utc_minute": 25280196,
+            "exit_utc_minute": 25280199,
+            "quote_side_entry": 6919.025,
+            "quote_side_exit": 6913.475,
+            "verified_net_bps": 7.139734283369799,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "rearmed",
+          "trigger": "level_reached",
+          "session": "2018-01-24",
+          "known_by": 25279020,
+          "before_watch_close": 25280400,
+          "contact_utc_minute": 25280404,
+          "decision_utc_minute": 25280405,
+          "prefix_distance_adr": 0.20584999315522454,
+          "quote_check": {
+            "entry_utc_minute": 25280406,
+            "exit_utc_minute": 25280418,
+            "quote_side_entry": 6928.125,
+            "quote_side_exit": 6912.975,
+            "verified_net_bps": 20.98691926026109,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "first",
+          "trigger": "zone_only",
+          "session": "2018-01-22",
+          "known_by": 25273260,
+          "before_watch_close": 25277210,
+          "contact_utc_minute": 25277214,
+          "decision_utc_minute": 25277215,
+          "prefix_distance_adr": 0.08144330407316801,
+          "quote_check": {
+            "entry_utc_minute": 25277216,
+            "exit_utc_minute": 25277231,
+            "quote_side_entry": 6843.475,
+            "quote_side_exit": 6854.625,
+            "verified_net_bps": 15.401532116358482,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-10",
+          "known_by": 25253100,
+          "before_watch_close": 25260005,
+          "contact_utc_minute": 25260005,
+          "decision_utc_minute": 25260010,
+          "prefix_distance_adr": 0.08288576866683335,
+          "quote_check": {
+            "entry_utc_minute": 25260011,
+            "exit_utc_minute": 25260021,
+            "quote_side_entry": 6650.6849999999995,
+            "quote_side_exit": 6642.335,
+            "verified_net_bps": -13.472296462694377,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-03-27",
+          "known_by": 25363920,
+          "before_watch_close": 25369650,
+          "contact_utc_minute": 25369651,
+          "decision_utc_minute": 25369655,
+          "prefix_distance_adr": 0.2595138799482051,
+          "quote_check": {
+            "entry_utc_minute": 25369656,
+            "exit_utc_minute": 25369666,
+            "quote_side_entry": 6517.5755,
+            "quote_side_exit": 6500.3755,
+            "verified_net_bps": 25.454250587507303,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-02-02",
+          "known_by": 25283340,
+          "before_watch_close": 25293155,
+          "contact_utc_minute": 25293156,
+          "decision_utc_minute": 25293160,
+          "prefix_distance_adr": 0.0705844419148968,
+          "quote_check": {
+            "entry_utc_minute": 25293161,
+            "exit_utc_minute": 25293180,
+            "quote_side_entry": 6837.8150000000005,
+            "quote_side_exit": 6816.765,
+            "verified_net_bps": 29.892589957464747,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-01-16",
+          "known_by": 25268551,
+          "before_watch_close": 25268615,
+          "contact_utc_minute": 25268617,
+          "decision_utc_minute": 25268620,
+          "prefix_distance_adr": 0.2907897966926231,
+          "quote_check": {
+            "entry_utc_minute": 25268621,
+            "exit_utc_minute": 25268629,
+            "quote_side_entry": 6810.125,
+            "quote_side_exit": 6818.764999999999,
+            "verified_net_bps": -13.582716910481698,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-04",
+          "known_by": 25251271,
+          "before_watch_close": 25251330,
+          "contact_utc_minute": 25251334,
+          "decision_utc_minute": 25251335,
+          "prefix_distance_adr": 0.07638142214933784,
+          "quote_check": {
+            "entry_utc_minute": 25251336,
+            "exit_utc_minute": 25251377,
+            "quote_side_entry": 6598.14,
+            "quote_side_exit": 6587.425,
+            "verified_net_bps": -17.163928016077477,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-01-02",
+          "known_by": 25248390,
+          "before_watch_close": 25248400,
+          "contact_utc_minute": 25248402,
+          "decision_utc_minute": 25248405,
+          "prefix_distance_adr": 0.26876843483048035,
+          "quote_check": {
+            "entry_utc_minute": 25248406,
+            "exit_utc_minute": 25248411,
+            "quote_side_entry": 6456.575,
+            "quote_side_exit": 6463.485000000001,
+            "verified_net_bps": 9.757495266454372,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-02",
+          "known_by": 25248390,
+          "before_watch_close": 25248635,
+          "contact_utc_minute": 25248638,
+          "decision_utc_minute": 25248640,
+          "prefix_distance_adr": 0.07988274627475424,
+          "quote_check": {
+            "entry_utc_minute": 25248641,
+            "exit_utc_minute": 25248664,
+            "quote_side_entry": 6499.475,
+            "quote_side_exit": 6505.84,
+            "verified_net_bps": 8.854561329953237,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        }
+      ]
+    },
+    "USTech_15": {
+      "real_forecasts": 5799,
+      "development_real_visits": 4985,
+      "paired_support": 3876,
+      "strict_support": 2207,
+      "independent_touch_and_execution_probes": [
+        {
+          "family": "day_high",
+          "stage": "first",
+          "trigger": "level_reached",
+          "session": "2018-01-18",
+          "known_by": 25270380,
+          "before_watch_close": 25271715,
+          "contact_utc_minute": 25271722,
+          "decision_utc_minute": 25271730,
+          "prefix_distance_adr": 0.09484162283918521,
+          "quote_check": {
+            "entry_utc_minute": 25271731,
+            "exit_utc_minute": 25271790,
+            "quote_side_entry": 6825.475,
+            "quote_side_exit": 6814.525,
+            "verified_net_bps": -16.93655020346676,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_high",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-09",
+          "known_by": 25257420,
+          "before_watch_close": 25258515,
+          "contact_utc_minute": 25258518,
+          "decision_utc_minute": 25258530,
+          "prefix_distance_adr": 0.23183643908159893,
+          "quote_check": {
+            "entry_utc_minute": 25258531,
+            "exit_utc_minute": 25258539,
+            "quote_side_entry": 6677.675,
+            "quote_side_exit": 6664.625,
+            "verified_net_bps": -20.456221663977626,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-01-24",
+          "known_by": 25279020,
+          "before_watch_close": 25280190,
+          "contact_utc_minute": 25280191,
+          "decision_utc_minute": 25280205,
+          "prefix_distance_adr": 0.25023196150705923,
+          "quote_check": {
+            "entry_utc_minute": 25280206,
+            "exit_utc_minute": 25280224,
+            "quote_side_entry": 6928.525,
+            "quote_side_exit": 6915.875,
+            "verified_net_bps": 17.377436034364656,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "day_low",
+          "stage": "rearmed",
+          "trigger": "range_overshoot",
+          "session": "2018-01-24",
+          "known_by": 25279020,
+          "before_watch_close": 25280400,
+          "contact_utc_minute": 25280404,
+          "decision_utc_minute": 25280415,
+          "prefix_distance_adr": 0.20584999315522454,
+          "quote_check": {
+            "entry_utc_minute": 25280416,
+            "exit_utc_minute": 25280448,
+            "quote_side_entry": 6921.025,
+            "quote_side_exit": 6929.875,
+            "verified_net_bps": -13.668495634678916,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "first",
+          "trigger": "level_reached",
+          "session": "2018-01-22",
+          "known_by": 25273260,
+          "before_watch_close": 25277205,
+          "contact_utc_minute": 25277214,
+          "decision_utc_minute": 25277220,
+          "prefix_distance_adr": 0.14382540932068183,
+          "quote_check": {
+            "entry_utc_minute": 25277221,
+            "exit_utc_minute": 25277232,
+            "quote_side_entry": 6845.075,
+            "quote_side_exit": 6856.525,
+            "verified_net_bps": 15.836203401715567,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_high",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-10",
+          "known_by": 25253100,
+          "before_watch_close": 25260090,
+          "contact_utc_minute": 25260099,
+          "decision_utc_minute": 25260105,
+          "prefix_distance_adr": 0.1627803429272465,
+          "quote_check": {
+            "entry_utc_minute": 25260106,
+            "exit_utc_minute": 25260165,
+            "quote_side_entry": 6653.975,
+            "quote_side_exit": 6654.625,
+            "verified_net_bps": 0.06011444287006821,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "first",
+          "trigger": "range_overshoot",
+          "session": "2018-03-27",
+          "known_by": 25363920,
+          "before_watch_close": 25369650,
+          "contact_utc_minute": 25369651,
+          "decision_utc_minute": 25369665,
+          "prefix_distance_adr": 0.2595138799482051,
+          "quote_check": {
+            "entry_utc_minute": 25369666,
+            "exit_utc_minute": 25369668,
+            "quote_side_entry": 6499.6255,
+            "quote_side_exit": 6477.2805,
+            "verified_net_bps": 33.440388219290874,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "week_low",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-02-02",
+          "known_by": 25283340,
+          "before_watch_close": 25293150,
+          "contact_utc_minute": 25293156,
+          "decision_utc_minute": 25293165,
+          "prefix_distance_adr": 0.16977199779179428,
+          "quote_check": {
+            "entry_utc_minute": 25293166,
+            "exit_utc_minute": 25293181,
+            "quote_side_entry": 6829.0650000000005,
+            "quote_side_exit": 6820.4400000000005,
+            "verified_net_bps": 11.73659937341349,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "first",
+          "trigger": "level_reached",
+          "session": "2018-01-31",
+          "known_by": 25290151,
+          "before_watch_close": 25290165,
+          "contact_utc_minute": 25290178,
+          "decision_utc_minute": 25290180,
+          "prefix_distance_adr": 0.18096282892732587,
+          "quote_check": {
+            "entry_utc_minute": 25290181,
+            "exit_utc_minute": 25290239,
+            "quote_side_entry": 6968.08,
+            "quote_side_exit": 6953.975,
+            "verified_net_bps": 19.366884421532994,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "open",
+          "stage": "rearmed",
+          "trigger": "range_overshoot",
+          "session": "2018-01-04",
+          "known_by": 25251271,
+          "before_watch_close": 25251330,
+          "contact_utc_minute": 25251334,
+          "decision_utc_minute": 25251345,
+          "prefix_distance_adr": 0.07638142214933784,
+          "quote_check": {
+            "entry_utc_minute": 25251346,
+            "exit_utc_minute": 25251370,
+            "quote_side_entry": 6600.1900000000005,
+            "quote_side_exit": 6591.99,
+            "verified_net_bps": -13.34810058498426,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "first",
+          "trigger": "level_reached",
+          "session": "2018-01-02",
+          "known_by": 25248390,
+          "before_watch_close": 25248495,
+          "contact_utc_minute": 25248496,
+          "decision_utc_minute": 25248510,
+          "prefix_distance_adr": 0.12837387021149502,
+          "quote_check": {
+            "entry_utc_minute": 25248511,
+            "exit_utc_minute": 25248570,
+            "quote_side_entry": 6495.875,
+            "quote_side_exit": 6493.025,
+            "verified_net_bps": -5.326457174746071,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        },
+        {
+          "family": "round",
+          "stage": "rearmed",
+          "trigger": "zone_only",
+          "session": "2018-01-02",
+          "known_by": 25248390,
+          "before_watch_close": 25248630,
+          "contact_utc_minute": 25248638,
+          "decision_utc_minute": 25248645,
+          "prefix_distance_adr": 0.0773561035012037,
+          "quote_check": {
+            "entry_utc_minute": 25248646,
+            "exit_utc_minute": 25248704,
+            "quote_side_entry": 6500.275,
+            "quote_side_exit": 6506.525,
+            "verified_net_bps": 8.676555991861884,
+            "fx_first_quote_ms": [
+              null,
+              null
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "scheduled_book_clock_rows_checked": 1220024,
+  "recomputed": [
+    "known-at sources",
+    "minute-evidenced visits",
+    "crossed fills and fees",
+    "paired issued forecasts",
+    "primary paired loss",
+    "one-position censored paths"
+  ],
+  "reserve_outcome_reads": 0
+}

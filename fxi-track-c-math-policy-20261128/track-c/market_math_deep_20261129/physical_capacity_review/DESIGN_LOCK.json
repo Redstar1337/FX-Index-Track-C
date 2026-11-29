@@ -1,0 +1,25 @@
+{
+  "files": {
+    "PROTOCOL.md": "ae9d8787ac8527c7b5b9387e982cab0e0e3e1a116e3545f5deefbc7c38f084a4",
+    "capacity.py": "a00ca4f03a15e163c776df9c7d10bdbba6381570f2dfcf2fc6988c54f02db117",
+    "score.py": "f2ce4f633c8091e9497252ebf02971d1db069d729db99ace74b77f1f7ed86212",
+    "../06_physical_probability/DELIVERY.json": "9df4bb2a44ae0b9184dfcc4aa8b006df2063fd3cbdf9da53377685d81ac527b9",
+    "../06_physical_probability/TRAINING.json": "10a59041eef4bd0bc9dd7f3bbbaf4b7ddc4975b89e51757a39e65e3971a402a5",
+    "../06_physical_probability/experiment.py": "e0eb3bf7ea08f499d949a3651a58565d4eee40fab29cf70df633ba6664e18078",
+    "../06_physical_probability/market.py": "357b2691a63f73145a094b9f752f99eaa93be975c18c2eb1987e6b172778e265",
+    "../06_physical_probability/physics.py": "67737b7fa9836c568f7d1397b769448b393c84874de1d069ae01a2b90ffc3496",
+    "../06_physical_probability/staged.py": "1358b616d30ef813712a327dd8092d560949483442cf2c0bcb1f79a2747d8e24",
+    "../06_physical_probability/staged_v2.py": "b83502a436e1be33bc47b7cbe702bba2c4cb580cbbc5e214134956ede94a6a45",
+    "../06_physical_probability/FORECAST_LOCK.json": "e2156b8d7b14f7e7d24c31fb8c88a34c4eda2dfa8bbba4365f9b3cd438c2fae0"
+  },
+  "source_pin": "9df4bb2a44ae0b9184dfcc4aa8b006df2063fd3cbdf9da53377685d81ac527b9",
+  "post_inspection": true,
+  "budgets": [
+    40,
+    160,
+    320
+  ],
+  "threads": 1,
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T12:21:12.977445+00:00"
+}

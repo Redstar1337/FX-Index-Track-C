@@ -1,0 +1,19 @@
+{
+  "files": {
+    "SCALL_hazard_USTech_5.parquet": "70a5281995a69a888c7784404cf2f49b334267611fb2d65933b5c31a58a5c650",
+    "SCALL_hazard_USTech_15.parquet": "10c94621b7c6e5dfaee8141966be6e15445d2c71358bd0dae430be334c26b671",
+    "SCALL_spectrum_USTech_5.parquet": "49cf1ef143a578985e8a253d6e1bc4b0b395bf0e7f12fc45c17b636c1f09d573",
+    "SCALL_spectrum_USTech_15.parquet": "119252f8857c5acaacba29a2cc18776cbd3c20330eaa4cc729a4c0e690c55b5d",
+    "SCALL_levels_USTech_5.parquet": "cc1b89b996f6b19c8c673ef3712918c137c1592548f8fd4b6ba94b40c6e7016a",
+    "SCALL_levels_USTech_15.parquet": "fcaaf68717b6958815aa7e28c26a6209961b6cd4c3bba0db66c19ac24afb38b5",
+    "SCALL_fib_USTech_5.parquet": "f8d0855ee3ee630e663a759231917d2740a93dc4854ba0e903fa71383bc36a57",
+    "SCALL_fib_USTech_15.parquet": "cbe3d1aaa61295ad4a2d082ca3a03bc6375f20bdfcac3935201ae6d90277ed7a",
+    "SCALL_ew_USTech_5.parquet": "20c7603d56aee522016f92e3da5832365c2de9a562da832373b9f32f3a685c6c",
+    "SCALL_ew_USTech_15.parquet": "3e6590c0b7151ddef7966112cc9873d0a0da983b4be84d4bd58d8057a50de56f",
+    "SCALL_visit_USTech_5.parquet": "ed9c1b35d83fb87c73a92b54c64a62c61984e71c516a682bbc7eb9d138b95feb",
+    "SECONDARY_TRAIN_USTech.csv": "f28c1f3c5db583295a16d5d4cb28f0d9509934645b9b9c0a488eb923c9d9932f",
+    "CLAUSES_USTech.json": "a57bb8269437b5c8c121872124b85cce77bce3d575fa8c1554ae04370d94126f"
+  },
+  "forward_labels_joined": 0,
+  "utc": "2026-11-29T09:44:36.213763+00:00"
+}

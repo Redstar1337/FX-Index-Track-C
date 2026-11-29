@@ -1,0 +1,33 @@
+# USTech 5-minute fixed-break filter
+
+Test whether the previously issued probability of an absolute 30-minute terminal move of at least 10 bp adds economic selection value to the original fixed break. The completed close beyond the preceding 60-minute Bid range supplies the side. Use only original USTech 5-minute parent watches on the admitted 2018 through 20 December 2021 session roster. The roster retains zero-watch and zero-instruction sessions. Development dates were used in prior studies.
+
+## Freeze the decisions
+
+Join the stocked converged additive class-0 plus class-2 probabilities to parent decisions on the exact local session ID and absolute UTC minute. Use the inherited inclusive cutoff of **0.6689034584438935**. Retain the reason for unavailable scores. The common unchanged break, score gate and ordinary gate all pass when the score is unavailable. The unrestricted original break keeps every watch. Cash always passes.
+
+For the ordinary gate use the terminal study's frozen 15-cell rate table. Its inputs are cash-session elapsed minute divided into bands by integer division by 130 and the trailing-30-minute volatility quartile or missing-volatility cell. Use the original quartiles and rates. The volatility feature uses information through T−1 at decision T.
+
+Replay the exact same frozen additive head with its original temperature on supported 2017 selection-phase prefixes from 8 July through 16 December, using the already fitted components and stack transform. Reproduce the published cutoff on the full earlier supported prefix population. Join those prefixes to the original earlier fixed-break watches. Within each cash-session third, match the number of score flags among supported original watches by accepting the highest ordinary rates, then the highest unsigned SplitMix64 ranks of the UTC minutes, then the highest parent IDs. The hash adds 291129 and the SplitMix64 golden constant before applying the unsigned finalizer. Freeze the lowest accepted tuple inclusively. Use an explicit all or none rule when the budget calls for it. A third with no support inherits the earlier pooled rule. Report both earlier calibration participation and realized development participation before capacity. Use the development forecast archive as issued. Earlier realized outcomes, raw quote paths and reserved-year bodies are outside this study.
+
+## Rebuild the five books
+
+Use the sealed r2 route-0 settlement for every original development parent. The r2 action tries T+1, retaining the original break-bar protection, latency cancellation in minute T, invalidation at entry, and protected stop or session-flat exit. A gap through protection exits at the valid opening. An adverse minute that can touch protection triggers exit at the next exact opening. Rebuild every book from the full chronological watch roster. A later decision can issue only when T is strictly after the selected instruction's release minute. Known nonfills earn zero and retain their recorded release. An unresolved instruction locks the remainder of the session and retains an unknown payoff. Report newly selected instructions and displaced instructions against the earlier books.
+
+Use the modeled MNQ contract costs in r2. The normal pad is 0.375 index points per side against the paired CFD midpoint, plus $0.61 per side at $2 per index point. Stress adds 0.125 index points per side to the same selected fills and exits. The round-trip modeled costs are $2.72 and $3.22, respectively. Reconcile normal and stressed payloads from archived fill and exit marks. Match the original published normal and stress subtotals and all original counts, pooled and by year.
+
+## Test the economic differences
+
+The simultaneous stress family has four score-gate contrasts. The first three divide the known paired differences against cash, common fixed break and ordinary by the full scheduled-session count. The fourth subtracts the ordinary book's priced-trade mean from the score book's priced-trade mean. Use separate portfolio priced counts in that ratio. Show the same normal-cost endpoints descriptively. The unrestricted book is a separate full-clock reference. Show each book's priced trade distribution, wins, loss size, expectancy, costs and unresolved counts.
+
+Anchor 28-calendar-day blocks on 1 January 2018. For a session contrast use the block total of centered paired cashflow divided by all scheduled sessions. For a priced-trade contrast use the difference between each book's block payoff centered by its own priced-trade mean and count, scaled by its own total priced count. Apply the square root of occupied blocks divided by occupied blocks minus one as a finite-sample correction. Use 8,192 synchronized Rademacher draws with seed 291129, the maximum absolute studentized statistic and the higher empirical 95th-percentile critical value. Calculate the normal readback family with the same draws and its own critical value. Report yearly and jointly complete-session contrasts separately.
+
+Unknown payoffs remain unresolved. An identical fixed-break parent has the same payoff across books. The unknowns cancel wherever their contrast coefficients cancel. For the ratio this requires equal coefficients from the two observed priced counts. Hold those counts fixed when showing the contribution of unresolved cashflows per priced trade. Report the identified known component, nonzero unknown identities and coefficient magnitudes, and the per-instruction adverse magnitude needed to reverse the known point. Show algebraic finite sensitivity ranges if each unresolved cashflow were bounded in absolute value by 10, 25, 50 or 100 bp. Those hypothetical bounds do not estimate the payoffs or infer an all-fill mean.
+
+Further economic research requires positive simultaneous stress lower limits for all four endpoints and a credible full-roster interpretation. A nonzero coefficient on an unresolved, unbounded payoff leaves the full-roster contrast unidentified. A failed stress gate ends this specification. A development result cannot provide independent confirmation or qualify a new order type.
+
+## Reproduce
+
+1. `python -B break_decisions.py register` pins the protocol, code, pre-decision input bytes and expected settlement digest from the preserved source receipt.
+2. `python -B break_decisions.py issue` checks earlier calibration and seals the five development gate masks before opening the settlement.
+3. `python -B break_score.py score` verifies the seals, checks the existing route-0 settlement hash and builds the books. Repeating issuance and settlement reproduces the same frozen outputs.

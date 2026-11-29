@@ -1,0 +1,38 @@
+{
+  "refitted_score_gradient_maximum": [
+    3.192125383466582e-13,
+    4.647632105558852e-13
+  ],
+  "forecast_readback": {
+    "configurations": 56,
+    "rows": 974120,
+    "action_decisions_checked": 1948240,
+    "max_abs_forecast_difference_bps": 1.2434497875801753e-14
+  },
+  "ranking": {
+    "profiles": {
+      "ev": 8,
+      "payoff": null,
+      "win_rate": null
+    },
+    "qualified_hit_payoff_profiles": [],
+    "fixed_side_by_configuration": {
+      "8": 0
+    },
+    "scheduled_days": 245,
+    "common_priced_days": 243,
+    "excluded_2019_date_ids": [
+      17921,
+      18171
+    ]
+  },
+  "finished_utc": "2026-11-29T16:46:57.712628+00:00",
+  "sealed_receipts": {
+    "DESIGN_LOCK.json": "6771a4649caea0251d016d1a64b5fbfdbe5a7903b2b256b1d36a12ee724fa6b2",
+    "learn/2019_SELECTION.json": "14ecf37e9bacb69a7ef32f29655a2ea19a5931deb3f04c20f0ae46e07a976e92"
+  },
+  "audit_code_sha256": "4562605eea38dc0ce1cd15cff56ed43e45452e4ec0676772a27bc87570ed5fd1",
+  "audit_method_sha256": "c9c3b9d6a176e689ccac91e900099b9af88c393671ce148d0c53ff1e8df4ae5a",
+  "reserved_bodies_opened": 0,
+  "evaluation_outcome_bodies_opened": 0
+}

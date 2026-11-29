@@ -1,0 +1,5 @@
+market,frame,phase,policy,year,sessions,known,unknown
+USTech,5,gate,full,2017,238,0,0
+USTech,5,gate,price,2017,238,0,0
+USTech,5,gate,coin,2017,238,0,0
+USTech,5,gate,old_frozen,2017,238,-1.04268339749319,0

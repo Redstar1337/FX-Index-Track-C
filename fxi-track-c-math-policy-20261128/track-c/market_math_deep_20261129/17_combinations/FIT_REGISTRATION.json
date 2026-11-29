@@ -1,0 +1,20 @@
+{
+  "files": {
+    "REGISTRATION.json": "6cd7992a0db86557d5a135defeaa50466fbeb11bce5d5ab38c159f9fe77bded1",
+    "fit_combinations.py": "7af64467e330043fe2cce3c52f754ded5ff032930bf93004366b75c1af7e3693",
+    "score_combinations.py": "d79167407b7fdfbc7d55e765ae605261ef7d35e5c1902a229cce1fb3368fcf3c"
+  },
+  "component_presets": {
+    "max_iter": 24,
+    "max_leaf_nodes": 7,
+    "learning_rate": 0.1,
+    "min_samples_leaf": 70,
+    "l2_regularization": 8,
+    "early_stopping": false,
+    "random_state": 291129
+  },
+  "meta_logistic_C": 0.12,
+  "direct_payoff_ridge_alpha": 60.0,
+  "forward_targets_read": 0,
+  "utc": "2026-11-29T11:58:06.376760+00:00"
+}

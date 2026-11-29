@@ -1,0 +1,19 @@
+{
+  "file": "SUPPLEMENT_EURUSD_5.npz",
+  "sha256": "11275c0a312abffdf339e8aec58bf7852bb3f28324d164cb1aae666fc2668d0e",
+  "calibration_examples_by_slot": [
+    249,
+    249,
+    249,
+    249
+  ],
+  "full_calibration_share": 0.47873851899075237,
+  "slot_shares": [
+    0.5213814993223264,
+    0.4543929139920066,
+    0.47418102956412134,
+    0.4619350868929714
+  ],
+  "additional_identified_first_crossing_train_rows": 0,
+  "inclusive_training_size": 2004
+}

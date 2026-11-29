@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-29T15:36:27.001632+00:00",
+  "files": {
+    "FORECAST_LOCK.json": "6ee445f58cc25e3a70a3cbc2f4d893083e805941c5b8da028c9f812a5ff31cfe",
+    "SCORE_SPEC_LOCK.json": "1a709dea541b810e8825f1deba8ad26653816c9c8dfd3701091b7ef17ab6cc4a",
+    "SETTLEMENT.parquet": "fee6b74091cb9e713d6273a7bf092301c17762874f09c69ee06096a26c57aad5",
+    "DAILY_COVERAGE.csv": "d6c02469af78930ae9fcc56a5587c2085c35dd24f2d6b3e6323fed1322d9eeb1",
+    "INTERVALS.csv": "23a43299d089020b10e7a27fbd91a8c5070aae0a9cb50db0ad073fc761edb2ca",
+    "GAIN_BY_YEAR.csv": "09b3f374b048ec2f005cf39d887f43f747280aa13ba4724d3fd53740859f7cf8",
+    "DAILY_GAINS.csv": "2671d9f66ada065251cc6c8ad9402ae1fc66ecb6392bbf20e77bbea570b316b6",
+    "ALERTS.csv": "6c3a5913b8d6d0ff80af6429821929dbecd348e5b6a086a9977d5cde0183e795",
+    "RELIABILITY.csv": "812b9649d0d76c4bee6258b7bbca0f806c4e8b2a167f09743c0225a4d5ff01fc",
+    "BRIER.csv": "3f1434441b08c1120daf5ff5c25046d5169be5a0442a98a88b53dc643faa0bde",
+    "WEEKLY_COVERAGE.csv": "323d8fa4dcd54800d65af9b6c3ba684694d81af304abe42cba77e0de3c01eece"
+  },
+  "protocol_verdict": "retain_for_further_alert_validation",
+  "minimum_gain": 0.0037407161984403664,
+  "size_gate_met": true,
+  "both_adverse_lower_bounds_positive": true,
+  "scheduled": 35074,
+  "issued": 35033,
+  "unsupported": 41,
+  "issued_and_graded": 35020,
+  "issued_missing_target": 13,
+  "all_scheduled_with_endpoints": 35035,
+  "all_scheduled_known_events": 24047,
+  "weeks": 104,
+  "instrument": "USATECHIDXUSD",
+  "reserve_from": "2024-01-01",
+  "new_fits": 0
+}

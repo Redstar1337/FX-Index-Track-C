@@ -1,0 +1,31 @@
+Read `DESIGN.md`, r2 `PROTOCOL.md`, `RESULTS_REVIEW.md`, and the r2 numbers that bear on it (`CAPTURE_FUNNEL.csv`, `COST_READBACK.csv`, `PRIMARY_CONTRASTS.csv`, `OPUS_RESULTS.txt`, `DESIGN_SEAL.json`). Read-only; nothing written or run.
+
+## Critique
+
+**Earlier-entry identification.** The window machinery (maximal runs of certified clocks, in-segment classification, delay-from-first / time-to-last, unassigned starts, pivot charged once) is sound and is the genuinely new contribution. But r2 already answered the opportunity question for exactly the two markets you kept: `CAPTURE_FUNNEL.csv` gives EURUSD 5m 790/957 scale-known days with a clean causal bar and USTech 5m 777/927, against 9 and 36 positive clean days selected. Starting opportunity was never scarce at ~83%; the loss is between recognition and payoff. A window census will therefore produce large, true, non-decision-relevant numbers unless each window stat is reported jointly with the realized net on the same day.
+
+**Decision types.** "Clean probability strictly above the training base rate and positive expected net, highest expected net wins, exact tie passes" is under-specified once the unit becomes *every* close × both sides under a single-position book: the book goes to the earliest qualifying clock, so the policy is mostly a first-crossing selector and the base-rate threshold silently sets trade count. Within-session arbitration, both-sides-qualify, and simultaneous long/short resolution are left open at the exact point of decision.
+
+**Transfer.** Elapsed-minute horizons are the right fix, but the 15m native stop (one increment beyond a 3×-wider bar) puts 15m decisions outside the 5m training support in native-risk/ADR — the one dimension the net head must extrapolate. A 15m failure would be uninterpretable.
+
+**Execution / uncertainty.** Carried over intact and credible. Two leaks: "known clean success survives a later missing exit" imputes the label optimistically while the payoff stays unresolved, and r2's `COST_READBACK.csv` shows gross *pre-cost* mid P&L already negative in EURUSD 5 (−0.43), EURUSD 15 (−0.76) and USTech 15 (−0.39) bps/session; only USTech 5 is positive (+1.57) and its costs are 1.80. Expanding entries to all bars adds cost against a gross edge that is absent in three of four primary cells.
+
+**Matched controls.** Good coverage, two gaps: no later-entry arm, so earliness is never isolated from extra participation; and the 60m-clock control conflates clock restriction with loss of context. Note r2's hash control beat the structural policy on known net in EURUSD 15 and USTech 15.
+
+**Fixed test.** `DESIGN_SEAL.json` has `reserve_start: 2022-01-01` and r2 published per-year 2018–21 gains, so 2018–21 is read. Your own text calls it developmental, then settles on it. Separately, "no differing unresolved payoffs" is unachievable — r2 had 6–54 unresolved differences per contrast — and with r2 SEs of 0.25–2.14 against critical 2.73, the MDE reaches ~5.9 bps/session on USTech 5, four times its own gross.
+
+## Five changes before settlement
+
+1. **Demote 2018–21 to replication-only.** No confirmatory status. Confirmatory settlement requires a separately sealed slice not yet read (2022+ needs extending the sealed reader past 2021-12-20 — state that cost explicitly rather than implying a holdout exists).
+2. **Pre-register within-session arbitration and participation.** Clock ordering, both-sides-qualify, exact tie, simultaneous long/short, plus a declared participation band; and publish the 15m covariate-shift fraction on native-risk/ADR before scoring, with 15m reported separately, never pooled into the cell family.
+3. **Add a pre-cost viability gate and a cost hurdle.** Publish 2013–17 gross-of-cost mid markout per cell; require predicted net to clear modeled round-trip cost plus an estimation margin, not merely zero.
+4. **Make the probability head diagnostic-only.** Pre-publish clean-rate by native-risk/ADR decile to expose the definitional channel; constant rate is a floor check, not a win condition; count optimistically-imputed clean-with-missing-exit cases separately.
+5. **Add a fixed-delay arm** on identical decisions, and decompose every control contrast into common-support days and new-policy-only days.
+
+## Failure criteria
+
+- **Pre-settlement kill:** gross pre-cost markout ≤ 0 in a cell on 2013–17 → cell declared non-viable, not settled.
+- **Untested, not failed:** 15m decisions materially outside 5m support → transfer reported as untested.
+- **Settlement failure:** any of — joint 95% lower bound ≤ 0 against cash, price, or the 60m-timing control; side-coin/hash matching or beating structure in ≥2 of 4 cells; worst-case assignment of unresolved payoffs at a pre-declared adverse value flipping any positive bound; fewer than 3 of 4 years positive.
+- **Not a partial success:** Brier gain over the price control with no economic lead is the r2 outcome repeated — record it as negative.
+- **Inconclusive, not negative:** a null whose per-cell MDE exceeds any plausible effect is reported as underpowered.

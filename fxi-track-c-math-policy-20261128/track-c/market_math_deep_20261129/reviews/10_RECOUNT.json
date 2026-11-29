@@ -1,0 +1,26 @@
+[
+  {
+    "base": "price",
+    "gain": 0.027970527858983265,
+    "issued": 2646,
+    "known": 2598,
+    "test": "continuous",
+    "worst": 0.025107949368806434
+  },
+  {
+    "base": "continuous",
+    "gain": -0.0004756643764749862,
+    "issued": 2646,
+    "known": 2598,
+    "test": "exact",
+    "worst": -0.0013898249406494093
+  },
+  {
+    "base": "shift_plus",
+    "gain": -0.000580784569034158,
+    "issued": 2646,
+    "known": 2598,
+    "test": "exact",
+    "worst": -0.0010651850163941657
+  }
+]

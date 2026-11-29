@@ -1,0 +1,82 @@
+[
+  {
+    "market": "EURUSD",
+    "session": "2017-01-05",
+    "side": 1,
+    "utc": 24727390,
+    "last_completed_minute": 24727389,
+    "raw_prior_close": [
+      1.0588,
+      1.05881
+    ],
+    "scheduled_fill_utc": 24727391,
+    "raw_fill_open": [
+      1.05883,
+      1.05884
+    ],
+    "paid": 1.05884,
+    "band_width_bps": 15.84359289567203,
+    "label": 4,
+    "exit": 1.05995
+  },
+  {
+    "market": "EURUSD",
+    "session": "2017-01-05",
+    "side": -1,
+    "utc": 24727390,
+    "last_completed_minute": 24727389,
+    "raw_prior_close": [
+      1.0588,
+      1.05881
+    ],
+    "scheduled_fill_utc": 24727391,
+    "raw_fill_open": [
+      1.05883,
+      1.05884
+    ],
+    "paid": 1.05883,
+    "band_width_bps": 15.84359289567203,
+    "label": 4,
+    "exit": 1.05996
+  },
+  {
+    "market": "EURUSD",
+    "session": "2017-01-06",
+    "side": 1,
+    "utc": 24728925,
+    "last_completed_minute": 24728924,
+    "raw_prior_close": [
+      1.05312,
+      1.05314
+    ],
+    "scheduled_fill_utc": 24728926,
+    "raw_fill_open": [
+      1.05312,
+      1.05314
+    ],
+    "paid": 1.05314,
+    "band_width_bps": 16.757723939191113,
+    "label": 4,
+    "exit": 1.05314
+  },
+  {
+    "market": "EURUSD",
+    "session": "2017-01-06",
+    "side": -1,
+    "utc": 24728925,
+    "last_completed_minute": 24728924,
+    "raw_prior_close": [
+      1.05312,
+      1.05314
+    ],
+    "scheduled_fill_utc": 24728926,
+    "raw_fill_open": [
+      1.05312,
+      1.05314
+    ],
+    "paid": 1.05312,
+    "band_width_bps": 16.757723939191113,
+    "label": 4,
+    "exit": 1.05316
+  }
+]
